@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quy tắc nghe</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700;800&display=swap">
+<style>
+/* VOICE everyday study, warm and exact
+   IDEA a periodic table of listening rules: each rule is an element tile, coloured by family
+   PICTURE the 27-tile table itself, ticks filling in as rules are understood
+   COLOUR white paper, near-black ink, six family colours as flat fields
+   TYPE Be Vietnam Pro 800 for titles and symbols, 400/500 for text
+   LAYOUT title row, table full width, then family bands of cards; phone: families stack as wrapping rows */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111315);--ink:light-dark(#15171a,#eceef0);--mut:light-dark(#5b626b,#a3aab3);--line:light-dark(#e3e6ea,#2a2f35);--card:light-dark(#ffffff,#181b1f);--soft:light-dark(#f4f5f7,#1d2126);
+--A:#d7263d;--B:#1b6ee8;--C:#0a8f6c;--D:#e57c00;--E:#7a3fd1;--F:#46566b}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Be Vietnam Pro","Segoe UI","Noto Sans",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(20px,3.5vw,48px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.05;letter-spacing:-.02em;margin:0;font-weight:800;text-wrap:balance}
+h2{font-size:28px;line-height:1.1;letter-spacing:-.01em;margin:0 0 6px;font-weight:800}
+h3{font-size:19px;line-height:1.25;margin:0;font-weight:700}
+.top{display:flex;flex-wrap:wrap;gap:12px 32px;align-items:end;justify-content:space-between;margin-bottom:20px}
+.top p{margin:8px 0 0;color:var(--mut);max-width:60ch}
+.meter{min-width:220px}
+.meter b{font-size:34px;font-weight:800;font-variant-numeric:tabular-nums}
+.bar{height:10px;border-radius:5px;background:var(--soft);overflow:hidden;margin-top:6px}
+.bar i{display:block;height:100%;width:0;background:var(--ink);transition:width .4s}
+.ptable{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;align-items:start}
+.pcol{display:grid;gap:8px}
+.phead{font-weight:800;font-size:14px;color:var(--g);border-bottom:3px solid var(--g);padding-bottom:4px;line-height:1.2}
+.tile{position:relative;display:grid;grid-template-rows:auto 1fr auto;min-height:92px;padding:6px 8px;border-radius:8px;background:var(--g);color:#fff;text-decoration:none;border:2px solid var(--g);transition:transform .15s}
+.tile:hover{transform:translateY(-2px)}
+.tile:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.tile .n{font-size:13px;font-weight:700;opacity:.9}
+.tile .s{font-size:24px;font-weight:800;line-height:1.1;align-self:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tile .l{font-size:13px;line-height:1.2}
+.tile.new{background:var(--card);color:var(--g)}
+.tile .ok{position:absolute;top:5px;right:7px;font-size:15px;font-weight:800;display:none}
+.tile.done .ok{display:block}
+.tile.star::after{content:"";position:absolute;right:7px;bottom:7px;width:9px;height:9px;border-radius:50%;background:#fff;box-shadow:0 0 0 2px var(--g)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:12px;color:var(--mut);font-size:14px}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:14px;height:14px;border-radius:4px;display:inline-block}
+nav.scroll{display:flex;gap:8px;overflow-x:auto;padding:10px max(5vw,16px);border-block:1px solid var(--line);background:var(--bg);z-index:5}
+@media(min-width:900px){nav.scroll{position:sticky;top:0}}
+.chip{flex:none;display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 14px;border-radius:20px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-size:15px;text-decoration:none;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip .sw{width:10px;height:10px}
+.start{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:12px;margin-top:8px}
+.start a{display:block;padding:14px 16px;border-radius:10px;background:var(--soft);color:var(--ink);text-decoration:none;border-left:6px solid var(--g)}
+.start a b{display:block;font-size:17px}
+.start a span{color:var(--mut);font-size:14px}
+section.grp{border-top:8px solid var(--g)}
+.ghead{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:baseline;margin-bottom:16px}
+.ghead h2{color:var(--g)}
+.ghead p{margin:0;color:var(--mut);max-width:70ch}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,520px),1fr));gap:16px}
+.card{background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:16px;display:grid;gap:12px;align-content:start}
+.card.hide{display:none}
+.ch{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center}
+.mini{width:56px;height:56px;border-radius:8px;background:var(--g);color:#fff;display:grid;place-items:center;text-align:center;font-weight:800;font-size:17px;line-height:1.05;padding:2px}
+.mini small{display:block;font-size:13px;font-weight:500;opacity:.9}
+.card.isnew .mini{background:var(--card);color:var(--g);border:2px solid var(--g)}
+.badges{display:flex;gap:6px;margin-top:4px;flex-wrap:wrap}
+.badge{font-size:13px;padding:1px 8px;border-radius:10px;background:var(--soft);color:var(--mut)}
+.badge.hot{background:var(--g);color:#fff}
+.got{display:inline-flex;align-items:center;gap:6px;font-size:14px;color:var(--mut);cursor:pointer;min-height:44px}
+.got input{width:20px;height:20px;accent-color:var(--g)}
+.rule{margin:0;font-size:16.5px}
+.ex{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:4px 12px;align-items:center;padding:10px 0;border-top:1px dashed var(--line)}
+.btns{display:flex;flex-direction:column;gap:6px}
+.play{position:relative;overflow:hidden;display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 12px;border-radius:20px;border:1.5px solid var(--g);background:var(--card);color:var(--ink);font:inherit;font-size:14px;cursor:pointer;white-space:nowrap}
+.play::before{content:"";position:absolute;inset:0;width:var(--p,0%);background:color-mix(in srgb,var(--g) 22%,transparent)}
+.play svg{width:12px;height:12px;fill:var(--g);position:relative}
+.play span{position:relative}
+.play.slow{border-style:dashed}
+.w{font-size:20px;font-weight:500;line-height:1.35}
+.w mark{background:color-mix(in srgb,var(--g) 22%,transparent);color:inherit;border-bottom:3px solid var(--g);padding:0 1px;border-radius:2px}
+.w s{opacity:.4;text-decoration-thickness:2px}
+.w .lk{color:var(--g);font-weight:800}
+.w .ins{color:var(--g);font-style:normal;font-size:.75em;vertical-align:super}
+.w b.st{font-weight:800;text-decoration:underline 3px var(--g);text-underline-offset:4px}
+.dots{display:flex;gap:10px;align-items:center;margin-top:2px}
+.dots i{width:8px;height:8px;border-radius:50%;background:var(--mut)}
+.dots i.big{width:16px;height:16px;background:var(--g)}
+.h{color:var(--ink);font-size:15px}
+.h b{font-weight:800;color:var(--g);letter-spacing:.01em}
+.say{color:var(--mut);font-size:14px}
+.flag{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--line);background:none;color:var(--mut);cursor:pointer;font:inherit;font-size:18px}
+.flag[aria-pressed=true]{background:#c1121f;border-color:#c1121f;color:#fff}
+.tip,.mine,.note{margin:0;font-size:15px;padding:10px 12px;border-radius:8px}
+.tip{background:var(--soft)}
+.tip b,.mine b,.note b{font-weight:700}
+.mine{border:1.5px dashed var(--g)}
+.mine q{quotes:none;font-weight:700}
+.note{background:color-mix(in srgb,#e5b000 18%,transparent)}
+.links{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:14px}
+.links a{color:var(--ink);text-decoration:underline 1.5px var(--g);text-underline-offset:3px;padding:6px 2px}
+.links button{font-size:14px}
+#luyen{background:var(--soft)}
+.lab{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:24px;align-items:start}
+.sets{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.stage{background:var(--card);border-radius:14px;padding:20px;border:1.5px solid var(--line);display:grid;gap:16px;justify-items:center;text-align:center;--g:var(--ink)}
+.big{width:120px;height:120px;border-radius:50%;border:0;background:var(--g);color:var(--bg);font:inherit;font-weight:800;font-size:18px;cursor:pointer;display:grid;place-items:center}
+.big svg{width:34px;height:34px;fill:currentColor}
+.ans{display:grid;grid-template-columns:1fr 1fr;gap:12px;width:100%}
+.ans button{min-height:84px;border-radius:12px;border:2px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-size:24px;font-weight:800;cursor:pointer;line-height:1.15;padding:8px}
+.ans button small{display:block;font-size:13px;font-weight:500;color:var(--mut)}
+.ans button.right{border-color:#0a8f6c;background:color-mix(in srgb,#0a8f6c 16%,var(--card))}
+.ans button.wrong{border-color:#c1121f;background:color-mix(in srgb,#c1121f 14%,var(--card))}
+.msg{min-height:1.6em;font-weight:500}
+.stats{display:flex;gap:18px;flex-wrap:wrap;justify-content:center;color:var(--mut);font-size:14px}
+.stats b{color:var(--ink);font-size:20px;font-variant-numeric:tabular-nums}
+.keys{font-size:13px;color:var(--mut)}
+textarea{width:100%;min-height:120px;font:15px/1.5 inherit;padding:10px;border-radius:8px;border:1.5px solid var(--line);background:var(--card);color:var(--ink)}
+footer{color:var(--mut);font-size:14px}
+@media(max-width:760px){.ptable{display:block}.pcol{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}.phead{flex:1 0 100%}.tile{width:calc(33.33% - 4px);min-height:80px}.lab{grid-template-columns:1fr}}
+@media(max-width:600px){.ex{grid-template-columns:minmax(0,1fr) auto}.btns{grid-column:1/-1;flex-direction:row}.w{font-size:18px}}
+@media(prefers-reduced-motion:reduce){.tile,.bar i{transition:none}}
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap">
+  <div class="top">
+    <div>
+      <h1>Bảng quy tắc nghe tiếng Anh</h1>
+      <p>27 quy tắc, mỗi ô là một quy tắc. Bấm vào ô để nghe ví dụ, xem lỗi bạn đã gặp, rồi luyện tai A/B. Ô viền rỗng là quy tắc bạn chưa gặp lỗi.</p>
+    </div>
+    <div class="meter"><div><b id="done">0</b> / <span id="total">27</span> đã hiểu</div><div class="bar"><i id="donebar"></i></div></div>
+  </div>
+  <div class="ptable" id="ptable"></div>
+  <div class="legend"><span><i class="sw" style="background:var(--ink)"></i>Chấm trắng: sai nhiều nhất, học trước</span><span>✓ đã hiểu</span><span>Số trên ô = số quy tắc trong hồ sơ</span></div>
+</div></header>
+
+<nav class="scroll" id="nav" aria-label="Các nhóm"></nav>
+
+<section class="band"><div class="wrap">
+  <h2>Bắt đầu từ đây</h2>
+  <div class="start" id="start"></div>
+  <div class="sets" role="group" aria-label="Lọc">
+    <button class="chip" data-f="all" aria-pressed="true">Tất cả</button>
+    <button class="chip" data-f="star" aria-pressed="false">Ưu tiên</button>
+    <button class="chip" data-f="todo" aria-pressed="false">Chưa hiểu</button>
+    <button class="chip" data-f="new" aria-pressed="false">Chưa gặp lỗi</button>
+  </div>
+</div></section>
+
+<main id="groups"></main>
+
+<section class="band" id="luyen"><div class="wrap lab">
+  <div>
+    <h2>Luyện tai A/B</h2>
+    <p>Nghe một từ, chọn A hay B. Giọng Jon và Hope đổi ngẫu nhiên. Mỗi cặp luyện tới khi đạt từ 90% trở lên trong 20 lượt gần nhất rồi mới chuyển cặp khác.</p>
+    <div class="sets" id="sets"></div>
+  </div>
+  <div class="stage" id="stage">
+    <div id="setname" style="font-weight:800;font-size:18px"></div>
+    <button class="big" id="go" aria-label="Nghe"><svg viewBox="0 0 10 10"><path d="M2 1l7 4-7 4z"/></svg></button>
+    <div class="ans" id="ans"></div>
+    <div class="msg" id="msg">Bấm nút tròn để nghe.</div>
+    <div class="stats"><span>Đúng <b id="sOk">0</b>/<b id="sAll">0</b></span><span>20 lượt gần nhất <b id="sRecent">–</b></span></div>
+    <div class="keys">Phím: Space = nghe lại · 1 / 2 = chọn · Enter = câu tiếp</div>
+  </div>
+</div></section>
+
+<section class="band" id="bao"><div class="wrap">
+  <h2>Audio cần thay</h2>
+  <p>Câu nào giọng máy đọc chưa giống người thật (quá rõ, sai ngữ điệu), bấm ⚑ ở câu đó. Danh sách hiện ở đây; chép rồi gửi cho mình để thay bằng câu khác hoặc chuyển sang YouGlish.</p>
+  <textarea id="flags" readonly aria-label="Danh sách audio cần thay"></textarea>
+  <p><button class="chip" id="copy">Chép danh sách</button> <span id="copied" class="keys"></span></p>
+</div></section>
+
+<footer class="band"><div class="wrap">Audio tạo bằng ElevenLabs (eleven_v4), giọng Jon và Hope; một phần lấy từ kho audio của app chép chính tả. Giọng máy đọc rõ hơn người thật, nên dùng nó để học mẫu, còn YouGlish để kiểm tra với người thật. Cách nghe bằng chữ Việt chỉ là gần đúng. Soạn ngày 26/11/2026 từ hồ sơ luyện nghe và tài liệu “Quy tắc ngữ âm”.</div></footer>
+
+<script>
+{
+const DATA = __DATA__;
+const AUD = __AUD__;
+const SHORT = {a1:"Âm cuối nhẹ",a2:"-ed",a3:"f v s cuối",a4:"-st cuối",a5:"nt thành n",b1:"Dark l",b2:"r hay l",b3:"r đầu từ",b4:"Cụm đầu",b5:"sp, st, sk",c1:"Nối âm",c2:"Flap T",c3:"Gộp âm",c4:"did you",d1:"Từ yếu",d2:"can / can't",d3:"the yếu",d4:"h rụng",d5:"f / th",d6:"gonna",e1:"luck / lock",e2:"star / store",e3:"ship / sheep",e4:"mess / mass",e5:"13 / 30",f1:"Nhịp câu",f2:"Câu hỏi đuôi"};
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const G = Object.fromEntries(DATA.groups.map(g => [g.id, g]));
+const store = (() => { try { const k = "qtn-v1"; const d = JSON.parse(localStorage.getItem(k) || "{}"); return { d, save() { try { localStorage.setItem(k, JSON.stringify(d)); } catch (e) {} } }; } catch (e) { return { d: {}, save() {} }; } })();
+const S = store.d; S.got ||= {}; S.flag ||= {}; S.lab ||= {};
+const slowText = p => p.split(" ").map(w => w[0].toUpperCase() + w.slice(1) + ".").join(" ");
+const src = (v, say) => (AUD[v] || {})[say];
+const mark = w => esc(w).replace(/\[([^\]]+)\]/g, "<mark>$1</mark>").replace(/\{([^}]+)\}/g, "<s>$1</s>").replace(/\*([^*]+)\*/g, '<b class="st">$1</b>').replace(/\((\w)\)/g, '<i class="ins">$1</i>').replace(/‿/g, '<span class="lk">‿</span>');
+const dots = w => '<div class="dots" aria-hidden="true">' + w.replace(/[↘↗]/g, "").trim().split(/\s+/).map(t => t.includes("*") ? '<i class="big"></i>' : "<i></i>").join("") + "</div>";
+const tri = '<svg viewBox="0 0 10 10"><path d="M2 1l7 4-7 4z"/></svg>';
+const playBtn = (say, label, cls) => src("jon", say) ? `<button class="play ${cls || ""}" data-v="jon" data-say="${esc(say)}">${tri}<span>${label}</span></button>` : "";
+
+/* periodic table */
+$("#ptable").innerHTML = DATA.groups.map(g => `<div class="pcol" style="--g:var(--${g.id})"><div class="phead">${g.id} · ${esc(g.name)}</div>` +
+  DATA.cards.filter(c => c.group === g.id).map(c => `<a class="tile${c.new ? " new" : ""}${c.star ? " star" : ""}" id="t-${c.id}" href="#r-${c.id}" title="${esc(c.title)}"><span class="n">${esc(c.no)}</span><span class="s">${esc(c.sym)}</span><span class="l">${esc(SHORT[c.id] || "")}</span><span class="ok">✓</span></a>`).join("") + "</div>").join("");
+$("#total").textContent = DATA.cards.length;
+$("#nav").innerHTML = DATA.groups.map(g => `<a class="chip" href="#g-${g.id}"><i class="sw" style="background:var(--${g.id})"></i>${g.id} ${esc(g.name)}</a>`).join("") + '<a class="chip" href="#luyen">Luyện tai A/B</a><a class="chip" href="#bao">Audio cần thay</a>';
+$("#start").innerHTML = DATA.cards.filter(c => c.star).map(c => `<a href="#r-${c.id}" style="--g:var(--${c.group})"><b>${esc(c.no)} · ${esc(c.title)}</b><span>${esc(c.tip)}</span></a>`).join("") + '<a href="#luyen" style="--g:var(--E)"><b>Luyện tai A/B 10 phút</b><span>Cặp ʌ / ɑ và ɑr / ɔr trước, theo lộ trình giai đoạn 1.</span></a>';
+
+/* cards */
+const SETS = [];
+$("#groups").innerHTML = DATA.groups.map(g => `<section class="band grp" id="g-${g.id}" style="--g:var(--${g.id})"><div class="wrap"><div class="ghead"><h2>${g.id} · ${esc(g.name)}</h2><p>${esc(g.desc)}</p></div><div class="cards">` +
+  DATA.cards.filter(c => c.group === g.id).map(c => {
+    const ex = (c.ex || []).map((e, i) => `<div class="ex"><div class="btns">${playBtn(e.say, "Tự nhiên")}${e.slow ? playBtn(slowText(e.slow), "Từng từ", "slow") : ""}</div>
+      <div><div class="w">${mark(e.w)}</div>${e.w.includes("*") ? dots(e.w) : ""}<div class="h">Nghe như: <b>${esc(e.h)}</b></div><div class="say">Câu: ${esc(e.say)}</div></div>
+      <button class="flag" data-k="${c.id}|${i}" aria-pressed="${!!S.flag[c.id + "|" + i]}" aria-label="Đánh dấu audio cần thay" title="Audio chưa giống người thật">⚑</button></div>`).join("");
+    const pairs = (c.pairs || []).map(p => { SETS.push({ ...p, g: c.group, card: c.id }); return `<button class="chip" data-set="${SETS.length - 1}">Luyện tai: ${esc(p.name)}</button>`; }).join("");
+    const mine = (c.mine || []).length ? `<p class="mine"><b>Lỗi của bạn:</b> ${c.mine.map(m => `<q>${esc(m[0])}</q> → ${esc(m[1])}`).join(" · ")}</p>` : "";
+    const yg = (c.yg || []).map(q => `<a href="https://youglish.com/pronounce/${encodeURIComponent(q)}/english/us" target="_blank" rel="noopener">YouGlish: ${esc(q)} ↗</a>`).join("");
+    return `<article class="card${c.new ? " isnew" : ""}" id="r-${c.id}" data-star="${!!c.star}" data-new="${!!c.new}">
+      <div class="ch"><div class="mini">${esc(c.sym)}<small>${esc(c.no)}</small></div><div><h3>${esc(c.title)}</h3><div class="badges">${c.star ? '<span class="badge hot">Sai nhiều nhất</span>' : ""}${c.new ? '<span class="badge">Chưa gặp lỗi</span>' : ""}</div></div>
+      <label class="got"><input type="checkbox" data-got="${c.id}" ${S.got[c.id] ? "checked" : ""}>Đã hiểu</label></div>
+      <p class="rule">${esc(c.rule)}</p><div>${ex}</div>
+      <p class="tip"><b>Mẹo nghe:</b> ${esc(c.tip)}</p>${mine}${c.note ? `<p class="note"><b>Lưu ý:</b> ${esc(c.note)}</p>` : ""}
+      <div class="links">${pairs}${yg}</div></article>`;
+  }).join("") + "</div></div></section>").join("");
+
+/* progress */
+const progress = () => {
+  const n = DATA.cards.filter(c => S.got[c.id]).length;
+  $("#done").textContent = n; $("#donebar").style.width = (100 * n / DATA.cards.length) + "%";
+  DATA.cards.forEach(c => $("#t-" + c.id).classList.toggle("done", !!S.got[c.id]));
+};
+document.addEventListener("change", e => { const id = e.target.dataset && e.target.dataset.got; if (id) { S.got[id] = e.target.checked; store.save(); progress(); filter(); } });
+
+/* filter */
+let F = "all";
+const filter = () => DATA.cards.forEach(c => $("#r-" + c.id).classList.toggle("hide", (F === "star" && !c.star) || (F === "new" && !c.new) || (F === "todo" && !!S.got[c.id])));
+document.querySelectorAll("[data-f]").forEach(b => b.addEventListener("click", () => { F = b.dataset.f; document.querySelectorAll("[data-f]").forEach(x => x.setAttribute("aria-pressed", x === b)); filter(); }));
+
+/* audio */
+const au = new Audio(); let cur = null;
+au.addEventListener("timeupdate", () => { if (cur && au.duration) cur.style.setProperty("--p", (100 * au.currentTime / au.duration) + "%"); });
+au.addEventListener("ended", () => { if (cur) cur.style.setProperty("--p", "0%"); cur = null; });
+const play = (path, btn) => { if (!path) return Promise.resolve(); if (cur) cur.style.setProperty("--p", "0%"); cur = btn || null; au.src = path; return au.play().catch(() => {}); };
+document.addEventListener("click", e => {
+  const b = e.target.closest(".play"); if (b) play(src(b.dataset.v, b.dataset.say), b);
+  const f = e.target.closest(".flag"); if (f) { const k = f.dataset.k; S.flag[k] = !S.flag[k]; if (!S.flag[k]) delete S.flag[k]; f.setAttribute("aria-pressed", !!S.flag[k]); store.save(); flags(); }
+  const s = e.target.closest("[data-set]"); if (s) { pick(+s.dataset.set); if (s.closest(".links")) $("#luyen").scrollIntoView({ behavior: "smooth" }); }
+});
+
+/* flags */
+const flags = () => {
+  const lines = Object.keys(S.flag).map(k => { const [id, i] = k.split("|"); const c = DATA.cards.find(x => x.id === id); return c && c.ex[i] ? `${c.no} ${SHORT[id]}: ${c.ex[i].say}` : null; }).filter(Boolean);
+  $("#flags").value = lines.length ? lines.join("\n") : "Chưa có câu nào bị đánh dấu.";
+};
+$("#copy").addEventListener("click", () => { navigator.clipboard.writeText($("#flags").value).then(() => $("#copied").textContent = "Đã chép.", () => $("#copied").textContent = "Không chép được, hãy bôi đen rồi chép tay."); });
+
+/* A/B lab */
+$("#sets").innerHTML = SETS.map((p, i) => `<button class="chip" data-set="${i}" aria-pressed="false"><i class="sw" style="background:var(--${p.g})"></i>${esc(p.name)}</button>`).join("");
+let set = 0, trial = null, answered = false;
+const rec = () => (S.lab[SETS[set].name] ||= { ok: 0, all: 0, last: [] });
+const stats = () => { const r = rec(); $("#sOk").textContent = r.ok; $("#sAll").textContent = r.all; $("#sRecent").textContent = r.last.length ? Math.round(100 * r.last.filter(Boolean).length / r.last.length) + "%" : "–"; };
+const pick = i => {
+  set = i; trial = null; answered = false; const p = SETS[i];
+  document.querySelectorAll("#sets [data-set]").forEach(b => b.setAttribute("aria-pressed", +b.dataset.set === i));
+  $("#stage").style.setProperty("--g", `var(--${p.g})`); $("#setname").textContent = p.name;
+  $("#ans").innerHTML = p.labels.map((l, k) => `<button data-a="${k}"><small>${k + 1} · ${esc(l)}</small><span>?</span></button>`).join("");
+  $("#msg").textContent = "Bấm nút tròn để nghe."; stats();
+};
+const next = () => {
+  const p = SETS[set]; const pair = p.items[Math.floor(Math.random() * p.items.length)]; const side = Math.random() < .5 ? 0 : 1;
+  const voices = ["jon", "hope"].filter(v => src(v, pair[side]));
+  trial = { pair, side, v: voices[Math.floor(Math.random() * voices.length)] }; answered = false;
+  document.querySelectorAll("#ans button").forEach((b, k) => { b.className = ""; b.querySelector("span").textContent = pair[k]; });
+  $("#msg").textContent = "Từ nào?"; play(src(trial.v, pair[side]));
+};
+const answer = k => {
+  if (!trial || answered) return; answered = true; const ok = k === trial.side; const r = rec();
+  r.all++; if (ok) r.ok++; r.last.push(ok ? 1 : 0); if (r.last.length > 20) r.last.shift(); store.save(); stats();
+  document.querySelectorAll("#ans button").forEach((b, j) => { if (j === trial.side) b.classList.add("right"); else if (j === k) b.classList.add("wrong"); });
+  $("#msg").textContent = (ok ? "Đúng: " : "Sai. Đó là: ") + trial.pair[trial.side] + ` (giọng ${trial.v === "jon" ? "Jon" : "Hope"}). Bấm từ kia để nghe so sánh, Enter để tiếp.`;
+  if (ok) setTimeout(() => { if (answered && trial) next(); }, 1400);
+};
+$("#go").addEventListener("click", () => trial && !answered ? play(src(trial.v, trial.pair[trial.side])) : next());
+$("#ans").addEventListener("click", e => { const b = e.target.closest("[data-a]"); if (!b) return; const k = +b.dataset.a; if (!answered) answer(k); else play(src(trial.v, trial.pair[k])); });
+document.addEventListener("keydown", e => {
+  if (!$("#luyen").contains(document.activeElement) && document.activeElement !== document.body) return;
+  const r = $("#luyen").getBoundingClientRect(); if (r.bottom < 0 || r.top > innerHeight) return;
+  if (e.key === " ") { e.preventDefault(); $("#go").click(); } else if (e.key === "1" || e.key === "2") answer(+e.key - 1); else if (e.key === "Enter") next();
+});
+
+pick(Math.max(0, SETS.findIndex(p => p.name === "ʌ / ɑ"))); progress(); flags();
+}
+</script>
+</body>
+</html>

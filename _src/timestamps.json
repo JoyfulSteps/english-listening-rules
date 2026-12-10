@@ -1,0 +1,302 @@
+{
+ "col006": {
+  "pause_ms": 595,
+  "end_ms": 960,
+  "dur_ms": 1920
+ },
+ "col161": {
+  "pause_ms": 1115,
+  "end_ms": 2320,
+  "dur_ms": 2640
+ },
+ "col126": {
+  "pause_ms": 2195,
+  "end_ms": 2960,
+  "dur_ms": 3280
+ },
+ "col092": {
+  "pause_ms": 755,
+  "end_ms": 1280,
+  "dur_ms": 2560
+ },
+ "col042": {
+  "pause_ms": 1315,
+  "end_ms": 1760,
+  "dur_ms": 2640
+ },
+ "col146": {
+  "pause_ms": 1395,
+  "end_ms": 2480,
+  "dur_ms": 2800
+ },
+ "col101": {
+  "pause_ms": 1555,
+  "end_ms": 2480,
+  "dur_ms": 2800
+ },
+ "col109": {
+  "pause_ms": 1155,
+  "end_ms": 1760,
+  "dur_ms": 2080
+ },
+ "col118": {
+  "pause_ms": 1075,
+  "end_ms": 1760,
+  "dur_ms": 2720
+ },
+ "col091": {
+  "pause_ms": 675,
+  "end_ms": 1280,
+  "dur_ms": 2480
+ },
+ "col072": {
+  "pause_ms": 795,
+  "end_ms": 1360,
+  "dur_ms": 2720
+ },
+ "col174": {
+  "pause_ms": 1635,
+  "end_ms": 2640,
+  "dur_ms": 3920
+ },
+ "col171": {
+  "pause_ms": 1155,
+  "end_ms": 1920,
+  "dur_ms": 2640
+ },
+ "col076": {
+  "pause_ms": 515,
+  "end_ms": 1360,
+  "dur_ms": 2720
+ },
+ "col002": {
+  "pause_ms": 515,
+  "end_ms": 1280,
+  "dur_ms": 2400
+ },
+ "col144": {
+  "pause_ms": 1155,
+  "end_ms": 2080,
+  "dur_ms": 2400
+ },
+ "col078": {
+  "pause_ms": 515,
+  "end_ms": 960,
+  "dur_ms": 2000
+ },
+ "col003": {
+  "pause_ms": 635,
+  "end_ms": 1040,
+  "dur_ms": 2080
+ },
+ "col041": {
+  "pause_ms": 1155,
+  "end_ms": 1680,
+  "dur_ms": 2720
+ },
+ "col022": {
+  "pause_ms": 1035,
+  "end_ms": 1680,
+  "dur_ms": 2400
+ },
+ "col079": {
+  "pause_ms": 1235,
+  "end_ms": 1760,
+  "dur_ms": 2640
+ },
+ "col130": {
+  "pause_ms": 1075,
+  "end_ms": 1840,
+  "dur_ms": 2640
+ },
+ "col152": {
+  "pause_ms": 995,
+  "end_ms": 2000,
+  "dur_ms": 2880
+ },
+ "col029": {
+  "pause_ms": 915,
+  "end_ms": 1520,
+  "dur_ms": 2400
+ },
+ "col080": {
+  "pause_ms": 995,
+  "end_ms": 1440,
+  "dur_ms": 2480
+ },
+ "col178": {
+  "pause_ms": 1955,
+  "end_ms": 2880,
+  "dur_ms": 3920
+ },
+ "col120": {
+  "pause_ms": 1155,
+  "end_ms": 1920,
+  "dur_ms": 2720
+ },
+ "col196": {
+  "pause_ms": 2035,
+  "end_ms": 2880,
+  "dur_ms": 3760
+ },
+ "col189": {
+  "pause_ms": 1475,
+  "end_ms": 2000,
+  "dur_ms": 3040
+ },
+ "col021": {
+  "pause_ms": 1102,
+  "end_ms": 1680,
+  "dur_ms": 2640
+ },
+ "col133": {
+  "pause_ms": 795,
+  "end_ms": 1520,
+  "dur_ms": 2320
+ },
+ "col062": {
+  "pause_ms": 475,
+  "end_ms": 960,
+  "dur_ms": 2080
+ },
+ "col147": {
+  "pause_ms": 1395,
+  "end_ms": 2320,
+  "dur_ms": 3360
+ },
+ "col046": {
+  "pause_ms": 1755,
+  "end_ms": 2240,
+  "dur_ms": 2480
+ },
+ "col137": {
+  "pause_ms": 755,
+  "end_ms": 1520,
+  "dur_ms": 2080
+ },
+ "col050": {
+  "pause_ms": 1515,
+  "end_ms": 1920,
+  "dur_ms": 2400
+ },
+ "col150": {
+  "pause_ms": 1155,
+  "end_ms": 1920,
+  "dur_ms": 2960
+ },
+ "col048": {
+  "pause_ms": 1555,
+  "end_ms": 2560,
+  "dur_ms": 2800
+ },
+ "col192": {
+  "pause_ms": 1475,
+  "end_ms": 2320,
+  "dur_ms": 3600
+ },
+ "col010": {
+  "pause_ms": 1635,
+  "end_ms": 2400,
+  "dur_ms": 2640
+ },
+ "col106": {
+  "pause_ms": 635,
+  "end_ms": 1280,
+  "dur_ms": 2320
+ },
+ "col107": {
+  "pause_ms": 1115,
+  "end_ms": 1600,
+  "dur_ms": 2640
+ },
+ "col061": {
+  "pause_ms": 1355,
+  "end_ms": 2000,
+  "dur_ms": 2240
+ },
+ "col188": {
+  "pause_ms": 2115,
+  "end_ms": 2880,
+  "dur_ms": 4480
+ },
+ "col044": {
+  "pause_ms": 595,
+  "end_ms": 1120,
+  "dur_ms": 2080
+ },
+ "col162": {
+  "pause_ms": 1955,
+  "end_ms": 2480,
+  "dur_ms": 2720
+ },
+ "col145": {
+  "pause_ms": 835,
+  "end_ms": 1600,
+  "dur_ms": 2880
+ },
+ "col063": {
+  "pause_ms": 475,
+  "end_ms": 880,
+  "dur_ms": 1920
+ },
+ "col035": {
+  "pause_ms": 915,
+  "end_ms": 1600,
+  "dur_ms": 1920
+ },
+ "col187": {
+  "pause_ms": 1395,
+  "end_ms": 2240,
+  "dur_ms": 3600
+ },
+ "col177": {
+  "pause_ms": 2035,
+  "end_ms": 2800,
+  "dur_ms": 3600
+ },
+ "col111": {
+  "pause_ms": 915,
+  "end_ms": 1600,
+  "dur_ms": 2480
+ },
+ "col009": {
+  "pause_ms": 1795,
+  "end_ms": 2480,
+  "dur_ms": 2720
+ },
+ "col023": {
+  "pause_ms": 1155,
+  "end_ms": 1600,
+  "dur_ms": 2400
+ },
+ "col181": {
+  "pause_ms": 1875,
+  "end_ms": 2480,
+  "dur_ms": 3200
+ },
+ "col099": {
+  "pause_ms": 1075,
+  "end_ms": 1600,
+  "dur_ms": 2480
+ },
+ "col168": {
+  "pause_ms": 1235,
+  "end_ms": 2080,
+  "dur_ms": 2960
+ },
+ "col173": {
+  "pause_ms": 1875,
+  "end_ms": 2720,
+  "dur_ms": 4000
+ },
+ "col024": {
+  "pause_ms": 1608,
+  "end_ms": 2480,
+  "dur_ms": 2800
+ },
+ "col001": {
+  "pause_ms": 1475,
+  "end_ms": 1920,
+  "dur_ms": 2640
+ }
+}

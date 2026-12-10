@@ -1,0 +1,26 @@
+{
+  "name": "English Listening & Speaking Lab",
+  "short_name": "Sound Lab",
+  "description": "46 quy tắc nghe, 51 từ yếu, 15 họ mẫu nối âm, 200 collocations, 15 hội thoại & phòng luyện dự đoán.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1d4ed8",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+# Raw individual MP3s stay on local disk (web serves packs/*.mp3)
+audio/
+mo-tren-may.html
+_src/__pycache__/
+_src/audio_map.json
+*.tmp

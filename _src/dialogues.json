@@ -1,0 +1,1339 @@
+{
+  "dialogues": [
+    {
+      "id": "d01",
+      "title": "Stuck in Morning Traffic",
+      "title_vi": "Kẹt xe buổi sáng",
+      "accent": "us",
+      "level": "B1",
+      "topic": "Daily life",
+      "speakers": {
+        "A": {
+          "name": "Mark",
+          "voice": "mark"
+        },
+        "B": {
+          "name": "Jessica",
+          "voice": "jessica"
+        }
+      },
+      "chunks": [
+        "run late",
+        "get stuck in traffic",
+        "break down",
+        "keep an eye on",
+        "make it on time"
+      ],
+      "turns": [
+        {
+          "sp": "A",
+          "say": "Hey Jessica, sorry I'm running late. I got stuck in traffic on the highway.",
+          "v": "Chào Jessica, xin lỗi mình đến muộn. Mình bị kẹt xe ngoài đường cao tốc.",
+          "h": "HAY YESSICA | SAW-ri-yaɪm Rʌ-nɪŋ LAYT | aɪ GAA-STUC-kɪn TRÆ-fɪ-kan ðə HAɪ-wey"
+        },
+        {
+          "sp": "B",
+          "say": "No worries at all. Did you hear what caused the backup this morning?",
+          "v": "Không sao đâu. Bạn có nghe chuyện gì gây kẹt xe sáng nay không?",
+          "h": "NOH WORRIE-sə-ɾAAL | dɪ-jə HIR Wʌ-CAUSED ðə BÆ-kʌp ðɪs MOR-nɪŋ"
+        },
+        {
+          "sp": "A",
+          "say": "A delivery truck broke down near the exit, so two lanes were blocked.",
+          "v": "Một xe tải giao hàng hỏng ngay gần lối ra nên bị chặn mất hai làn.",
+          "h": "ə dɪ-LI-vər-i TRʌK BROHK DOWN NIR ði-YEK-sɪt | so TOO LAYNZ wə-BLOCKED"
+        },
+        {
+          "sp": "B",
+          "say": "Ugh, that's rough. I should have warned you, it looked bad on the map.",
+          "v": "Ui, xui thật. Lẽ ra mình nên báo trước cho bạn, trên bản đồ nhìn kẹt lắm.",
+          "h": "UGH | ðÆTS RʌF | aɪ SHʊ-ɾə-WARNE-jə | ɪ-LOOKED BÆ-dan ðə MÆP"
+        },
+        {
+          "sp": "A",
+          "say": "I usually keep an eye on traffic, but I was rushing out the door.",
+          "v": "Bình thường mình hay để ý tình hình giao thông lắm, mà nay vội ra khỏi nhà.",
+          "h": "aɪ YOO-zhə-li KEE-pə-NAɪ-yan TRÆ-fɪk | bə-ɾaɪ wəz Rʌ-shɪŋ-OWʔ ðə DOR"
+        },
+        {
+          "sp": "B",
+          "say": "Well, at least you made it on time for the client call.",
+          "v": "Thôi, ít ra bạn cũng kịp giờ họp với khách hàng rồi.",
+          "h": "WEL | əʔ LEES-chə MAY-dɪ-ɾan TAɪM fər ðə KLAɪ-ənt KAAL"
+        },
+        {
+          "sp": "A",
+          "say": "Barely! Did David say if he's joining us in person today?",
+          "v": "Sát nút luôn! David có nói hôm nay anh ấy họp trực tiếp với tụi mình không?",
+          "h": "BER-li | dɪ-DAY-vɪd SAY-yəf hiz JOY-nɪŋ-ə-sɪn PER-sən tə-DAY"
+        },
+        {
+          "sp": "B",
+          "say": "He texted five minutes ago. He's going to call in from home.",
+          "v": "Anh ấy vừa nhắn năm phút trước. Anh ấy sẽ gọi họp từ nhà.",
+          "h": "hi TEXTED FAɪV MI-nət-sə-GOH | hiz Gʌ-nə KAA-lɪn frəm HOHM"
+        },
+        {
+          "sp": "A",
+          "say": "Good to know. Can you tell him I'm grabbing a quick coffee first?",
+          "v": "May quá. Bạn nhắn giùm anh ấy là mình đi lấy ly cà phê nhanh trước nhé?",
+          "h": "Gʊ-tə NOH | kən yə TE-lɪ-maɪ-GRABBIN-gə KWI KAA-fi FERST"
+        },
+        {
+          "sp": "B",
+          "say": "Sure, go ahead. We still have a couple of minutes before we start.",
+          "v": "Được chứ, đi đi. Tụi mình vẫn còn vài phút trước khi bắt đầu mà.",
+          "h": "SHʊR | GO-wə-HED | wi STIL hə-və Kʌ-pə-lə MI-nəts bɪ-FOR wi START"
+        }
+      ]
+    },
+    {
+      "id": "d02",
+      "title": "Checking In on a Release",
+      "title_vi": "Hỏi tiến độ trước hạn bàn giao",
+      "accent": "us",
+      "level": "B1-B2",
+      "topic": "Work & tech",
+      "speakers": {
+        "A": {
+          "name": "Jon",
+          "voice": "jon"
+        },
+        "B": {
+          "name": "Hope",
+          "voice": "hope"
+        }
+      },
+      "chunks": [
+        "check in on",
+        "run into",
+        "on track",
+        "narrow it down",
+        "push back",
+        "wrap up"
+      ],
+      "turns": [
+        {
+          "sp": "A",
+          "say": "Hey Hope, got a second? I wanted to check in on the payment API.",
+          "v": "Chào Hope, rảnh chút không? Mình muốn hỏi tiến độ phần API thanh toán.",
+          "h": "HAY HOHP | GAA-ɾə SE-kənd | aɪ WAA-nɪ-tə CHE-kɪ-nan ðə PAY-mən-API"
+        },
+        {
+          "sp": "B",
+          "say": "Sure, come in. Most of it is done, but I ran into a weird bug.",
+          "v": "Được chứ, vào đi. Làm xong gần hết rồi, nhưng mình gặp một lỗi khá lạ.",
+          "h": "SHʊR | Kʌ-MIN | MOHS-tə-vɪ-ɾɪz DʌN | bə-ɾaɪ RA-nɪn-tə ə WIRD BʌG"
+        },
+        {
+          "sp": "A",
+          "say": "Oh no, is it serious? Are we still on track for Friday?",
+          "v": "Ôi không, lỗi có nặng không? Mình vẫn kịp tiến độ thứ Sáu chứ?",
+          "h": "OH NOH | ɪ-zɪʔ SI-ri-əs | ər wi STI-lan TRÆK fər FRAɪ-dey"
+        },
+        {
+          "sp": "B",
+          "say": "I think so. I narrowed it down to a timeout when traffic spikes.",
+          "v": "Mình nghĩ kịp. Mình khoanh vùng được rồi, là lỗi quá thời gian chờ khi lượng truy cập tăng vọt.",
+          "h": "aɪ θIŋK SOH | aɪ NARROWE-dɪʔ DOWN tu-wə TIMEOUT WEN TRÆ-fɪk SPAɪKS"
+        },
+        {
+          "sp": "A",
+          "say": "That sounds familiar. Did you ask Alex if he saw it in testing?",
+          "v": "Nghe quen đấy. Bạn có hỏi Alex xem cậu ấy có thấy lỗi đó lúc kiểm thử không?",
+          "h": "ðÆʔ SOWNDZ fə-MI-li-yər | dɪ-jə ÆS-ALEX | ə-fi SAA ɪ-ɾɪn TE-stɪŋ"
+        },
+        {
+          "sp": "B",
+          "say": "Yeah, I talked to him earlier. He's going to help me pull the logs.",
+          "v": "Có, mình nói chuyện với cậu ấy lúc nãy rồi. Cậu ấy sẽ giúp mình lấy log ra xem.",
+          "h": "YE-ə | aɪ TALKE-tə-ɪ-EARLIER | hiz Gʌ-nə HELP mi PʊL ðə LAAGZ"
+        },
+        {
+          "sp": "A",
+          "say": "Nice. Let me know if we have to push back the release by a day.",
+          "v": "Tốt rồi. Báo mình biết nếu tụi mình phải dời ngày phát hành lại một hôm nhé.",
+          "h": "NAɪS | LE-mi NO-wəf wi HÆF-tə PʊSH BÆK ðə rɪ-LEES baɪ-yə DAY"
+        },
+        {
+          "sp": "B",
+          "say": "I'd rather not delay it. I should be able to wrap it up tonight.",
+          "v": "Mình không muốn trễ đâu. Chắc mình sẽ xử lý xong gọn trong tối nay thôi.",
+          "h": "aɪd RÆ-ðər NAAʔ dɪ-LAY-yɪt | aɪ shəd bi-YAY-bəl tə RÆ-pɪ-ɾʌP tə-NAɪT"
+        },
+        {
+          "sp": "A",
+          "say": "Awesome, don't stay up too late. Would you like me to review the fix?",
+          "v": "Tuyệt, đừng thức khuya quá nhé. Bạn có muốn mình xem qua bản sửa lỗi không?",
+          "h": "AWESOME | DOHNʔ STAY-YʌP TOO LAYT | wə-jə LAɪK mi tə rɪ-VYOO ðə FIKS"
+        },
+        {
+          "sp": "B",
+          "say": "That'd be a huge help. I'll ping you as soon as it's ready.",
+          "v": "Được thế thì đỡ quá. Mình sẽ nhắn bạn ngay khi làm xong.",
+          "h": "THAT'D bi-yə HYOOJ HELP | aɪ-PING-yə əz SOO-nə-zɪts RE-di"
+        }
+      ]
+    },
+    {
+      "id": "d03",
+      "title": "Picking a Place for Dinner",
+      "title_vi": "Chọn chỗ ăn tối",
+      "accent": "us",
+      "level": "B1",
+      "topic": "Food & dining",
+      "speakers": {
+        "A": {
+          "name": "Hope",
+          "voice": "hope"
+        },
+        "B": {
+          "name": "Mark",
+          "voice": "mark"
+        }
+      },
+      "chunks": [
+        "grab a bite",
+        "in the mood for",
+        "check out",
+        "get crowded",
+        "book a table"
+      ],
+      "turns": [
+        {
+          "sp": "A",
+          "say": "Hey Mark, are you free after work? Want to grab a bite somewhere?",
+          "v": "Này Mark, tan làm bạn có rảnh không? Đi kiếm gì ăn nhé?",
+          "h": "HAY MARK | ər yə FREE-YÆF-tər WERK | WAA-nə GRA-bə BAɪʔ SʌM-wer"
+        },
+        {
+          "sp": "B",
+          "say": "Sounds great, I'm starving. What are you in the mood for tonight?",
+          "v": "Nghe hay đấy, mình đang đói meo đây. Tối nay bạn thèm ăn món gì?",
+          "h": "SOWNDZ GRAYT | aɪm STAR-vɪŋ | Wʌ-ɾər-yə ɪn ðə MOOD fər tə-NAɪT"
+        },
+        {
+          "sp": "A",
+          "say": "I'm kind of tired of burgers. How about that new Thai place downtown?",
+          "v": "Mình hơi ngán burger rồi. Quán Thái mới mở ở trung tâm thì sao?",
+          "h": "aɪm KAɪN-də TAɪR-dəv BER-gərz | HOW-wə-BOWʔ ðÆʔ NOO TAɪ PLAYS down-TOWN"
+        },
+        {
+          "sp": "B",
+          "say": "Oh, I've been meaning to check it out! Is the food really good?",
+          "v": "Ồ, mình định ghé thử chỗ đó lâu rồi! Đồ ăn ở đó ngon thật không?",
+          "h": "OH | aɪv bən MEE-nɪŋ tə CHE-kɪ-ɾOWT | ɪz ðə FOOD REE-ə-li GʊD"
+        },
+        {
+          "sp": "A",
+          "say": "My sister went last week and loved it. She said the noodles are great.",
+          "v": "Chị mình đi tuần trước về khen lắm. Chị ấy bảo món mì ngon tuyệt.",
+          "h": "maɪ SI-stər WENT LÆS WEE-kə-LOVE-dɪt | shi SED ðə NOO-dəl-zər GRAYT"
+        },
+        {
+          "sp": "B",
+          "say": "Nice, I'm totally in. Does it get crowded on Thursday nights?",
+          "v": "Tuyệt, mình đi luôn. Tối thứ Năm quán có đông không nhỉ?",
+          "h": "NAɪS | aɪm TOH-ɾə-li-YIN | də-zɪʔ GEʔ KROW-dɪ-dan θERZ-dey NAɪTS"
+        },
+        {
+          "sp": "A",
+          "say": "It can, yeah. Let's book a table so we don't have to wait.",
+          "v": "Cũng có thể đấy. Đặt bàn trước đi cho khỏi phải chờ.",
+          "h": "ɪʔ KÆN | YE-ə | lets Bʊ-kə TAY-bəl | so-wi DOHNʔ HÆF-tə WAYT"
+        },
+        {
+          "sp": "B",
+          "say": "Good call. Should I call and ask them for a table at seven thirty?",
+          "v": "Ý hay đấy. Để mình gọi hỏi họ đặt bàn lúc bảy rưỡi nhé?",
+          "h": "GʊD KAAL | shə-daɪ KAA-lə-NÆS-kəm fə-rə TAY-bə-ləʔ SE-vən θER-ɾi"
+        },
+        {
+          "sp": "A",
+          "say": "Actually, I can book it online right now. Seven thirty works for me.",
+          "v": "Thật ra mình đặt trực tuyến luôn bây giờ được. Bảy rưỡi mình tiện lắm.",
+          "h": "ÆK-chə-li | aɪ kən Bʊ-kɪ-ɾAAN-laɪn RAɪʔ NOW | SE-vən θER-ɾi WERKS fər-mi"
+        },
+        {
+          "sp": "B",
+          "say": "Awesome, seven thirty is perfect. I'll meet you right out front.",
+          "v": "Tuyệt, bảy rưỡi chuẩn luôn. Mình gặp bạn ngay trước cửa quán nhé.",
+          "h": "AWESOME | SE-vən θER-ɾi-yɪz PER-fekt | aɪl MEE-chə RAɪ-ɾOWʔ FRʌNT"
+        }
+      ]
+    },
+    {
+      "id": "d04",
+      "title": "Getting Over a Bad Cold",
+      "title_vi": "Hồi phục sau trận cảm nặng",
+      "accent": "us",
+      "level": "B1",
+      "topic": "Health",
+      "speakers": {
+        "A": {
+          "name": "Jessica",
+          "voice": "jessica"
+        },
+        "B": {
+          "name": "Jon",
+          "voice": "jon"
+        }
+      },
+      "chunks": [
+        "come down with",
+        "get over",
+        "take it easy",
+        "stay hydrated",
+        "catch up on"
+      ],
+      "turns": [
+        {
+          "sp": "A",
+          "say": "Hey Jon, you sound stuffed up. Are you coming down with something?",
+          "v": "Này Jon, giọng bạn nghe nghẹt mũi đấy. Bạn sắp bị ốm à?",
+          "h": "HAY YON | yə SOWN-STUFFE-DʌP | ər yə Kʌ-mɪŋ DOWN wɪð SʌM-θɪŋ"
+        },
+        {
+          "sp": "B",
+          "say": "I'm actually getting over a bad cold I caught last weekend.",
+          "v": "Thật ra là mình đang đỡ dần sau trận cảm nặng từ cuối tuần trước rồi.",
+          "h": "aɪ-MÆK-chə-li GE-ɾɪŋ-OH-və-rə BÆD KOHL-daɪ KAAʔ LÆS WEE-kend"
+        },
+        {
+          "sp": "A",
+          "say": "Oh man, I'm sorry. Did you have to miss a couple of days of work?",
+          "v": "Trời ơi, khổ thân. Bạn có phải nghỉ làm mất vài hôm không?",
+          "h": "OH MÆN | aɪm SAW-ri | dɪ-jə HÆF-tə MI-sə Kʌ-pə-lə DAY-zəv WERK"
+        },
+        {
+          "sp": "B",
+          "say": "Yeah, Monday and Tuesday. I could barely get out of bed.",
+          "v": "Có, thứ Hai với thứ Ba. Mình hầu như không lê nổi ra khỏi giường.",
+          "h": "YE-ə | MʌN-dey-yən TOOZ-dey | aɪ kəd BER-li GE-ɾOW-ɾə BED"
+        },
+        {
+          "sp": "A",
+          "say": "That's awful. Did you go see a doctor, or just rest at home?",
+          "v": "Khổ thế. Bạn có đi khám bác sĩ không, hay chỉ ở nhà nghỉ ngơi?",
+          "h": "ðÆT-SAA-fəl | dɪ-jə GOH SEE-yə DAAK-tər | ər JʌS RES-təʔ HOHM"
+        },
+        {
+          "sp": "B",
+          "say": "Just rested and drank a lot of tea. The pharmacist said it's going around.",
+          "v": "Chỉ nghỉ ngơi với uống nhiều trà thôi. Dược sĩ bảo dạo này nhiều người bị giống vậy lắm.",
+          "h": "JʌS-RESTE-də-DRAN-kə LAA-ɾə TEE | ðə FAR-mə-sɪs SE-dɪts GOH-ɪŋ-ə-ROWND"
+        },
+        {
+          "sp": "A",
+          "say": "Well, make sure you take it easy today and stay hydrated.",
+          "v": "Thế thì hôm nay nhớ giữ sức và uống đủ nước nhé.",
+          "h": "WEL | MAYK SHʊR yə TAY-kɪ-ɾEE-zi tə-DAY-yən STAY HYDRATED"
+        },
+        {
+          "sp": "B",
+          "say": "Thanks, I will. I've got tons of emails to catch up on, though.",
+          "v": "Cảm ơn bạn, mình nhớ rồi. Mà vẫn còn cả đống email phải đọc bù đây.",
+          "h": "θÆŋKS | aɪ WIL | aɪv GAA TʌN-zə-VEE-meylz tə KÆ-CHʌ-PAAN | ðOH"
+        },
+        {
+          "sp": "A",
+          "say": "Don't worry about all of them today. Just handle the urgent ones first.",
+          "v": "Đừng lo xử lý hết trong hôm nay. Cứ giải quyết mấy cái gấp trước thôi.",
+          "h": "DOHNʔ WER-i-yə-BOW-ɾAA-lə vəm tə-DAY | JʌS HÆN-dəl ði-YER-jən-TAANZ FERST"
+        },
+        {
+          "sp": "B",
+          "say": "You're right. I'm going to head home early and get some sleep.",
+          "v": "Bạn nói đúng. Mình sẽ về sớm rồi đi ngủ một giấc.",
+          "h": "yər RAɪT | aɪm Gʌ-nə HED HOH-MER-li-yən GEʔ səm SLEEP"
+        }
+      ]
+    },
+    {
+      "id": "d05",
+      "title": "Taking Care of the Car",
+      "title_vi": "Bảo dưỡng xe cuối tuần",
+      "accent": "us",
+      "level": "B1",
+      "topic": "Errands & car",
+      "speakers": {
+        "A": {
+          "name": "Mark",
+          "voice": "mark"
+        },
+        "B": {
+          "name": "Hope",
+          "voice": "hope"
+        }
+      },
+      "chunks": [
+        "run errands",
+        "make a funny noise",
+        "get checked out",
+        "take good care of",
+        "drop off"
+      ],
+      "turns": [
+        {
+          "sp": "A",
+          "say": "Hey Hope, what are you up to this weekend? Any big plans?",
+          "v": "Chào Hope, cuối tuần này bạn định làm gì? Có kế hoạch gì lớn không?",
+          "h": "HAY HOHP | Wʌ-ɾər-yə ʌP tə ðɪs WEE-kend | E-ni BIG PLÆNZ"
+        },
+        {
+          "sp": "B",
+          "say": "Not really, just running errands. I have to take my car to the shop.",
+          "v": "Cũng không có gì, chỉ làm mấy việc vặt thôi. Mình phải mang xe ra tiệm.",
+          "h": "NAAʔ REE-ə-li | JʌS Rʌ-nɪŋ-E-rəndz | aɪ HÆF-tə TAYK maɪ KAR tə ðə SHAAP"
+        },
+        {
+          "sp": "A",
+          "say": "Oh, is something wrong with it? I thought it was pretty new.",
+          "v": "Ồ, xe có vấn đề gì à? Mình tưởng xe bạn vẫn còn khá mới chứ.",
+          "h": "OH | ɪz SʌM-θɪŋ RAAŋ wɪ-ðɪt | aɪ θAA-ɾɪʔ wəz PRI-ɾi NOO"
+        },
+        {
+          "sp": "B",
+          "say": "The brakes started making a funny noise, so I want to get them checked out.",
+          "v": "Phanh bắt đầu kêu tiếng lạ, nên mình muốn mang đi kiểm tra cho yên tâm.",
+          "h": "ðə BRAYKS STAR-ɾɪd MAY-kɪŋ-ə Fʌ-ni NOYZ | so-waɪ WAA-nə GE-ɾəm CHEK-TOWT"
+        },
+        {
+          "sp": "A",
+          "say": "Smart move. My dad always takes good care of his car, and it runs great.",
+          "v": "Chuẩn đấy. Bố mình lúc nào cũng giữ xe rất kỹ nên xe chạy êm ru.",
+          "h": "SMART MOOV | maɪ DÆ-DAAL-weyz TAYKS GʊD KE-rə-vɪz KAR | ə-nɪʔ RʌNZ GRAYT"
+        },
+        {
+          "sp": "B",
+          "say": "How old is it? I want to make mine last as long as I can.",
+          "v": "Xe bố bạn bao nhiêu năm rồi? Mình cũng muốn giữ xe đi được càng lâu càng tốt.",
+          "h": "HOW-WOHL-dɪ-zɪt | aɪ WAA-nə MAYK MAɪN LÆS-təz LAAŋ-ə-zaɪ KÆN"
+        },
+        {
+          "sp": "A",
+          "say": "Twelve years, with barely any repairs. Do you have a mechanic you trust?",
+          "v": "Mười hai năm rồi mà hầu như chẳng phải sửa gì mấy. Bạn có chỗ thợ nào tin cậy không?",
+          "h": "TWELV YIRZ | wɪð BER-li-YE-ni rɪ-PERZ | də yə hə-və mə-KÆ-nɪk yə TRʌST"
+        },
+        {
+          "sp": "B",
+          "say": "Yeah, a family shop near my place. I'm going to drop it off at nine.",
+          "v": "Có, một tiệm gia đình gần nhà mình. Chín giờ mình sẽ mang xe qua gửi.",
+          "h": "YE-ə | ə FÆM-li SHAAP NIR maɪ PLAYS | aɪm Gʌ-nə DRAA-pɪ-ɾAA-fəʔ NAɪN"
+        },
+        {
+          "sp": "A",
+          "say": "Would you like a ride back home after you drop it off?",
+          "v": "Gửi xe xong bạn có muốn mình chở về nhà không?",
+          "h": "wə-jə LAɪ-kə RAɪD BÆK HOHM | ÆF-tər yə DRAA-pɪ-ɾAAF"
+        },
+        {
+          "sp": "B",
+          "say": "That'd be awesome! I'll grab us some coffee on the way back.",
+          "v": "Được thế thì tuyệt quá! Trên đường về mình mua cà phê mời bạn nhé.",
+          "h": "THAT'D bi AWESOME | aɪ-GRA-bə-səm KAA-fi-yan ðə WAY BÆK"
+        }
+      ]
+    },
+    {
+      "id": "d06",
+      "title": "Hunting for a New Apartment",
+      "title_vi": "Tìm thuê căn hộ mới",
+      "accent": "us",
+      "level": "B1-B2",
+      "topic": "Housing",
+      "speakers": {
+        "A": {
+          "name": "Jon",
+          "voice": "jon"
+        },
+        "B": {
+          "name": "Jessica",
+          "voice": "jessica"
+        }
+      },
+      "chunks": [
+        "end up",
+        "within walking distance",
+        "include utilities",
+        "move out",
+        "sign a lease",
+        "sleep on it"
+      ],
+      "turns": [
+        {
+          "sp": "A",
+          "say": "Hey Jessica, did you end up checking out that apartment by the park?",
+          "v": "Này Jessica, cuối cùng bạn có đi xem căn hộ gần công viên đó không?",
+          "h": "HAY YESSICA | dɪ-jə EN-DʌP CHE-kɪŋ-OWʔ ðə-ɾə-PART-mənt baɪ ðə PARK"
+        },
+        {
+          "sp": "B",
+          "say": "Yeah, right after lunch. It's a lot brighter than my current place.",
+          "v": "Có, ngay sau bữa trưa. Căn đó sáng sủa hơn chỗ hiện tại của mình nhiều.",
+          "h": "YE-ə | RAɪ-ɾÆF-tər LʌNCH | ɪt-sə LAA-BRIGHTER ðən maɪ KER-ənt PLAYS"
+        },
+        {
+          "sp": "A",
+          "say": "Nice, how's the area? Is it close to the train station?",
+          "v": "Tuyệt! Khu đó thế nào? Có gần ga tàu không?",
+          "h": "NAɪS | HOWZ ði-YE-ri-ə | ɪ-zɪʔ KLOHZ tə ðə TRAYN STAY-shən"
+        },
+        {
+          "sp": "B",
+          "say": "Super close. Everything I need is within walking distance, even a market.",
+          "v": "Rất gần luôn. Mọi thứ mình cần đều đi bộ tới được, có cả siêu thị nữa.",
+          "h": "SOO-pər KLOHZ | EV-ri-θɪŋ-aɪ NEE-dɪz wɪ-ðIN WAA-kɪŋ DI-stəns | EE-və-nə MAR-kɪt"
+        },
+        {
+          "sp": "A",
+          "say": "That's hard to beat. Does the rent include utilities, or are those extra?",
+          "v": "Khó kiếm được chỗ nào hơn thế đấy. Tiền thuê đã gồm điện nước chưa, hay tính riêng?",
+          "h": "ðÆTS HAR-tə BEET | dəz ðə REN-tɪn-KLOO-UTILITIES | ə-rər ðOH-ZEK-strə"
+        },
+        {
+          "sp": "B",
+          "say": "Water is included, so I'd only have to pay for power and internet.",
+          "v": "Tiền nước đã bao gồm rồi, nên mình chỉ phải trả tiền điện với mạng thôi.",
+          "h": "WAA-ɾə-rɪ-INCLUDED | so-waɪ-DOHN-li HÆF-tə PAY fər POW-ə-rə-NI-nər-net"
+        },
+        {
+          "sp": "A",
+          "say": "Not bad at all. When do you have to move out of your old place?",
+          "v": "Thế là quá ổn rồi. Khi nào bạn phải dọn khỏi chỗ cũ?",
+          "h": "NAAʔ BÆ-də-ɾAAL | WEN də yə HÆF-tə MOO-VOW-ɾə-yə-ROHL PLAYS"
+        },
+        {
+          "sp": "B",
+          "say": "At the end of the month, so I can't wait too long to decide.",
+          "v": "Cuối tháng này, nên mình không chần chừ quyết định lâu quá được.",
+          "h": "əʔ ði-YEN-dəv ðə MʌNθ | so-waɪ KÆNʔ WAY TOO LAAŋ tə dɪ-SAɪD"
+        },
+        {
+          "sp": "A",
+          "say": "Are you going to sign the lease this week, or keep looking?",
+          "v": "Tuần này bạn định ký hợp đồng thuê luôn, hay vẫn đi xem thêm?",
+          "h": "ər yə Gʌ-nə SAɪN ðə LEASE ðɪs WEEK | ər KEEP Lʊ-kɪŋ"
+        },
+        {
+          "sp": "B",
+          "say": "I'm going to sleep on it tonight and call the landlord tomorrow.",
+          "v": "Mình sẽ suy nghĩ kỹ tối nay rồi ngày mai gọi cho chủ nhà.",
+          "h": "aɪm Gʌ-nə SLEE-pa-nɪ-tə-NAɪ-ɾən KAAL ðə LÆND-lawr tə-MAW-ro"
+        }
+      ]
+    },
+    {
+      "id": "d07",
+      "title": "Planning a Weekend Getaway",
+      "title_vi": "Lên kế hoạch đi chơi cuối tuần",
+      "accent": "us",
+      "level": "B1",
+      "topic": "Travel",
+      "speakers": {
+        "A": {
+          "name": "Hope",
+          "voice": "hope"
+        },
+        "B": {
+          "name": "Jon",
+          "voice": "jon"
+        }
+      },
+      "chunks": [
+        "get away",
+        "hit the road",
+        "beat the rush",
+        "split the cost",
+        "pack light"
+      ],
+      "turns": [
+        {
+          "sp": "A",
+          "say": "Hey Jon, are we still on for the lake trip this Saturday?",
+          "v": "Này Jon, thứ Bảy này tụi mình vẫn đi hồ chơi đúng không?",
+          "h": "HAY YON | ər wi STI-lan fər ðə LAYK TRIP ðɪ-SÆ-ɾər-dey"
+        },
+        {
+          "sp": "B",
+          "say": "For sure! I really need to get away for a couple of days.",
+          "v": "Chắc chắn rồi! Mình thật sự cần đi đổi gió vài hôm.",
+          "h": "fər SHʊR | aɪ REE-ə-li NEE-tə GE-ɾə-WAY fə-rə Kʌ-pə-lə DAYZ"
+        },
+        {
+          "sp": "A",
+          "say": "Same here. What time do you think we should hit the road?",
+          "v": "Mình cũng vậy. Bạn nghĩ mấy giờ tụi mình nên xuất phát?",
+          "h": "SAYM HIR | Wʌ TAɪM də yə θIŋK wi shəd HIʔ ðə ROHD"
+        },
+        {
+          "sp": "B",
+          "say": "If we leave by seven, we can beat the rush and arrive by ten.",
+          "v": "Nếu đi trước bảy giờ thì mình tránh được giờ cao điểm và tới nơi lúc mười giờ.",
+          "h": "əf wi LEEV baɪ SE-vən | wi kən BEEʔ ðə Rʌ-shə-nə-RAɪV baɪ TEN"
+        },
+        {
+          "sp": "A",
+          "say": "Works for me. Did you hear back from Sarah about the cabin?",
+          "v": "Mình thấy ổn. Sarah đã nhắn lại chuyện thuê nhà gỗ chưa?",
+          "h": "WERKS fər-mi | dɪ-jə HIR BÆK frə-SARA-hə-BOWʔ ðə KÆ-bɪn"
+        },
+        {
+          "sp": "B",
+          "say": "Yep, she booked it last night. Four of us can split the cost.",
+          "v": "Rồi, tối qua cô ấy đặt luôn rồi. Bốn đứa mình chia đều tiền ra.",
+          "h": "YEP | shi BʊK-tɪʔ LÆS NAɪT | FAW-rə-vəs kən SPLIʔ ðə KAAST"
+        },
+        {
+          "sp": "A",
+          "say": "Even better. Should we grab snacks now, or stop along the way?",
+          "v": "Càng hay. Tụi mình mua đồ ăn vặt từ giờ, hay ghé mua dọc đường?",
+          "h": "EE-vən BE-ɾər | shəd wi GRAB SNÆKS NOW | ər STAA-pə-LAAŋ ðə WAY"
+        },
+        {
+          "sp": "B",
+          "say": "Let's stop at a store near the lake. Just remember to pack light.",
+          "v": "Ghé cửa hàng gần hồ mua đi. Nhớ mang đồ gọn nhẹ thôi nhé.",
+          "h": "let-STAA-pə-ɾə STOR NIR ðə LAYK | JʌS rɪ-MEM-bər tə PÆK LAɪT"
+        },
+        {
+          "sp": "A",
+          "say": "Don't worry, I'm just bringing one small backpack and a rain jacket.",
+          "v": "Yên tâm, mình chỉ mang một cái ba lô nhỏ với áo khoác đi mưa thôi.",
+          "h": "DOHNʔ WER-i | aɪm JʌS BRIŋ-ɪŋ WʌN SMAAL BÆK-pæ-kə-nə RAYN JÆ-kɪt"
+        },
+        {
+          "sp": "B",
+          "say": "Smart, it might rain Sunday. I'll pick you up right at seven.",
+          "v": "Chuẩn đấy, Chủ Nhật có thể mưa. Đúng bảy giờ mình qua đón bạn nhé.",
+          "h": "SMART | ɪʔ MAɪʔ RAYN SʌN-dey | aɪl PIK yə ʌP RAɪ-ɾəʔ SE-vən"
+        }
+      ]
+    },
+    {
+      "id": "d08",
+      "title": "Returning a Defective Item",
+      "title_vi": "Đổi trả hàng ở cửa hàng",
+      "accent": "us",
+      "level": "B1",
+      "topic": "Shopping",
+      "speakers": {
+        "A": {
+          "name": "Jessica",
+          "voice": "jessica"
+        },
+        "B": {
+          "name": "Mark",
+          "voice": "mark"
+        }
+      },
+      "chunks": [
+        "happen to",
+        "exchange it for",
+        "in stock",
+        "out of",
+        "full refund",
+        "go through"
+      ],
+      "turns": [
+        {
+          "sp": "A",
+          "say": "Hi, I'd like to return this coffee maker. I bought it last week.",
+          "v": "Chào anh, tôi muốn trả lại chiếc máy pha cà phê này. Tôi mới mua tuần trước.",
+          "h": "HAɪ | aɪd LAɪK tə rɪ-TERN ðɪs KAA-fi MAY-kər | aɪ BAA-ɾɪʔ LÆS WEEK"
+        },
+        {
+          "sp": "B",
+          "say": "Sure, I can help with that. Is there anything wrong with it?",
+          "v": "Vâng, tôi hỗ trợ chị ngay. Máy có gặp vấn đề gì không ạ?",
+          "h": "SHʊR | aɪ kən HELP wɪ-ðÆT | ɪz ðE-RE-ni-θɪŋ RAAŋ wɪ-ðɪt"
+        },
+        {
+          "sp": "A",
+          "say": "Yeah, the heating plate stopped working after just two days.",
+          "v": "Có, mâm giữ nhiệt của nó ngừng hoạt động chỉ sau hai ngày.",
+          "h": "YE-ə | ðə HEE-ɾɪŋ PLAY-STOPPED WER-kɪŋ | ÆF-tər JʌS TOO DAYZ"
+        },
+        {
+          "sp": "B",
+          "say": "I'm really sorry about that. Do you happen to have the receipt?",
+          "v": "Thành thật xin lỗi chị về chuyện này. Chị có mang theo hóa đơn không ạ?",
+          "h": "aɪm REE-ə-li SAW-ri-yə-BOWʔ ðÆT | də yə HÆ-pən tə həv ðə rɪ-SEET"
+        },
+        {
+          "sp": "A",
+          "say": "Right here in my wallet. Everything else is still in the box.",
+          "v": "Để ngay trong ví tôi đây. Mọi phụ kiện khác vẫn còn nguyên trong hộp.",
+          "h": "RAɪʔ HI-rɪn maɪ WAA-lɪt | EV-ri-θɪŋ-EL-sɪz STI-lɪn ðə BAAKS"
+        },
+        {
+          "sp": "B",
+          "say": "Thanks. Would you like to exchange it for a new one, or get a refund?",
+          "v": "Cảm ơn chị. Chị muốn đổi sang máy mới, hay muốn hoàn tiền ạ?",
+          "h": "θÆŋKS | wə-jə LAɪK tu-wɪks-CHAYN-jɪʔ fə-rə NOO WʌN | ər GE-ɾə REE-fʌnd"
+        },
+        {
+          "sp": "A",
+          "say": "Do you have another one in stock? If not, a full refund is fine.",
+          "v": "Cửa hàng còn chiếc khác trong kho không? Nếu không thì hoàn tiền giúp tôi cũng được.",
+          "h": "də yə hə-və-Nʌ-ðər Wʌ-nɪn STAAK | əf NAAT | ə FʊL REE-fʌn-dɪz FAɪN"
+        },
+        {
+          "sp": "B",
+          "say": "Let me check real quick. Looks like we're out of that model right now.",
+          "v": "Để tôi kiểm tra nhanh ạ. Hiện tại mẫu này bên tôi đang hết hàng rồi.",
+          "h": "LE-mi CHEK REE-əl KWIK | LʊKS LAɪK wɪ-ROW-ɾə ðÆʔ MAA-dəl RAɪʔ NOW"
+        },
+        {
+          "sp": "A",
+          "say": "No problem, I'll take the refund then. Can it go back on my card?",
+          "v": "Không sao, vậy tôi lấy tiền hoàn lại nhé. Chuyển về thẻ giúp tôi được không?",
+          "h": "NOH PRAA-bləm | aɪl TAYK ðə REE-fʌn ðEN | kə-nɪʔ GOH BÆ-kan maɪ KARD"
+        },
+        {
+          "sp": "B",
+          "say": "Of course. Just tap your card here, and it should go through in two days.",
+          "v": "Được chứ ạ. Chị chạm thẻ vào đây, tiền sẽ về tài khoản trong hai ngày.",
+          "h": "əv KORS | JʌS TÆP yər KARD HIR | ə-nɪʔ shəd GOH θROO-wɪn TOO DAYZ"
+        }
+      ]
+    },
+    {
+      "id": "d09",
+      "title": "Catching Up with an Old Friend",
+      "title_vi": "Gặp lại bạn cũ",
+      "accent": "us",
+      "level": "B1-B2",
+      "topic": "Friends",
+      "speakers": {
+        "A": {
+          "name": "Jon",
+          "voice": "jon"
+        },
+        "B": {
+          "name": "Hope",
+          "voice": "hope"
+        }
+      },
+      "chunks": [
+        "long time no see",
+        "switch jobs",
+        "settle in",
+        "give someone a call",
+        "keep in touch",
+        "get together"
+      ],
+      "turns": [
+        {
+          "sp": "A",
+          "say": "Hope, long time no see! What have you been up to lately?",
+          "v": "Hope, lâu lắm rồi mới gặp! Dạo này bạn thế nào rồi?",
+          "h": "HOHP | LAAŋ TAɪM NOH SEE | Wʌʔ həv yə bə-NʌP tə LAYT-li"
+        },
+        {
+          "sp": "B",
+          "say": "Jon, I can't believe I bumped into you here! It's been two years!",
+          "v": "Jon! Không ngờ lại tình cờ gặp bạn ở đây. Chắc phải hai năm rồi nhỉ!",
+          "h": "YON | aɪ KÆNʔ bɪ-LEE-vaɪ BUMPE-dɪn-tə-yə HIR | ɪts bən TOO YIRZ"
+        },
+        {
+          "sp": "A",
+          "say": "At least! Last I heard, you were thinking about moving out west.",
+          "v": "Ít nhất đấy! Lần cuối mình nghe tin là bạn đang tính chuyển về phía Tây.",
+          "h": "əʔ LEEST | LÆS-taɪ HERD | yə wər θIŋ-kɪŋ-ə-BOWʔ MOO-vɪŋ-OWʔ WEST"
+        },
+        {
+          "sp": "B",
+          "say": "I almost did, actually. Then I switched jobs and stayed in town.",
+          "v": "Thật ra hồi đó suýt đi rồi. Xong mình đổi việc nên ở lại thành phố luôn.",
+          "h": "aɪ-YAAL-mos DID | ÆK-chə-li | ðE-naɪ SWITCHED JAAB-zə-STAYE-dɪn TOWN"
+        },
+        {
+          "sp": "A",
+          "say": "Oh, congrats! Are you settling in okay at the new place?",
+          "v": "Ồ, chúc mừng nhé! Ở chỗ làm mới bạn bắt nhịp ổn chứ?",
+          "h": "OH | CONGRATS | ər yə SET-lɪŋ-ɪ-no-KAY-yəʔ ðə NOO PLAYS"
+        },
+        {
+          "sp": "B",
+          "say": "Yeah, the team's super friendly, and I'm learning a lot. How about you?",
+          "v": "Ổn lắm, nhóm thân thiện mà mình cũng học được nhiều. Còn bạn thì sao?",
+          "h": "YE-ə | ðə TEEMZ SOO-pər FREND-li | ə-naɪm LER-nɪŋ-ə LAAT | HOW-wə-BOW-chə"
+        },
+        {
+          "sp": "A",
+          "say": "Same company, mostly remote now. Have you talked to Mia lately?",
+          "v": "Vẫn công ty cũ, giờ chủ yếu làm từ xa. Dạo này bạn có nói chuyện với Mia không?",
+          "h": "SAYM KʌM-pə-ni | MOHST-li rɪ-MOHʔ NOW | həv yə TALKE-tə MIA LAYT-li"
+        },
+        {
+          "sp": "B",
+          "say": "I saw her last month. She showed me some of her photos from Japan.",
+          "v": "Tháng trước mình mới gặp cô ấy. Cô ấy cho mình xem ít ảnh chụp ở Nhật.",
+          "h": "aɪ SAA ər LÆS MʌNθ | shi SHOWED mi sə-mə-vər FOH-ɾoz frəm jə-PÆN"
+        },
+        {
+          "sp": "A",
+          "say": "Nice, I should give her a call. I've been awful at keeping in touch.",
+          "v": "Hay quá, mình nên gọi cho cô ấy. Dạo này mình tệ khoản giữ liên lạc quá.",
+          "h": "NAɪS | aɪ shəd GI-və-rə KAAL | aɪv bə-NAA-fə-ləʔ KEE-pɪŋ-ɪn TʌCH"
+        },
+        {
+          "sp": "B",
+          "say": "We all get busy. Let's get together next week and invite her too.",
+          "v": "Ai cũng bận mà. Tuần sau tụi mình hẹn gặp rồi rủ cả cô ấy nữa nhé.",
+          "h": "wi-YAAL GEʔ BI-zi | lets GE tə-GE-ðər NEKS WEE-kə-nɪn-VAɪ-ɾər TOO"
+        }
+      ]
+    },
+    {
+      "id": "d10",
+      "title": "Staying Focused While Studying",
+      "title_vi": "Giữ tập trung khi học",
+      "accent": "us",
+      "level": "B1-B2",
+      "topic": "Study & focus",
+      "speakers": {
+        "A": {
+          "name": "Mark",
+          "voice": "mark"
+        },
+        "B": {
+          "name": "Jessica",
+          "voice": "jessica"
+        }
+      },
+      "chunks": [
+        "get distracted",
+        "put away",
+        "waste time",
+        "stick to",
+        "pay off"
+      ],
+      "turns": [
+        {
+          "sp": "A",
+          "say": "Hey Jessica, how's your exam prep going? You look super focused today.",
+          "v": "Chào Jessica, ôn thi đến đâu rồi? Hôm nay trông bạn tập trung lắm đấy.",
+          "h": "HAY YESSICA | HOW-zhə-rɪg-ZÆM PREP GOH-ɪŋ | yə LʊK SOO-pər FOH-kəs tə-DAY"
+        },
+        {
+          "sp": "B",
+          "say": "Thanks, I'm trying! Last week I kept getting distracted every ten minutes.",
+          "v": "Cảm ơn nhé, mình đang cố đây! Tuần trước cứ mười phút mình lại mất tập trung.",
+          "h": "θÆŋKS | aɪm TRAɪ-ɪŋ | LÆS WEE-kaɪ KEP GE-ɾɪŋ-DISTRACTE-DEV-ri TEN MI-nəts"
+        },
+        {
+          "sp": "A",
+          "say": "Tell me about it. My phone is always the biggest problem for me.",
+          "v": "Hiểu quá luôn. Với mình thì điện thoại lúc nào cũng là vấn đề lớn nhất.",
+          "h": "TEL mi-yə-BOW-ɾɪt | maɪ FOH-nɪ-ZAAL-weyz ðə BIGGES PRAA-bləm fər-mi"
+        },
+        {
+          "sp": "B",
+          "say": "Same! So I started putting it away in another room while I study.",
+          "v": "Giống y chang! Nên giờ lúc học mình cất điện thoại sang phòng khác luôn.",
+          "h": "SAYM | so-waɪ STAR-ɾɪd Pʌ-tɪŋ-ɪ-ɾə-WAY-yɪ nə-Nʌ-ðər ROOM waɪ-laɪ STʌ-di"
+        },
+        {
+          "sp": "A",
+          "say": "Does that really help? I feel like I'd still find a way to waste time.",
+          "v": "Cách đó hiệu quả thật không? Mình cảm giác mình vẫn sẽ tìm cách để lười.",
+          "h": "dəz ðÆʔ REE-ə-li HELP | aɪ FEEL LAɪ-kaɪd STIL FAɪN-də WAY tə WAYS TAɪM"
+        },
+        {
+          "sp": "B",
+          "say": "It really does. I also study in short blocks with five-minute breaks.",
+          "v": "Hiệu quả thật đấy. Mình còn chia giờ học thành chặng ngắn rồi nghỉ năm phút.",
+          "h": "ɪʔ REE-ə-li DʌZ | aɪ-YAAL-so STʌ-di-yɪn SHORT BLAAKS wɪð FAɪV-MI-nɪʔ BRAYKS"
+        },
+        {
+          "sp": "A",
+          "say": "Like twenty-five minutes on, five off? I've been meaning to try that.",
+          "v": "Kiểu hai lăm phút học, năm phút nghỉ ấy hả? Mình cũng định thử cách đó mãi.",
+          "h": "LAɪK TWE-ni-FAɪV MI-nət-SAAN | FAɪ-VAAF | aɪv bən MEE-nɪŋ tə TRAɪ ðÆT"
+        },
+        {
+          "sp": "B",
+          "say": "Yep, it's way easier to stick to than studying for three hours straight.",
+          "v": "Đúng rồi, dễ duy trì hơn hẳn kiểu ngồi học liền một mạch ba tiếng.",
+          "h": "YEP | ɪts WAY EASIER tə STIK tə ðən STʌ-di-ɪŋ fər θREE-YOW-ərz STRAYT"
+        },
+        {
+          "sp": "A",
+          "say": "I should have tried that months ago. Have you noticed a difference yet?",
+          "v": "Lẽ ra mình nên thử cách đó từ mấy tháng trước. Bạn đã thấy khác biệt gì chưa?",
+          "h": "aɪ SHʊ-ɾəv TRAɪD ðəʔ MʌNθ-sə-GOH | həv yə NOTICE-də DI-frən-SHET"
+        },
+        {
+          "sp": "B",
+          "say": "Definitely. All the extra practice is finally starting to pay off.",
+          "v": "Chắc chắn rồi. Bao nhiêu công luyện tập thêm cuối cùng cũng bắt đầu có kết quả.",
+          "h": "DE-fə-nət-li | AAL ði-YEK-strə PRÆK-tɪ-sɪz FAɪ-nə-li STAR-ɾɪŋ tə PAY-YAAF"
+        }
+      ]
+    },
+    {
+      "id": "d11",
+      "title": "Running Out of Groceries",
+      "title_vi": "Hết đồ ăn và nấu cơm ở nhà",
+      "accent": "us",
+      "level": "B1",
+      "topic": "Cooking",
+      "speakers": {
+        "A": {
+          "name": "Jessica",
+          "voice": "jessica"
+        },
+        "B": {
+          "name": "Jon",
+          "voice": "jon"
+        }
+      },
+      "chunks": [
+        "run out of",
+        "go grocery shopping",
+        "order takeout",
+        "whip up",
+        "pick up"
+      ],
+      "turns": [
+        {
+          "sp": "A",
+          "say": "Hey Jon, I just checked the fridge and we're almost out of everything.",
+          "v": "Này Jon, mình vừa mở tủ lạnh xem thì gần như hết sạch mọi thứ rồi.",
+          "h": "HAY YON | aɪ JʌS CHEK ðə FRI-jən wɪ-RAAL-mos-TOW-ɾə-VEV-ri-θɪŋ"
+        },
+        {
+          "sp": "B",
+          "say": "Seriously? I thought we still had some chicken and veggies left.",
+          "v": "Thật á? Mình tưởng vẫn còn ít thịt gà với rau củ chứ.",
+          "h": "SI-ri-ə-sli | aɪ θAAʔ wi STIL həd səm CHI-kɪ-nə-VEGGIES LEFT"
+        },
+        {
+          "sp": "A",
+          "say": "We ate the last of the chicken Tuesday, and we ran out of eggs too.",
+          "v": "Tụi mình ăn nốt chỗ gà hôm thứ Ba rồi, mà trứng cũng hết luôn.",
+          "h": "wi ATE ðə LÆS-təv ðə CHI-kɪn TOOZ-dey | ən wi RA-NOW-ɾə EGZ TOO"
+        },
+        {
+          "sp": "B",
+          "say": "Oops, I forgot to go grocery shopping. Should we just order takeout?",
+          "v": "Chết rồi, mình quên đi siêu thị mất. Hay gọi đồ ăn về nhé?",
+          "h": "OOPS | aɪ fər-GAA-tə GOH GROHS-ri SHAA-pɪŋ | shəd wi JʌS-TOR-dər TAY-kowt"
+        },
+        {
+          "sp": "A",
+          "say": "We got pizza twice this week already. I'd rather cook something simple.",
+          "v": "Tuần này tụi mình ăn pizza hai lần rồi đấy. Mình thích nấu món gì đơn giản hơn.",
+          "h": "wi GAAʔ PEET-sə TWAɪS ðɪs WEE-kal-RE-di | aɪd RÆ-ðər KʊK SʌM-θɪŋ SIM-pəl"
+        },
+        {
+          "sp": "B",
+          "say": "Fair point. What can we whip up if I run to the store right now?",
+          "v": "Hợp lý đấy. Nếu giờ mình chạy ra cửa hàng thì nấu nhanh được món gì?",
+          "h": "FER POYNT | Wʌʔ kən wi WHI-PʌP | ə-faɪ RʌN tə ðə STOR RAɪʔ NOW"
+        },
+        {
+          "sp": "A",
+          "say": "How about a quick stir-fry? We still have rice, garlic, and soy sauce.",
+          "v": "Làm món xào nhanh thì sao? Tụi mình vẫn còn cơm, tỏi với nước tương.",
+          "h": "HOW-wə-BOW-ɾə KWIK STER-FRAɪ | wi STIL həv RAɪS | GAR-lɪk | ə-SOY SAAS"
+        },
+        {
+          "sp": "B",
+          "say": "Sounds great. Text me a quick list of what you need me to pick up.",
+          "v": "Nghe ngon đấy. Nhắn nhanh cho mình danh sách mấy thứ bạn cần mua nhé.",
+          "h": "SOWNDZ GRAYT | TEKS mi-yə KWIK LIS-təv Wʌ-chə NEED mi tə PI-KʌP"
+        },
+        {
+          "sp": "A",
+          "say": "Will do. Grab some greens, chicken, a dozen eggs, and a carton of milk.",
+          "v": "Ok luôn. Mua ít rau xanh, thịt gà, một chục trứng với một hộp sữa nhé.",
+          "h": "wəl DOO | GRAB səm GREENZ | CHI-kɪn | ə Dʌ-zə-NEGZ | ə-nə CARTO-nəv MILK"
+        },
+        {
+          "sp": "B",
+          "say": "Got it. I'll be back in fifteen minutes so we can start cooking.",
+          "v": "Hiểu rồi. Mười lăm phút nữa mình về để tụi mình bắt đầu nấu.",
+          "h": "GAA-ɾɪt | aɪl bi BÆ-kɪn fɪf-TEEN MI-nəts | so-wi kən START Kʊ-kɪŋ"
+        }
+      ]
+    },
+    {
+      "id": "d12",
+      "title": "IELTS Part 1 · Booking a Gym Membership",
+      "title_vi": "IELTS Part 1 · Đăng ký thẻ tập gym",
+      "accent": "uk",
+      "level": "B1-B2",
+      "topic": "IELTS Part 1",
+      "speakers": {
+        "A": {
+          "name": "Lucy",
+          "voice": "lucy"
+        },
+        "B": {
+          "name": "Archer",
+          "voice": "archer"
+        }
+      },
+      "chunks": [
+        "sign up for",
+        "off-peak",
+        "mix up",
+        "hang on",
+        "work for me"
+      ],
+      "turns": [
+        {
+          "sp": "A",
+          "say": "Good morning, City Fitness, Lucy speaking. How can I help?",
+          "v": "Chào buổi sáng, phòng tập City Fitness, Lucy xin nghe. Tôi có thể giúp gì ạ?",
+          "h": "GʊD MOR-nɪŋ | SI-ɾi FIT-nəs | LUCY SPEE-kɪŋ | HOW kə-naɪ HELP"
+        },
+        {
+          "sp": "B",
+          "say": "Hi Lucy, I'd like to sign up for a monthly membership.",
+          "v": "Chào Lucy, tôi muốn đăng ký gói thẻ tập theo tháng.",
+          "h": "HAɪ LUCY | aɪd LAɪK tə SAɪ-NʌP fə-rə MʌNθ-li MEM-bər-shɪp"
+        },
+        {
+          "sp": "A",
+          "say": "Sure! Would you prefer the full pass or the off-peak plan?",
+          "v": "Vâng! Anh muốn chọn gói toàn thời gian hay gói giờ thấp điểm ạ?",
+          "h": "SHʊR | wə-jə prɪ-FER ðə FʊL PÆ-sər ði-YAAF-PEEK PLÆN"
+        },
+        {
+          "sp": "B",
+          "say": "Off-peak, since I only train in the morning. How much is it?",
+          "v": "Gói giờ thấp điểm nhé, vì tôi chỉ tập buổi sáng. Giá bao nhiêu vậy?",
+          "h": "AAF-PEEK | sɪn-saɪ-YOHN-li TRAY-nɪn ðə MOR-nɪŋ | HOW Mʌ-chɪ-zɪt"
+        },
+        {
+          "sp": "A",
+          "say": "It's fifty-two pounds a month, oh sorry, that's peak. Off-peak is thirty-eight.",
+          "v": "Năm mươi hai bảng một tháng. À xin lỗi, đó là giờ cao điểm. Giờ thấp điểm là ba mươi tám bảng.",
+          "h": "ɪts FIF-ti-TOO POWND-zə MʌNθ | OH SAW-ri | ðÆTS PEEK | AAF-PEE-kɪz θER-ɾi-YAYT"
+        },
+        {
+          "sp": "B",
+          "say": "Brilliant, thirty-eight sounds fair. Does that include the pool too?",
+          "v": "Tuyệt, ba mươi tám bảng nghe hợp lý đấy. Gói đó có gồm cả bể bơi không?",
+          "h": "BRIL-yənt | θER-ɾi-YAYʔ SOWNDZ FER | dəz ðÆ-ɾɪn-KLOOD ðə POOL TOO"
+        },
+        {
+          "sp": "A",
+          "say": "Yes, all of it. Could I take your postcode for the form?",
+          "v": "Có ạ, gồm tất cả luôn. Anh cho tôi xin mã bưu điện để điền mẫu nhé?",
+          "h": "YES | AA-lə-vɪt | kə-daɪ TAYK yə-POSTCODE fər ðə FORM"
+        },
+        {
+          "sp": "B",
+          "say": "It's SW4 8PL, oh sorry, I mixed that up. It's SW4 8LP.",
+          "v": "Là SW4 8PL. À xin lỗi, tôi nhầm rồi. Là SW4 8LP nhé.",
+          "h": "ɪt-S-PL | OH SAW-ri | aɪ MIKS ðə-ɾʌP | ɪt-S-LP"
+        },
+        {
+          "sp": "A",
+          "say": "Got it, 8LP. You'll also need a quick induction before you start.",
+          "v": "Tôi ghi rồi, 8LP. Anh cũng cần dự một buổi hướng dẫn ngắn trước khi tập.",
+          "h": "GAA-ɾɪt | LP | yə-LAAL-so NEE-də KWI-INDUCTION bɪ-FOR yə START"
+        },
+        {
+          "sp": "B",
+          "say": "No problem. What time is the next session this week?",
+          "v": "Không vấn đề gì. Buổi gần nhất tuần này là mấy giờ nhỉ?",
+          "h": "NOH PRAA-bləm | Wʌ TAɪ-mɪz ðə NEKS SE-shən ðɪs WEEK"
+        },
+        {
+          "sp": "A",
+          "say": "Thursday at six thirty. Hang on, it's actually six forty-five this week.",
+          "v": "Thứ Năm lúc sáu giờ ba mươi. Khoan đã, tuần này thực ra là sáu giờ bốn mươi lăm ạ.",
+          "h": "θERZ-dey-yəʔ SIKS θER-ɾi | HÆŋ-AAN | ɪt-SÆK-chə-li SIKS FOR-ɾi-FAɪV ðɪs WEEK"
+        },
+        {
+          "sp": "B",
+          "say": "Six forty-five works even better for me. Cheers, Lucy.",
+          "v": "Sáu giờ bốn mươi lăm lại càng tiện cho tôi. Cảm ơn Lucy nhiều nhé.",
+          "h": "SIKS FOR-ɾi-FAɪV WERK-SEE-vən BE-ɾər fər-mi | CHIRZ | LUCY"
+        }
+      ]
+    },
+    {
+      "id": "d13",
+      "title": "IELTS Part 3 · University Research Project",
+      "title_vi": "IELTS Part 3 · Thảo luận đồ án nghiên cứu",
+      "accent": "uk",
+      "level": "B2",
+      "topic": "IELTS Part 3",
+      "speakers": {
+        "A": {
+          "name": "Archer",
+          "voice": "archer"
+        },
+        "B": {
+          "name": "Lucy",
+          "voice": "lucy"
+        }
+      },
+      "chunks": [
+        "first of all",
+        "narrow down",
+        "in terms of",
+        "on the other hand",
+        "having said that",
+        "sample size"
+      ],
+      "turns": [
+        {
+          "sp": "A",
+          "say": "Lucy, let's plan our transport study. First of all, it feels too broad.",
+          "v": "Lucy, mình bàn về nghiên cứu giao thông nhé. Trước hết, phạm vi có vẻ hơi rộng.",
+          "h": "LUCY | lets PLÆ-nar TRÆN-spawrt STʌ-di | FERS-tə-VAAL | ɪʔ FEELZ TOO BRAAD"
+        },
+        {
+          "sp": "B",
+          "say": "I agree. We should narrow it down to cycling lanes instead of all commuting.",
+          "v": "Mình đồng ý. Mình nên thu hẹp lại về làn xe đạp thay vì nói chung cả việc đi lại.",
+          "h": "aɪ-yə-GREE | wi shəd NE-ro-wɪʔ DOWN tə SAɪ-klɪŋ LAYN-zɪn-STE-də-VAAL kə-MYOO-ɾɪŋ"
+        },
+        {
+          "sp": "A",
+          "say": "Good point. In terms of data, do you think a short survey is enough?",
+          "v": "Hợp lý đấy. Về mặt dữ liệu, bạn có nghĩ một khảo sát ngắn là đủ không?",
+          "h": "GʊD POYNT | ɪn TERM-zəv DAY-ɾə | də yə θIŋ-kə SHORT SER-vey-yɪ-zə-NʌF"
+        },
+        {
+          "sp": "B",
+          "say": "Surveys are fast. On the other hand, interviews show why people hesitate.",
+          "v": "Khảo sát thì nhanh. Mặt khác, phỏng vấn lại cho thấy lý do mọi người ngần ngại.",
+          "h": "SER-vey-zər FÆST | an ði-Yʌ-ðər HÆND | I-nər-vyuz SHOH WAɪ PEE-pəl HE-zə-teyt"
+        },
+        {
+          "sp": "A",
+          "say": "True, whereas a survey alone might miss safety concerns. Could we do both?",
+          "v": "Đúng vậy, trong khi chỉ khảo sát có thể bỏ sót nỗi lo an toàn. Mình làm cả hai được không?",
+          "h": "TROO | we-RÆ-zə SER-vey-yə-LOHN MAɪʔ MIS SAYF-ti kən-SERNZ | kəd wi də BOHθ"
+        },
+        {
+          "sp": "B",
+          "say": "Time is tight, though. Having said that, five quick interviews are doable.",
+          "v": "Nhưng thời gian hơi gấp đấy. Dù vậy, năm cuộc phỏng vấn ngắn thì vẫn khả thi.",
+          "h": "TAɪ-mɪz TAɪT | ðOH | HÆ-vɪŋ SED ðÆT | FAɪV KWI-KI-nər-vyu-zə-DOABLE"
+        },
+        {
+          "sp": "A",
+          "say": "Brilliant, what about the sample size? Should we aim for fifty commuters?",
+          "v": "Tuyệt. Còn cỡ mẫu thì sao? Mình nên đặt mục tiêu năm mươi người đi làm không?",
+          "h": "BRIL-yənt | Wʌ-ɾə-BOWʔ ðə SÆM-pəl SAɪZ | shəd wi-YAYM fər FIF-ti kə-MYOO-ɾərz"
+        },
+        {
+          "sp": "B",
+          "say": "Our tutor warned us fifty is too small. We ought to ask at least eighty.",
+          "v": "Giảng viên hướng dẫn nhắc tụi mình năm mươi là ít quá. Tụi mình nên hỏi ít nhất tám mươi người.",
+          "h": "ar TOO-ɾə-WARNE-dəs FIF-ti-yɪz TOO SMAAL | wi-YAA-tu-WÆS-kəʔ LEES-TAY-ɾi"
+        },
+        {
+          "sp": "A",
+          "say": "Fair enough, I'll post the link on campus forums to reach more of them.",
+          "v": "Cũng phải, mình sẽ đăng đường link lên diễn đàn trường để tiếp cận thêm người.",
+          "h": "FE-rə-NʌF | aɪl POHS ðə LIŋ-kan KÆM-pə-FORUMS tə REECH MAW-rə-vəm"
+        },
+        {
+          "sp": "B",
+          "say": "Great, and I'll draft the questions tonight so we can check them tomorrow.",
+          "v": "Tuyệt, tối nay mình sẽ soạn bộ câu hỏi để ngày mai tụi mình cùng duyệt.",
+          "h": "GRAYT | ə-naɪl DRÆF ðə KWES-chənz tə-NAɪT | so-wi kən CHE-kəm tə-MAW-ro"
+        }
+      ]
+    },
+    {
+      "id": "d14",
+      "title": "IELTS Part 1 · Library Card & Workshop",
+      "title_vi": "IELTS Part 1 · Làm thẻ thư viện & đăng ký hội thảo",
+      "accent": "au",
+      "level": "B1-B2",
+      "topic": "IELTS Part 1",
+      "speakers": {
+        "A": {
+          "name": "Emma",
+          "voice": "emma"
+        },
+        "B": {
+          "name": "Tom",
+          "voice": "tom"
+        }
+      },
+      "chunks": [
+        "apply for",
+        "no worries",
+        "all sorted",
+        "lend out",
+        "put someone down for"
+      ],
+      "turns": [
+        {
+          "sp": "A",
+          "say": "Hi, welcome to Carlton Library. How can I help you today?",
+          "v": "Chào bạn, chào mừng đến Thư viện Carlton. Hôm nay mình có thể giúp gì cho bạn?",
+          "h": "HAɪ | WEL-kəm tə CARLTON LAɪ-bre-ri | HOW kə-naɪ HELP yə tə-DAY"
+        },
+        {
+          "sp": "B",
+          "say": "Hey, I just moved here and want to apply for a library card.",
+          "v": "Chào bạn, mình mới chuyển tới đây và muốn đăng ký làm thẻ thư viện.",
+          "h": "HAY | aɪ JʌS MOOV HI-rən WAA-nə ə-PLAɪ fə-rə LAɪ-bre-ri KARD"
+        },
+        {
+          "sp": "A",
+          "say": "No worries, it's free. Could I grab your address and postcode?",
+          "v": "Được ngay thôi, miễn phí mà. Cho mình xin địa chỉ và mã bưu điện của bạn nhé?",
+          "h": "NOH WORRIES | ɪts FREE | kə-daɪ GRAB yə-rə-DRE-sə-POSTCODE"
+        },
+        {
+          "sp": "B",
+          "say": "Sure, it's 42 Elgin Street, oh sorry, 48, not 42. The postcode is 3053.",
+          "v": "Được chứ, số 42 đường Elgin. À xin lỗi, số 48 chứ không phải 42. Mã vùng 3053.",
+          "h": "SHʊR | ɪts FOR-ɾi TOO ELGIN STREET | OH SAW-ri | FOR-ɾi-YAYT | NAAʔ FOR-ɾi TOO | ðə POSTCOD-eɪz θREE θOW-zən FIF-ti θREE"
+        },
+        {
+          "sp": "A",
+          "say": "All sorted, 48 Elgin Street. Keen on any of our workshops?",
+          "v": "Xong rồi, 48 đường Elgin. Bạn có hứng thú với buổi hội thảo nào bên mình không?",
+          "h": "AAL SOR-ɾɪd | FOR-ɾi-YAY-ELGIN STREET | KEE-na-NE-ni-yə-var WERK-shaps"
+        },
+        {
+          "sp": "B",
+          "say": "Actually, yes! I saw a poster for the digital photography class.",
+          "v": "Thật ra là có đấy! Mình có thấy áp phích lớp nhiếp ảnh kỹ thuật số.",
+          "h": "ÆK-chə-li | YES | aɪ SAA ə POH-stər fər ðə DI-jə-ɾəl fə-TAA-grə-fi KLÆS"
+        },
+        {
+          "sp": "A",
+          "say": "That's Tuesdays at five, wait, sorry. It actually moved to Wednesdays at six.",
+          "v": "Lớp đó vào năm giờ chiều thứ Ba, à khoan, xin lỗi. Lịch thực ra đổi sang sáu giờ thứ Tư rồi.",
+          "h": "ðÆTS TOOZ-dey-zəʔ FAɪV | WAYT | SAW-ri | ɪ-ɾÆK-chə-li MOOV tə WENZ-dey-zəʔ SIKS"
+        },
+        {
+          "sp": "B",
+          "say": "Wednesday at six suits me better. Do I have to bring my own camera?",
+          "v": "Sáu giờ thứ Tư lại hợp lịch mình hơn. Mình có phải mang máy ảnh riêng không?",
+          "h": "WENZ-dey-yəʔ SIKS SOOTS mi BE-ɾər | du-waɪ HÆF-tə BRIŋ maɪ-YOHN KÆM-rə"
+        },
+        {
+          "sp": "A",
+          "say": "Not at all. We lend out cameras, just bring a memory card.",
+          "v": "Không cần đâu. Bên mình có cho mượn máy ảnh, chỉ cần mang thẻ nhớ thôi.",
+          "h": "NAA-ɾə-ɾAAL | wi LEN-DOWʔ KÆM-rəz | JʌS BRIŋ-ə MEM-ri KARD"
+        },
+        {
+          "sp": "B",
+          "say": "Easy, I've got one at home. Can you put me down for next week?",
+          "v": "Đơn giản, ở nhà mình có sẵn rồi. Bạn ghi tên mình vào buổi tuần sau được không?",
+          "h": "EE-zi | aɪv GAAʔ Wʌ-nəʔ HOHM | kən yə Pʊʔ mi DOWN fər NEKS WEEK"
+        },
+        {
+          "sp": "A",
+          "say": "Done! Here's your new card, and I'll email you a reminder on Tuesday.",
+          "v": "Xong rồi! Thẻ mới của bạn đây, thứ Ba mình sẽ gửi email nhắc lịch nhé.",
+          "h": "DʌN | hɪr-zhər NOO KARD | ə-naɪ-LEE-meyl-yə ə REMINDE-ran TOOZ-dey"
+        }
+      ]
+    },
+    {
+      "id": "d15",
+      "title": "Weekend Plans in Melbourne",
+      "title_vi": "Kế hoạch cuối tuần ở Melbourne",
+      "accent": "au",
+      "level": "B1-B2",
+      "topic": "Weekend life",
+      "speakers": {
+        "A": {
+          "name": "Tom",
+          "voice": "tom"
+        },
+        "B": {
+          "name": "Emma",
+          "voice": "emma"
+        }
+      },
+      "chunks": [
+        "in ages",
+        "tag along",
+        "hold up",
+        "out of nowhere",
+        "just in case",
+        "heaps of"
+      ],
+      "turns": [
+        {
+          "sp": "A",
+          "say": "Hey Emma, what are you getting up to this weekend? Any plans?",
+          "v": "Này Emma, cuối tuần này bạn định làm gì? Có kế hoạch gì chưa?",
+          "h": "HAY EMMA | Wʌ-ɾər-yə GE-ɾɪŋ-ʌP tə ðɪs WEE-kend | E-ni PLÆNZ"
+        },
+        {
+          "sp": "B",
+          "say": "Not much yet. I was thinking of going to the market on Saturday.",
+          "v": "Chưa có gì nhiều. Mình đang định thứ Bảy này ra chợ chơi.",
+          "h": "NAAʔ MʌCH YET | aɪ wəz θIŋ-kɪŋ-əv GOH-ɪŋ tə ðə MAR-kɪ-ɾan SÆ-ɾər-dey"
+        },
+        {
+          "sp": "A",
+          "say": "Queen Vic Market, I haven't been in ages! Mind if I tag along?",
+          "v": "Chợ Queen Vic hả? Lâu lắm rồi mình chưa ra đó. Mình đi ké cùng được không?",
+          "h": "KWEE-VIC MAR-kɪt | aɪ HÆ-vənʔ bə-nɪ-NAY-jɪz | MAɪN-də-faɪ TÆ-gə-LAAŋ"
+        },
+        {
+          "sp": "B",
+          "say": "Of course! We can grab a flat white and wander around the stalls.",
+          "v": "Được chứ! Tụi mình mua ly cà phê flat white rồi dạo quanh mấy gian hàng.",
+          "h": "əv KORS | wi kə-GRA-bə FLÆʔ WAɪ-ɾən WAAN-də-rə-ROWN ðə STAALZ"
+        },
+        {
+          "sp": "A",
+          "say": "Sounds like a plan. What do you reckon we should do in the arvo?",
+          "v": "Nghe hợp lý đấy. Buổi chiều bạn tính tụi mình làm gì tiếp?",
+          "h": "SOWNDZ LAɪ-kə PLÆN | Wʌʔ də yə RE-kən wi shə-du-wɪn ðə ARVO"
+        },
+        {
+          "sp": "B",
+          "say": "If the weather holds up, we could catch the tram down to St Kilda.",
+          "v": "Nếu thời tiết vẫn đẹp, tụi mình có thể bắt tàu điện xuống St Kilda.",
+          "h": "əf ðə WE-ðər HOHLD-ZʌP | wi kəd KÆCH ðə TRÆM DOWN tə SAYN-KILDA"
+        },
+        {
+          "sp": "A",
+          "say": "Good call. Knowing Melbourne, though, it could turn freezing out of nowhere.",
+          "v": "Ý hay đấy. Mà biết kiểu Melbourne rồi, trời có thể đột ngột trở lạnh buốt.",
+          "h": "GʊD KAAL | NOH-ɪŋ-MELBOURNE | ðOH | ɪʔ kə-TERN FREE-zɪŋ-OW-ɾə NOH-wer"
+        },
+        {
+          "sp": "B",
+          "say": "Tell me about it! Better throw a jumper in your bag just in case.",
+          "v": "Quá rõ luôn! Tốt nhất là bỏ sẵn cái áo len vào túi cho chắc.",
+          "h": "TEL mi-yə-BOW-ɾɪt | BE-ɾər θRO-wə JʌM-pə-rɪn-yər BÆG JʌS-tɪn KAYS"
+        },
+        {
+          "sp": "A",
+          "say": "Will do. Should we ask Liam if he wants to meet us for lunch?",
+          "v": "Ok luôn. Tụi mình có nên hỏi xem Liam có muốn gặp ăn trưa cùng không?",
+          "h": "wəl DOO | shəd wi-YÆS-LIAM | ə-fi WAANTS tə MEE-ɾəs fər LʌNCH"
+        },
+        {
+          "sp": "B",
+          "say": "Yeah, ask him! He knows heaps of great little cafes by the beach.",
+          "v": "Ừ, hỏi cậu ấy đi! Cậu ấy biết cả đống quán cà phê nhỏ xinh gần biển.",
+          "h": "YE-ə | ÆS-kɪm | hi NOH-HEAP-səv GRAYʔ LI-ɾəl kæ-FAYZ baɪ ðə BEECH"
+        },
+        {
+          "sp": "A",
+          "say": "Awesome, I'll text him now and see you at nine on Saturday.",
+          "v": "Tuyệt, giờ mình nhắn cho cậu ấy luôn, hẹn gặp bạn chín giờ sáng thứ Bảy nhé.",
+          "h": "AWESOME | aɪl TEKS-tɪm NOW-wən SEE yə əʔ NAɪ-nan SÆ-ɾər-dey"
+        }
+      ]
+    }
+  ]
+}

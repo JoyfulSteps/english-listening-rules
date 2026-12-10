@@ -1,0 +1,1533 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#1d4ed8">
+<title>English Listening &amp; Speaking Lab · Quy tắc, Họ mẫu &amp; Collocations</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111315);--ink:light-dark(#15171a,#eceef0);--mut:light-dark(#5b626b,#a3aab3);--line:light-dark(#e3e6ea,#2a2f35);--card:light-dark(#ffffff,#181b1f);--soft:light-dark(#f4f5f7,#1d2126);--acc:light-dark(#1d4ed8,#60a5fa);--ok:light-dark(#0a8f6c,#34d399);--bad:light-dark(#c1121f,#fb7185);--warn:light-dark(#b45309,#fbbf24);--mono:ui-monospace,"Cascadia Mono","Segoe UI Mono",Consolas,monospace}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:116px}
+body{margin:0;background:var(--bg);color:var(--ink);font:15.5px/1.55 "Be Vietnam Pro","Segoe UI","Noto Sans",system-ui,sans-serif;overflow-x:clip}
+body:not(.show-hv) .hv{display:none}
+.band{padding:clamp(16px,2.8vw,36px) max(4vw,14px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font-size:clamp(24px,3.8vw,38px);line-height:1.1;letter-spacing:-.02em;margin:0;font-weight:800}
+h2{font-size:clamp(21px,2.8vw,27px);line-height:1.15;letter-spacing:-.01em;margin:0 0 6px;font-weight:800}
+h3{font-size:18px;line-height:1.25;margin:0;font-weight:700}
+.mono{font-family:var(--mono)}
+.muted{color:var(--mut)}
+.hide{display:none!important}
+
+/* Top header & 5-tab bar */
+.topbar{border-bottom:1px solid var(--line);background:var(--bg)}
+.toprow{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;padding:14px max(4vw,14px) 10px;max-width:1320px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:12px}
+.brand img{width:38px;height:38px;border-radius:10px;flex:none}
+.brand p{margin:2px 0 0;color:var(--mut);font-size:13.5px}
+.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.tbtn{min-height:36px;padding:0 12px;border-radius:18px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-size:13.5px;cursor:pointer;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.tbtn[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.tbtn.due{border-color:var(--warn);color:var(--warn);font-weight:700}
+.tabs{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(8px);border-bottom:1.5px solid var(--line)}
+.tabs-in{display:flex;gap:6px;overflow-x:auto;padding:8px max(4vw,14px);max-width:1320px;margin:0 auto;scrollbar-width:thin}
+.tab{flex:none;min-height:42px;padding:0 15px;border-radius:21px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-size:14.5px;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.tab[aria-selected=true]{background:var(--acc);color:#fff;border-color:var(--acc)}
+.tab .cnt{font-size:12px;font-weight:700;padding:1px 6px;border-radius:9px;background:color-mix(in srgb,currentColor 15%,transparent)}
+.panel{display:none}
+.panel.active{display:block}
+
+/* Shared controls */
+.subtabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.chip{flex:none;display:inline-flex;align-items:center;gap:6px;min-height:38px;padding:0 13px;border-radius:19px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-size:14px;text-decoration:none;cursor:pointer;white-space:nowrap}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.dot{width:10px;height:10px;border-radius:50%;display:inline-block;background:var(--g,var(--acc))}
+.btn{min-height:40px;padding:0 15px;border-radius:20px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-size:14.5px;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.btn.pri{background:var(--acc);color:#fff;border-color:var(--acc);font-weight:700}
+.btn.good{border-color:var(--ok);color:var(--ok);font-weight:700}
+.btn.bad{border-color:var(--bad);color:var(--bad);font-weight:700}
+.btn.rec{border-color:#dc2626;color:#dc2626;font-weight:700}
+.btn.rec.live{background:#dc2626;color:#fff;animation:pulse 1s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.65}}
+.bar{height:9px;border-radius:5px;background:var(--soft);overflow:hidden;margin-top:6px}
+.bar i{display:block;height:100%;width:0;background:var(--acc);transition:width .3s}
+.play{position:relative;overflow:hidden;display:inline-flex;align-items:center;gap:6px;min-height:38px;padding:0 12px;border-radius:19px;border:1.5px solid var(--g,var(--acc));background:var(--card);color:var(--ink);font:inherit;font-size:13.5px;cursor:pointer;white-space:nowrap}
+.play::before{content:"";position:absolute;inset:0;width:var(--p,0%);background:color-mix(in srgb,var(--g,var(--acc)) 22%,transparent)}
+.play svg{width:11px;height:11px;fill:var(--g,var(--acc));position:relative}
+.play span{position:relative}
+.play.slow{border-style:dashed}
+.play.wait{opacity:.55}
+.play.sm{min-height:34px;padding:0 10px;font-size:13px}
+.big{width:104px;height:104px;border-radius:50%;border:0;background:var(--g,var(--acc));color:#fff;font:inherit;cursor:pointer;display:grid;place-items:center;flex:none}
+.big svg{width:30px;height:30px;fill:currentColor}
+.badge{font-size:12.5px;padding:2px 8px;border-radius:10px;background:var(--soft);color:var(--mut);white-space:nowrap;display:inline-flex;align-items:center;gap:4px}
+.badge.hot{background:var(--g,var(--acc));color:#fff}
+.badge.qt{border:1.5px solid var(--g,var(--acc));background:none;color:var(--ink)}
+.badge.us{background:#dbeafe;color:#1e40af}.badge.uk{background:#fce7f3;color:#9d174d}.badge.au{background:#fef3c7;color:#92400e}
+:root[data-theme=dark] .badge.us{background:#1e3a8a;color:#bfdbfe}:root[data-theme=dark] .badge.uk{background:#831843;color:#fbcfe8}:root[data-theme=dark] .badge.au{background:#78350f;color:#fde68a}
+.h{font-size:14.5px;margin-top:2px}
+.h b{font-family:var(--mono);font-weight:700;color:var(--g,var(--acc));letter-spacing:.01em}
+.hv{font-size:13px;color:var(--mut);margin-top:1px}
+.w{font-size:19px;font-weight:500;line-height:1.35}
+.w mark{background:color-mix(in srgb,var(--g,var(--acc)) 20%,transparent);color:inherit;border-bottom:2.5px solid var(--g,var(--acc));padding:0 2px;border-radius:2px}
+.w s{opacity:.42;text-decoration-thickness:2px}
+.w .lk{color:var(--g,var(--acc));font-weight:800}
+.w .ins{color:var(--g,var(--acc));font-style:normal;font-size:.75em;vertical-align:super}
+.w b.st{font-weight:800;text-decoration:underline 3px var(--g,var(--acc));text-underline-offset:4px}
+.wlink{color:inherit;text-decoration:none;border-bottom:1px dotted transparent;cursor:pointer}
+.wlink:hover{border-bottom-color:var(--acc);color:var(--acc)}
+.tip,.mine,.note{margin:0;font-size:14.5px;padding:10px 12px;border-radius:8px}
+.tip{background:var(--soft)}
+.mine{border:1.5px dashed var(--g,var(--acc))}
+.mine q{quotes:none;font-weight:700}
+.note{background:color-mix(in srgb,#e5b000 18%,transparent)}
+.links{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px}
+.links a{color:var(--ink);text-decoration:underline 1.5px var(--g,var(--acc));text-underline-offset:3px;padding:4px 2px}
+.flag{width:38px;height:38px;border-radius:50%;border:1.5px solid var(--line);background:none;color:var(--mut);cursor:pointer;font:inherit;font-size:16px;flex:none}
+.flag[aria-pressed=true]{background:#c1121f;border-color:#c1121f;color:#fff}
+.srsbtn{min-height:32px;padding:0 10px;border-radius:16px;border:1.5px solid var(--line);background:var(--card);color:var(--mut);font:inherit;font-size:12.5px;cursor:pointer}
+.srsbtn.in{border-color:var(--ok);color:var(--ok);font-weight:700}
+
+/* Tab 1: Periodic table & Rule cards */
+.meter{min-width:200px}
+.meter b{font-size:28px;font-weight:800;font-variant-numeric:tabular-nums}
+.ptable{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:7px;align-items:start}
+.pcol{display:grid;gap:6px}
+.phead{font-weight:800;font-size:12.5px;color:var(--g);border-bottom:3px solid var(--g);padding-bottom:4px;line-height:1.2;min-height:3.4em;display:flex;align-items:end}
+.tile{position:relative;display:grid;grid-template-rows:auto 1fr auto;min-height:78px;padding:5px 6px;border-radius:8px;background:var(--card);color:var(--g);text-decoration:none;border:2px solid var(--g);transition:transform .12s}
+.tile.mine{background:var(--g);color:#fff}
+.tile.later{background:repeating-linear-gradient(135deg,var(--card) 0 6px,color-mix(in srgb,var(--g) 14%,var(--card)) 6px 12px);color:var(--g);border-style:dashed}
+.tile:hover{transform:translateY(-2px)}
+.tile .n{font-size:12px;font-weight:700;opacity:.9;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tile .s{font-size:19px;font-weight:800;line-height:1.1;align-self:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tile .l{font-size:12px;line-height:1.15}
+.tile .ok{position:absolute;top:3px;right:5px;font-size:14px;font-weight:800;display:none}
+.tile.done .ok{display:block}
+.tile.star::after{content:"";position:absolute;right:5px;bottom:5px;width:8px;height:8px;border-radius:50%;background:#fff;box-shadow:0 0 0 2px var(--g)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:10px;color:var(--mut);font-size:13px}
+.legend span{display:inline-flex;align-items:center;gap:5px}
+.sw{width:13px;height:13px;border-radius:3px;display:inline-block;border:2px solid var(--ink)}
+.how{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:20px;align-items:start}
+.how ol{margin:8px 0 0;padding-left:20px}
+.how li{margin-bottom:5px}
+.start{display:grid;gap:8px}
+.start a,.start button{text-align:left;display:block;width:100%;padding:10px 13px;border-radius:10px;background:var(--soft);color:var(--ink);text-decoration:none;border:0;border-left:5px solid var(--g,var(--acc));font:inherit;cursor:pointer}
+.start b{display:block;font-size:15px}
+.start span{color:var(--mut);font-size:13px}
+.filters{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}
+section.grp{border-top:7px solid var(--g)}
+.ghead{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:baseline;margin-bottom:14px}
+.ghead h2{color:var(--g,var(--ink))}
+.ghead p{margin:0;color:var(--mut);max-width:72ch}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,510px),1fr));gap:15px}
+.card{background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:15px;display:grid;gap:11px;align-content:start}
+.card.wide{grid-column:1/-1}
+.ch{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:11px;align-items:center}
+.mini{width:56px;height:56px;border-radius:8px;background:var(--g,var(--acc));color:#fff;display:grid;place-items:center;text-align:center;font-weight:800;font-size:15px;line-height:1.05;padding:2px}
+.mini small{display:block;font-size:11.5px;font-weight:500;opacity:.9}
+.badges{display:flex;gap:5px;margin-top:4px;flex-wrap:wrap}
+.got{display:inline-flex;align-items:center;gap:6px;font-size:13.5px;color:var(--mut);cursor:pointer;min-height:38px}
+.got input{width:19px;height:19px;accent-color:var(--g,var(--acc))}
+.rule{margin:0;font-size:15.5px}
+.case{font-weight:700;font-size:14.5px;color:var(--g);margin:6px 0 0}
+.ex{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:4px 11px;align-items:center;padding:9px 0;border-top:1px dashed var(--line)}
+.btns{display:flex;flex-direction:column;gap:5px}
+.dots{display:flex;gap:9px;align-items:center;margin-top:2px}
+.dots i{width:7px;height:7px;border-radius:50%;background:var(--mut)}
+.dots i.big{width:14px;height:14px;background:var(--g)}
+.say{color:var(--mut);font-size:13.5px}
+.scroll{overflow-x:auto}
+table.wf{border-collapse:collapse;width:100%;font-size:14.5px}
+.wf th{text-align:left;font-size:12.5px;color:var(--mut);font-weight:600;border-bottom:2px solid var(--g);padding:6px 8px}
+.wf td{border-bottom:1px solid var(--line);padding:6px 8px;vertical-align:middle}
+.wf td.wd{font-weight:700;white-space:nowrap}
+.wf td.wk{font-family:var(--mono);font-weight:700;color:var(--g)}
+.wf td.stcol{font-family:var(--mono);color:var(--mut)}
+.wf tr.me td.wd::after{content:" ●";color:var(--g)}
+.wf .act{display:flex;gap:6px;align-items:center}
+
+/* Tab 2 & 3: Patterns, Collocations, Dialogues */
+.searchbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:14px}
+.searchbar input[type=search],.inp{flex:1 1 240px;min-height:42px;padding:0 14px;border-radius:10px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-size:15px}
+.colgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,370px),1fr));gap:13px}
+.colcard{background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:13px 14px;display:grid;gap:7px;align-content:start}
+.colcard .ph{font-size:17px;font-weight:800;color:var(--acc)}
+.colcard .vi{font-size:14px;color:var(--ink)}
+.hide-vi .vi-blur{filter:blur(7px);user-select:none;cursor:pointer}
+.hide-vi .vi-blur.peek{filter:none}
+.dlglayout{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:18px;align-items:start}
+.dlglist{display:grid;gap:7px;max-height:76vh;overflow-y:auto;padding-right:4px}
+.dlgitem{text-align:left;width:100%;padding:10px 12px;border-radius:10px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:inherit;cursor:pointer;display:grid;gap:3px}
+.dlgitem.on{border-color:var(--acc);background:color-mix(in srgb,var(--acc) 10%,var(--card))}
+.dlgpane{background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:16px;display:grid;gap:12px}
+.turn{padding:11px 13px;border-radius:12px;border:1.5px solid var(--line);background:var(--soft);display:grid;gap:4px;transition:border-color .15s,background .15s}
+.turn.B{margin-left:clamp(0px,4vw,36px);background:var(--card)}
+.turn.A{margin-right:clamp(0px,4vw,36px)}
+.turn.now{border-color:var(--acc);box-shadow:0 0 0 2px color-mix(in srgb,var(--acc) 22%,transparent)}
+.turn-h{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13px;color:var(--mut)}
+.blind-dlg .turn-txt{filter:blur(8px);user-select:none}
+.blind-dlg .turn.peek .turn-txt{filter:none}
+
+/* Tab 4 & 5: Interactive Labs, Pause-Predict, IELTS, Speaking, Echo, SRS */
+.lab,.pgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:22px;align-items:start}
+.stage,.pcard{background:var(--card);border-radius:14px;padding:18px;border:1.5px solid var(--line);border-top:7px solid var(--g,var(--acc));display:grid;gap:12px;align-content:start}
+.stage{justify-items:center;text-align:center}
+.ans{display:grid;grid-template-columns:1fr 1fr;gap:12px;width:100%}
+.ans button{min-height:84px;border-radius:12px;border:2px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-size:18px;font-weight:700;cursor:pointer;line-height:1.25;padding:10px}
+.ans button small{display:block;font-size:12.5px;font-weight:500;color:var(--mut);margin-bottom:4px}
+.ans button.right{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 15%,var(--card))}
+.ans button.wrong{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 14%,var(--card))}
+.msg{min-height:1.6em;font-weight:500}
+.stats{display:flex;gap:16px;flex-wrap:wrap;justify-content:center;color:var(--mut);font-size:14px}
+.stats b{color:var(--ink);font-size:19px;font-variant-numeric:tabular-nums}
+.keys{font-size:13px;color:var(--mut)}
+textarea{width:100%;min-height:74px;font:inherit;font-size:16px;line-height:1.45;padding:10px;border-radius:10px;border:1.5px solid var(--line);background:var(--card);color:var(--ink)}
+select{font:inherit;font-size:15px;min-height:42px;padding:0 10px;border-radius:10px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);width:100%}
+.prow{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.pmeta{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;font-size:13.5px;color:var(--mut)}
+.pos{font-variant-numeric:tabular-nums;font-weight:700;color:var(--ink)}
+.rl{color:#fff;background:var(--g,var(--acc));border-radius:10px;padding:2px 9px;font-weight:700;text-decoration:none}
+.pw{font-size:23px}
+.pcard.blind .ptext{filter:blur(9px);user-select:none}
+.cmp{display:flex;flex-wrap:wrap;gap:4px;font-size:16px;margin:5px 0}
+.cmp span{padding:1px 6px;border-radius:6px}
+.cmp .ok{background:color-mix(in srgb,var(--ok) 18%,transparent)}
+.cmp .miss{background:color-mix(in srgb,var(--bad) 16%,transparent);text-decoration:line-through 2px}
+.cmp .ext{background:color-mix(in srgb,#e5b000 28%,transparent)}
+.verdict{margin:0;font-weight:700}
+.verdict.good{color:var(--ok)}.verdict.bad{color:var(--bad)}
+.chunks{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.chunks span{background:color-mix(in srgb,var(--g,var(--acc)) 14%,transparent);border-left:4px solid var(--g,var(--acc));border-radius:6px;padding:4px 10px;font-size:17px;font-weight:500}
+.lvrow{display:grid;grid-template-columns:4.5em minmax(0,1fr);gap:4px 10px;align-items:center;font-size:14.5px;margin-top:10px}
+.lvrow .bar{margin:0}
+.lvrow .lvt{grid-column:2;color:var(--mut);font-size:13.5px}
+.countdown{height:10px;border-radius:5px;background:var(--soft);overflow:hidden;width:100%}
+.countdown i{display:block;height:100%;width:0%;background:var(--warn);transition:width .1s linear}
+.kpi-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(175px,1fr));gap:10px;margin:12px 0}
+.kpi{background:var(--soft);border-radius:10px;padding:12px;border:1px solid var(--line)}
+.kpi b{display:block;font-size:24px;font-weight:800;font-variant-numeric:tabular-nums;color:var(--acc)}
+.kpi span{font-size:13px;color:var(--mut)}
+.recbox{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:8px 10px;border-radius:10px;background:var(--soft)}
+.recbox audio{height:34px;max-width:240px}
+.ielts-q{font-size:18px;font-weight:700;padding:14px;border-radius:10px;background:var(--soft);border-left:5px solid var(--acc)}
+details summary{cursor:pointer;min-height:40px;display:flex;align-items:center;font-weight:700;margin-top:12px}
+#pList{columns:2 300px;font-size:14.5px;padding-left:30px;margin:6px 0 0}
+#pList li{margin-bottom:5px;break-inside:avoid}
+#pList button{all:unset;cursor:pointer;text-decoration:underline 1px var(--mut);text-underline-offset:3px}
+#pList li.done button::before{content:"✓ ";color:var(--ok);font-weight:800}
+footer{color:var(--mut);font-size:13.5px;border-top:1px solid var(--line)}
+
+@media(max-width:1100px){.ptable{grid-template-columns:repeat(5,minmax(0,1fr))}}
+@media(max-width:820px){.dlglayout,.lab,.how,.pgrid{grid-template-columns:1fr}.dlglist{max-height:220px}}
+@media(max-width:760px){.ptable{display:block}.pcol{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}.phead{flex:1 0 100%;min-height:0}.tile{width:calc(33.33% - 4px);min-height:74px}.pw{font-size:20px}}
+@media(max-width:600px){.ex{grid-template-columns:minmax(0,1fr) auto}.btns{grid-column:1/-1;flex-direction:row;flex-wrap:wrap}.ans{grid-template-columns:1fr}.wf thead{display:none}.wf tr{display:grid;grid-template-columns:auto 1fr;gap:2px 10px;padding:8px 0;border-bottom:1px solid var(--line)}.wf td{border:0;padding:0}.wf td.ex2,.wf td.ac{grid-column:1/-1}}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="toprow">
+    <div class="brand">
+      <img src="icon.svg" alt="" onerror="this.style.display='none'">
+      <div>
+        <h1>English Listening &amp; Speaking Lab</h1>
+        <p>46 quy tắc · 51 từ yếu · 15 họ mẫu · 200 collocations · 15 hội thoại · Dự đoán &amp; Luyện nói chuẩn <span class="mono">KE-rə-vɪz</span></p>
+      </div>
+    </div>
+    <div class="tools">
+      <button class="tbtn due" id="dueBtn" title="Mở hàng ôn giãn cách SRS">🔔 Ôn đến hạn: <b id="dueCnt">0</b></button>
+      <button class="tbtn" id="hvBtn" aria-pressed="false" title="Hiện thêm dòng gợi ý đọc bằng chữ Việt cũ">Gợi ý Việt cũ</button>
+      <button class="tbtn" id="themeBtn" aria-pressed="false" title="Đổi giao diện Sáng / Tối">🌗 Giao diện</button>
+    </div>
+  </div>
+</header>
+
+<nav class="tabs" role="tablist" aria-label="Chức năng chính">
+  <div class="tabs-in">
+    <button class="tab" role="tab" data-tab="rules" aria-selected="true">1 · Quy tắc &amp; 51 từ yếu <span class="cnt" id="cntRules">46</span></button>
+    <button class="tab" role="tab" data-tab="patterns" aria-selected="false">2 · 15 Họ mẫu nối âm <span class="cnt">75</span></button>
+    <button class="tab" role="tab" data-tab="chunks" aria-selected="false">3 · 200 Collocations &amp; 15 Hội thoại</button>
+    <button class="tab" role="tab" data-tab="predict" aria-selected="false">4 · Dự đoán &amp; Cụm yếu <span class="cnt">105</span></button>
+    <button class="tab" role="tab" data-tab="speak" aria-selected="false">5 · Luyện nói · Ghi âm · Echo · SRS</button>
+  </div>
+</nav>
+
+<!-- ===================== TAB 1: RULES ===================== -->
+<div class="panel active" id="tab-rules">
+  <section class="band"><div class="wrap">
+    <div style="display:flex;flex-wrap:wrap;gap:12px 28px;align-items:end;justify-content:space-between;margin-bottom:16px">
+      <p style="margin:0;color:var(--mut);max-width:68ch">Bảng tuần hoàn 10 chặng quy tắc nghe tiếng Anh Mỹ (đã nâng cấp phiên âm sang chuẩn Hybrid IPA <b class="mono" style="color:var(--acc)">KE-rə-vɪz</b> đồng nhất với typing-app và bổ sung đủ 51 từ chức năng yếu).</p>
+      <div class="meter"><div><b id="done">0</b> / <span id="total">46</span> đã hiểu</div><div class="bar"><i id="donebar"></i></div></div>
+    </div>
+    <div class="ptable" id="ptable"></div>
+    <div class="legend"><span><i class="sw" style="background:var(--ink)"></i>Ô đặc: có lỗi thật của bạn</span><span><i class="sw"></i>Ô viền: chưa gặp lỗi</span><span><i class="sw" style="border-style:dashed"></i>Ô sọc: để sau</span><span>Chấm trắng: sai nhiều nhất</span><span>✓ đã hiểu</span></div>
+    <div class="filters" id="stageChips" style="margin-top:14px"></div>
+  </div></section>
+
+  <section class="band" style="padding-top:0"><div class="wrap how">
+    <div>
+      <h2>Cách học nhanh</h2>
+      <ol>
+        <li>Bấm ▶ <b>Tự nhiên</b> rồi ▶ <b>Từng từ</b>, đối chiếu âm thực tế với dòng <span class="mono">KE-rə-vɪz</span>.</li>
+        <li>Nhại to đúng nhịp (tab 5 có nút <b>Ghi âm</b> để nghe lại giọng mình ngay cạnh giọng mẫu).</li>
+        <li>Mở <b>YouGlish</b> nghe 3–5 người thật, rồi sang <b>Tab 2 (15 Họ mẫu)</b> và <b>Tab 4 (Dự đoán &amp; Cụm yếu)</b>.</li>
+      </ol>
+      <div class="filters" role="group" aria-label="Lọc thẻ quy tắc">
+        <button class="chip" data-f="all" aria-pressed="true">Tất cả</button>
+        <button class="chip" data-f="star" aria-pressed="false">Sai nhiều nhất</button>
+        <button class="chip" data-f="mine" aria-pressed="false">Có lỗi của bạn</button>
+        <button class="chip" data-f="todo" aria-pressed="false">Chưa hiểu</button>
+        <button class="chip" data-f="now" aria-pressed="false">Ẩn phần để sau</button>
+      </div>
+    </div>
+    <div><h2>Lối tắt luyện tập</h2><div class="start" id="start"></div></div>
+  </div></section>
+
+  <main id="groups"></main>
+</div>
+
+<!-- ===================== TAB 2: 15 PATTERN FAMILIES ===================== -->
+<div class="panel" id="tab-patterns">
+  <section class="band"><div class="wrap">
+    <div class="ghead">
+      <h2>15 Họ mẫu đuôi nối âm khái quát</h2>
+      <p>Quen 1 đuôi biến âm (<span class="mono">-ə-vɪz</span>, <span class="mono">-ə-vər</span>, <span class="mono">-ow-ɾə</span>, <span class="mono">SHʊ-ɾəv</span>…) giúp tai tự tách được hàng trăm cụm mới ngay lần nghe đầu. Kết hợp luyện audio người thật trong <b>typing-app (PF01–PF15)</b> và kiểm chứng trên <b>YouGlish</b>.</p>
+    </div>
+    <div class="prow" style="margin-bottom:14px">
+      <button class="btn pri" id="copyYgAll">📋 Copy tất cả cụm cho YouGlish Queue</button>
+      <button class="btn" id="pfToggleVi" aria-pressed="false">Ẩn nghĩa Việt</button>
+      <span class="keys" id="copyYgMsg"></span>
+    </div>
+    <div class="filters" id="pfJump" style="margin-bottom:18px"></div>
+    <div class="cards" id="pfCards"><p class="muted">Đang tải dữ liệu họ mẫu…</p></div>
+  </div></section>
+</div>
+
+<!-- ===================== TAB 3: 200 COLLOCATIONS & 15 DIALOGUES ===================== -->
+<div class="panel" id="tab-chunks">
+  <section class="band"><div class="wrap">
+    <div class="subtabs">
+      <button class="chip" data-sub3="col" aria-pressed="true">📚 Kho 200 Collocations</button>
+      <button class="chip" data-sub3="dlg" aria-pressed="false">💬 15 Mini-Dialogues (US · UK · AU)</button>
+    </div>
+
+    <div id="sub3-col">
+      <div class="ghead">
+        <h2>200 Collocations &amp; Phrasal Verbs cốt lõi</h2>
+        <p>Chia theo 11 động từ lõi + 2 nhóm IELTS (Sửa lời Part 1–2 &amp; Chuyển ý Part 3–4). Bấm bất kỳ từ tiếng Anh nào trong câu để tra nhanh trên Từ điển cá nhân của bạn.</p>
+      </div>
+      <div class="searchbar">
+        <input type="search" id="colSearch" placeholder="Tìm collocation, câu ví dụ hoặc nghĩa Việt… (vd: care of, traffic, sửa lời)">
+        <button class="chip" id="colOnlyPP" aria-pressed="false">🎯 Chỉ 60 câu Pause-Predict</button>
+        <button class="chip" id="colHideVi" aria-pressed="false">Ẩn nghĩa Việt</button>
+      </div>
+      <div class="filters" id="colGroups" style="margin-bottom:14px"></div>
+      <div class="muted" id="colCount" style="margin-bottom:10px;font-size:13.5px"></div>
+      <div class="colgrid" id="colGrid"></div>
+    </div>
+
+    <div id="sub3-dlg" class="hide">
+      <div class="ghead">
+        <h2>15 Mini-Dialogues tự nhiên (11 Mỹ · 2 Anh · 2 Úc)</h2>
+        <p>Hội thoại 10–12 lượt lồng 5–6 collocations tự nhiên theo đúng ngữ cảnh. Bấm <b>Phát cả hội thoại</b> để nghe liền mạch nhiều giọng, hoặc bấm từng lượt để nhại lại.</p>
+      </div>
+      <div class="filters" style="margin-bottom:14px">
+        <button class="chip" data-acc="all" aria-pressed="true">Tất cả (15)</button>
+        <button class="chip" data-acc="us" aria-pressed="false">🇺🇸 Mỹ US (11)</button>
+        <button class="chip" data-acc="uk" aria-pressed="false">🇬🇧 Anh UK (2)</button>
+        <button class="chip" data-acc="au" aria-pressed="false">🇦🇺 Úc AU (2)</button>
+      </div>
+      <div class="dlglayout">
+        <div class="dlglist" id="dlgList"></div>
+        <div class="dlgpane" id="dlgPane">Chọn một hội thoại bên trái.</div>
+      </div>
+    </div>
+  </div></section>
+</div>
+
+<!-- ===================== TAB 4: PREDICTIVE LISTENING & WEAK CHUNKS ===================== -->
+<div class="panel" id="tab-predict">
+  <section class="band"><div class="wrap">
+    <div class="subtabs">
+      <button class="chip" data-sub4="pp" aria-pressed="true">🎯 4A · Dừng &amp; Đoán bằng Audio (60 câu)</button>
+      <button class="chip" data-sub4="wp" aria-pressed="false">🎧 4B · Luyện tai A/B Cụm yếu (30 cặp)</button>
+      <button class="chip" data-sub4="ip" aria-pressed="false">📝 4C · Thẻ dự đoán đề IELTS (15 thẻ)</button>
+    </div>
+
+    <!-- 4A: Audio Pause-Predict -->
+    <div id="sub4-pp">
+      <div class="pgrid">
+        <div>
+          <h2>Dừng &amp; Đoán bằng Audio</h2>
+          <p class="muted">Audio tự động <b>dừng đúng mili-giây ngay trước cụm mục tiêu</b> (không hiện gợi ý chữ trước!). Bạn có 3 giây để nói/gõ 2–4 từ tiếp theo, rồi nghe tiếp để kiểm chứng khớp <span class="mono">KE-rə-vɪz</span>.</p>
+          <div style="display:grid;gap:10px;margin-top:14px">
+            <select id="ppGrp"><option value="all">Tất cả 60 câu Pause-Predict</option></select>
+            <div class="prow">
+              <label class="got"><input type="checkbox" id="ppMix">Trộn thứ tự</label>
+              <span class="keys" id="ppStat">Đúng lần đầu: <b>0/0</b></span>
+            </div>
+            <p class="tip"><b>Mẹo học:</b> Nghe xong nửa đầu, đừng suy nghĩ lâu — phản xạ ngay trong 3 giây (nói thành tiếng hoặc gõ nhanh), sau đó luôn nghe lại trọn câu và nhìn dòng <span class="mono">KE-rə-vɪz</span>. Câu sai sẽ tự vào hàng ôn SRS!</p>
+          </div>
+        </div>
+        <div class="pcard" id="ppCard">
+          <div class="pmeta"><span class="pos" id="ppPos">–</span><span class="rl" id="ppBadge">–</span><span id="ppMeta"></span></div>
+          <div style="display:flex;align-items:center;gap:16px;flex-wrap:wrap">
+            <button class="big" id="ppPlayHalf" aria-label="Nghe nửa đầu rồi tự dừng"><svg viewBox="0 0 10 10"><path d="M2 1l7 4-7 4z"/></svg></button>
+            <div style="flex:1;min-width:180px">
+              <div id="ppPrompt" style="font-weight:700;font-size:16px">Bấm nút tròn để nghe nửa đầu câu.</div>
+              <div class="countdown" style="margin-top:8px"><i id="ppBar"></i></div>
+              <div class="keys" id="ppTimer" style="margin-top:4px">Sẵn sàng.</div>
+            </div>
+          </div>
+          <div class="prow">
+            <input type="text" class="inp" id="ppIn" placeholder="Gõ 2–4 từ bạn dự đoán sẽ vang lên tiếp theo (Enter để chấm)…" autocomplete="off" autocapitalize="off" spellcheck="false">
+            <button class="btn" id="ppMic" title="Nói trực tiếp (Web Speech API)">🗣 Nói</button>
+          </div>
+          <div class="prow">
+            <button class="btn pri" id="ppCheck">✓ Nghe tiếp &amp; Chấm</button>
+            <button class="btn" id="ppReveal">Hiện đáp án</button>
+            <button class="btn" id="ppPrev">← Trước</button>
+            <button class="btn" id="ppNext">Tiếp →</button>
+          </div>
+          <div id="ppRes"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 4B: Weak-Chunk A/B HVPT -->
+    <div id="sub4-wp" class="hide">
+      <div class="lab">
+        <div>
+          <h2>Luyện tai A/B Cụm yếu (Bottom-up)</h2>
+          <p class="muted">Khung câu giống hệt nhau, chỉ khác đúng <b>1 cụm yếu</b> (<span class="mono">of his / of her</span>, <span class="mono">of his / of us</span>, <span class="mono">him / them</span>, <span class="mono">can / can't</span>…). Giọng Jon &amp; Hope đổi ngẫu nhiên. Luyện tới khi đạt ≥ 90% trong 20 lượt gần nhất!</p>
+          <div class="filters" id="wpSets" style="margin-top:12px"></div>
+        </div>
+        <div class="stage" id="wpStage">
+          <div id="wpName" style="font-weight:800;font-size:18px"></div>
+          <button class="big" id="wpGo" aria-label="Nghe"><svg viewBox="0 0 10 10"><path d="M2 1l7 4-7 4z"/></svg></button>
+          <div class="ans" id="wpAns"></div>
+          <div class="msg" id="wpMsg">Bấm nút tròn để nghe.</div>
+          <div id="wpIpa" class="h"></div>
+          <div class="stats"><span>Đúng <b id="wpOk">0</b>/<b id="wpAll">0</b></span><span>20 lượt gần nhất <b id="wpRecent">–</b></span></div>
+          <div class="keys">Phím: Space = nghe · 1 / 2 = chọn · Enter = câu tiếp</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 4C: IELTS 30s Prediction Cards -->
+    <div id="sub4-ip" class="hide">
+      <div class="pgrid">
+        <div>
+          <h2>Thẻ dự đoán đề IELTS (30 giây)</h2>
+          <p class="muted">Mô phỏng đúng kỹ năng kiếm điểm trong phòng thi IELTS Part 1–4: đọc câu hỏi trong 30 giây, xác định loại từ + dự đoán paraphrase + cảnh giác bẫy sửa lời, rồi nghe 1 lần bằng giọng thật đa vùng miền (US / UK / AU).</p>
+          <div class="filters" id="ipParts" style="margin-top:12px">
+            <button class="chip" data-ipp="all" aria-pressed="true">Tất cả (15)</button>
+            <button class="chip" data-ipp="1" aria-pressed="false">Part 1 (5)</button>
+            <button class="chip" data-ipp="2" aria-pressed="false">Part 2 (4)</button>
+            <button class="chip" data-ipp="3" aria-pressed="false">Part 3 (3)</button>
+            <button class="chip" data-ipp="4" aria-pressed="false">Part 4 (3)</button>
+          </div>
+          <div class="keys" id="ipStat" style="margin-top:12px"></div>
+        </div>
+        <div class="pcard" id="ipCard">
+          <div class="pmeta"><span class="pos" id="ipPos">–</span><span class="rl" id="ipPart">–</span><span id="ipAccent"></span><span id="ipTitle" style="font-weight:700;color:var(--ink)"></span></div>
+          <div class="ielts-q" id="ipQ"></div>
+          <div class="prow">
+            <button class="btn" id="ipStart30">⏱ Bắt đầu 30s dự đoán</button>
+            <span class="keys" id="ipClock">30s</span>
+            <button class="btn" id="ipShowHints">Gợi ý dự đoán</button>
+          </div>
+          <div id="ipHints" class="tip hide"></div>
+          <div class="prow">
+            <button class="btn pri" id="ipPlay">▶ Nghe đoạn audio</button>
+            <span class="keys" id="ipHeard">Chưa nghe</span>
+          </div>
+          <div class="prow">
+            <input type="text" class="inp" id="ipIn" placeholder="Gõ đáp án nghe được (Enter để chấm)…" autocomplete="off" autocapitalize="off" spellcheck="false">
+            <button class="btn good" id="ipCheck">Chấm</button>
+          </div>
+          <div id="ipRes"></div>
+          <div class="prow">
+            <button class="btn" id="ipPrev">← Thẻ trước</button>
+            <button class="btn pri" id="ipNext">Thẻ tiếp →</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div></section>
+</div>
+
+<!-- ===================== TAB 5: SPEAKING, RECORDING, ECHO, A/B, SRS ===================== -->
+<div class="panel" id="tab-speak">
+  <section class="band"><div class="wrap">
+    <div class="subtabs">
+      <button class="chip" data-sub5="prac" aria-pressed="true">🗣 5A · Thực hành nói (929 câu)</button>
+      <button class="chip" data-sub5="echo" aria-pressed="false">🔁 5B · Câu dài Echo (75 câu)</button>
+      <button class="chip" data-sub5="ab" aria-pressed="false">🎧 5C · Luyện tai A/B âm đơn</button>
+      <button class="chip" data-sub5="srs" aria-pressed="false">📊 5D · Ôn SRS · Thống kê · Offline</button>
+    </div>
+
+    <!-- 5A: Speaking Practice (929 sentences) -->
+    <div id="sub5-prac">
+      <div class="pgrid">
+        <div>
+          <h2>Thực hành nói &amp; Ghi âm đối chiếu</h2>
+          <p class="muted"><span id="pTotal">929</span> câu luyện (654 câu quy tắc + 75 câu 15 Họ mẫu + 200 câu Collocations). Dùng nút <b>Ghi âm</b> để nghe lại giọng mình ngay cạnh giọng mẫu — cách chính xác nhất để tự soi nhịp &amp; nối âm!</p>
+          <div style="display:grid;gap:10px;margin-top:12px">
+            <select id="pSel"><option value="all">Đang tải…</option></select>
+            <div class="filters" role="group" aria-label="Lọc câu">
+              <button class="chip" data-pf="all" aria-pressed="true">Tất cả</button>
+              <button class="chip" data-pf="todo" aria-pressed="false">Chưa đạt</button>
+              <button class="chip" data-pf="me" aria-pressed="false">Lỗi thật</button>
+              <button class="chip" data-pf="pair" aria-pressed="false">Cặp đối</button>
+            </div>
+            <div class="prow">
+              <label class="got"><input type="checkbox" id="pMix">Trộn thứ tự</label>
+              <label class="got"><input type="checkbox" id="pBlind">Ẩn chữ: nghe rồi nói lại</label>
+            </div>
+            <div id="pStat"></div><div class="bar"><i id="pBar"></i></div>
+          </div>
+          <details id="pBox"><summary>Danh sách câu trong bộ đang chọn</summary><ol id="pList"></ol></details>
+        </div>
+        <div class="pcard" id="pCard">
+          <div class="pmeta"><span class="pos" id="pPos">–</span><a class="rl" id="pRule" href="#tab-rules"></a><span id="pForm"></span></div>
+          <div class="ptext">
+            <div class="w pw" id="pW">Đang tải câu…</div>
+            <div id="pDots"></div>
+            <div class="h">Nói như: <b id="pH"></b></div>
+            <div class="hv" id="pHv"></div>
+            <div>Nghĩa: <span id="pV"></span></div>
+          </div>
+          <div class="prow" id="pPlays"></div>
+          <div class="recbox">
+            <button class="btn rec" id="pRecBtn">🎙 Ghi âm giọng mình</button>
+            <span class="keys" id="pRecMsg">So trực tiếp với giọng mẫu</span>
+            <audio id="pRecAudio" controls class="hide"></audio>
+          </div>
+          <div class="prow" style="justify-content:space-between">
+            <label class="muted" for="pIn" style="font-size:13.5px">Chấm chữ (nói trực tiếp, Gboard hoặc Win+H)</label>
+            <button class="btn" id="pMicBtn" style="min-height:34px;font-size:13px">🗣 Nói chấm chữ</button>
+          </div>
+          <textarea id="pIn" rows="2" placeholder="Bấm 'Nói chấm chữ', hoặc bấm micro Gboard / Win+H rồi nói câu trên…" autocomplete="off" autocapitalize="off" spellcheck="false"></textarea>
+          <div id="pRes" aria-live="polite"></div>
+          <div class="prow">
+            <button class="btn good" id="pOk">✓ Đạt</button>
+            <button class="btn bad" id="pBad">✗ Cần luyện lại (+SRS)</button>
+            <button class="flag" id="pFlag" aria-pressed="false" title="Đánh dấu audio cần thay">⚑</button>
+          </div>
+          <div class="prow">
+            <button class="btn" id="pPrev">← Câu trước</button>
+            <button class="btn pri" id="pNext">Câu tiếp →</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 5B: Echo long sentences -->
+    <div id="sub5-echo" class="hide">
+      <div class="pgrid">
+        <div>
+          <h2>Câu dài Echo: nghe 1 lần, nói lại cả câu</h2>
+          <p class="muted">75 câu đời thường &amp; IELTS (3 mức 8–19 từ). Luyện giữ cả câu trong trí nhớ ngắn hạn để chép chính tả không bị rơi phần cuối câu.</p>
+          <div class="filters" style="margin-top:12px">
+            <button class="chip" data-el="1" aria-pressed="true">Mức 1 · 8–10 từ</button>
+            <button class="chip" data-el="2" aria-pressed="false">Mức 2 · 11–14 từ</button>
+            <button class="chip" data-el="3" aria-pressed="false">Mức 3 · 15–19 từ</button>
+          </div>
+          <div id="eStats"></div>
+        </div>
+        <div class="pcard" id="eCard" style="--g:#475569">
+          <div class="pmeta"><span class="pos" id="ePos">–</span><span class="rl" id="eLv"></span><span id="eInfo"></span></div>
+          <div style="display:flex;align-items:center;gap:16px;flex-wrap:wrap">
+            <button class="big" id="eGo" aria-label="Nghe câu"><svg viewBox="0 0 10 10"><path d="M2 1l7 4-7 4z"/></svg></button>
+            <div id="eHeard" class="muted">Chưa nghe. Bấm nút tròn nghe 1 lần.</div>
+          </div>
+          <div class="recbox">
+            <button class="btn rec" id="eRecBtn">🎙 Ghi âm Echo</button>
+            <span class="keys" id="eRecMsg">Nghe lại để tự đối chiếu</span>
+            <audio id="eRecAudio" controls class="hide"></audio>
+          </div>
+          <div class="prow" style="justify-content:space-between">
+            <label class="muted" for="eIn" style="font-size:13.5px">Bạn nói lại hoặc gõ lại</label>
+            <button class="btn" id="eMicBtn" style="min-height:34px;font-size:13px">🗣 Nói chấm chữ</button>
+          </div>
+          <textarea id="eIn" rows="3" placeholder="Nghe xong nói lại ngay cả câu…" autocomplete="off" autocapitalize="off" spellcheck="false"></textarea>
+          <div class="prow"><button class="btn pri" id="eCheck">Chấm</button><button class="btn" id="eShow">Xem câu &amp; KE-rə-vɪz</button></div>
+          <div id="eRes" aria-live="polite"></div>
+          <div class="prow"><button class="btn" id="ePrev">← Câu trước</button><button class="btn pri" id="eNext">Câu tiếp →</button></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 5C: Minimal Pair A/B Lab -->
+    <div id="sub5-ab" class="hide">
+      <div class="lab">
+        <div>
+          <h2>Luyện tai A/B (Âm đơn khó với tai Việt)</h2>
+          <p class="muted">Nghe 1 từ/câu, chọn A hay B. Giọng Jon &amp; Hope đổi ngẫu nhiên. Đạt ≥ 90% trong 20 lượt gần nhất rồi chuyển cặp khác.</p>
+          <div class="filters" id="sets" style="margin-top:12px"></div>
+        </div>
+        <div class="stage" id="stage">
+          <div id="setname" style="font-weight:800;font-size:18px"></div>
+          <button class="big" id="go" aria-label="Nghe"><svg viewBox="0 0 10 10"><path d="M2 1l7 4-7 4z"/></svg></button>
+          <div class="ans" id="ans"></div>
+          <div class="msg" id="msg">Bấm nút tròn để nghe.</div>
+          <div class="stats"><span>Đúng <b id="sOk">0</b>/<b id="sAll">0</b></span><span>20 lượt gần nhất <b id="sRecent">–</b></span></div>
+          <div class="keys">Phím: Space = nghe lại · 1 / 2 = chọn · Enter = câu tiếp</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 5D: SRS, Metrics, Offline PWA, Flags -->
+    <div id="sub5-srs" class="hide">
+      <h2>Thống kê &amp; Ôn tập giãn cách (SRS Leitner 4 hộp: 1 · 3 · 7 · 14 ngày)</h2>
+      <div class="kpi-grid" id="kpiGrid"></div>
+
+      <div class="pcard" id="srsDeck" style="margin:16px 0">
+        <div class="prow" style="justify-content:space-between">
+          <h3>🔔 Hàng ôn tập đến hạn hôm nay</h3>
+          <span class="badge" id="srsBoxInfo">0 mục đến hạn</span>
+        </div>
+        <div id="srsBody">Chưa có mục nào đến hạn ôn hôm nay. Bấm nút <b>+ SRS</b> ở bất kỳ Họ mẫu / Collocation nào, hoặc làm Tab 4A (câu sai tự động vào hộp 1!).</div>
+      </div>
+
+      <div class="cards" style="margin-top:16px">
+        <div class="card">
+          <h3>📲 Offline PWA &amp; Sao lưu tiến độ</h3>
+          <p class="muted" style="margin:0">Cài trang này lên màn hình chính điện thoại (Chrome → Thêm vào màn hình chính). Bấm nút dưới để tải toàn bộ audio pack về máy dùng không cần mạng.</p>
+          <div class="prow">
+            <button class="btn pri" id="saveOffline">⬇ Lưu toàn bộ audio offline</button>
+            <span class="keys" id="offMsg"></span>
+          </div>
+          <div class="prow">
+            <button class="btn" id="expProg">⬇ Xuất tiến độ JSON</button>
+            <label class="btn" style="cursor:pointer">⬆ Nhập tiến độ JSON<input type="file" id="impProg" accept=".json" style="display:none"></label>
+          </div>
+        </div>
+        <div class="card">
+          <h3>⚑ Audio cần thay</h3>
+          <p class="muted" style="margin:0">Câu nào giọng máy đọc quá rõ hoặc chưa tự nhiên, bấm ⚑ để gom danh sách ở đây.</p>
+          <textarea id="flags" readonly style="min-height:90px;font-size:13.5px"></textarea>
+          <div class="prow"><button class="btn" id="copyFlags">Chép danh sách</button><span class="keys" id="copied"></span></div>
+        </div>
+      </div>
+    </div>
+  </div></section>
+</div>
+
+<footer class="band"><div class="wrap">English Listening &amp; Speaking Lab · Phiên âm Hybrid IPA <span class="mono">KE-rə-vɪz</span> sinh từ <span class="mono">typing-app/backend/connected.py</span> · Audio ElevenLabs (<span class="mono">eleven_v4</span>: Jon, Hope, Mark, Jessica · Anh: Archer, Lucy · Úc: Tom, Emma) + YouGlish kiểm chứng giọng thật · Liên kết từ điển: <a href="https://joyfulsteps.github.io/english-words-dictionary/" target="_blank" rel="noopener">English Words Dictionary ↗</a></div></footer>
+
+<script>
+{
+const DATA = __DATA__;
+const AUD = __AUD__;
+let EXTRAS = __EXTRAS__;
+const DICT_BASE = "https://joyfulsteps.github.io/english-words-dictionary/#q=";
+const $ = s => document.querySelector(s);
+const $$ = s => [...document.querySelectorAll(s)];
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const ST = Object.fromEntries(DATA.stages.map(s => [s.id, s]));
+const CARD = Object.fromEntries(DATA.cards.map(c => [c.id, c]));
+const col = id => (ST[id] ? ST[id].color : "#1d4ed8");
+const tri = '<svg viewBox="0 0 10 10"><path d="M2 1l7 4-7 4z"/></svg>';
+
+/* Persistent store (migrates qtn-v2 cleanly into qtn-v3) */
+const store = (() => {
+  const k = "qtn-v3";
+  let d = {};
+  try {
+    d = JSON.parse(localStorage.getItem(k) || "null") || JSON.parse(localStorage.getItem("qtn-v2") || "{}");
+  } catch {}
+  return { d, save() { try { localStorage.setItem(k, JSON.stringify(d)); } catch {} } };
+})();
+const S = store.d;
+S.got ||= {}; S.flag ||= {}; S.lab ||= {}; S.wpLab ||= {}; S.pr ||= {}; S.ec ||= {}; S.el ||= { 1: [], 2: [], 3: [] };
+S.pp ||= { ok: 0, all: 0, seen: {} }; S.ip ||= {}; S.srs ||= {}; S.ui ||= {};
+
+/* Global toggles: theme & old VI hint */
+const applyUi = () => {
+  document.body.classList.toggle("show-hv", !!S.ui.hv);
+  $("#hvBtn").setAttribute("aria-pressed", String(!!S.ui.hv));
+  if (S.ui.theme) document.documentElement.setAttribute("data-theme", S.ui.theme);
+  else document.documentElement.removeAttribute("data-theme");
+  $("#themeBtn").setAttribute("aria-pressed", String(S.ui.theme === "dark"));
+};
+$("#hvBtn").addEventListener("click", () => { S.ui.hv = !S.ui.hv; store.save(); applyUi(); });
+$("#themeBtn").addEventListener("click", () => {
+  const dark = document.documentElement.getAttribute("data-theme") === "dark" || (!S.ui.theme && matchMedia("(prefers-color-scheme:dark)").matches);
+  S.ui.theme = dark ? "light" : "dark"; store.save(); applyUi();
+});
+applyUi();
+
+/* Audio pack player (supports both pack|off|len and offline file:// paths, plus pauseAtMs!) */
+const au = new Audio();
+let curBtn = null, curTok = 0, pauseTimer = null, pauseCb = null;
+const PACK = {}, URLS = {};
+const pack = name => PACK[name] || (PACK[name] = fetch("packs/" + name).then(r => { if (!r.ok) throw new Error(String(r.status)); return r.arrayBuffer(); }).catch(e => { delete PACK[name]; throw e; }));
+const preload = ref => { if (ref && ref.includes("|")) pack(ref.split("|")[0]).catch(() => {}); };
+const blobOf = ref => { const [n, o, l] = ref.split("|"); return pack(n).then(buf => URLS[ref] || (URLS[ref] = URL.createObjectURL(new Blob([buf.slice(+o, +o + +l)], { type: "audio/mpeg" })))); };
+const clearPause = () => { if (pauseTimer) { clearTimeout(pauseTimer); pauseTimer = null; } pauseCb = null; };
+au.addEventListener("timeupdate", () => {
+  if (curBtn && au.duration) curBtn.style.setProperty("--p", (100 * au.currentTime / au.duration) + "%");
+  if (pauseCb && au.currentTime * 1000 >= pauseCb.ms) {
+    const fn = pauseCb.fn; clearPause(); au.pause(); fn();
+  }
+});
+au.addEventListener("ended", () => { if (curBtn) curBtn.style.setProperty("--p", "0%"); curBtn = null; if (pauseCb) { const fn = pauseCb.fn; clearPause(); fn(); } });
+
+const play = (ref, btn = null, opts = {}) => {
+  clearPause();
+  if (!ref) return Promise.resolve();
+  if (curBtn) curBtn.style.setProperty("--p", "0%");
+  curBtn = btn;
+  const t = ++curTok;
+  au.playbackRate = opts.rate || 1;
+  const startPlay = u => {
+    if (t !== curTok) return;
+    au.src = u;
+    if (opts.pauseMs) {
+      pauseCb = { ms: opts.pauseMs, fn: opts.onPause || (() => {}) };
+    }
+    const p = au.play();
+    if (opts.onEnded) au.addEventListener("ended", () => { if (t === curTok) opts.onEnded(); }, { once: true });
+    return p.catch(() => {});
+  };
+  if (!ref.includes("|")) return Promise.resolve(startPlay(ref));
+  if (URLS[ref]) return Promise.resolve(startPlay(URLS[ref]));
+  if (btn) btn.classList.add("wait");
+  return blobOf(ref).then(u => { if (btn) btn.classList.remove("wait"); return startPlay(u); }).catch(() => { if (btn) btn.classList.remove("wait"); });
+};
+
+/* Helpers */
+const slowText = p => p.split(" ").map(w => w[0].toUpperCase() + w.slice(1) + ".").join(" ");
+const src = (v, say) => (AUD[v] || {})[say];
+const mark = w => esc(w).replace(/\[([^\]]+)\]/g, "<mark>$1</mark>").replace(/\{([^}]+)\}/g, "<s>$1</s>").replace(/\*([^*]+)\*/g, '<b class="st">$1</b>').replace(/\((\w)\)/g, '<i class="ins">$1</i>').replace(/‿/g, '<span class="lk">‿</span>');
+const linkWords = s => s.replace(/([A-Za-z][A-Za-z'-]*)/g, m => `<a class="wlink" href="${DICT_BASE}${encodeURIComponent(m.toLowerCase())}" target="_blank" rel="noopener" title="Tra '${esc(m)}' trong từ điển">${esc(m)}</a>`);
+const dots = w => '<div class="dots" aria-hidden="true">' + w.replace(/[↘↗|]/g, "").trim().split(/\s+/).map(t => t.includes("*") ? '<i class="big"></i>' : "<i></i>").join("") + "</div>";
+const playBtn = (v, say, label, cls) => src(v, say) ? `<button class="play ${cls || ""}" data-v="${v}" data-say="${esc(say)}">${tri}<span>${label}</span></button>` : "";
+const pathBtn = (ref, label, cls = "") => ref ? `<button class="play ${cls}" data-path="${esc(ref)}">${tri}<span>${esc(label)}</span></button>` : "";
+const ygLink = q => `<a href="https://youglish.com/pronounce/${encodeURIComponent(q)}/english/us" target="_blank" rel="noopener">YouGlish: ${esc(q)} ↗</a>`;
+
+/* SRS Leitner (4 boxes: 1, 3, 7, 14 days) */
+const SRS_DAYS = [0, 1, 3, 7, 14];
+const todayDay = () => Math.floor(Date.now() / 86400000);
+const srsAdd = (id, title, say, h, v, a) => {
+  if (!S.srs[id]) S.srs[id] = { id, title, say, h, v, a, box: 1, due: todayDay() };
+  else { S.srs[id].a = a || S.srs[id].a; S.srs[id].h = h || S.srs[id].h; }
+  store.save(); updateDue();
+};
+const srsFail = (id, title, say, h, v, a) => {
+  S.srs[id] = { id, title, say, h, v, a, box: 1, due: todayDay() };
+  store.save(); updateDue();
+};
+const srsDueList = () => Object.values(S.srs).filter(x => x.due <= todayDay()).sort((a, b) => a.due - b.due || a.box - b.box);
+const updateDue = () => {
+  const n = srsDueList().length;
+  $("#dueCnt").textContent = n;
+  $("#dueBtn").classList.toggle("due", n > 0);
+};
+
+/* Tabs */
+let activeTab = "rules", extrasLoaded = !!EXTRAS;
+const loadExtras = () => EXTRAS ? Promise.resolve(EXTRAS) : fetch("extras.json").then(r => r.json()).then(d => { EXTRAS = d; extrasLoaded = true; initExtras(); return d; });
+const switchTab = id => {
+  activeTab = id;
+  $$(".tab").forEach(b => b.setAttribute("aria-selected", String(b.dataset.tab === id)));
+  $$(".panel").forEach(p => p.classList.toggle("active", p.id === "tab-" + id));
+  if (id !== "rules" && !extrasLoaded) loadExtras();
+  if (id === "speak") renderKpis();
+  window.scrollTo({ top: 0, behavior: "instant" });
+};
+$$(".tab").forEach(b => b.addEventListener("click", () => switchTab(b.dataset.tab)));
+$("#dueBtn").addEventListener("click", () => { switchTab("speak"); setSub5("srs"); });
+
+/* ===================== TAB 1: RULES & 51 WEAK FORMS ===================== */
+const allEx = c => [...(c.ex || []), ...(c.cases || []).flatMap(k => k.ex), ...(c.table || [])];
+const hasMine = c => (c.mine || []).length > 0;
+$("#ptable").innerHTML = DATA.stages.map(st => `<div class="pcol" style="--g:${st.color}"><div class="phead">${st.n} · ${esc(st.name)}</div>` +
+  DATA.cards.filter(c => c.stage === st.id).map(c => `<a class="tile${hasMine(c) ? " mine" : ""}${c.level === "later" ? " later" : ""}${c.star ? " star" : ""}" id="t-${c.id}" href="#r-${c.id}" title="${esc(c.title)}"><span class="n">${esc(c.ref.split(" ")[0])}</span><span class="s">${esc(c.sym)}</span><span class="l">${esc(c.short)}</span><span class="ok">✓</span></a>`).join("") + "</div>").join("");
+$("#total").textContent = DATA.cards.length;
+$("#cntRules").textContent = DATA.cards.length;
+$("#stageChips").innerHTML = DATA.stages.map(st => `<a class="chip" href="#g-${st.id}" style="--g:${st.color}"><i class="dot"></i>${st.n} ${esc(st.name)}</a>`).join("");
+$("#start").innerHTML =
+  '<button data-jump="patterns" style="--g:#0a8f6c"><b>⭐ 15 Họ mẫu đuôi nối âm (-ə-vɪz, -ə-vər…)</b><span>Quen 1 đuôi → nghe lần đầu vẫn tách được trăm cụm mới.</span></button>' +
+  '<button data-jump="predict" style="--g:#d7263d"><b>🎯 Dừng &amp; Đoán bằng Audio (60 câu) + A/B Cụm yếu</b><span>Tự dừng đúng trước cụm mục tiêu + 15 thẻ dự đoán đề IELTS.</span></button>' +
+  '<button data-jump="chunks" style="--g:#1d4ed8"><b>📚 200 Collocations &amp; 15 Mini-Dialogues</b><span>Hội thoại giọng Mỹ · Anh · Úc tự nhiên, bấm từ tra từ điển.</span></button>' +
+  '<button data-jump="speak" style="--g:#7a3fd1"><b>🎙 Thực hành nói 929 câu + Ghi âm đối chiếu</b><span>Ghi âm giọng mình nghe ngay cạnh giọng mẫu + 75 câu Echo.</span></button>';
+$("#start").addEventListener("click", e => { const b = e.target.closest("[data-jump]"); if (b) switchTab(b.dataset.jump); });
+
+const SETS = [];
+const exRow = (c, e, i) => `<div class="ex"><div class="btns">${playBtn("jon", e.say, e.uk ? "Mỹ (Jon)" : "Tự nhiên")}${e.uk ? playBtn("archer", e.say, "Anh (Archer)") : ""}${e.slow ? playBtn("jon", slowText(e.slow), "Từng từ", "slow") : ""}</div>
+  <div><div class="w">${mark(e.w)}</div>${e.w.includes("*") ? dots(e.w) : ""}<div class="h">Nghe như: <b>${esc(e.h)}</b></div>${e.hv ? `<div class="hv">Việt cũ: ${esc(e.hv)}</div>` : ""}<div class="say">Câu: ${esc(e.say)}</div></div>
+  <button class="flag" data-k="${c.id}|${i}" aria-pressed="${!!S.flag[c.id + "|" + i]}" title="Audio chưa giống người thật">⚑</button></div>`;
+const tableHtml = (c, base) => `<div class="scroll"><table class="wf"><thead><tr><th>Từ (${c.table.length})</th><th>Mạnh</th><th>Yếu (Hybrid)</th><th>Câu ví dụ &amp; KE-rə-vɪz</th><th></th></tr></thead><tbody>` +
+  c.table.map((r, j) => `<tr class="${r.mine ? "me" : ""}"><td class="wd">${esc(r.word)}</td><td class="stcol">${esc(r.strong)}</td><td class="wk">${esc(r.weak)}</td><td class="ex2">${esc(r.say)}${r.h ? `<div class="h"><b>${esc(r.h)}</b></div>` : ""}</td><td class="ac"><div class="act">${playBtn("jon", r.say, "Nghe", "sm")}<button class="flag" data-k="${c.id}|${base + j}" aria-pressed="${!!S.flag[c.id + "|" + (base + j)]}" style="width:32px;height:32px;font-size:14px">⚑</button></div></td></tr>`).join("") + '</tbody></table></div><p class="say">● = từ bạn đã nghe sai trong sổ lỗi chép chính tả.</p>';
+
+$("#groups").innerHTML = DATA.stages.map(st => `<section class="band grp" id="g-${st.id}" style="--g:${st.color}"><div class="wrap"><div class="ghead"><h2>${st.n} · ${esc(st.name)}</h2><p>${esc(st.desc)}</p></div><div class="cards">` +
+  DATA.cards.filter(c => c.stage === st.id).map(c => {
+    let i = 0;
+    const plain = (c.ex || []).map(e => exRow(c, e, i++)).join("");
+    const cases = (c.cases || []).map(k => `<p class="case">${esc(k.name)}</p>` + k.ex.map(e => exRow(c, e, i++)).join("")).join("");
+    const table = c.table ? tableHtml(c, i) : "";
+    const pairs = (c.pairs || []).map(p => { SETS.push({ ...p, g: col(c.stage) }); return `<button class="chip" data-set="${SETS.length - 1}">Luyện tai: ${esc(p.name)}</button>`; }).join("");
+    const mine = hasMine(c) ? `<p class="mine"><b>Lỗi của bạn${c.my ? " (QT " + c.my.join(", ") + ")" : ""}:</b> ${c.mine.map(m => `<q>${esc(m[0])}</q> → ${esc(m[1])}`).join(" · ")}</p>` : "";
+    const yg = (c.yg || []).map(ygLink).join("");
+    const badges = `<span class="badge">${esc(c.ref)}</span>${(c.my || []).map(n => `<span class="badge qt">QT ${n}</span>`).join("")}${c.star ? '<span class="badge hot">Sai nhiều nhất</span>' : ""}${c.level === "later" ? '<span class="badge">Để sau</span>' : ""}`;
+    const jumpPf = c.id === "s2h" ? '<button class="chip" data-jump-pf="1" style="border-color:var(--g);color:var(--g);font-weight:700">Mở Tab 2 · 15 Họ mẫu →</button>' : "";
+    return `<article class="card${c.table ? " wide" : ""}" id="r-${c.id}">
+      <div class="ch"><div class="mini">${esc(c.sym)}<small>${esc(c.ref.split(" ")[0])}</small></div><div><h3>${esc(c.title)}</h3><div class="badges">${badges}</div></div>
+      <label class="got"><input type="checkbox" data-got="${c.id}" ${S.got[c.id] ? "checked" : ""}>Đã hiểu</label></div>
+      <p class="rule">${esc(c.rule)}</p>${c.note ? `<p class="note"><b>Lưu ý:</b> ${esc(c.note)}</p>` : ""}<div>${plain}${cases}${table}</div>
+      ${c.tip ? `<p class="tip"><b>Mẹo nghe:</b> ${esc(c.tip)}</p>` : ""}${mine}
+      <div class="links">${jumpPf}${c.np ? `<button class="chip" data-prac="${c.id}">Thực hành nói: ${c.np} câu</button>` : ""}${pairs}${yg}</div></article>`;
+  }).join("") + "</div></div></section>").join("");
+
+const progress = () => {
+  const n = DATA.cards.filter(c => S.got[c.id]).length;
+  $("#done").textContent = n; $("#donebar").style.width = (100 * n / DATA.cards.length) + "%";
+  DATA.cards.forEach(c => $("#t-" + c.id)?.classList.toggle("done", !!S.got[c.id]));
+};
+let F = "all";
+const filter = () => DATA.cards.forEach(c => $("#r-" + c.id)?.classList.toggle("hide", (F === "star" && !c.star) || (F === "mine" && !hasMine(c)) || (F === "todo" && !!S.got[c.id]) || (F === "now" && c.level === "later")));
+document.addEventListener("change", e => { const id = e.target.dataset?.got; if (id) { S.got[id] = e.target.checked; store.save(); progress(); filter(); } });
+$$("[data-f]").forEach(b => b.addEventListener("click", () => { F = b.dataset.f; $$("[data-f]").forEach(x => x.setAttribute("aria-pressed", String(x === b))); filter(); }));
+progress();
+
+/* ===================== TAB 2, 3, 4: EXTRAS (PATTERNS, COLLOCATIONS, DIALOGUES, PREDICT) ===================== */
+let colGrp = "all", colOnlyPP = false, colHideVi = false;
+let dlgAcc = "all", curDlgId = null, dlgPlaying = false, dlgBlind = false, dlgHideVi = false, dlgRate = 1;
+let ppList = [], ppIdx = 0, ppCountdown = null, ppAttempted = false;
+let wpSetIdx = 0, wpTrial = null, wpAns = false;
+let ipList = [], ipIdx = 0, ipTimer = null, ipSec = 30, ipHeard = 0;
+
+function initExtras() {
+  if (!EXTRAS) return;
+  renderPatterns();
+  initCollocations();
+  initDialogues();
+  initPausePredict();
+  initWeakPairs();
+  initIeltsPredict();
+  renderKpis();
+}
+
+/* Tab 2: 15 Pattern Families */
+function renderPatterns() {
+  const fams = EXTRAS.patterns || [];
+  $("#pfJump").innerHTML = fams.map((f, i) => `<a class="chip" href="#${f.id}"><span class="mono" style="font-weight:700">${esc(f.tail)}</span> ${esc(f.name)}</a>`).join("");
+  $("#pfCards").innerHTML = fams.map(f => `<article class="card" id="${f.id}" style="--g:#0a8f6c">
+    <div class="ch"><div class="mini" style="width:74px;font-size:13px">${esc(f.tail)}<small>${esc(f.id.toUpperCase())}</small></div>
+      <div><h3>${esc(f.name)}</h3><div class="badges"><span class="badge">${f.items.length} câu mẫu</span></div></div>
+      <button class="chip" data-prac="_pf" data-pff="${esc(f.tail + " · " + f.name)}">Luyện nói</button></div>
+    <p class="rule">${esc(f.rule)}</p>
+    <div>${f.items.map((it, k) => {
+      const sid = `${f.id}-${k + 1}`;
+      const inSrs = !!S.srs[sid];
+      return `<div class="ex"><div class="btns">${pathBtn(it.a, it.vo === "hope" ? "Hope" : "Jon", "sm")}</div>
+        <div><div class="w">${mark(it.w)}</div><div class="h"><b>${esc(it.h)}</b></div><div class="say vi-blur">${esc(it.v)}</div></div>
+        <button class="srsbtn${inSrs ? " in" : ""}" data-srs-pf="${sid}">${inSrs ? "✓ SRS" : "+ SRS"}</button></div>`;
+    }).join("")}</div>
+    <div class="links">${(f.yg || []).map(ygLink).join("")}</div>
+  </article>`).join("");
+}
+$("#pfToggleVi").addEventListener("click", e => {
+  const on = e.currentTarget.getAttribute("aria-pressed") !== "true";
+  e.currentTarget.setAttribute("aria-pressed", String(on));
+  $("#pfCards").classList.toggle("hide-vi", on);
+});
+$("#copyYgAll").addEventListener("click", () => {
+  if (!EXTRAS) return;
+  const qs = [...new Set(EXTRAS.patterns.flatMap(f => f.yg || []))];
+  navigator.clipboard.writeText(qs.join("\n")).then(() => $("#copyYgMsg").textContent = `Đã chép ${qs.length} cụm — dán vào Queue của youglish-practice!`, () => $("#copyYgMsg").textContent = "Không chép được tự động.");
+});
+
+/* Tab 3A: 200 Collocations */
+$$("[data-sub3]").forEach(b => b.addEventListener("click", () => {
+  $$("[data-sub3]").forEach(x => x.setAttribute("aria-pressed", String(x === b)));
+  $("#sub3-col").classList.toggle("hide", b.dataset.sub3 !== "col");
+  $("#sub3-dlg").classList.toggle("hide", b.dataset.sub3 !== "dlg");
+}));
+function initCollocations() {
+  const gs = EXTRAS.col_groups || [], items = EXTRAS.collocations || [];
+  const cnt = {}; items.forEach(x => cnt[x.grp] = (cnt[x.grp] || 0) + 1);
+  $("#colGroups").innerHTML = `<button class="chip" data-cg="all" aria-pressed="true">Tất cả (${items.length})</button>` +
+    gs.map(g => `<button class="chip" data-cg="${g.id}" aria-pressed="false">${esc(g.name)} (${cnt[g.id] || 0})</button>`).join("");
+  $("#colGroups").addEventListener("click", e => {
+    const b = e.target.closest("[data-cg]"); if (!b) return;
+    colGrp = b.dataset.cg;
+    $$("#colGroups [data-cg]").forEach(x => x.setAttribute("aria-pressed", String(x === b)));
+    renderCollocations();
+  });
+  $("#colSearch").addEventListener("input", renderCollocations);
+  $("#colOnlyPP").addEventListener("click", e => { colOnlyPP = !colOnlyPP; e.currentTarget.setAttribute("aria-pressed", String(colOnlyPP)); renderCollocations(); });
+  $("#colHideVi").addEventListener("click", e => { colHideVi = !colHideVi; e.currentTarget.setAttribute("aria-pressed", String(colHideVi)); $("#colGrid").classList.toggle("hide-vi", colHideVi); });
+  renderCollocations();
+}
+function renderCollocations() {
+  const q = ($("#colSearch").value || "").trim().toLowerCase();
+  const list = (EXTRAS.collocations || []).filter(x =>
+    (colGrp === "all" || x.grp === colGrp) &&
+    (!colOnlyPP || x.pp) &&
+    (!q || x.phrase.toLowerCase().includes(q) || x.say.toLowerCase().includes(q) || x.v.toLowerCase().includes(q))
+  );
+  $("#colCount").textContent = `Đang hiện ${list.length} / ${EXTRAS.collocations.length} collocations`;
+  $("#colGrid").innerHTML = list.map(x => {
+    const inSrs = !!S.srs[x.id];
+    return `<article class="colcard">
+      <div class="prow" style="justify-content:space-between"><span class="ph">${esc(x.phrase)}</span><span class="badge">${esc(x.grp)}${x.pp ? " · 🎯" : ""}</span></div>
+      <div class="vi vi-blur">${esc(x.v)}</div>
+      <div class="w" style="font-size:16.5px">${linkWords(x.say)}</div>
+      <div class="h"><b>${esc(x.h)}</b></div>
+      ${x.tip ? `<div class="say">${esc(x.tip)}</div>` : ""}
+      <div class="prow" style="margin-top:4px">
+        ${pathBtn(x.a, x.vo, "sm")}
+        ${x.pp ? `<button class="srsbtn" data-pp-jump="${x.id}">🎯 Đoán</button>` : ""}
+        <button class="srsbtn${inSrs ? " in" : ""}" data-srs-col="${x.id}">${inSrs ? "✓ SRS" : "+ SRS"}</button>
+        <a class="keys" href="https://youglish.com/pronounce/${encodeURIComponent(x.yg || x.phrase)}/english/us" target="_blank" rel="noopener">YouGlish ↗</a>
+      </div>
+    </article>`;
+  }).join("");
+}
+
+/* Tab 3B: 15 Mini-Dialogues */
+function initDialogues() {
+  $$("[data-acc]").forEach(b => b.addEventListener("click", () => {
+    dlgAcc = b.dataset.acc;
+    $$("[data-acc]").forEach(x => x.setAttribute("aria-pressed", String(x === b)));
+    renderDlgList();
+  }));
+  curDlgId = (EXTRAS.dialogues[0] || {}).id;
+  renderDlgList();
+  renderDlgPane();
+}
+function renderDlgList() {
+  const list = (EXTRAS.dialogues || []).filter(d => dlgAcc === "all" || d.accent === dlgAcc);
+  $("#dlgList").innerHTML = list.map(d => `<button class="dlgitem${d.id === curDlgId ? " on" : ""}" data-did="${d.id}">
+    <div class="prow" style="justify-content:space-between"><b>${esc(d.title)}</b><span class="badge ${d.accent}">${d.accent.toUpperCase()}</span></div>
+    <span class="say">${esc(d.title_vi)} · ${d.turns.length} lượt</span>
+  </button>`).join("");
+}
+$("#dlgList").addEventListener("click", e => {
+  const b = e.target.closest("[data-did]"); if (!b) return;
+  dlgPlaying = false; au.pause(); curDlgId = b.dataset.did; renderDlgList(); renderDlgPane();
+});
+function renderDlgPane() {
+  const d = (EXTRAS.dialogues || []).find(x => x.id === curDlgId);
+  if (!d) return;
+  $("#dlgPane").className = "dlgpane" + (dlgBlind ? " blind-dlg" : "") + (dlgHideVi ? " hide-vi" : "");
+  $("#dlgPane").innerHTML = `
+    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;align-items:center">
+      <div><h3>${esc(d.title)} <span class="badge ${d.accent}">${d.accent.toUpperCase()}</span> <span class="badge">${esc(d.level)}</span></h3>
+      <div class="say">${esc(d.title_vi)} · ${esc(d.speakers.A.name)} &amp; ${esc(d.speakers.B.name)}</div></div>
+      <div class="prow">
+        <button class="btn pri" id="dlgPlayAll">${dlgPlaying ? "⏹ Dừng" : "▶ Phát cả hội thoại"}</button>
+        <button class="btn" id="dlgRate">${dlgRate}x</button>
+        <button class="btn" id="dlgBlindBtn" aria-pressed="${dlgBlind}">${dlgBlind ? "Hiện chữ" : "Ẩn chữ"}</button>
+        <button class="btn" id="dlgViBtn" aria-pressed="${dlgHideVi}">${dlgHideVi ? "Hiện Việt" : "Ẩn Việt"}</button>
+      </div>
+    </div>
+    <div class="badges">${(d.chunks || []).map(ch => `<span class="badge" style="color:var(--acc)">${esc(ch)}</span>`).join("")}</div>
+    <div style="display:grid;gap:9px" id="dlgTurns">${d.turns.map((tr, idx) => `
+      <div class="turn ${tr.sp}" id="dturn-${idx}">
+        <div class="turn-h"><b>${esc(d.speakers[tr.sp].name)} (${esc(tr.vo)})</b>${pathBtn(tr.a, "Nghe lượt " + (idx + 1), "sm")}</div>
+        <div class="turn-txt"><div class="w" style="font-size:17px">${linkWords(tr.say)}</div><div class="h"><b>${esc(tr.h)}</b></div></div>
+        <div class="say vi-blur">${esc(tr.v)}</div>
+      </div>`).join("")}</div>`;
+  $("#dlgPlayAll").addEventListener("click", () => {
+    if (dlgPlaying) { dlgPlaying = false; au.pause(); $$(".turn.now").forEach(x => x.classList.remove("now")); $("#dlgPlayAll").textContent = "▶ Phát cả hội thoại"; return; }
+    dlgPlaying = true; $("#dlgPlayAll").textContent = "⏹ Dừng";
+    const step = i => {
+      if (!dlgPlaying || i >= d.turns.length) { dlgPlaying = false; $$(".turn.now").forEach(x => x.classList.remove("now")); const b = $("#dlgPlayAll"); if (b) b.textContent = "▶ Phát cả hội thoại"; return; }
+      $$(".turn.now").forEach(x => x.classList.remove("now"));
+      const el = $("#dturn-" + i); if (el) { el.classList.add("now"); el.scrollIntoView({ behavior: "smooth", block: "nearest" }); }
+      play(d.turns[i].a, null, { rate: dlgRate, onEnded: () => setTimeout(() => step(i + 1), 240) });
+    };
+    step(0);
+  });
+  $("#dlgRate").addEventListener("click", () => { dlgRate = dlgRate === 1 ? 0.85 : 1; $("#dlgRate").textContent = dlgRate + "x"; });
+  $("#dlgBlindBtn").addEventListener("click", () => { dlgBlind = !dlgBlind; renderDlgPane(); });
+  $("#dlgViBtn").addEventListener("click", () => { dlgHideVi = !dlgHideVi; renderDlgPane(); });
+}
+
+/* Tab 4 switcher */
+const setSub4 = k => {
+  $$("[data-sub4]").forEach(x => x.setAttribute("aria-pressed", String(x.dataset.sub4 === k)));
+  ["pp", "wp", "ip"].forEach(id => $("#sub4-" + id).classList.toggle("hide", id !== k));
+};
+$$("[data-sub4]").forEach(b => b.addEventListener("click", () => setSub4(b.dataset.sub4)));
+
+/* Tab 4A: Audio Pause-Predict (60 timestamped collocations) */
+function initPausePredict() {
+  const gs = EXTRAS.col_groups || [];
+  const allPP = (EXTRAS.collocations || []).filter(x => x.pp);
+  const cnt = {}; allPP.forEach(x => cnt[x.grp] = (cnt[x.grp] || 0) + 1);
+  $("#ppGrp").innerHTML = `<option value="all">Tất cả (${allPP.length} câu Pause-Predict)</option>` +
+    gs.filter(g => cnt[g.id]).map(g => `<option value="${g.id}">${esc(g.name)} (${cnt[g.id]} câu)</option>`).join("");
+  const buildPP = jumpId => {
+    const g = $("#ppGrp").value;
+    ppList = allPP.filter(x => g === "all" || x.grp === g);
+    if ($("#ppMix").checked) for (let i = ppList.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [ppList[i], ppList[j]] = [ppList[j], ppList[i]]; }
+    ppIdx = jumpId ? Math.max(0, ppList.findIndex(x => x.id === jumpId)) : 0;
+    renderPP();
+  };
+  $("#ppGrp").addEventListener("change", () => buildPP());
+  $("#ppMix").addEventListener("change", () => buildPP());
+  $("#ppPlayHalf").addEventListener("click", () => {
+    const it = ppList[ppIdx]; if (!it) return;
+    if (ppCountdown) clearInterval(ppCountdown);
+    const pms = it.ts?.pause_ms || 950;
+    $("#ppPrompt").textContent = "Đang phát nửa đầu câu…";
+    $("#ppBar").style.width = "0%";
+    $("#ppTimer").textContent = `Sẽ tự dừng tại ${(pms / 1000).toFixed(2)}s`;
+    play(it.a, null, {
+      pauseMs: pms,
+      onPause: () => {
+        $("#ppPrompt").textContent = "⏸ ĐÃ DỪNG! Đoán 2–4 từ tiếp theo trong 3 giây:";
+        $("#ppIn").focus();
+        const t0 = Date.now();
+        ppCountdown = setInterval(() => {
+          const el = Date.now() - t0, pct = Math.min(100, el / 30);
+          $("#ppBar").style.width = pct + "%";
+          $("#ppTimer").textContent = el >= 3000 ? "Hết 3 giây — bấm Enter để nghe tiếp & chấm!" : `Còn ${((3000 - el) / 1000).toFixed(1)}s…`;
+          if (el >= 3000) clearInterval(ppCountdown);
+        }, 80);
+      },
+    });
+  });
+  const checkPP = revealOnly => {
+    const it = ppList[ppIdx]; if (!it) return;
+    if (ppCountdown) clearInterval(ppCountdown);
+    play(it.a, null); // play full sentence!
+    const typed = ($("#ppIn").value || "").trim();
+    const r = revealOnly || !typed ? null : judge({ t: it.target }, typed);
+    const ok = r && !r.miss && !r.ext;
+    if (!ppAttempted && !revealOnly && typed) {
+      ppAttempted = true;
+      S.pp.all++; if (ok) S.pp.ok++;
+      S.pp.seen[it.id] = ok ? 1 : 0;
+      if (!ok) srsFail(it.id, `Pause-Predict · ${it.phrase}`, it.say, it.h, it.v, it.a);
+      store.save(); updatePPStat();
+    }
+    const diffHtml = r ? `<div class="cmp">${r.t.map(([w, k]) => `<span class="${k ? "ok" : "miss"}">${esc(w)}</span>`).join("")}</div>` : "";
+    const verd = revealOnly ? "" : !typed ? '<p class="verdict">Đã mở đáp án và phát trọn câu.</p>' :
+      `<p class="verdict ${ok ? "good" : "bad"}">${ok ? "✓ Chuẩn xác! Não bạn dự đoán trúng cụm mục tiêu." : `✗ Chưa khớp (cụm mục tiêu: "${esc(it.target)}"). Đã tự đưa vào hàng ôn SRS!`}</p>`;
+    const hl = it.say.replace(new RegExp(it.target.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "i"), m => `[${m}]`);
+    $("#ppRes").innerHTML = `${verd}${diffHtml}
+      <div class="w" style="margin-top:6px">${mark(hl)}</div>
+      <div class="h"><b>${esc(it.h)}</b></div>
+      <div class="say">Nghĩa: ${esc(it.v)}</div>
+      ${it.tip ? `<p class="tip" style="margin-top:6px"><b>Quy tắc dự đoán:</b> ${esc(it.tip)}</p>` : ""}
+      <div class="prow" style="margin-top:8px">${pathBtn(it.a, "Nghe lại cả câu", "sm")}${ygLink(it.yg || it.phrase)}</div>`;
+  };
+  $("#ppCheck").addEventListener("click", () => checkPP(false));
+  $("#ppReveal").addEventListener("click", () => checkPP(true));
+  $("#ppIn").addEventListener("keydown", e => { if (e.key === "Enter") { e.preventDefault(); checkPP(false); } });
+  $("#ppPrev").addEventListener("click", () => { ppIdx = (ppIdx - 1 + ppList.length) % ppList.length; renderPP(); });
+  $("#ppNext").addEventListener("click", () => { ppIdx = (ppIdx + 1) % ppList.length; renderPP(); });
+  wireMic($("#ppMic"), $("#ppIn"), () => checkPP(false));
+  window._jumpPP = id => { $("#ppGrp").value = "all"; buildPP(id); switchTab("predict"); setSub4("pp"); };
+  buildPP();
+  updatePPStat();
+}
+function updatePPStat() {
+  const pct = S.pp.all ? Math.round(100 * S.pp.ok / S.pp.all) : 0;
+  $("#ppStat").innerHTML = `Đúng lần đầu: <b>${S.pp.ok}/${S.pp.all}</b>${S.pp.all ? ` (${pct}%)` : ""}`;
+}
+function renderPP() {
+  if (ppCountdown) clearInterval(ppCountdown);
+  ppAttempted = false;
+  const it = ppList[ppIdx];
+  $("#ppIn").value = ""; $("#ppRes").innerHTML = ""; $("#ppBar").style.width = "0%";
+  if (!it) { $("#ppPos").textContent = "0/0"; return; }
+  $("#ppPos").textContent = `${ppIdx + 1} / ${ppList.length}`;
+  $("#ppBadge").textContent = it.grp;
+  $("#ppMeta").textContent = `Giọng ${it.vo}` + (it.ts ? ` · mốc dừng ${(it.ts.pause_ms / 1000).toFixed(2)}s` : "");
+  $("#ppPrompt").textContent = "Bấm nút tròn để nghe nửa đầu câu (tự dừng ngay trước cụm mục tiêu).";
+  $("#ppTimer").textContent = "Không xem chữ trước — tập phản xạ đoán trong 3 giây.";
+  preload(it.a);
+}
+
+/* Tab 4B: Weak-Chunk A/B HVPT */
+function initWeakPairs() {
+  const wps = EXTRAS.weak_pairs || [];
+  $("#wpSets").innerHTML = wps.map((p, i) => `<button class="chip" data-wps="${i}" aria-pressed="false">${esc(p.name)}</button>`).join("");
+  $("#wpSets").addEventListener("click", e => { const b = e.target.closest("[data-wps]"); if (b) pickWP(+b.dataset.wps); });
+  $("#wpGo").addEventListener("click", () => wpTrial && !wpAns ? play(wpTrial.ref) : nextWP());
+  $("#wpAns").addEventListener("click", e => {
+    const b = e.target.closest("[data-wa]"); if (!b) return;
+    const k = +b.dataset.wa;
+    if (!wpAns) answerWP(k);
+    else if (wpTrial) { const s = wpTrial.pair[k]; play((EXTRAS.weak_pairs[wpSetIdx].aud[wpTrial.v] || {})[s]); }
+  });
+  pickWP(0);
+}
+const wpRec = () => { const n = EXTRAS.weak_pairs[wpSetIdx].name; return (S.wpLab[n] ||= { ok: 0, all: 0, last: [] }); };
+const wpStats = () => { const r = wpRec(); $("#wpOk").textContent = r.ok; $("#wpAll").textContent = r.all; $("#wpRecent").textContent = r.last.length ? Math.round(100 * r.last.filter(Boolean).length / r.last.length) + "%" : "–"; };
+function pickWP(i) {
+  wpSetIdx = i; wpTrial = null; wpAns = false;
+  const p = EXTRAS.weak_pairs[i];
+  $$("#wpSets [data-wps]").forEach(b => b.setAttribute("aria-pressed", String(+b.dataset.wps === i)));
+  $("#wpName").textContent = p.name;
+  $("#wpAns").innerHTML = p.labels.map((l, k) => `<button data-wa="${k}"><small>${k + 1} · ${esc(l)}</small><span>?</span></button>`).join("");
+  $("#wpMsg").textContent = "Bấm nút tròn (hoặc Space) để nghe."; $("#wpIpa").innerHTML = "";
+  wpStats();
+}
+function nextWP() {
+  const p = EXTRAS.weak_pairs[wpSetIdx];
+  const idx = Math.floor(Math.random() * p.items.length);
+  const pair = p.items[idx], side = Math.random() < .5 ? 0 : 1;
+  const voices = ["jon", "hope"].filter(v => (p.aud[v] || {})[pair[side]]);
+  const v = voices[Math.floor(Math.random() * voices.length)] || "jon";
+  wpTrial = { idx, pair, side, v, ref: (p.aud[v] || {})[pair[side]] };
+  wpAns = false;
+  $$("#wpAns button").forEach((b, k) => { b.className = ""; b.querySelector("span").textContent = pair[k]; });
+  $("#wpMsg").textContent = "Cụm nào vừa vang lên?"; $("#wpIpa").innerHTML = "";
+  play(wpTrial.ref);
+}
+function answerWP(k) {
+  if (!wpTrial || wpAns) return;
+  wpAns = true;
+  const ok = k === wpTrial.side, r = wpRec();
+  r.all++; if (ok) r.ok++; r.last.push(ok ? 1 : 0); if (r.last.length > 20) r.last.shift();
+  store.save(); wpStats();
+  $$("#wpAns button").forEach((b, j) => { if (j === wpTrial.side) b.classList.add("right"); else if (j === k) b.classList.add("wrong"); });
+  const p = EXTRAS.weak_pairs[wpSetIdx], hs = (p.hs || [])[wpTrial.idx];
+  $("#wpMsg").textContent = (ok ? "✓ Đúng: " : "✗ Sai. Đáp án là: ") + wpTrial.pair[wpTrial.side] + ` (giọng ${wpTrial.v}). Bấm 2 ô để nghe so sánh.`;
+  if (hs) $("#wpIpa").innerHTML = `A: <b>${esc(hs[0])}</b> · B: <b>${esc(hs[1])}</b>`;
+  if (ok) setTimeout(() => { if (wpAns && wpTrial) nextWP(); }, 1800);
+}
+
+/* Tab 4C: IELTS 30s Prediction Cards */
+function initIeltsPredict() {
+  const buildIP = part => {
+    ipList = (EXTRAS.ielts || []).filter(c => part === "all" || String(c.part) === String(part));
+    ipIdx = 0; renderIP();
+  };
+  $$("#ipParts [data-ipp]").forEach(b => b.addEventListener("click", () => {
+    $$("#ipParts [data-ipp]").forEach(x => x.setAttribute("aria-pressed", String(x === b)));
+    buildIP(b.dataset.ipp);
+  }));
+  $("#ipStart30").addEventListener("click", () => {
+    if (ipTimer) clearInterval(ipTimer);
+    ipSec = 30; $("#ipClock").textContent = "30s — đọc câu hỏi, đoán loại từ & bẫy!";
+    ipTimer = setInterval(() => {
+      ipSec--;
+      $("#ipClock").textContent = ipSec > 0 ? `Còn ${ipSec}s…` : "Hết 30s! Bấm Nghe đoạn audio ngay.";
+      if (ipSec <= 0) clearInterval(ipTimer);
+    }, 1000);
+  });
+  $("#ipShowHints").addEventListener("click", () => $("#ipHints").classList.toggle("hide"));
+  $("#ipPlay").addEventListener("click", () => {
+    const c = ipList[ipIdx]; if (!c) return;
+    if (ipTimer) clearInterval(ipTimer);
+    ipHeard++; $("#ipHeard").textContent = `Đã nghe ${ipHeard} lần`;
+    play(c.a, $("#ipPlay"));
+  });
+  const checkIP = () => {
+    const c = ipList[ipIdx]; if (!c) return;
+    const ans = ($("#ipIn").value || "").trim().toLowerCase().replace(/\s+/g, " ");
+    const cands = [c.answer, ...(c.accept || [])].map(x => x.toLowerCase().replace(/\s+/g, " "));
+    const ok = cands.includes(ans);
+    if (ans) { S.ip[c.id] = ok ? 1 : 0; store.save(); updateIPStat(); }
+    $("#ipRes").innerHTML = `<p class="verdict ${ok ? "good" : "bad"}">${ok ? `✓ Chính xác! Đáp án: ${esc(c.answer)}` : `✗ Đáp án đúng: ${esc(c.answer)}`}</p>
+      <p class="tip" style="margin-top:6px"><b>Bẫy / Paraphrase:</b> ${esc(c.trap_explain)}</p>
+      <div class="w" style="font-size:16px;margin-top:8px">${esc(c.script)}</div>
+      <div class="h"><b>${esc(c.h)}</b></div>`;
+  };
+  $("#ipCheck").addEventListener("click", checkIP);
+  $("#ipIn").addEventListener("keydown", e => { if (e.key === "Enter") { e.preventDefault(); checkIP(); } });
+  $("#ipPrev").addEventListener("click", () => { ipIdx = (ipIdx - 1 + ipList.length) % ipList.length; renderIP(); });
+  $("#ipNext").addEventListener("click", () => { ipIdx = (ipIdx + 1) % ipList.length; renderIP(); });
+  buildIP("all"); updateIPStat();
+}
+function updateIPStat() {
+  const vals = Object.values(S.ip), ok = vals.filter(v => v === 1).length;
+  $("#ipStat").textContent = `Đã làm: ${vals.length}/${(EXTRAS.ielts || []).length} thẻ · Đúng: ${ok}`;
+}
+function renderIP() {
+  if (ipTimer) clearInterval(ipTimer);
+  ipHeard = 0; $("#ipIn").value = ""; $("#ipRes").innerHTML = ""; $("#ipHints").classList.add("hide");
+  const c = ipList[ipIdx]; if (!c) return;
+  $("#ipPos").textContent = `${ipIdx + 1} / ${ipList.length}`;
+  $("#ipPart").textContent = `Part ${c.part}`;
+  $("#ipAccent").innerHTML = `<span class="badge ${c.accent}">${c.accent.toUpperCase()} · ${esc(c.voice)}</span>`;
+  $("#ipTitle").textContent = c.title;
+  $("#ipQ").textContent = c.question;
+  $("#ipClock").textContent = "30s";
+  $("#ipHeard").textContent = "Chưa nghe";
+  $("#ipHints").innerHTML = `<b>Loại từ:</b> ${esc(c.predict_type)}<br><b>Paraphrase hay gặp:</b> ${esc(c.predict_paraphrase)}<br><b>Cảnh giác bẫy:</b> ${esc(c.predict_trap)}`;
+  preload(c.a);
+}
+
+/* ===================== TAB 5: SPEAKING, MEDIARECORDER, WEB SPEECH, ECHO, A/B, SRS ===================== */
+const setSub5 = k => {
+  $$("[data-sub5]").forEach(x => x.setAttribute("aria-pressed", String(x.dataset.sub5 === k)));
+  ["prac", "echo", "ab", "srs"].forEach(id => $("#sub5-" + id).classList.toggle("hide", id !== k));
+  if (k === "srs") { renderKpis(); renderSrsDeck(); }
+};
+$$("[data-sub5]").forEach(b => b.addEventListener("click", () => setSub5(b.dataset.sub5)));
+
+/* MediaRecorder helper (self-record + instant playback beside model!) */
+function wireRecorder(btn, msgEl, audioEl) {
+  let rec = null, chunks = [], url = null;
+  btn.addEventListener("click", async () => {
+    if (rec && rec.state === "recording") { rec.stop(); return; }
+    if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
+      msgEl.textContent = "Trình duyệt chặn micro (cần mở qua HTTPS hoặc localhost)."; return;
+    }
+    try {
+      const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+      chunks = [];
+      rec = new MediaRecorder(stream);
+      rec.ondataavailable = e => { if (e.data.size) chunks.push(e.data); };
+      rec.onstop = () => {
+        stream.getTracks().forEach(t => t.stop());
+        btn.classList.remove("live"); btn.textContent = "🎙 Ghi âm lại";
+        if (url) URL.revokeObjectURL(url);
+        url = URL.createObjectURL(new Blob(chunks, { type: rec.mimeType || "audio/webm" }));
+        audioEl.src = url; audioEl.classList.remove("hide");
+        msgEl.textContent = "Đã ghi xong — bấm ▶ nghe giọng mình đối chiếu giọng mẫu!";
+      };
+      rec.start();
+      btn.classList.add("live"); btn.textContent = "⏹ Dừng ghi";
+      msgEl.textContent = "Đang ghi âm… nói cả câu một hơi!";
+    } catch {
+      msgEl.textContent = "Không truy cập được micro. Kiểm tra quyền micro trình duyệt.";
+    }
+  });
+}
+wireRecorder($("#pRecBtn"), $("#pRecMsg"), $("#pRecAudio"));
+wireRecorder($("#eRecBtn"), $("#eRecMsg"), $("#eRecAudio"));
+
+/* Web Speech API helper (optional direct speech-to-text, with Gboard/Win+H fallback) */
+function wireMic(btn, inputEl, onDone) {
+  const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+  if (!SR) { btn.title = "Trình duyệt chưa hỗ trợ Web Speech API — dùng Gboard hoặc Win+H"; btn.style.opacity = ".5"; }
+  let active = null;
+  btn.addEventListener("click", () => {
+    if (!SR) { inputEl.focus(); return; }
+    if (active) { active.stop(); return; }
+    const sr = new SR(); sr.lang = "en-US"; sr.interimResults = false; sr.maxAlternatives = 1;
+    active = sr; btn.textContent = "🔴 Đang nghe…";
+    sr.onresult = e => { const txt = e.results[0]?.[0]?.transcript || ""; if (txt) { inputEl.value = txt; onDone(); } };
+    sr.onerror = () => { btn.textContent = "🗣 Nói"; active = null; };
+    sr.onend = () => { btn.textContent = btn.id === "ppMic" ? "🗣 Nói" : "🗣 Nói chấm chữ"; active = null; };
+    sr.start();
+  });
+}
+
+/* Word normalizer & LCS diff (shared across Speaking, Echo, Pause-Predict) */
+const N20 = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split(" ");
+const TENS = ["", "", "twenty", "thirty", "forty", "fifty", "sixty", "seventy", "eighty", "ninety"];
+const n2w = n => n < 20 ? N20[n] : n < 100 ? TENS[Math.floor(n / 10)] + (n % 10 ? " " + N20[n % 10] : "") : n < 1000 ? N20[Math.floor(n / 100)] + " hundred" + (n % 100 ? " " + n2w(n % 100) : "") : String(n);
+const EXP = [[/\bi'm\b/g, "i am"], [/\bwon't\b/g, "will not"], [/\bcan't\b/g, "can not"], [/\bcannot\b/g, "can not"], [/n't\b/g, " not"], [/'re\b/g, " are"], [/'ve\b/g, " have"], [/'ll\b/g, " will"],
+  [/\bgonna\b/g, "going to"], [/\bwanna\b/g, "want to"], [/\bgotta\b/g, "got to"], [/\blemme\b/g, "let me"], [/\bgimme\b/g, "give me"], [/\bkinda\b/g, "kind of"], [/\bdunno\b/g, "do not know"],
+  [/\bgotcha\b/g, "got you"], [/\bwhaddaya\b/g, "what do you"], [/\bokay\b/g, "ok"], [/\bcuz\b/g, "because"], [/(^|\s)'cause\b/g, "$1because"]];
+const norm = s => {
+  s = String(s).toLowerCase().replace(/[’‘`´]/g, "'").replace(/&/g, " and ").replace(/:00\b/g, "").replace(/\$\s?(\d+)/g, "$1 dollars").replace(/(\d+)\s?%/g, "$1 percent").replace(/(\d),(?=\d{3})/g, "$1").replace(/\d+/g, m => n2w(+m));
+  for (const [r, t] of EXP) s = s.replace(r, t);
+  return s.replace(/[^a-z' ]+/g, " ").replace(/(^|\s)'+|'+(?=\s|$)/g, " ").split(/\s+/).filter(Boolean);
+};
+const amb = w => { let m; if (w === "let's") return [[w], ["let", "us"]]; if ((m = w.match(/^(\w+)'s$/))) return [[w], [m[1], "is"], [m[1], "has"]]; if ((m = w.match(/^(\w+)'d$/))) return [[w], [m[1], "would"], [m[1], "had"]]; return [[w]]; };
+const variants = toks => { let out = [[]]; for (const w of toks) { const a = amb(w); out = out.flatMap(o => a.map(x => o.concat(x))).slice(0, 27); } return out; };
+const diff = (T, H) => {
+  const n = T.length, m = H.length, d = Array.from({ length: n + 1 }, () => new Array(m + 1).fill(0));
+  for (let i = n - 1; i >= 0; i--) for (let j = m - 1; j >= 0; j--) d[i][j] = T[i] === H[j] ? d[i + 1][j + 1] + 1 : Math.max(d[i + 1][j], d[i][j + 1]);
+  const t = [], h = []; let i = 0, j = 0;
+  while (i < n || j < m) {
+    if (i < n && j < m && T[i] === H[j]) { t.push([T[i], 1]); h.push([H[j], 1]); i++; j++; }
+    else if (j < m && (i >= n || d[i][j + 1] >= d[i + 1][j])) { h.push([H[j], 0]); j++; }
+    else { t.push([T[i], 0]); i++; }
+  }
+  return { t, h, miss: t.filter(x => !x[1]).length, ext: h.filter(x => !x[1]).length };
+};
+const FILL = new Set(["uh", "um", "oh", "ah", "er", "hmm"]);
+const judge = (it, said) => {
+  const heard = norm(said).filter(w => !FILL.has(w)); let best = null;
+  for (const cand of [it.t, ...(it.alt || [])]) for (const T of variants(norm(cand))) for (const H of variants(heard)) {
+    const r = diff(T, H); if (!best || r.miss + r.ext < best.miss + best.ext) best = r; if (!best.miss && !best.ext) return best;
+  }
+  return best;
+};
+
+/* 5A: Speaking practice (929 sentences) */
+let P = [], PQ = [], pi = 0, ptm = 0;
+const PS = Object.assign({ c: "all", f: "all", mix: false, blind: false, id: null, subf: "" }, S.pq || {}); S.pq = PS;
+const okP = x => S.pr[x.id] === 1;
+const pState = it => it.f + (S.pr[it.id] === 1 ? " · ✓ đạt" : S.pr[it.id] === 0 ? " · chưa đạt" : "");
+const pStats = () => {
+  const a = PQ.filter(okP).length;
+  $("#pStat").innerHTML = `Bộ đang chọn: <b>${a}</b> / ${PQ.length} câu đạt · Tất cả: <b>${P.filter(okP).length}</b> / ${P.length}`;
+  $("#pBar").style.width = (PQ.length ? 100 * a / PQ.length : 0) + "%";
+  $$("[data-prac]").forEach(el => { if (el.dataset.prac.startsWith("_")) return; const all = P.filter(x => x.c === el.dataset.prac); el.textContent = `Thực hành nói: ${all.filter(okP).length} / ${all.length} câu`; });
+};
+const pRender = () => {
+  const it = PQ[pi];
+  $("#pIn").value = ""; $("#pRes").innerHTML = ""; $("#pRecAudio").classList.add("hide");
+  if (!it) { $("#pPos").textContent = "0 / 0"; $("#pW").textContent = "Không có câu nào trong bộ lọc này."; ["#pH", "#pHv", "#pV", "#pForm", "#pRule"].forEach(s => $(s).textContent = ""); $("#pDots").innerHTML = $("#pPlays").innerHTML = ""; pStats(); return; }
+  const c = CARD[it.c];
+  const color = c ? col(c.stage) : it.c === "_pf" ? "#0a8f6c" : "#1d4ed8";
+  $("#pCard").style.setProperty("--g", color); $("#pCard").classList.toggle("blind", !!PS.blind);
+  $("#pPos").textContent = `${pi + 1} / ${PQ.length}`;
+  $("#pRule").textContent = c ? `${ST[c.stage].n} · ${c.short}` : it.c === "_pf" ? "15 Họ mẫu" : "Collocations";
+  $("#pForm").textContent = pState(it);
+  $("#pW").innerHTML = mark(it.w); $("#pDots").innerHTML = it.w.includes("*") ? dots(it.w) : "";
+  $("#pH").textContent = it.h || ""; $("#pHv").textContent = it.hv ? `Việt cũ: ${it.hv}` : "";
+  $("#pV").textContent = it.v;
+  $("#pPlays").innerHTML = pathBtn(it.a, it.u ? `Mỹ (${it.vo})` : `Nghe mẫu (${it.vo})`) + pathBtn(it.u, "Anh (archer)") + (PS.blind ? '<button class="btn" id="pShow">Hiện chữ</button>' : "");
+  const f = $("#pFlag"); f.dataset.k = "p|" + it.id; f.setAttribute("aria-pressed", String(!!S.flag["p|" + it.id]));
+  PS.id = it.id; store.save(); pStats(); preload(it.a);
+};
+const pList = () => { $("#pList").innerHTML = PQ.map((x, k) => `<li class="${okP(x) ? "done" : ""}"><button data-pj="${k}">${esc(x.t)}</button> <span class="say">${esc(x.v)}</span></li>`).join(""); };
+const pBuild = keep => {
+  PQ = P.filter(x => (PS.c === "all" || x.c === PS.c) && (!PS.subf || x.f === PS.subf) && (PS.f === "all" || (PS.f === "todo" && !okP(x)) || (PS.f === "me" && x.me) || (PS.f === "pair" && x.p)));
+  if (PS.mix) for (let i = PQ.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [PQ[i], PQ[j]] = [PQ[j], PQ[i]]; }
+  pi = keep ? Math.max(0, PQ.findIndex(x => x.id === keep)) : 0;
+  $("#pSel").value = PS.c; $("#pMix").checked = !!PS.mix; $("#pBlind").checked = !!PS.blind;
+  $$("[data-pf]").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.pf === PS.f)));
+  pRender(); if ($("#pBox").open) pList();
+};
+const pCheck = () => {
+  const it = PQ[pi], said = $("#pIn").value.trim(); if (!it || !said) { $("#pRes").innerHTML = ""; return; }
+  const r = judge(it, said), ok = !r.miss && !r.ext;
+  if (ok) S.pr[it.id] = 1; else if (S.pr[it.id] !== 1) S.pr[it.id] = 0;
+  store.save(); pStats(); $("#pForm").textContent = pState(it);
+  const words = r.t.map(([w, k]) => `<span class="${k ? "ok" : "miss"}">${esc(w)}</span>`).join("");
+  const extra = r.ext ? `<div class="cmp"><span class="say">Ghi thêm:</span>${r.h.filter(x => !x[1]).map(x => `<span class="ext">${esc(x[0])}</span>`).join("")}</div>` : "";
+  $("#pRes").innerHTML = `<p class="verdict ${ok ? "good" : "bad"}">${ok ? "✓ Đúng cả câu!" : `Chưa đúng ${r.miss} từ. Nghe mẫu, ghi âm rồi thử lại.`}</p><div class="cmp">${words}</div>${extra}`;
+};
+const pMark = v => {
+  const it = PQ[pi]; if (!it) return; S.pr[it.id] = v;
+  if (v === 0) srsFail("sp-" + it.id, it.f, it.t, it.h, it.v, it.a);
+  store.save(); pStats(); $("#pForm").textContent = pState(it);
+  $("#pRes").innerHTML = `<p class="verdict ${v ? "good" : "bad"}">${v ? "✓ Đã ghi đạt." : "✗ Đã ghi cần luyện lại và đưa vào hàng ôn SRS."}</p>`;
+};
+const pGo = d => { if (!PQ.length) return; pi = (pi + d + PQ.length) % PQ.length; pRender(); if (PS.blind) { const b = $("#pPlays .play"); if (b) play(b.dataset.path, b); } };
+$("#pIn").addEventListener("input", () => { clearTimeout(ptm); ptm = setTimeout(pCheck, 650); });
+$("#pIn").addEventListener("keydown", e => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); clearTimeout(ptm); pCheck(); } });
+$("#pOk").addEventListener("click", () => pMark(1));
+$("#pBad").addEventListener("click", () => pMark(0));
+$("#pPrev").addEventListener("click", () => pGo(-1));
+$("#pNext").addEventListener("click", () => pGo(1));
+$("#pSel").addEventListener("change", () => { PS.c = $("#pSel").value; PS.subf = ""; pBuild(); });
+$$("[data-pf]").forEach(b => b.addEventListener("click", () => { PS.f = b.dataset.pf; pBuild(); }));
+$("#pMix").addEventListener("change", () => { PS.mix = $("#pMix").checked; pBuild(PQ[pi]?.id); });
+$("#pBlind").addEventListener("change", () => { PS.blind = $("#pBlind").checked; pRender(); });
+$("#pPlays").addEventListener("click", e => { if (e.target.closest("#pShow")) $("#pCard").classList.remove("blind"); });
+$("#pBox").addEventListener("toggle", () => { if ($("#pBox").open) pList(); });
+$("#pList").addEventListener("click", e => { const b = e.target.closest("[data-pj]"); if (b) { pi = +b.dataset.pj; pRender(); $("#pCard").scrollIntoView({ behavior: "smooth", block: "center" }); } });
+wireMic($("#pMicBtn"), $("#pIn"), pCheck);
+
+(DATA.practice ? Promise.resolve(DATA.practice) : fetch("practice.json").then(r => r.json())).then(list => {
+  P = list; const cnt = {}; P.forEach(x => cnt[x.c] = (cnt[x.c] || 0) + 1);
+  $("#pTotal").textContent = P.length;
+  $("#pSel").innerHTML = `<option value="all">Tất cả (${P.length} câu)</option>` +
+    `<optgroup label="Bộ mở rộng mới"><option value="_pf">15 Họ mẫu nối âm (${cnt._pf || 0} câu)</option><option value="_col">200 Collocations (${cnt._col || 0} câu)</option></optgroup>` +
+    DATA.stages.map(st => `<optgroup label="${st.n} · ${esc(st.name)}">` + DATA.cards.filter(c => c.stage === st.id && cnt[c.id]).map(c => `<option value="${c.id}">${esc(c.short)} (${cnt[c.id]} câu)</option>`).join("") + "</optgroup>").join("");
+  if (PS.c !== "all" && !cnt[PS.c]) PS.c = "all";
+  pBuild(PS.id); renderFlags();
+});
+
+/* 5B: Echo (75 long sentences) */
+let EL = Math.min(3, Math.max(1, +(S.elv || 1))), EQ = [], ei = 0, eHeard = 0, eDone = false;
+const LVNAME = { 1: "Mức 1 · 8–10 từ", 2: "Mức 2 · 11–14 từ", 3: "Mức 3 · 15–19 từ" };
+const eChunks = it => it.w.split("|").map(x => x.trim()).filter(Boolean);
+const eStats = () => {
+  $("#eStats").innerHTML = [1, 2, 3].map(lv => {
+    const a = (S.el[lv] || []).slice(-10), avg = a.length ? Math.round(a.reduce((x, y) => x + y, 0) / a.length) : null;
+    const done = DATA.echo.filter(x => x.lv === lv && S.ec[x.id]).length, all = DATA.echo.filter(x => x.lv === lv).length;
+    return `<div class="lvrow"><span>Mức ${lv}</span><div class="bar"><i style="width:${avg || 0}%"></i></div><span class="lvt">${avg === null ? "Chưa có điểm" : `TB <b>${avg}%</b> (${a.length} câu)`} · đã làm ${done}/${all}</span></div>`;
+  }).join("");
+};
+const eRender = () => {
+  const it = EQ[ei]; eHeard = 0; eDone = false; $("#eIn").value = ""; $("#eRes").innerHTML = ""; $("#eRecAudio").classList.add("hide");
+  $("#ePos").textContent = `${ei + 1} / ${EQ.length}`; $("#eLv").textContent = LVNAME[EL];
+  $("#eInfo").textContent = `${it.n} từ · ${eChunks(it).length} cụm` + (S.ec[it.id] ? ` · lần trước ${S.ec[it.id].s}%` : "");
+  $("#eHeard").textContent = "Chưa nghe. Bấm nút tròn nghe 1 lần."; preload(it.a);
+};
+const eBuild = () => {
+  EQ = DATA.echo.filter(x => x.lv === EL);
+  for (let i = EQ.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [EQ[i], EQ[j]] = [EQ[j], EQ[i]]; }
+  ei = 0; $$("[data-el]").forEach(b => b.setAttribute("aria-pressed", String(+b.dataset.el === EL)));
+  eRender(); eStats();
+};
+const eReveal = (r, pct) => {
+  const it = EQ[ei], g = pct === null ? "" : pct >= 90 ? "good" : "bad";
+  const head = pct === null ? "" : `<p class="verdict ${g}">Đúng ${it.n - Math.min(it.n, r.miss)}/${it.n} từ (${pct}%) · nghe ${eHeard} lần.</p>`;
+  const words = r ? `<div class="cmp">${r.t.map(([w, k]) => `<span class="${k ? "ok" : "miss"}">${esc(w)}</span>`).join("")}</div>` : "";
+  $("#eRes").innerHTML = head + `<div class="chunks">${eChunks(it).map(c => `<span>${esc(c)}</span>`).join("")}</div>` +
+    (it.h ? `<div class="h"><b>${esc(it.h)}</b></div>` : "") + `<p class="say">Nghĩa: ${esc(it.v)}</p>` + words + `<div class="prow">${pathBtn(it.a, "Nghe lại, nhìn chữ", "sm")}</div>`;
+};
+const eCheck = () => {
+  const it = EQ[ei], said = $("#eIn").value.trim(); if (!it || !said) return;
+  const r = judge(it, said), pct = Math.round(100 * (it.n - Math.min(it.n, r.miss)) / it.n);
+  if (!eDone) { eDone = true; S.ec[it.id] = { s: pct, n: eHeard }; if (eHeard === 1) { (S.el[EL] ||= []).push(pct); if (S.el[EL].length > 30) S.el[EL].shift(); } store.save(); eStats(); }
+  eReveal(r, pct);
+};
+$("#eGo").addEventListener("click", () => { const it = EQ[ei]; if (!it) return; eHeard++; play(it.a); $("#eHeard").innerHTML = `Đã nghe <b>${eHeard}</b> lần.`; });
+$("#eIn").addEventListener("keydown", e => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); eCheck(); } });
+$("#eCheck").addEventListener("click", eCheck);
+$("#eShow").addEventListener("click", () => { if (EQ[ei]) { eDone = true; eReveal(null, null); } });
+$("#ePrev").addEventListener("click", () => { ei = (ei - 1 + EQ.length) % EQ.length; eRender(); });
+$("#eNext").addEventListener("click", () => { ei = (ei + 1) % EQ.length; eRender(); });
+$$("[data-el]").forEach(b => b.addEventListener("click", () => { EL = +b.dataset.el; S.elv = EL; store.save(); eBuild(); }));
+wireMic($("#eMicBtn"), $("#eIn"), eCheck);
+eBuild();
+
+/* 5C: Minimal Pair A/B Lab */
+$("#sets").innerHTML = SETS.map((p, i) => `<button class="chip" data-set="${i}" aria-pressed="false" style="--g:${p.g}"><i class="dot"></i>${esc(p.name)}</button>`).join("");
+let setIdx = 0, trial = null, answered = false;
+const rec = () => (S.lab[SETS[setIdx].name] ||= { ok: 0, all: 0, last: [] });
+const stats = () => { const r = rec(); $("#sOk").textContent = r.ok; $("#sAll").textContent = r.all; $("#sRecent").textContent = r.last.length ? Math.round(100 * r.last.filter(Boolean).length / r.last.length) + "%" : "–"; };
+const pick = i => {
+  setIdx = i; trial = null; answered = false; const p = SETS[i];
+  $$("#sets [data-set]").forEach(b => b.setAttribute("aria-pressed", String(+b.dataset.set === i)));
+  $("#stage").style.setProperty("--g", p.g); $("#setname").textContent = p.name;
+  $("#ans").innerHTML = p.labels.map((l, k) => `<button data-a="${k}"><small>${k + 1} · ${esc(l)}</small><span>?</span></button>`).join("");
+  $("#msg").textContent = "Bấm nút tròn để nghe."; stats();
+};
+const next = () => {
+  const p = SETS[setIdx], pair = p.items[Math.floor(Math.random() * p.items.length)], side = Math.random() < .5 ? 0 : 1;
+  const voices = ["jon", "hope"].filter(v => src(v, pair[side]));
+  trial = { pair, side, v: voices[Math.floor(Math.random() * voices.length)] }; answered = false;
+  $$("#ans button").forEach((b, k) => { b.className = ""; b.querySelector("span").textContent = pair[k]; });
+  $("#msg").textContent = "Cái nào?"; play(src(trial.v, pair[side]));
+};
+const answer = k => {
+  if (!trial || answered) return; answered = true; const ok = k === trial.side, r = rec();
+  r.all++; if (ok) r.ok++; r.last.push(ok ? 1 : 0); if (r.last.length > 20) r.last.shift(); store.save(); stats();
+  $$("#ans button").forEach((b, j) => { if (j === trial.side) b.classList.add("right"); else if (j === k) b.classList.add("wrong"); });
+  $("#msg").textContent = (ok ? "✓ Đúng: " : "✗ Sai. Đó là: ") + trial.pair[trial.side] + ` (giọng ${trial.v}).`;
+  if (ok) setTimeout(() => { if (answered && trial) next(); }, 1300);
+};
+$("#go").addEventListener("click", () => trial && !answered ? play(src(trial.v, trial.pair[trial.side])) : next());
+$("#ans").addEventListener("click", e => { const b = e.target.closest("[data-a]"); if (!b) return; const k = +b.dataset.a; if (!answered) answer(k); else if (trial) play(src(trial.v, trial.pair[k])); });
+pick(Math.max(0, SETS.findIndex(p => p.name === "ʌ / ɑ")));
+
+/* 5D: SRS Deck, KPIs, Export/Import, Offline PWA, Flags */
+function renderKpis() {
+  const rulesDone = DATA.cards.filter(c => S.got[c.id]).length;
+  const pracDone = P.filter(okP).length;
+  const ppPct = S.pp.all ? Math.round(100 * S.pp.ok / S.pp.all) + "%" : "–";
+  const ipVals = Object.values(S.ip), ipOk = ipVals.filter(v => v === 1).length;
+  const wpAll = Object.values(S.wpLab), wpOk = wpAll.reduce((a, b) => a + b.ok, 0), wpTot = wpAll.reduce((a, b) => a + b.all, 0);
+  const due = srsDueList().length, srsTot = Object.keys(S.srs).length;
+  $("#kpiGrid").innerHTML = [
+    [rulesDone + "/" + DATA.cards.length, "Quy tắc đã hiểu"],
+    [pracDone + "/" + P.length, "Câu nói đã đạt"],
+    [ppPct, `Pause-Predict lần đầu (${S.pp.ok}/${S.pp.all})`],
+    [wpTot ? Math.round(100 * wpOk / wpTot) + "%" : "–", `A/B Cụm yếu (${wpOk}/${wpTot})`],
+    [`${ipOk}/${ipVals.length}`, "Thẻ dự đoán IELTS đúng"],
+    [`${due}/${srsTot}`, "Mục SRS đến hạn / tổng"],
+  ].map(([b, s]) => `<div class="kpi"><b>${b}</b><span>${s}</span></div>`).join("");
+}
+function renderSrsDeck() {
+  const due = srsDueList();
+  $("#srsBoxInfo").textContent = `${due.length} mục đến hạn · ${Object.keys(S.srs).length} tổng`;
+  if (!due.length) { $("#srsBody").innerHTML = '<p class="muted">🎉 Hôm nay bạn đã ôn xong toàn bộ hàng SRS! Hãy làm thêm Tab 4A (Pause-Predict) hoặc bấm <b>+ SRS</b> ở Tab 2–3.</p>'; return; }
+  const cur = due[0];
+  $("#srsBody").innerHTML = `<div style="display:grid;gap:10px">
+    <div class="pmeta"><span class="badge">Hộp ${cur.box}/4 (nhắc sau ${SRS_DAYS[cur.box]} ngày)</span><b>${esc(cur.title)}</b></div>
+    <div class="prow">${pathBtn(cur.a, "▶ Nghe (nhớ lại trước khi xem chữ)")}<button class="btn" id="srsShow">Hiện chữ &amp; KE-rə-vɪz</button></div>
+    <div id="srsAns" class="hide"><div class="w">${esc(cur.say)}</div><div class="h"><b>${esc(cur.h)}</b></div><div class="say">${esc(cur.v)}</div></div>
+    <div class="prow"><button class="btn bad" id="srsFailBtn">✗ Quên (về Hộp 1)</button><button class="btn good" id="srsPassBtn">✓ Nhớ tốt (lên Hộp ${Math.min(4, cur.box + 1)})</button><button class="btn" id="srsDelBtn">Xoá khỏi SRS</button></div>
+  </div>`;
+  $("#srsShow").addEventListener("click", () => $("#srsAns").classList.remove("hide"));
+  $("#srsFailBtn").addEventListener("click", () => { cur.box = 1; cur.due = todayDay() + 1; store.save(); updateDue(); renderSrsDeck(); renderKpis(); });
+  $("#srsPassBtn").addEventListener("click", () => { cur.box = Math.min(4, cur.box + 1); cur.due = todayDay() + SRS_DAYS[cur.box]; store.save(); updateDue(); renderSrsDeck(); renderKpis(); });
+  $("#srsDelBtn").addEventListener("click", () => { delete S.srs[cur.id]; store.save(); updateDue(); renderSrsDeck(); renderKpis(); });
+}
+const renderFlags = () => {
+  const lines = Object.keys(S.flag).map(k => {
+    const [id, i] = k.split("|");
+    if (id === "p") { const x = P.find(y => y.id === i); return x ? `Thực hành ${x.c}: ${x.t}` : null; }
+    const c = CARD[id], e = c && allEx(c)[+i]; return e ? `${c.ref} ${c.short}: ${e.say}` : null;
+  }).filter(Boolean);
+  $("#flags").value = lines.length ? lines.join("\n") : "Chưa có câu nào bị đánh dấu.";
+};
+$("#copyFlags").addEventListener("click", () => navigator.clipboard.writeText($("#flags").value).then(() => $("#copied").textContent = "Đã chép.", () => $("#copied").textContent = "Không chép được."));
+$("#expProg").addEventListener("click", () => {
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([JSON.stringify(S, null, 2)], { type: "application/json" }));
+  a.download = `sound-lab-progress-${new Date().toISOString().slice(0, 10)}.json`; a.click();
+});
+$("#impProg").addEventListener("change", e => {
+  const f = e.target.files?.[0]; if (!f) return;
+  f.text().then(t => { Object.assign(S, JSON.parse(t)); store.save(); location.reload(); }).catch(() => alert("File JSON không hợp lệ."));
+});
+
+/* PWA Service Worker + Save All Offline */
+if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
+  navigator.serviceWorker.register("sw.js").catch(() => {});
+  navigator.serviceWorker.addEventListener("message", e => {
+    if (e.data?.type === "SAVE_PROGRESS") $("#offMsg").textContent = e.data.done >= e.data.total ? `✓ Đã lưu offline xong ${e.data.total} gói audio!` : `Đang tải ${e.data.done}/${e.data.total} gói…`;
+  });
+}
+$("#saveOffline").addEventListener("click", () => {
+  if (!navigator.serviceWorker?.controller) { $("#offMsg").textContent = "Chỉ chạy trên bản web GitHub Pages (HTTPS). Trên máy tính bạn mở thẳng mo-tren-may.html là đã offline 100%."; return; }
+  $("#offMsg").textContent = "Đang bắt đầu lưu audio…";
+  navigator.serviceWorker.controller.postMessage({ type: "SAVE_ALL_AUDIO" });
+});
+
+/* Global delegated clicks & keyboard shortcuts */
+document.addEventListener("click", e => {
+  const b = e.target.closest(".play");
+  if (b) { play(b.dataset.path || src(b.dataset.v, b.dataset.say), b); return; }
+  const pr = e.target.closest("[data-prac]");
+  if (pr) {
+    PS.c = pr.dataset.prac; PS.subf = pr.dataset.pff || ""; PS.f = "all";
+    pBuild(); switchTab("speak"); setSub5("prac"); return;
+  }
+  if (e.target.closest("[data-jump-pf]")) { switchTab("patterns"); return; }
+  const ppj = e.target.closest("[data-pp-jump]");
+  if (ppj && window._jumpPP) { window._jumpPP(ppj.dataset.ppJump); return; }
+  const s = e.target.closest("[data-set]");
+  if (s && s.closest(".links")) { pick(+s.dataset.set); switchTab("speak"); setSub5("ab"); return; }
+  if (s && s.closest("#sets")) { pick(+s.dataset.set); return; }
+  const f = e.target.closest(".flag");
+  if (f && f.dataset.k) { const k = f.dataset.k; S.flag[k] = !S.flag[k]; if (!S.flag[k]) delete S.flag[k]; f.setAttribute("aria-pressed", String(!!S.flag[k])); store.save(); renderFlags(); return; }
+  const spf = e.target.closest("[data-srs-pf]");
+  if (spf && EXTRAS) {
+    const [fid, idx] = spf.dataset.srsPf.split("-");
+    const fam = EXTRAS.patterns.find(x => x.id === fid), it = fam?.items[+idx - 1];
+    if (it) { srsAdd(spf.dataset.srsPf, `${fam.tail} · ${fam.name}`, it.say, it.h, it.v, it.a); spf.classList.add("in"); spf.textContent = "✓ SRS"; }
+    return;
+  }
+  const scol = e.target.closest("[data-srs-col]");
+  if (scol && EXTRAS) {
+    const it = EXTRAS.collocations.find(x => x.id === scol.dataset.srsCol);
+    if (it) { srsAdd(it.id, `Collocation · ${it.phrase}`, it.say, it.h, it.v, it.a); scol.classList.add("in"); scol.textContent = "✓ SRS"; }
+    return;
+  }
+  const vb = e.target.closest(".vi-blur");
+  if (vb) vb.classList.toggle("peek");
+  const dt = e.target.closest(".turn");
+  if (dt && dlgBlind) dt.classList.toggle("peek");
+});
+
+document.addEventListener("keydown", e => {
+  if (["INPUT", "TEXTAREA", "SELECT"].includes(document.activeElement?.tagName)) return;
+  if (activeTab === "predict" && !$("#sub4-wp").classList.contains("hide")) {
+    if (e.key === " ") { e.preventDefault(); $("#wpGo").click(); }
+    else if (e.key === "1" || e.key === "2") answerWP(+e.key - 1);
+    else if (e.key === "Enter") nextWP();
+  } else if (activeTab === "speak" && !$("#sub5-ab").classList.contains("hide")) {
+    if (e.key === " ") { e.preventDefault(); $("#go").click(); }
+    else if (e.key === "1" || e.key === "2") answer(+e.key - 1);
+    else if (e.key === "Enter") next();
+  }
+});
+
+if (EXTRAS) initExtras();
+updateDue();
+}
+</script>
+</body>
+</html>

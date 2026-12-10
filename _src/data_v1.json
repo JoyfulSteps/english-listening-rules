@@ -1,0 +1,322 @@
+{
+  "groups": [
+    {"id": "A", "name": "Âm cuối", "desc": "Phụ âm cuối tiếng Anh rất nhẹ. Tai Việt hay mất chúng, nhất là ở cuối câu."},
+    {"id": "B", "name": "l, r và cụm phụ âm", "desc": "Tiếng Việt không có dark l, r cuối và cụm phụ âm đầu, nên tai hay bỏ hoặc đổi chúng."},
+    {"id": "C", "name": "Nối âm", "desc": "Người bản ngữ nói cả cụm như một từ dài. Ranh giới giữa các từ biến mất."},
+    {"id": "D", "name": "Từ yếu", "desc": "Từ chức năng (of, to, and, can, them…) bị nén thành “ơ”. Đây là nhóm bạn sai nhiều nhất."},
+    {"id": "E", "name": "Nguyên âm", "desc": "Sai ở từ nhấn thì ngữ pháp không cứu được. Cách sửa: luyện tai A/B với nhiều giọng, tới khi đạt từ 90% trở lên."},
+    {"id": "F", "name": "Nhịp, ngữ điệu", "desc": "Không phải âm nào cũng quan trọng. Nghe từ nhấn trước, phần còn lại ghép bằng ngữ pháp."}
+  ],
+  "cards": [
+    {"id": "a1", "group": "A", "no": "1", "sym": "t̚", "star": true, "title": "Phụ âm cuối không bật hơi",
+     "rule": "p, t, k, d cuối từ chỉ khép miệng, không bật hơi. Manh mối là nguyên âm đứng trước: ngắn, gấp thì là t / p / k / s; dài hơn thì là d / b / g / z.",
+     "tip": "Không chắc thì đoán t. p / t / k cuối nghe như tiếng Việt “xép / sét / séc”.",
+     "ex": [
+       {"w": "a whi[t]e dress", "h": "ơ WAI(t) DRES", "say": "She has a white dress."},
+       {"w": "I swep[t] the floor", "h": "ai SWEP(t) đơ FLOR", "say": "I swept the floor."}
+     ],
+     "pairs": [{"name": "Nguyên âm ngắn / dài", "labels": ["ngắn: t, p, k, f", "dài: d, b, g, v"],
+                "items": [["white", "wide"], ["set", "said"], ["back", "bag"], ["cap", "cab"], ["half", "have"]]}],
+     "mine": [["white", "wide"], ["swept", "sweep"], ["set", "sep"]],
+     "yg": ["white dress", "swept the"]},
+
+    {"id": "a2", "group": "A", "no": "1b", "sym": "-ed", "title": "Đuôi -ed: 3 cách đọc",
+     "rule": "Sau t, d: đọc /ɪd/, thêm một âm tiết (needed). Sau p, k, f, s, sh, ch: đọc /t/ (worked). Còn lại: đọc /d/ (played). Trước phụ âm, /t/ và /d/ gần như mất.",
+     "tip": "Không nghe thấy đuôi thì nhìn ngữ pháp: có yesterday, last week, hoặc was ___ by thì cần -ed.",
+     "ex": [
+       {"w": "I need[ed] help", "h": "ai NI-địd HELP", "say": "I needed help."},
+       {"w": "I work[ed] hard yesterday", "h": "ai WỚC HARD YES-tơ-đây", "say": "I worked hard yesterday."},
+       {"w": "We play[ed]‿all day", "h": "wi PLÊI-đol ĐÂY", "say": "We played all day."}
+     ],
+     "mine": [["I watered all the plants", "(mất watered)"]],
+     "yg": ["worked hard", "played all"]},
+
+    {"id": "a3", "group": "A", "no": "10", "sym": "f→p", "title": "f, v, s cuối nghe thành p, t",
+     "rule": "f, v, s, z là âm xát: có tiếng gió hoặc tiếng xì kéo dài. Tiếng Việt không có âm xát ở cuối từ, nên tai tự đổi thành p hoặc t.",
+     "tip": "Sau nguyên âm còn nghe tiếng gió hoặc tiếng xì thì là f / v / s / z, không phải p / t.",
+     "ex": [
+       {"w": "five relative[s]", "h": "FAIV RE-lơ-tivz", "say": "I have five relatives."},
+       {"w": "orange jui[c]e", "h": "ORN-chuus", "say": "A glass of orange juice."}
+     ],
+     "pairs": [{"name": "Xát / tắc ở cuối", "labels": ["xát: f, s", "tắc: p, t"],
+                "items": [["leaf", "leap"], ["rice", "right"], ["half", "hat"]]}],
+     "mine": [["relatives", "roustip"], ["juice", "chut"]],
+     "yg": ["relatives", "orange juice"]},
+
+    {"id": "a4", "group": "A", "no": "13", "sym": "-st", "title": "-st cuối: t mất, chỉ còn s",
+     "rule": "Cụm -st cuối từ thì t gần như mất. s là tiếng xì mạnh, cao; th (θ) là gió nhẹ, lưỡi giữa răng.",
+     "tip": "Nghe tiếng xì rõ thì là s hoặc st, không phải th.",
+     "ex": [
+       {"w": "about the pas{t}", "h": "ơ-BAO đơ PAS", "say": "I like learning about the past."},
+       {"w": "I mus{t} go now", "h": "ai MƠS GÂU NAO", "say": "I must go now."},
+       {"w": "nex{t} week", "h": "NEX WIK", "say": "See you next week."}
+     ],
+     "pairs": [{"name": "s / th", "labels": ["s", "th (θ)"],
+                "items": [["pass", "path"], ["sink", "think"], ["mouse", "mouth"]]}],
+     "mine": [["the past", "path"], ["all this rain", "the"]],
+     "yg": ["the past", "next week"]},
+
+    {"id": "a5", "group": "A", "no": "16", "sym": "nt", "title": "nt giữa hai nguyên âm: t rụng",
+     "rule": "Giọng Mỹ: n + t + nguyên âm không nhấn thì t thường rụng, chỉ còn n.",
+     "tip": "Nghe “…nơ / …ni” mà không ra từ nào thì thử chèn t sau n.",
+     "ex": [
+       {"w": "every win{t}er", "h": "E-vri WI-nơ", "say": "I get a cold every winter."},
+       {"w": "twen{t}y", "h": "TUE-ni", "say": "She is twenty years old."},
+       {"w": "the in{t}ernet", "h": "đi I-nơ-net", "say": "I found it on the internet."}
+     ],
+     "mine": [["every winter", "every to help"]],
+     "yg": ["winter", "twenty", "internet"]},
+
+    {"id": "b1", "group": "B", "no": "2", "sym": "ɫ", "title": "Dark l cuối nghe như “ô / ư”",
+     "rule": "l ở cuối từ (hoặc trước phụ âm) không chạm lưỡi rõ, nghe như “ô / ư” tròn môi. Đoạn “i” của eɪ, aɪ trước l bị nuốt.",
+     "tip": "Nghe “ô / ư” kéo ở cuối từ thì có thể là l: veil = “vêô”, milk = “miuk”.",
+     "ex": [
+       {"w": "her vei[l]", "h": "hơ VÊÔ", "say": "She puts on her veil."},
+       {"w": "a glass of mi[l]k", "h": "ơ GLAS ơ MIUK", "say": "I'd like a glass of milk."},
+       {"w": "I fee[l] better", "h": "ai FIU BE-đơ", "say": "I feel better today."}
+     ],
+     "mine": [["veil", "vel"], ["ghost", "gold"], ["milk", "meal"]],
+     "yg": ["veil", "a glass of milk"]},
+
+    {"id": "b2", "group": "B", "no": "3", "sym": "r ɫ", "title": "r cuối hay dark l?",
+     "rule": "r cuối là “ơ” cong lưỡi lên. Dark l là “ư / ô” tròn môi, lưỡi rụt về sau.",
+     "tip": "Tự hỏi: “hay là từ kia?”, ví dụ war hay wall, car hay call.",
+     "ex": [
+       {"w": "getting her hai[r] done", "h": "GHE-đing hơ HE-ơ DÂN", "say": "She is getting her hair done."}
+     ],
+     "pairs": [{"name": "r cuối / dark l", "labels": ["r cuối", "dark l"],
+                "items": [["war", "wall"], ["tire", "tile"], ["car", "call"]]}],
+     "mine": [["hair", "hell"]],
+     "yg": ["hair done"]},
+
+    {"id": "b3", "group": "B", "no": "14", "sym": "ʷr", "title": "r đầu từ tròn môi",
+     "rule": "Khi nói r đầu từ, môi tròn ra trước, nên nghe như có w hoặc b đứng trước. Chữ wr thì w câm.",
+     "tip": "Sau “to” mà nghe “wrai / brai” thì thử động từ write.",
+     "ex": [
+       {"w": "I like to [wr]ite", "h": "ai LAI-tơ WRAIT", "say": "I like to write poems."},
+       {"w": "Turn [r]ight", "h": "TƠN WRAIT", "say": "Turn right at the corner."}
+     ],
+     "mine": [["to write", "to bright"]],
+     "yg": ["to write", "turn right"]},
+
+    {"id": "b4", "group": "B", "no": "15", "sym": "bl", "title": "Cụm phụ âm đầu: bl, cl, br, tr…",
+     "rule": "Tiếng Việt không có cụm phụ âm đầu. Tai hay bỏ mất âm thứ hai (l, r) vì nó lướt rất nhanh. tr nghe như “chr”, dr nghe như “jr”.",
+     "tip": "Nghe “b / c / p / g” + nguyên âm mà từ vô nghĩa thì thử thêm l hoặc r.",
+     "ex": [
+       {"w": "two b[l]ocks", "h": "TU BLOCKS", "say": "Walk about two blocks."},
+       {"w": "a t[r]ee", "h": "ơ CHRI", "say": "There is a tall tree."},
+       {"w": "I d[r]ive", "h": "ai JRAIV", "say": "I drive to work."}
+     ],
+     "pairs": [{"name": "Có l, r / không có", "labels": ["có l / r", "không có"],
+                "items": [["play", "pay"], ["glass", "gas"], ["bread", "bed"], ["true", "two"]]}],
+     "mine": [["two blocks", "too board"]],
+     "yg": ["two blocks", "tree"]},
+
+    {"id": "b5", "group": "B", "no": "12", "sym": "sp", "title": "p, t, k sau s: không bật hơi",
+     "rule": "Sau s, p / t / k không có luồng hơi, nên nghe gần như p / t / c tiếng Việt (gần b / đ / g).",
+     "tip": "spin nghe như “sbin”, stop như “sđop”, sky như “sgai”.",
+     "ex": [
+       {"w": "have s[p]aghetti", "h": "hev sbơ-GE-đi", "say": "We sometimes have spaghetti."},
+       {"w": "a s[t]ory", "h": "ơ SĐO-ri", "say": "Tell me a story."}
+     ],
+     "mine": [["have spaghetti", "have be"]],
+     "yg": ["spaghetti", "a story"]},
+
+    {"id": "c1", "group": "C", "no": "4", "sym": "‿", "star": true, "title": "Phụ âm + nguyên âm: nối liền",
+     "rule": "Phụ âm cuối của từ trước nhảy sang nguyên âm đầu của từ sau. Giữa hai nguyên âm thì chen thêm y hoặc w. r cuối cũng nối sang.",
+     "tip": "Nghe được từ bắt đầu bằng phụ âm mà vô nghĩa thì trả phụ âm đó về từ trước.",
+     "ex": [
+       {"w": "li[n]e‿up", "h": "lai-NÁP", "say": "We line up at the door.", "slow": "line up"},
+       {"w": "pi[ck]‿i[t]‿up", "h": "PI-ki-ĐÁP", "say": "Pick it up, please.", "slow": "pick it up"},
+       {"w": "go‿(w)into", "h": "GÂU-WIN-tu", "say": "Go into the room.", "slow": "go into"},
+       {"w": "fa[r]‿away", "h": "FA-rơ-WÂY", "say": "It's not far away.", "slow": "far away"}
+     ],
+     "mine": [["line up", "like nap"], ["when it", "went"], ["go into", "going to"]],
+     "yg": ["line up", "pick it up", "go into"]},
+
+    {"id": "c2", "group": "C", "no": "5", "sym": "ɾ", "title": "Flap T: t thành “đ” nhẹ",
+     "rule": "t đứng giữa hai nguyên âm (âm sau không nhấn) đọc như “đ” rất nhẹ. Hiện tượng này xảy ra cả giữa hai từ.",
+     "tip": "Nghe “đ” nhẹ giữa hai nguyên âm thì nghĩ đến t: out of = “ao-đơ”.",
+     "ex": [
+       {"w": "wa[t]er", "h": "WA-đơ", "say": "Can I have some water?"},
+       {"w": "ge[t]‿ou[t]‿of", "h": "ghe-ĐAO-đơ", "say": "We get out of school at three.", "slow": "get out of"},
+       {"w": "a lo[t]‿of", "h": "ơ-LA-đơ", "say": "I have a lot of homework.", "slow": "a lot of"},
+       {"w": "pre[tt]y good", "h": "PRI-đi GUD", "say": "It's pretty good."}
+     ],
+     "mine": [["get out of", "get at"], ["$80", "eight dollars"], ["feel better", "so there"]],
+     "yg": ["get out of", "a lot of", "water"]},
+
+    {"id": "c3", "group": "C", "no": "11", "sym": "tt", "title": "Hai phụ âm giống nhau: gộp làm một",
+     "rule": "Từ trước kết thúc và từ sau bắt đầu bằng cùng một âm (hoặc âm rất gần) thì chỉ đọc một lần, giữ lâu hơn một chút.",
+     "tip": "Đếm nhịp: nghe một âm mà nghĩa cần hai từ thì tách ra.",
+     "ex": [
+       {"w": "ho[t]‿tea", "h": "ha-TI", "say": "Hot tea and honey.", "slow": "hot tea"},
+       {"w": "orang[e]‿juice", "h": "ORN-chuus", "say": "We also have orange juice."},
+       {"w": "bu[s]‿stop", "h": "BƠ-STAP", "say": "Meet me at the bus stop.", "slow": "bus stop"}
+     ],
+     "mine": [["hot tea", "hutty"], ["have physical", "had the"]],
+     "yg": ["hot tea", "bus stop"]},
+
+    {"id": "c4", "group": "C", "no": "mới", "sym": "dʒ", "new": true, "title": "t, d, s + you thành “chu, ju, shu”",
+     "rule": "t + you thành “chu”, d + you thành “ju”, s + you thành “shu”. Rất hay gặp trong câu hỏi.",
+     "tip": "Nghe “chu / ju” ngay sau động từ hoặc trợ động từ thì thử you: did you, don't you, would you.",
+     "ex": [
+       {"w": "Di[d]‿you", "h": "ĐI-ju", "say": "Did you see it?", "slow": "did you"},
+       {"w": "Don'[t]‿you", "h": "ĐÔN-chu", "say": "Don't you like it?", "slow": "don't you"},
+       {"w": "Woul[d]‿you", "h": "WU-ju", "say": "Would you like a ride?", "slow": "would you"},
+       {"w": "Bles[s]‿you", "h": "BLE-shu", "say": "Bless you!"}
+     ],
+     "mine": [],
+     "yg": ["did you", "don't you", "would you"]},
+
+    {"id": "d1", "group": "D", "no": "7", "sym": "ə", "star": true, "title": "Dạng yếu của từ chức năng",
+     "rule": "Từ không được nhấn bị rút thành “ơ”: of thành ơ, to thành tơ, for thành fơ, and thành ơn, them thành ơm, can thành cơn, I'll thành ao.",
+     "tip": "Vỗ tay đếm nhịp. Thiếu nhịp yếu nghĩa là có từ yếu bị nén; dùng ngữ pháp để điền.",
+     "ex": [
+       {"w": "a cup [of] tea", "h": "ơ CÁP-pơ TI", "say": "Would you like a cup of tea?", "slow": "a cup of tea"},
+       {"w": "I went [to] school", "h": "ai WEN-tơ SKUL", "say": "I went to school early.", "slow": "I went to school"},
+       {"w": "you [and] me", "h": "YU-ơn-MI", "say": "It's just you and me.", "slow": "you and me"},
+       {"w": "Tell [them] now", "h": "TE-lơm NAO", "say": "Tell them now.", "slow": "tell them now"},
+       {"w": "[I'll] call you", "h": "ao CÔ-lyu", "say": "I'll call you later.", "slow": "I will call you"}
+     ],
+     "mine": [["I'll", "or (3 lần)"], ["helps us", "their"], ["remind me of", "mine is"]],
+     "yg": ["a cup of", "I'll call", "tell them"]},
+
+    {"id": "d2", "group": "D", "no": "11.3", "sym": "kən", "title": "can “cơn” hay can't “KÉT”",
+     "rule": "can khẳng định đọc yếu “cơn”, động từ sau nó mới được nhấn. can't đọc mạnh “KÉT”, t cuối thường mất.",
+     "tip": "Nguyên âm rõ, to thì là can't. Nghe “cơn” lướt nhẹ thì là can.",
+     "ex": [
+       {"w": "I [can] go", "h": "ai cơn GÂU", "say": "I can go tomorrow."},
+       {"w": "I [can't] go", "h": "ai KÉT GÂU", "say": "I can't go tomorrow."}
+     ],
+     "pairs": [{"name": "can / can't", "labels": ["can", "can't"],
+                "items": [["I can go.", "I can't go."], ["She can swim.", "She can't swim."], ["We can come.", "We can't come."]]}],
+     "mine": [["You can't let the dishes pile up", "You catch"]],
+     "yg": ["I can't", "I can do"]},
+
+    {"id": "d3", "group": "D", "no": "8", "sym": "ð", "title": "the, them, their: ð rất yếu",
+     "rule": "ð sau phụ âm rất nhẹ. Sau n, l nó hoà vào luôn: in the = “in-nơ”, all the = “al-lơ”.",
+     "tip": "Nghe “nơ / lơ / đơ” nhẹ sau in, on, all, at thì thử the.",
+     "ex": [
+       {"w": "in [the] box", "h": "in-nơ BOX", "say": "It's in the box.", "slow": "in the box"},
+       {"w": "all [the] time", "h": "AL-lơ TAIM", "say": "I see him all the time.", "slow": "all the time"},
+       {"w": "at [the] door", "h": "ét-đơ ĐOR", "say": "Someone is at the door.", "slow": "at the door"}
+     ],
+     "mine": [["makes the", "makes of"], ["of their", "of very"]],
+     "yg": ["in the box", "all the time"]},
+
+    {"id": "d4", "group": "D", "no": "18", "sym": "h̶", "title": "h rụng: him, his, her",
+     "rule": "him, his, her, he, have khi không được nhấn thì mất h và nối vào từ trước.",
+     "tip": "Câu thiếu tân ngữ hoặc sở hữu thì thử chèn him, his, her.",
+     "ex": [
+       {"w": "Tell [h]im", "h": "TE-lim", "say": "Tell him I said hi.", "slow": "tell him"},
+       {"w": "Give [h]er", "h": "GI-vơ", "say": "Give her the book.", "slow": "give her"},
+       {"w": "care of [h]is car", "h": "CE-ơ-vịz CAR", "say": "He takes good care of his car.", "slow": "care of his car"}
+     ],
+     "mine": [["give him the", "no"], ["care of his car", "(mất his)"]],
+     "yg": ["tell him", "give her"]},
+
+    {"id": "d5", "group": "D", "no": "9", "sym": "θ f", "title": "f, th: âm gió yếu, dễ lẫn",
+     "rule": "f và th (θ, ð) đều là luồng gió yếu nên dễ lẫn và dễ mất. f: răng trên chạm môi dưới. θ: lưỡi đặt giữa hai hàm răng.",
+     "tip": "Gió nhẹ mà không rõ là âm nào thì dùng nghĩa và ngữ pháp để chọn.",
+     "ex": [
+       {"w": "you [f]eel better", "h": "yơ FIU BE-đơ", "say": "I hope you feel better soon."}
+     ],
+     "pairs": [{"name": "th / f", "labels": ["th (θ)", "f"],
+                "items": [["three", "free"], ["thought", "fought"], ["thin", "fin"]]}],
+     "mine": [["in Flanders", "in the lander"], ["feel better", "so there"]],
+     "yg": ["feel better"]},
+
+    {"id": "d6", "group": "D", "no": "mới", "sym": "nə", "new": true, "title": "gonna, wanna, hafta, gotta",
+     "rule": "Trong hội thoại: going to thành “gơ-nơ”, want to thành “wa-nơ”, got to thành “ga-đơ”. Riêng have to (= phải) đọc mạnh “HÁP-tơ”, không yếu.",
+     "tip": "Khi gõ chính tả vẫn viết dạng đầy đủ: going to, want to.",
+     "note": "Audio đọc đúng dạng nói (gonna, wanna) để chắc chắn có rút gọn.",
+     "ex": [
+       {"w": "I'm [going to] call you", "h": "aim GƠ-nơ CÔ-lyu", "say": "I'm gonna call you tonight."},
+       {"w": "I [want to] go home", "h": "ai WA-nơ GÂU HÂUM", "say": "I wanna go home."},
+       {"w": "I [have to] go", "h": "ai HÁP-tơ GÂU", "say": "I have to go now."}
+     ],
+     "mine": [],
+     "yg": ["gonna", "wanna", "have to go"]},
+
+    {"id": "e1", "group": "E", "no": "6a", "sym": "ʌ ɑ", "title": "ʌ / ɑ: luck hay lock",
+     "rule": "ʌ là “â” ngắn, miệng mở vừa. ɑ là “a” mở to, hàm hạ thấp.",
+     "tip": "Luyện tai A/B tới khi đạt 90%, rồi mới chuyển cặp khác.",
+     "ex": [
+       {"w": "good l[u]ck", "h": "GUD LÂK", "say": "It will bring her good luck."}
+     ],
+     "pairs": [{"name": "ʌ / ɑ", "labels": ["ʌ “â”", "ɑ “a”"],
+                "items": [["luck", "lock"], ["cut", "cot"], ["cup", "cop"], ["duck", "dock"]]}],
+     "mine": [["luck", "lock"]],
+     "yg": ["good luck"]},
+
+    {"id": "e2", "group": "E", "no": "6b", "sym": "ɑr ɔr", "title": "ɑr / ɔr: star hay store",
+     "rule": "ɑr là “a” mở rồi cong lưỡi. ɔr là “o” tròn môi rồi cong lưỡi.",
+     "tip": "Nhìn môi: tròn là ɔr (store, four), không tròn là ɑr (star, far).",
+     "ex": [
+       {"w": "a st[ar] on top", "h": "ơ STAR on TÁP", "say": "They put a star on top of the tree."}
+     ],
+     "pairs": [{"name": "ɑr / ɔr", "labels": ["ɑr “ar”", "ɔr “or”"],
+                "items": [["star", "store"], ["far", "four"], ["card", "cord"], ["farm", "form"]]}],
+     "mine": [["star", "store"], ["blocks", "board"]],
+     "yg": ["a star", "the store"]},
+
+    {"id": "e3", "group": "E", "no": "6c", "sym": "ɪ eɪ iː", "title": "ɪ / eɪ / iː: mix, make, sheep",
+     "rule": "ɪ là “i” ngắn, lỏng, đứng yên. eɪ là “ê-i” có trượt. iː là “ii” dài, căng, môi hơi kéo sang hai bên.",
+     "tip": "Hai câu hỏi: có trượt “ê→i” không (eɪ)? Dài và căng không (iː)?",
+     "ex": [
+       {"w": "I m[i]x the bread", "h": "ai MIX đơ BRED", "say": "I mix the bread and spices."}
+     ],
+     "pairs": [
+       {"name": "ɪ / eɪ", "labels": ["ɪ “i”", "eɪ “ê-i”"], "items": [["bit", "bait"], ["fill", "fail"], ["pin", "pain"], ["lid", "laid"]]},
+       {"name": "ɪ / iː", "labels": ["ɪ ngắn", "iː dài"], "items": [["ship", "sheep"], ["fit", "feet"], ["sit", "seat"], ["fill", "feel"]]}
+     ],
+     "mine": [["mix", "make"], ["compositions", "conversation"]],
+     "yg": ["mix the"]},
+
+    {"id": "e4", "group": "E", "no": "17", "sym": "ɛ æ", "title": "ɛ / æ: mess hay mass",
+     "rule": "ɛ là “e” ngắn, miệng mở vừa. æ là “e-a” kéo dài, hàm hạ xuống nhiều.",
+     "tip": "Tai Việt hay nghe cả hai thành “a”. Nghe “ma / mass” mà không hợp nghĩa thì thử ɛ: mess, message.",
+     "ex": [
+       {"w": "a m[e]ss", "h": "ơ MES", "say": "His room is a mess."}
+     ],
+     "pairs": [{"name": "ɛ / æ", "labels": ["ɛ “e”", "æ “e-a”"],
+                "items": [["mess", "mass"], ["bed", "bad"], ["met", "mat"], ["said", "sad"], ["pen", "pan"]]}],
+     "mine": [["message", "mass"], ["mess", "mass"], ["mashed", "mass"]],
+     "yg": ["a mess", "message"]},
+
+    {"id": "e5", "group": "E", "no": "11.4", "sym": "13 30", "title": "-teen / -ty: thirteen hay thirty",
+     "rule": "-teen nhấn ở cuối, t rõ, “tiin” dài. -ty nhấn ở đầu, t thành flap “đi”.",
+     "tip": "Nếu -teen bị nhấn ở đầu (FOURteen people) thì nghe âm cuối: có “n” là teen.",
+     "ex": [
+       {"w": "I'm thir[teen]", "h": "aim thơ-TIIN", "say": "I'm thirteen years old."},
+       {"w": "eigh[ty] dollars", "h": "ÂY-đi ĐA-lơz", "say": "It costs eighty dollars."}
+     ],
+     "pairs": [{"name": "-teen / -ty", "labels": ["-teen", "-ty"],
+                "items": [["thirteen", "thirty"], ["fourteen", "forty"], ["fifteen", "fifty"], ["eighteen", "eighty"]]}],
+     "mine": [["$80", "eight dollars"]],
+     "yg": ["thirteen", "eighty dollars"]},
+
+    {"id": "f1", "group": "F", "no": "mới", "sym": "● •", "new": true, "title": "Nhấn câu: từ nội dung to, từ chức năng nén",
+     "rule": "Danh từ, động từ chính, tính từ, từ để hỏi được nhấn. Mạo từ, giới từ, trợ động từ, đại từ bị nén vào giữa các nhịp.",
+     "tip": "Vỗ tay ở từ nhấn. Giữa hai nhịp dù có 1 hay 4 từ yếu thì thời gian gần như bằng nhau.",
+     "ex": [
+       {"w": "I *want* to *go* to the *store*", "h": "ai WAN-tơ GÂU-tơ-đơ STOR", "say": "I want to go to the store."},
+       {"w": "*What* do you *want* to *eat*", "h": "WA-đơ-yơ WAN-tơ IT", "say": "What do you want to eat?"},
+       {"w": "I've *been* to the *doc*tor", "h": "aiv BIN-tơ-đơ ĐOC-tơ", "say": "I've been to the doctor."}
+     ],
+     "mine": [],
+     "yg": ["what do you want to"]},
+
+    {"id": "f2", "group": "F", "no": "mới", "sym": "↘ ↗", "new": true, "title": "Câu hỏi đuôi: xuống hay lên?",
+     "rule": "Xuống giọng ↘: đã biết, chỉ muốn người kia đồng ý. Lên giọng ↗: không chắc, đang hỏi thật.",
+     "tip": "Xuống giọng thì thường không cần trả lời dài; lên giọng thì người hỏi đang chờ câu trả lời.",
+     "note": "Giọng máy chưa chắc đọc đúng ngữ điệu này. Hãy nghe người thật trên YouGlish.",
+     "ex": [
+       {"w": "It's cold today, isn't it ↘", "h": "its CÂULD tơ-ĐÂY, IZ-nit ↘", "say": "It's cold today, isn't it."},
+       {"w": "You're new here, aren't you ↗", "h": "yơ NIU HIA, AR-chu ↗", "say": "You're new here, aren't you?"}
+     ],
+     "mine": [],
+     "yg": ["isn't it", "aren't you"]}
+  ]
+}

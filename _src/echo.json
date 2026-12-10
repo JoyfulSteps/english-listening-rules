@@ -1,0 +1,380 @@
+[
+ {
+  "w": "We usually have dinner | at about seven o'clock.",
+  "v": "Chúng tôi thường ăn tối lúc khoảng bảy giờ.",
+  "h": "wi YOO-zhə-li həv DI-nə-rə-ɾə-BOWʔ SE-və-nə-KLAAK"
+ },
+ {
+  "w": "I'll call you | as soon as I get home.",
+  "v": "Tôi sẽ gọi bạn ngay khi về đến nhà.",
+  "h": "aɪl KAAL yə əz SOO-nə-zaɪ GEʔ HOHM"
+ },
+ {
+  "w": "Could you tell me | where the bus stop is?",
+  "v": "Bạn có thể chỉ cho tôi trạm xe buýt ở đâu không?",
+  "h": "kə-jə TEL mi | WER ðə BʌS STAA-PIZ"
+ },
+ {
+  "w": "She's been working here | for about two years.",
+  "v": "Cô ấy làm ở đây được khoảng hai năm rồi.",
+  "h": "shiz bən WER-kɪŋ HIR fə-rə-BOW TOO YIRZ"
+ },
+ {
+  "w": "I didn't have time | to eat breakfast this morning.",
+  "v": "Sáng nay tôi không có thời gian ăn sáng.",
+  "h": "aɪ DI-dənʔ həv TAɪM tu-WEEʔ BREK-fəs ðɪs MOR-nɪŋ"
+ },
+ {
+  "w": "What do you usually do | at the weekend?",
+  "v": "Cuối tuần bạn thường làm gì?",
+  "h": "Wʌʔ də yə YOO-zhə-li du-wəʔ ðə WEE-kend"
+ },
+ {
+  "w": "It was raining, | so we stayed at home.",
+  "v": "Trời mưa nên chúng tôi ở nhà.",
+  "h": "ɪʔ wəz RAY-nɪŋ | so-wi STAYE-dəʔ HOHM"
+ },
+ {
+  "w": "I've never been to a country | like that before.",
+  "v": "Tôi chưa từng đến một đất nước như thế.",
+  "h": "aɪv NE-vər bən tu-wə KʌN-tri LAɪK ðÆʔ bɪ-FOR"
+ },
+ {
+  "w": "Can you turn it off | when you leave the room?",
+  "v": "Bạn tắt nó đi khi ra khỏi phòng được không?",
+  "h": "kən yə TER-nɪ-ɾAAF | WEN yə LEEV ðə ROOM"
+ },
+ {
+  "w": "There are a lot of people | in the city center.",
+  "v": "Ở trung tâm thành phố có rất nhiều người.",
+  "alt": [
+   "There are a lot of people in the city centre."
+  ],
+  "h": "ðE-rə-rə LAA-ɾə PEE-pə-lɪn ðə SI-ɾi SE-nər"
+ },
+ {
+  "w": "He said he'd meet us | at the coffee shop.",
+  "v": "Anh ấy nói sẽ gặp chúng tôi ở quán cà phê.",
+  "h": "hi SED hid MEE-ɾə-səʔ ðə KAA-fi SHAAP"
+ },
+ {
+  "w": "I need to get up early | for work tomorrow.",
+  "v": "Tôi cần dậy sớm để mai đi làm.",
+  "h": "aɪ NEE-tə GE-ɾʌ-PER-li fər WERK tə-MAW-ro"
+ },
+ {
+  "w": "Most of my friends | live in the same area.",
+  "v": "Hầu hết bạn bè tôi sống cùng một khu.",
+  "h": "MOHS-təv maɪ FRENDZ LI-vɪn ðə SAY-ME-ri-ə"
+ },
+ {
+  "w": "Do you want to go out | for a walk later?",
+  "v": "Lát nữa bạn có muốn ra ngoài đi dạo không?",
+  "h": "də yə WAA-nə GO-WOWʔ fə-rə WAAK LAY-ɾər"
+ },
+ {
+  "w": "I think it's going to be | a really hot day.",
+  "v": "Tôi nghĩ hôm nay sẽ rất nóng.",
+  "h": "aɪ θIŋ-kɪts Gʌ-nə bi-yə REE-ə-li HAAʔ DAY"
+ },
+ {
+  "w": "We had to wait | for an hour at the airport.",
+  "v": "Chúng tôi phải đợi một tiếng ở sân bay.",
+  "h": "wi hə-tə WAYʔ fə-rə-NOW-rəʔ ði-YER-pawrt"
+ },
+ {
+  "w": "My mother cooks | most of the meals at home.",
+  "v": "Mẹ tôi nấu phần lớn các bữa ăn ở nhà.",
+  "h": "maɪ Mʌ-ðər KʊKS MOHS-təv ðə MEEL-zəʔ HOHM"
+ },
+ {
+  "w": "Let me know | if you need any help with it.",
+  "v": "Cho tôi biết nếu bạn cần giúp gì nhé.",
+  "h": "LE-mi NO-wəf-yə NEE-DE-ni HELP wɪ-ðɪt"
+ },
+ {
+  "w": "I used to play football | when I was a kid.",
+  "v": "Hồi nhỏ tôi từng chơi bóng đá.",
+  "h": "aɪ YOO-stə PLAY FʊT-bal | WE-naɪ wə-zə KID"
+ },
+ {
+  "w": "It's not as expensive | as I thought it would be.",
+  "v": "Nó không đắt như tôi nghĩ.",
+  "h": "ɪts NAA-ɾə-zɪk-SPEN-sɪ-və zaɪ θAA-ɾɪʔ wəd bi"
+ },
+ {
+  "w": "They've just moved | into a new apartment downtown.",
+  "v": "Họ vừa chuyển đến một căn hộ mới ở trung tâm.",
+  "h": "ðev JʌS MOOV-dɪn-tə ə NOO-wə-PART-mənt down-TOWN"
+ },
+ {
+  "w": "Could I have a glass of water, | please?",
+  "v": "Cho tôi xin một cốc nước được không?",
+  "h": "kə-daɪ hə-və GLÆ-səv WAA-ɾər | PLEEZ"
+ },
+ {
+  "w": "I can't remember | where I put my keys.",
+  "v": "Tôi không nhớ đã để chìa khóa ở đâu.",
+  "h": "aɪ KÆNʔ rɪ-MEM-bər WE-raɪ Pʊʔ maɪ KEEZ"
+ },
+ {
+  "w": "We should have left | a bit earlier this morning.",
+  "v": "Lẽ ra sáng nay chúng ta nên đi sớm hơn một chút.",
+  "h": "wi SHʊ-ɾəv LEF-tə BI-EARLIER ðɪs MOR-nɪŋ"
+ },
+ {
+  "w": "Is there anything else | you'd like to order?",
+  "v": "Bạn có muốn gọi thêm gì nữa không?",
+  "h": "ɪz ðE-RE-ni-θɪŋ-EL-shəd LAɪK tu-WOR-dər"
+ },
+ {
+  "w": "I'm going to visit my grandparents | at the end of the month.",
+  "v": "Cuối tháng tôi sẽ về thăm ông bà.",
+  "h": "aɪm Gʌ-nə VI-zɪʔ maɪ GRÆN-pe-rənt-səʔ ði-YEN-dəv ðə MʌNθ"
+ },
+ {
+  "w": "If it doesn't rain tomorrow, | we're going to have a picnic | in the park.",
+  "v": "Nếu mai trời không mưa, chúng tôi sẽ đi dã ngoại ở công viên.",
+  "h": "ə-fɪʔ Dʌ-zənʔ RAYN tə-MAW-ro | wɪr Gʌ-nə hə-və PIK-nɪ-kɪn ðə PARK"
+ },
+ {
+  "w": "I didn't hear what he said | because the music was too loud.",
+  "v": "Tôi không nghe anh ấy nói gì vì nhạc to quá.",
+  "h": "aɪ DI-dənʔ HIR Wʌ-ɾi SED | bɪ-kəz ðə MYOO-zɪk wəz TOO LOWD"
+ },
+ {
+  "w": "She told me | that she'd already finished most of the work.",
+  "v": "Cô ấy bảo tôi là cô ấy đã làm xong gần hết việc rồi.",
+  "h": "shi TOL mi ðəʔ shi-dal-RE-di FI-nɪsht MOHS-təv ðə WERK"
+ },
+ {
+  "w": "Would you mind | waiting here for a few minutes | while I check?",
+  "v": "Bạn có phiền đợi ở đây vài phút trong lúc tôi kiểm tra không?",
+  "h": "wə-jə MAɪN WAY-ɾɪŋ HIR fə-rə FYOO MI-nəts waɪ-laɪ CHEK"
+ },
+ {
+  "w": "The thing I like most about my hometown | is the food.",
+  "v": "Điều tôi thích nhất ở quê mình là đồ ăn.",
+  "h": "ðə θIŋ-aɪ LAɪK MOHS-tə-BOWʔ maɪ HOMETOW-nɪz ðə FOOD"
+ },
+ {
+  "w": "I've been trying to learn English | for a couple of years now.",
+  "v": "Tôi đã cố học tiếng Anh được vài năm rồi.",
+  "h": "aɪv bən TRAɪ-ɪŋ tə LER-NIŋ-glɪsh fə-rə Kʌ-pə-lə YIRZ NOW"
+ },
+ {
+  "w": "We got out of the car | and walked the rest of the way.",
+  "v": "Chúng tôi ra khỏi xe và đi bộ đoạn đường còn lại.",
+  "h": "wi GAA-ɾOW-ɾə ðə KAA-rə-WALKED ðə RES-təv ðə WAY"
+ },
+ {
+  "w": "It's a lot easier | to get around the city | by motorbike.",
+  "v": "Đi lại trong thành phố bằng xe máy dễ hơn nhiều.",
+  "h": "ɪt-sə LAA-EASIER tə GE-ɾə-ROWN ðə SI-ɾi baɪ MOH-ɾər-baɪk"
+ },
+ {
+  "w": "I would have called you, | but my phone ran out of battery.",
+  "v": "Lẽ ra tôi đã gọi bạn, nhưng điện thoại tôi hết pin.",
+  "h": "aɪ Wʊ-ɾəv KAAL-jə | bəʔ maɪ FOH-RA-NOW-ɾə BÆ-ɾər-i"
+ },
+ {
+  "w": "Most people in my country | have rice | at least twice a day.",
+  "v": "Hầu hết người ở nước tôi ăn cơm ít nhất hai lần một ngày.",
+  "h": "MOHS PEE-pə-lɪn maɪ KʌN-tri həv RAɪ-səʔ LEES TWAɪ-sə DAY"
+ },
+ {
+  "w": "Can you tell me | what time the last train | leaves for the city?",
+  "v": "Bạn cho tôi biết chuyến tàu cuối vào thành phố chạy lúc mấy giờ không?",
+  "h": "kən yə TEL mi Wʌ TAɪM ðə LÆS TRAYN LEEVZ fər ðə SI-ɾi"
+ },
+ {
+  "w": "He's the kind of person | who always helps other people out.",
+  "v": "Anh ấy là kiểu người luôn giúp đỡ người khác.",
+  "h": "hiz ðə KAɪN-də PER-sən HOO-WAAL-weyz HELP-Sʌ-ðər PEE-pə-LOWT"
+ },
+ {
+  "w": "I usually go to bed | around eleven | and get up at six.",
+  "v": "Tôi thường đi ngủ khoảng mười một giờ và dậy lúc sáu giờ.",
+  "h": "aɪ YOO-zhə-li GOH tə BE-də-ROWN-dɪ-LE-və nən GE-ɾʌ-pəʔ SIKS"
+ },
+ {
+  "w": "There wasn't much to do, | so we just sat and talked.",
+  "v": "Không có gì nhiều để làm nên chúng tôi chỉ ngồi nói chuyện.",
+  "h": "ðER WAA-zənʔ MʌCH tə DOO | so-wi JʌS-SA-tə-TALKED"
+ },
+ {
+  "w": "I'd like to find out more | about the course | before I sign up.",
+  "v": "Tôi muốn tìm hiểu thêm về khóa học trước khi đăng ký.",
+  "h": "aɪd LAɪK tə FAɪN-DOWʔ MAW-rə-BOWʔ ðə KORS | bɪ-FAW-raɪ SAɪ-NʌP"
+ },
+ {
+  "w": "When I was younger, | I wanted to be a teacher | like my mother.",
+  "v": "Hồi nhỏ, tôi muốn làm giáo viên giống mẹ.",
+  "h": "WE-naɪ wə-YOUNGER | aɪ WAA-nɪ-tə bi-yə TEE-chər LAɪK maɪ Mʌ-ðər"
+ },
+ {
+  "w": "You'd better take an umbrella | in case it rains this afternoon.",
+  "v": "Bạn nên mang ô phòng khi chiều nay trời mưa.",
+  "h": "yəd BE-ɾər TAY-kə-nʌm-BRE-lə ɪn KAY-sɪʔ RAYNZ ðɪ-sæf-tər-NOON"
+ },
+ {
+  "w": "We ran out of milk, | so I went to the shop | to get some.",
+  "v": "Hết sữa nên tôi ra cửa hàng mua một ít.",
+  "h": "wi RA-NOW-ɾə MILK | so-waɪ WEN-tə ðə SHAAP tə GEʔ SʌM"
+ },
+ {
+  "w": "I don't think I'll have enough time | to finish it today.",
+  "v": "Tôi không nghĩ là hôm nay tôi đủ thời gian làm xong.",
+  "h": "aɪ DOHNʔ θIŋ-kaɪl hə-və-NʌF TAɪM tə FI-nɪ-shɪ-tə-DAY"
+ },
+ {
+  "w": "The weather here | is usually hot and humid | for most of the year.",
+  "v": "Thời tiết ở đây thường nóng ẩm gần như quanh năm.",
+  "h": "ðə WE-ðər HI-rɪz YOO-zhə-li HAA-ɾən HYOO-mɪd fər MOHS-təv ðə YIR"
+ },
+ {
+  "w": "What I really need right now | is a cup of coffee.",
+  "v": "Cái tôi thực sự cần lúc này là một tách cà phê.",
+  "h": "Wʌ-ɾaɪ REE-ə-li NEED RAɪʔ NOW-wɪ-zə Kʌ-pə KAA-fi"
+ },
+ {
+  "w": "They must have forgotten about the meeting | because nobody came this morning.",
+  "v": "Chắc họ quên cuộc họp vì sáng nay chẳng ai đến.",
+  "h": "ðey Mʌ-stə-FORGOTTE-nə-BOWʔ ðə MEE-ɾɪŋ | bɪ-kəz NOH-ba-di KAYM ðɪs MOR-nɪŋ"
+ },
+ {
+  "w": "I'll let you know | as soon as I hear anything | from them.",
+  "v": "Tôi sẽ báo bạn ngay khi nghe được tin gì từ họ.",
+  "h": "aɪ-LE-chə NO-wəz SOO-nə-zaɪ HI-RE-ni-θɪŋ frə-məm"
+ },
+ {
+  "w": "It took us about an hour | to get there | because of the traffic.",
+  "v": "Chúng tôi mất khoảng một tiếng để đến đó vì kẹt xe.",
+  "h": "ɪ-Tʊ-kə-sə-BOW-ɾə NOWR tə GEʔ ðER | bɪ-kə-zəv ðə TRÆ-fɪk"
+ },
+ {
+  "w": "I was going to call you last night, | but I got home late | and completely forgot.",
+  "v": "Tối qua tôi định gọi bạn, nhưng về nhà muộn và quên mất.",
+  "h": "aɪ wəz Gʌ-nə KAAL yə LÆS NAɪT | bə-ɾaɪ GAAʔ HOHM LAY-ɾən kəm-PLEET-li fər-GAAT"
+ },
+ {
+  "w": "One of the things I like most about living here | is that everything is close.",
+  "v": "Một trong những điều tôi thích nhất khi sống ở đây là mọi thứ đều gần.",
+  "h": "Wʌ-nəv ðə θIŋ-zaɪ LAɪK MOHS-tə-BOWʔ LI-vɪŋ HI-rɪz ðÆ-ɾEV-ri-θɪŋ-ɪz KLOHZ"
+ },
+ {
+  "w": "If I had more free time, | I'd probably spend it | reading or going for long walks.",
+  "v": "Nếu có nhiều thời gian rảnh hơn, có lẽ tôi sẽ dành để đọc sách hoặc đi bộ đường dài.",
+  "h": "ə-faɪ həd MOR FREE TAɪM | aɪd PRAA-bli SPEN-dɪʔ REE-dɪŋ-ər GOH-ɪŋ fər LAAŋ WAAKS"
+ },
+ {
+  "w": "My sister and I | used to walk to school together | when we lived in the countryside.",
+  "v": "Chị tôi và tôi từng cùng đi bộ đến trường hồi còn sống ở quê.",
+  "h": "maɪ SI-stə-rə-naɪ YOO-stə WAAK tə SKOOL tə-GE-ðər | WEN wi LIVE-dɪn ðə KʌN-tri-saɪd"
+ },
+ {
+  "w": "We should have booked the tickets a lot earlier, | because now they're almost all sold out.",
+  "v": "Lẽ ra chúng ta nên đặt vé sớm hơn nhiều, vì giờ gần như bán hết rồi.",
+  "h": "wi SHʊ-ɾəv BʊK ðə TI-kɪt-sə LAA-EARLIER | bɪ-kəz NOW ðə-RAAL-mos-TAAL SOHL-DOWT"
+ },
+ {
+  "w": "The teacher asked us to read the first chapter | and answer the questions | before Friday.",
+  "v": "Thầy giáo bảo chúng tôi đọc chương đầu và trả lời các câu hỏi trước thứ Sáu.",
+  "h": "ðə TEE-chə-RÆSK-təs tə REED ðə FERS CHÆP-tə-rə-NÆN-sər ðə KWES-chənz bɪ-FOR FRAɪ-dey"
+ },
+ {
+  "w": "I don't usually eat out, | but there's a small restaurant near my house | that I really like.",
+  "v": "Tôi không hay ăn ngoài, nhưng có một quán nhỏ gần nhà mà tôi rất thích.",
+  "h": "aɪ DOHNʔ YOO-zhə-li-YEE-ɾOWT | bəʔ ðər-zə SMAAL RE-strant NIR maɪ HOWS ðə-ɾaɪ REE-ə-li LAɪK"
+ },
+ {
+  "w": "It's been a long time since I've seen him, | so I'm really looking forward to it.",
+  "v": "Lâu lắm rồi tôi không gặp anh ấy, nên tôi rất mong chờ.",
+  "h": "ɪts bə-nə LAAŋ TAɪM | sɪn-saɪv SEE-nɪm | so-waɪm REE-ə-li Lʊ-kɪŋ FOR-wər-tu-wɪt"
+ },
+ {
+  "w": "Could you send me an email | with all the details | so that I don't forget anything?",
+  "v": "Bạn gửi cho tôi email đầy đủ chi tiết để tôi không quên gì nhé?",
+  "h": "kə-jə SEN mi-yə-NEE-meyl wɪ-ðAAL ðə DEE-teylz | so ðə-ɾaɪ DOHNʔ fər-GE-ɾE-ni-θɪŋ"
+ },
+ {
+  "w": "When we got to the station, | the train had already left, | so we took a taxi.",
+  "v": "Khi chúng tôi đến ga thì tàu đã chạy rồi, nên chúng tôi đi taxi.",
+  "h": "WEN wi GAA-ɾə ðə STAY-shən | ðə TRAYN hə-dal-RE-di LEFT | so-wi Tʊ-kə TÆK-si"
+ },
+ {
+  "w": "A lot of young people in my city | are moving to bigger cities | to find better jobs.",
+  "v": "Nhiều người trẻ ở thành phố tôi đang chuyển đến các thành phố lớn hơn để tìm việc tốt hơn.",
+  "h": "ə LAA-ɾə Yʌŋ PEE-pə-lɪn maɪ SI-ɾi-yər MOO-vɪŋ tə BI-gə-CITIES tə FAɪN BE-ɾər JAABZ"
+ },
+ {
+  "w": "I think it's important to get enough sleep, | especially when you've got exams coming up.",
+  "v": "Tôi nghĩ ngủ đủ giấc là quan trọng, nhất là khi sắp thi.",
+  "h": "aɪ θIŋ-kɪt-sɪm-POR-tən-tə GE-ɾə-NʌF SLEEP | ɪ-SPESH-li WEN yəv GAA-ɾɪg-ZÆMZ Kʌ-mɪŋ-ʌP"
+ },
+ {
+  "w": "She said she'd be here by eight, | but she must have got stuck in traffic.",
+  "v": "Cô ấy nói sẽ có mặt trước tám giờ, nhưng chắc là bị kẹt xe rồi.",
+  "h": "shi SED shid bi HIR baɪ-YAYT | bəʔ shi Mʌ-stəv GAA-STUC-kɪn TRÆ-fɪk"
+ },
+ {
+  "w": "What I'd really like to do | is take a few weeks off | and travel around the country.",
+  "v": "Điều tôi thực sự muốn làm là nghỉ vài tuần và đi du lịch khắp đất nước.",
+  "h": "Wʌ-ɾaɪd REE-ə-li LAɪK tə du-wɪz TAY-kə FYOO WEEK-SAA-fən TRÆ-və-lə-ROWN ðə KʌN-tri"
+ },
+ {
+  "w": "We went to the beach for the weekend, | but it rained | almost the whole time we were there.",
+  "v": "Chúng tôi đi biển cuối tuần, nhưng trời mưa gần như suốt thời gian ở đó.",
+  "h": "wi WEN-tə ðə BEECH fər ðə WEE-kend | bə-ɾɪ-RAINE-DAAL-mos ðə HOHL TAɪM wi wər ðER"
+ },
+ {
+  "w": "If you want to get better at listening, | you have to listen to English | every single day.",
+  "v": "Nếu muốn nghe giỏi hơn, bạn phải nghe tiếng Anh mỗi ngày.",
+  "h": "əf-yə WAA-nə GEʔ BE-ɾə-rəʔ LI-snɪŋ | yə HÆF-tə LI-sən tu-WIŋ-glɪ-SHEV-ri SIŋ-gəl DAY"
+ },
+ {
+  "w": "The best way to get to my house | is to take the number twelve bus | from the station.",
+  "v": "Cách tốt nhất để đến nhà tôi là bắt xe buýt số mười hai từ nhà ga.",
+  "h": "ðə BES WAY tə GE-tə maɪ HOW-sɪz tə TAYK ðə NʌM-bər TWELV BʌS frəm ðə STAY-shən"
+ },
+ {
+  "w": "I'd never tried Japanese food before, | but I really enjoyed it | and I'd like to try it again.",
+  "v": "Trước đây tôi chưa từng ăn đồ Nhật, nhưng tôi rất thích và muốn ăn lại.",
+  "h": "aɪd NE-vər TRAɪD jæ-pə-NEEZ FOOD bɪ-FOR | bə-ɾaɪ REE-ə-li ENYOYE-dɪ-ɾə-naɪd LAɪK tə TRAɪ-yɪ-ɾə-GEN"
+ },
+ {
+  "w": "He told me that he'd been working on the project | for about six months | before it was finished.",
+  "v": "Anh ấy bảo tôi là anh ấy đã làm dự án đó khoảng sáu tháng trước khi nó xong.",
+  "h": "hi TOL mi ðəʔ hid bən WER-kɪŋ-an ðə PRAA-jek fə-rə-BOWʔ SIKS MʌNθS | bɪ-FAW-rɪʔ wəz FI-nɪsht"
+ },
+ {
+  "w": "There's a park near where I live, | and I try to go running there | a few times a week.",
+  "v": "Gần chỗ tôi sống có một công viên, và tôi cố ra đó chạy bộ vài lần một tuần.",
+  "h": "ðər-zə PARK NIR WE-raɪ LIV | ə-naɪ TRAɪ tə GOH Rʌ-nɪŋ ðE-rə FYOO TAɪM-zə WEEK"
+ },
+ {
+  "w": "I can't decide | whether to study abroad next year | or stay here and find a job.",
+  "v": "Tôi chưa quyết được năm sau nên đi du học hay ở lại tìm việc.",
+  "h": "aɪ KÆNʔ dɪ-SAɪD WE-ðər tə STʌ-di-yə-BRAAD NEKS-CHI-rər STAY HI-rən FAɪN-də JAAB"
+ },
+ {
+  "w": "My phone was on silent, | so I didn't realize | that you'd been trying to call me.",
+  "v": "Điện thoại tôi để im lặng nên tôi không biết bạn đã cố gọi cho tôi.",
+  "h": "maɪ FOHN wə-zan SAɪ-lənt | so-waɪ DI-dənʔ REE-ə-laɪz ðə-chəd bən TRAɪ-ɪŋ tə KAAL mi"
+ },
+ {
+  "w": "It's much cheaper to cook at home, | but it takes a lot more time and effort.",
+  "v": "Nấu ở nhà rẻ hơn nhiều, nhưng tốn nhiều thời gian và công sức hơn.",
+  "h": "ɪts Mʌ-CHEAPER tə Kʊ-kəʔ HOHM | bə-ɾɪ-TAYK-sə LAAʔ MOR TAɪ-mə-NE-fərt"
+ },
+ {
+  "w": "Before the test starts, | you'll have some time | to look at the questions in section one.",
+  "v": "Trước khi bài thi bắt đầu, bạn sẽ có ít thời gian để xem câu hỏi phần một.",
+  "h": "bɪ-FOR ðə TES STARTS | yəl həv səm TAɪM tə Lʊ-kəʔ ðə KWES-chən-zɪn SEK-shən WʌN"
+ },
+ {
+  "w": "As soon as I got out of bed, | I realized I'd left my wallet | at my friend's house.",
+  "v": "Vừa ra khỏi giường, tôi nhận ra mình để quên ví ở nhà bạn.",
+  "h": "əz SOO-nə-zaɪ GAA-ɾOW-ɾə BED | aɪ REALIZE-daɪd LEF maɪ WAA-lɪ-ɾəʔ maɪ FRENDZ HOWS"
+ }
+]

@@ -1,0 +1,969 @@
+{
+  "families": [
+    {
+      "id": "pf01",
+      "tail": "-ə-vɪz",
+      "name": "of his",
+      "rule": "Âm /h/ đầu 'his' rụng giữa câu; /v/ của 'of' nối sang /ɪz/ thành cụm đuôi -ə-vɪz. Quen 1 đuôi này là tách được hàng trăm cụm ngay lần nghe đầu.",
+      "yg": [
+        "care of his",
+        "out of his",
+        "part of his"
+      ],
+      "items": [
+        {
+          "w": "My brother takes really good [care of his] bike.",
+          "say": "My brother takes really good care of his bike.",
+          "v": "Anh trai tôi chăm sóc chiếc xe đạp của anh ấy rất kỹ.",
+          "h": "maɪ BRʌ-ðər TAYKS REE-ə-li GʊD KE-rə-vɪz BAɪK"
+        },
+        {
+          "w": "He pulled the keys [out of his] jacket pocket.",
+          "say": "He pulled the keys out of his jacket pocket.",
+          "v": "Anh ấy rút chùm chìa khóa ra khỏi túi áo khoác.",
+          "h": "hi PULLED ðə KEE-ZOW-ɾə-vɪz JÆ-kɪʔ PAA-kɪt"
+        },
+        {
+          "w": "Writing clean tests is [part of his] daily routine.",
+          "say": "Writing clean tests is part of his daily routine.",
+          "v": "Viết test gọn gàng là một phần thói quen hằng ngày của anh ấy.",
+          "h": "RAɪ-ɾɪŋ KLEEN TEST-sɪz PAR-ɾə-vɪz DAY-li ru-TEEN"
+        },
+        {
+          "w": "A close [friend of his] moved to Seattle last year.",
+          "say": "A close friend of his moved to Seattle last year.",
+          "v": "Một người bạn thân của anh ấy đã chuyển tới Seattle năm ngoái.",
+          "h": "ə KLOHZ FREN-də-vɪz MOOV tə SEATTLE LÆS-CHIR"
+        },
+        {
+          "w": "He spent [all of his] savings on that trip.",
+          "say": "He spent all of his savings on that trip.",
+          "v": "Anh ấy tiêu hết tiền tiết kiệm cho chuyến đi đó.",
+          "h": "hi SPEN-TAA-lə-vɪz SAY-vɪŋ-zan ðÆ TRIP"
+        }
+      ]
+    },
+    {
+      "id": "pf02",
+      "tail": "-ə-vər",
+      "name": "of her",
+      "rule": "Âm /h/ của 'her' rụng hoàn toàn khi không nhấn; 'of her' dính thành một đuôi trượt -ə-vər rất nhanh, nghe giống 'ơ-vơ'.",
+      "yg": [
+        "care of her",
+        "most of her",
+        "all of her"
+      ],
+      "items": [
+        {
+          "w": "She still takes [care of her] younger sister after school.",
+          "say": "She still takes care of her younger sister after school.",
+          "v": "Cô ấy vẫn chăm sóc em gái sau giờ học.",
+          "h": "shi STIL TAYKS KE-rə-və-YOUNGER SI-stə-RÆF-tər SKOOL"
+        },
+        {
+          "w": "Hannah spends [most of her] weekends hiking in the hills.",
+          "say": "Hannah spends most of her weekends hiking in the hills.",
+          "v": "Hannah dành hầu hết các cuối tuần để đi leo núi.",
+          "h": "HANNAH SPENDZ MOHS-tə-vər WEE-kendz HAɪ-kɪŋ-ɪn ðə HILZ"
+        },
+        {
+          "w": "I met a [friend of her] mom at the wedding.",
+          "say": "I met a friend of her mom at the wedding.",
+          "v": "Tôi đã gặp một người bạn của mẹ cô ấy ở đám cưới.",
+          "h": "aɪ ME-ɾə FREN-də-vər MAA-məʔ ðə WE-dɪŋ"
+        },
+        {
+          "w": "She laughed at the [top of her] lungs during the show.",
+          "say": "She laughed at the top of her lungs during the show.",
+          "v": "Cô ấy cười hết cỡ suốt buổi diễn.",
+          "h": "shi LAUGHE-dəʔ ðə TAA-pə-vər LʌŋZ Dʊ-rɪŋ ðə SHOH"
+        },
+        {
+          "w": "She packed [all of her] clothes into one small suitcase.",
+          "say": "She packed all of her clothes into one small suitcase.",
+          "v": "Cô ấy nhét toàn bộ quần áo vào một chiếc vali nhỏ.",
+          "h": "shi PÆK-TAA-lə-vər KLOHð-zɪn-tə WʌN SMAAL SOOT-keys"
+        }
+      ]
+    },
+    {
+      "id": "pf03",
+      "tail": "-ə-vəm",
+      "name": "of them",
+      "rule": "Âm /ð/ của 'them' thường rụng sau 'of', gộp lại thành đuôi -ə-vəm ('ơ-vơm') gọn một nhịp; rất dễ nghe sót nếu tai chờ âm /ð/ rõ.",
+      "yg": [
+        "all of them",
+        "most of them",
+        "one of them"
+      ],
+      "items": [
+        {
+          "w": "I checked the emails, and [all of them] looked urgent.",
+          "say": "I checked the emails, and all of them looked urgent.",
+          "v": "Tôi đã xem các email và cái nào trông cũng gấp.",
+          "h": "aɪ CHEK ðə EE-meylz | ə-NAA-lə-və-LOOKE-DER-jənt"
+        },
+        {
+          "w": "We interviewed six candidates, and [most of them] were strong.",
+          "say": "We interviewed six candidates, and most of them were strong.",
+          "v": "Chúng tôi phỏng vấn sáu ứng viên và đa số đều rất khá.",
+          "h": "wi INTERVIEWED SIKS KÆN-dɪ-dəts | ən MOHS-tə-vəm wər STRAAŋ"
+        },
+        {
+          "w": "We tried three local cafes, and [one of them] was amazing.",
+          "say": "We tried three local cafes, and one of them was amazing.",
+          "v": "Chúng tôi thử ba quán cà phê quanh đó và có một quán tuyệt vời.",
+          "h": "wi TRAɪD θREE LOH-kəl kæ-FAYZ | ən Wʌ-nə-vəm wə-zə-MAY-zɪŋ"
+        },
+        {
+          "w": "I called five repair shops, and [none of them] picked up.",
+          "say": "I called five repair shops, and none of them picked up.",
+          "v": "Tôi gọi năm tiệm sửa chữa mà chẳng tiệm nào nghe máy.",
+          "h": "aɪ KAAL FAɪV rɪ-PER SHAAPS | ə-Nʌ-nə-və-PICKE-DʌP"
+        },
+        {
+          "w": "It was tough to get a straight answer [out of them].",
+          "say": "It was tough to get a straight answer out of them.",
+          "v": "Thật khó để moi được câu trả lời thẳng thắn từ họ.",
+          "h": "ɪʔ wəz TʌF tə GE-ɾə STRAY-ɾÆN-sə-ROW-ɾə-vəm"
+        }
+      ]
+    },
+    {
+      "id": "pf04",
+      "tail": "-ə-vɪt / -ə-vəs",
+      "name": "of it / of us",
+      "rule": "Trước nguyên âm 'it' và 'us', âm /v/ của 'of' được giữ nguyên và nối thẳng sang thành -ə-vɪt ('ơ-vịt') và -ə-vəs ('ơ-vơs').",
+      "yg": [
+        "out of it",
+        "tired of it",
+        "all of us"
+      ],
+      "items": [
+        {
+          "w": "I didn't sleep well, so I feel kind of [out of it].",
+          "say": "I didn't sleep well, so I feel kind of out of it.",
+          "v": "Tôi ngủ không ngon nên thấy hơi đơ người.",
+          "h": "aɪ DI-dənʔ SLEEP WEL | so-waɪ FEEL KAɪN-də-VOW-ɾə-vɪt"
+        },
+        {
+          "w": "He complained about the noise because he was [tired of it].",
+          "say": "He complained about the noise because he was tired of it.",
+          "v": "Anh ấy phàn nàn về tiếng ồn vì quá chán ngấy nó rồi.",
+          "h": "hi COMPLAINE-də-BOWʔ ðə NOYZ | bɪ-kə-zi wəz TAɪR-də-vɪt"
+        },
+        {
+          "w": "Making mistakes is just [part of it] when you learn fast.",
+          "say": "Making mistakes is just part of it when you learn fast.",
+          "v": "Mắc lỗi chỉ là một phần của quá trình khi bạn học nhanh.",
+          "h": "MAY-kɪŋ mɪ-STAYK-sɪz JʌS PAR-ɾə-vɪt | WEN yə LERN FÆST"
+        },
+        {
+          "w": "The sudden rain caught [all of us] completely by surprise.",
+          "say": "The sudden rain caught all of us completely by surprise.",
+          "v": "Cơn mưa bất chợt làm tất cả chúng tôi hoàn toàn bất ngờ.",
+          "h": "ðə Sʌ-dən RAYN KAA-ɾAA-lə-vəs kəm-PLEET-li baɪ sər-PRAɪZ"
+        },
+        {
+          "w": "Honestly, [most of us] prefer working remotely twice a week.",
+          "say": "Honestly, most of us prefer working remotely twice a week.",
+          "v": "Thật ra, hầu hết chúng tôi thích làm việc từ xa hai buổi mỗi tuần.",
+          "h": "AA-nɪst-li | MOHS-tə-vəs prɪ-FER WER-kɪŋ rɪ-MOHT-li TWAɪ-sə WEEK"
+        }
+      ]
+    },
+    {
+      "id": "pf05",
+      "tail": "-ɾə / -də",
+      "name": "out of / a lot of / kind of / sort of",
+      "rule": "Trước phụ âm, 'of' rụng /v/ chỉ còn 'ə' và dính vào từ trước: out of -> 'au-đơ', a lot of -> 'ơ-la-đơ', kind of -> 'kai-nơ', cup of -> 'cấp-pơ'. Trước nguyên âm (a lot of other) vẫn giữ /v/.",
+      "yg": [
+        "out of time",
+        "a lot of other",
+        "kind of tired"
+      ],
+      "items": [
+        {
+          "w": "The elevator is [out of order], so let's take the stairs.",
+          "say": "The elevator is out of order, so let's take the stairs.",
+          "v": "Thang máy bị hỏng rồi, mình đi thang bộ nhé.",
+          "h": "ði-YE-lə-vey-ɾə-rɪ ZOW-ɾə-VOR-dər | so lets TAYK ðə STERZ"
+        },
+        {
+          "w": "We ran [out of time] before we finished the last section.",
+          "say": "We ran out of time before we finished the last section.",
+          "v": "Chúng tôi hết giờ trước khi làm xong phần cuối.",
+          "h": "wi RA-NOW-ɾə TAɪM | bɪ-FOR wi FI-nɪsht ðə LÆS SEK-shən"
+        },
+        {
+          "w": "There are [a lot of other] options we should look into.",
+          "say": "There are a lot of other options we should look into.",
+          "v": "Còn rất nhiều lựa chọn khác mà chúng ta nên tìm hiểu.",
+          "h": "ðE-rə-rə LAA-ɾə-Vʌ-ðə-RAAP-shənz wi shəd Lʊ-KIN-tu"
+        },
+        {
+          "w": "I'm [kind of tired] today, so I might head home early.",
+          "say": "I'm kind of tired today, so I might head home early.",
+          "v": "Hôm nay tôi hơi mệt nên chắc sẽ về nhà sớm.",
+          "h": "aɪm KAɪN-də TAɪR tə-DAY | so-waɪ MAɪʔ HED HOH-MER-li"
+        },
+        {
+          "w": "Let's grab [a cup of coffee] right before the morning standup.",
+          "say": "Let's grab a cup of coffee right before the morning standup.",
+          "v": "Đi làm một ly cà phê ngay trước buổi họp đứng sáng nhé.",
+          "h": "let-GRA-bə Kʌ-pə KAA-fi RAɪT | bɪ-FOR ðə MOR-nɪŋ-STANDUP"
+        }
+      ]
+    },
+    {
+      "id": "pf06",
+      "tail": "-ɪm / -ər / -ɪz / -i",
+      "name": "H-dropping (him / her / his / he)",
+      "rule": "Khi he, him, his, her không nhấn giữa câu, âm /h/ rụng và phụ âm trước nối thẳng vào: tell him -> 'te-lɪm', give her -> 'gi-vər', did he -> 'di-ɾi'.",
+      "yg": [
+        "tell him",
+        "give her",
+        "did he"
+      ],
+      "items": [
+        {
+          "w": "Please [tell him] the client pushed the meeting to Thursday.",
+          "say": "Please tell him the client pushed the meeting to Thursday.",
+          "v": "Nhờ bạn báo anh ấy là khách hàng dời cuộc họp sang thứ Năm.",
+          "h": "PLEEZ TE-lɪm ðə KLAɪ-ən-PUSHED ðə MEE-ɾɪŋ tə θERZ-dey"
+        },
+        {
+          "w": "Could you [give her] a quick call before noon today?",
+          "say": "Could you give her a quick call before noon today?",
+          "v": "Bạn gọi nhanh cho cô ấy trước trưa nay được không?",
+          "h": "kə-jə GI-və-rə KWI KAAL bɪ-FOR NOON tə-DAY"
+        },
+        {
+          "w": "Go [ask him] where he saved the latest backup file.",
+          "say": "Go ask him where he saved the latest backup file.",
+          "v": "Qua hỏi anh ấy xem đã lưu file sao lưu mới nhất ở đâu.",
+          "h": "GO-WÆS-kɪm WE-ri SAVED ðə LATES BÆ-kʌp FAɪL"
+        },
+        {
+          "w": "Wait, [did he] really finish the whole migration by himself?",
+          "say": "Wait, did he really finish the whole migration by himself?",
+          "v": "Khoan đã, anh ấy thật sự tự làm xong toàn bộ đợt chuyển dữ liệu à?",
+          "h": "WAYT | dɪ-di REE-ə-li FI-nɪsh ðə HOHL maɪ-GRAY-shən baɪ hɪm-SELF"
+        },
+        {
+          "w": "Remind David to [take his] charger before locking the office.",
+          "say": "Remind David to take his charger before locking the office.",
+          "v": "Nhắc David cầm theo cục sạc trước khi khóa cửa văn phòng nhé.",
+          "h": "rɪ-MAɪN DAY-vɪ-tə TAY-kɪz CHAR-jər | bɪ-FOR LAA-kɪŋ ði-YAA-fɪs"
+        }
+      ]
+    },
+    {
+      "id": "pf07",
+      "tail": "-əv / -ə",
+      "name": "Modal + have (should've / would've / could've / must've / might've)",
+      "rule": "'have' sau động từ khuyết thiếu mất /h/, rút thành -əv hoặc chỉ còn 'ə' (should've = 'shu-đơv', must've = 'mơs-tơv'). Nghe đuôi 'ơv / ơ' trước V3 là cụm modal + have.",
+      "yg": [
+        "should have",
+        "would have",
+        "must have"
+      ],
+      "items": [
+        {
+          "w": "We [should've] checked the logs before restarting the server.",
+          "say": "We should've checked the logs before restarting the server.",
+          "v": "Lẽ ra chúng ta nên kiểm tra log trước khi khởi động lại máy chủ.",
+          "h": "wi SHʊ-ɾəv CHEK ðə LAAGZ | bɪ-FOR ri-STAR-tɪŋ ðə SER-vər"
+        },
+        {
+          "w": "I [would've] joined you for lunch, but I was stuck on a call.",
+          "say": "I would've joined you for lunch, but I was stuck on a call.",
+          "v": "Đáng lẽ tôi đã đi ăn trưa với bạn, nhưng bị kẹt cuộc gọi.",
+          "h": "aɪ Wʊ-ɾə-YOINE-jə fər LʌNCH | bə-ɾaɪ wə-STUC-ka-nə KAAL"
+        },
+        {
+          "w": "She [could've] taken the express train and saved twenty minutes.",
+          "say": "She could've taken the express train and saved twenty minutes.",
+          "v": "Cô ấy đáng lẽ đã có thể đi tàu nhanh để tiết kiệm hai mươi phút.",
+          "h": "shi Kʊ-ɾəv TAY-kən ði-yɪk-SPRES TRAY-nə-SAVE TWE-ni MI-nəts"
+        },
+        {
+          "w": "Someone [must've] left the back window open all night long.",
+          "say": "Someone must've left the back window open all night long.",
+          "v": "Chắc ai đó đã để cửa sổ sau mở suốt cả đêm.",
+          "h": "SʌM-wʌn Mʌ-stəv LEF ðə BÆK WIN-do-WOH-pə-NAAL NAɪʔ LAAŋ"
+        },
+        {
+          "w": "I [might've] typed the wrong street number on the delivery form.",
+          "say": "I might've typed the wrong street number on the delivery form.",
+          "v": "Có thể tôi đã gõ nhầm số nhà trên đơn giao hàng.",
+          "h": "aɪ MAɪ-ɾə-TYPED ðə RAAŋ STREEʔ NʌM-bə-ran ðə dɪ-LI-vər-i FORM"
+        }
+      ]
+    },
+    {
+      "id": "pf08",
+      "tail": "-əm / -əs",
+      "name": "them / us weak",
+      "rule": "'them' không nhấn mất âm /ð/ thành -əm ('ơm') dính liền vào động từ; 'us' rút thành -əs ('ơs') nối với phụ âm đứng trước: tell them -> 'te-lơm', helps us -> 'help-sơs'.",
+      "yg": [
+        "tell them",
+        "ask them",
+        "with us"
+      ],
+      "items": [
+        {
+          "w": "You should [tell them] the bad news as soon as possible.",
+          "say": "You should tell them the bad news as soon as possible.",
+          "v": "Bạn nên báo tin xấu đó cho họ càng sớm càng tốt.",
+          "h": "yə shə-TE-ləm ðə BÆD NOO-zəz SOO-nəz PAA-sə-bəl"
+        },
+        {
+          "w": "Let's [get them] some cold drinks while they wait outside.",
+          "say": "Let's get them some cold drinks while they wait outside.",
+          "v": "Để mình lấy cho họ ít nước mát trong lúc họ chờ bên ngoài.",
+          "h": "lets GE-ɾəm səm KOHL DRIŋKS | waɪl ðey WAY-ɾowt-SAɪD"
+        },
+        {
+          "w": "Did you [ask them] whether parking is free on Sundays?",
+          "say": "Did you ask them whether parking is free on Sundays?",
+          "v": "Bạn đã hỏi họ xem Chủ nhật có miễn phí gửi xe không chưa?",
+          "h": "dɪ-jə ÆS-kəm WE-ðər PAR-kɪŋ-ɪz FREE-yan SʌN-deyz"
+        },
+        {
+          "w": "This dashboard [helps us] spot slow queries in seconds.",
+          "say": "This dashboard helps us spot slow queries in seconds.",
+          "v": "Bảng điều khiển này giúp chúng tôi phát hiện truy vấn chậm trong vài giây.",
+          "h": "ðɪs DÆSH-bawrd HELP-sə-SPAAʔ SLOH QUERIE-sɪn SE-kəndz"
+        },
+        {
+          "w": "Feel free to come [with us] if you finish early tonight.",
+          "say": "Feel free to come with us if you finish early tonight.",
+          "v": "Tối nay nếu xong sớm thì cứ thoải mái đi cùng bọn mình nhé.",
+          "h": "FEEL FREE tə KʌM wɪ-ðəs | əf-yə FI-nɪ-SHER-li tə-NAɪT"
+        }
+      ]
+    },
+    {
+      "id": "pf09",
+      "tail": "-ɾ-",
+      "name": "Flap T + linking",
+      "rule": "Trong giọng Mỹ, âm /t/ kẹp giữa hai nguyên âm (kể cả qua ranh giới từ) biến thành âm vỗ lưỡi /ɾ/ giống 'đ' nhẹ: get it -> 'ge-địt', put it on -> 'pu-đi-đon', not at all -> 'na-đơ-đol'.",
+      "yg": [
+        "put it on",
+        "not at all",
+        "a bit of"
+      ],
+      "items": [
+        {
+          "w": "Take your time, and you'll [get it] right on the next try.",
+          "say": "Take your time, and you'll get it right on the next try.",
+          "v": "Cứ từ từ, lần thử tiếp theo bạn sẽ làm đúng thôi.",
+          "h": "TAYK yər TAɪM | ən yəl GE-ɾɪʔ RAɪ-ɾan ðə NEKS TRAɪ"
+        },
+        {
+          "w": "It's freezing outside, so grab your coat and [put it on].",
+          "say": "It's freezing outside, so grab your coat and put it on.",
+          "v": "Ngoài trời lạnh cóng, lấy áo khoác mặc vào đi.",
+          "h": "ɪts FREE-zɪŋ-owt-SAɪD | so GRAB yər KOH-ɾən Pʊ-ɾɪ-ɾAAN"
+        },
+        {
+          "w": "[What a great] idea to host the workshop online this month!",
+          "say": "What a great idea to host the workshop online this month!",
+          "v": "Thật là một ý tưởng tuyệt vời khi tổ chức hội thảo trực tuyến tháng này!",
+          "h": "Wʌ-ɾə GRAY-ɾaɪ-DEE-ə tə HOHS ðə WERK-sha-PAAN-laɪn ðɪs MʌNθ"
+        },
+        {
+          "w": "Are you busy right now? No, [not at all], come on in.",
+          "say": "Are you busy right now? No, not at all, come on in.",
+          "v": "Bây giờ bạn có bận không? Không hề đâu, cứ vào đi.",
+          "h": "ər yə BI-zi RAɪʔ NOW | NOH | NAA-ɾə-ɾAAL | Kʌ-ma-NIN"
+        },
+        {
+          "w": "We still have [a bit of] room left in the trunk.",
+          "say": "We still have a bit of room left in the trunk.",
+          "v": "Trong cốp xe vẫn còn dư một chút chỗ.",
+          "h": "wi STIL hə-və BI-ɾəv ROOM LEF-tɪn ðə TRʌŋK"
+        }
+      ]
+    },
+    {
+      "id": "pf10",
+      "tail": "-dʒə / -tʃə",
+      "name": "Palatalization + you/your",
+      "rule": "Khi /d/ gặp /j/ (you/your) biến thành /dʒ/ ('gi'): did you -> 'di-ju', would you -> 'wu-ju'. Khi /t/ gặp /j/ biến thành /tʃ/ ('ch'): don't you -> 'dôn-chu', put your -> 'pu-chơ'.",
+      "yg": [
+        "did you",
+        "would you",
+        "don't you"
+      ],
+      "items": [
+        {
+          "w": "Hey, [did you] hear back from the recruiter yet?",
+          "say": "Hey, did you hear back from the recruiter yet?",
+          "v": "Này, bạn đã nhận được phản hồi từ nhà tuyển dụng chưa?",
+          "h": "HAY | dɪ-jə HIR BÆK frəm ðə rɪ-KROO-tər YET"
+        },
+        {
+          "w": "[Would you] mind turning the volume down a little bit?",
+          "say": "Would you mind turning the volume down a little bit?",
+          "v": "Bạn có phiền vặn nhỏ âm lượng xuống một chút không?",
+          "h": "wə-jə MAɪN TER-nɪŋ ðə VAAL-yum DOW-nə LI-ɾəl BIT"
+        },
+        {
+          "w": "[Could you] drop me off near the main station?",
+          "say": "Could you drop me off near the main station?",
+          "v": "Bạn thả tôi xuống gần nhà ga chính được không?",
+          "h": "kə-jə DRAAP mi-YAAF NIR ðə MAYN STAY-shən"
+        },
+        {
+          "w": "Why [don't you] take a short break and stretch your legs?",
+          "say": "Why don't you take a short break and stretch your legs?",
+          "v": "Sao bạn không nghỉ một lát rồi đứng lên duỗi chân đi?",
+          "h": "WAɪ DOHN-chə TAY-kə SHORT BRAY-kən STRECH yər LEGZ"
+        },
+        {
+          "w": "Just [put your] bag under the seat in front of you.",
+          "say": "Just put your bag under the seat in front of you.",
+          "v": "Cứ để túi của bạn dưới gầm ghế phía trước nhé.",
+          "h": "JʌS Pʊ-chər BÆ-GʌN-dər ðə SEE-ɾɪn FRʌN-təv-yə"
+        }
+      ]
+    },
+    {
+      "id": "pf11",
+      "tail": "-nə / -tə",
+      "name": "Conversational reductions",
+      "rule": "Các cụm động từ + 'to' nói nhanh co thành một khối liền: going to -> 'gonna', want to -> 'wanna', have to -> 'hafta', used to -> 'useta', supposed to -> 'sposta'. Chữ viết đầy đủ nhưng tai phải bắt đúng dạng rút gọn.",
+      "yg": [
+        "going to",
+        "have to",
+        "supposed to"
+      ],
+      "items": [
+        {
+          "w": "I'm [going to] grab some groceries on my way back home.",
+          "say": "I'm going to grab some groceries on my way back home.",
+          "v": "Trên đường về nhà tôi sẽ ghé mua ít đồ tạp hóa.",
+          "h": "aɪm Gʌ-nə GRAB səm GROHS-ri-zan maɪ WAY BÆK HOHM"
+        },
+        {
+          "w": "Do you [want to] split a taxi to the airport tomorrow?",
+          "say": "Do you want to split a taxi to the airport tomorrow?",
+          "v": "Ngày mai bạn có muốn đi chung taxi ra sân bay không?",
+          "h": "də yə WAA-nə SPLI-ɾə TÆK-si tə ði-YER-pawr tə-MAW-ro"
+        },
+        {
+          "w": "We [have to] submit the final invoice before five o'clock.",
+          "say": "We have to submit the final invoice before five o'clock.",
+          "v": "Chúng ta phải nộp hóa đơn cuối cùng trước năm giờ.",
+          "h": "wi HÆF-tə səb-MIʔ ðə FAɪ-nə-LIN-voys bɪ-FOR FAɪ-və-KLAAK"
+        },
+        {
+          "w": "I [used to] commute an hour each way before switching jobs.",
+          "say": "I used to commute an hour each way before switching jobs.",
+          "v": "Trước khi đổi việc, tôi từng đi làm mất cả tiếng mỗi chiều.",
+          "h": "aɪ YOO-stə kə-MYOO-ɾə-NOW-REECH WAY bɪ-FOR SWI-chɪŋ JAABZ"
+        },
+        {
+          "w": "The new metro line is [supposed to] open later this year.",
+          "say": "The new metro line is supposed to open later this year.",
+          "v": "Tuyến tàu điện ngầm mới dự kiến sẽ khai trương vào cuối năm nay.",
+          "h": "ðə NOO ME-tro LAɪ-nɪz sə-POH-stə OH-pən LAY-ɾər ðɪ-SHIR"
+        }
+      ]
+    },
+    {
+      "id": "pf12",
+      "tail": "-tə- / -bə- / əz-",
+      "name": "Hyphenated compounds & fixed links",
+      "rule": "Các cụm cố định nối bằng từ chức năng (to, by, it, as) được đọc liền mạch thành một khối nhịp duy nhất với từ nối rút về âm 'ə', không ngắt giữa từng từ.",
+      "yg": [
+        "up to date",
+        "face to face",
+        "step by step"
+      ],
+      "items": [
+        {
+          "w": "We turned the spare room into a [do-it-yourself] home studio.",
+          "say": "We turned the spare room into a do-it-yourself home studio.",
+          "v": "Chúng tôi biến phòng trống thành một phòng thu tự làm tại nhà.",
+          "h": "wi TURNED ðə SPER ROO-mɪn-tə ə DOO-wɪ-chʊr-SELF HOHM STOO-di-o"
+        },
+        {
+          "w": "Make sure your passport is [up-to-date] before booking international flights.",
+          "say": "Make sure your passport is up-to-date before booking international flights.",
+          "v": "Hãy chắc chắn hộ chiếu còn hạn trước khi đặt vé bay quốc tế.",
+          "h": "MAYK SHʊR yər PÆ-spawr-ɾɪ-ZʌP-tə-DAYT | bɪ-FOR Bʊ-kɪŋ-ɪn-ɾər-NÆ-shə-nəl FLAɪTS"
+        },
+        {
+          "w": "Some tough decisions are much easier to handle [face-to-face].",
+          "say": "Some tough decisions are much easier to handle face-to-face.",
+          "v": "Một số quyết định khó khăn sẽ dễ xử lý hơn nhiều khi gặp trực tiếp.",
+          "h": "səm TʌF dɪ-SI-zhən-zər Mʌ-EASIER tə HÆN-dəl FAYS-tə-FAYS"
+        },
+        {
+          "w": "The guide walks you through the setup [step-by-step] with screenshots.",
+          "say": "The guide walks you through the setup step-by-step with screenshots.",
+          "v": "Tài liệu hướng dẫn bạn cài đặt từng bước một kèm ảnh chụp màn hình.",
+          "h": "ðə GAɪD WAAK-shə θROO ðə SETUP STEP-baɪ-STEP wɪ-SCREENSHOTS"
+        },
+        {
+          "w": "She typed the notes [as fast as] she possibly could.",
+          "say": "She typed the notes as fast as she possibly could.",
+          "v": "Cô ấy gõ ghi chú nhanh hết mức có thể.",
+          "h": "shi TYPED ðə NAAT-səz FÆS-təz shi PAA-sə-bli KʊD"
+        }
+      ]
+    },
+    {
+      "id": "pf13",
+      "tail": "-nʔ / kən vs kænt",
+      "name": "can / can't & n't glottal",
+      "rule": "Trước phụ âm, âm /t/ ở đuôi -n't không bật ra mà bị chặn lại ở cổ họng (glottal stop /ʔ/). Phân biệt can / can't bằng nhịp và nguyên âm: 'can' yếu lướt ('cơn'), 'can't' nhấn rõ ('kenʔ').",
+      "yg": [
+        "I can't get",
+        "didn't see",
+        "don't want"
+      ],
+      "items": [
+        {
+          "w": "[I can go] tonight, but [I can't get] there before eight.",
+          "say": "I can go tonight, but I can't get there before eight.",
+          "v": "Tối nay tôi đi được, nhưng không thể tới đó trước tám giờ.",
+          "h": "aɪ kən GOH tə-NAɪT | bə-ɾaɪ KÆNʔ GEʔ ðER bɪ-FAW-RAYT"
+        },
+        {
+          "w": "I [don't want] to rush this release without proper testing.",
+          "say": "I don't want to rush this release without proper testing.",
+          "v": "Tôi không muốn vội vã phát hành bản này khi chưa kiểm thử kỹ.",
+          "h": "aɪ DOHNʔ WAA-nə RʌSH ðɪs rɪ-LEES wɪ-ðOWʔ PRAA-pər TE-stɪŋ"
+        },
+        {
+          "w": "He said he [won't come] if the storm gets worse tonight.",
+          "say": "He said he won't come if the storm gets worse tonight.",
+          "v": "Anh ấy bảo sẽ không tới nếu tối nay bão mạnh lên.",
+          "h": "hi SE-di WOHNʔ KʌM | əf ðə STORM GETS WERS tə-NAɪT"
+        },
+        {
+          "w": "Sorry, I [didn't see] your message until after the demo.",
+          "say": "Sorry, I didn't see your message until after the demo.",
+          "v": "Xin lỗi nhé, sau buổi demo tôi mới thấy tin nhắn của bạn.",
+          "h": "SAW-ri | aɪ DI-dənʔ SEE yər ME-sɪj | ən-TI-LÆF-tər ðə DEMO"
+        },
+        {
+          "w": "That tiny umbrella [isn't going] to survive this heavy wind.",
+          "say": "That tiny umbrella isn't going to survive this heavy wind.",
+          "v": "Cái ô bé xíu đó không chịu nổi trận gió mạnh này đâu.",
+          "h": "ðÆ TAɪ-ni-yʌm-BRE-lə I-zənʔ Gʌ-nə sər-VAɪV ðɪs HE-vi WIND"
+        }
+      ]
+    },
+    {
+      "id": "pf14",
+      "tail": "self-correct",
+      "name": "IELTS Part 1-2 Self-corrections",
+      "rule": "Bẫy kinh điển nhất IELTS Part 1-2: người nói đọc thông tin cũ trước rồi lập tức sửa lại sau tín hiệu 'Actually, no', 'Sorry, I meant', 'Wait a second', 'Make that', 'On second thought'. Nghe thấy tín hiệu này là gạch bỏ đáp án trước ngay.",
+      "yg": [
+        "Sorry, I meant",
+        "Make that",
+        "On second thought"
+      ],
+      "items": [
+        {
+          "w": "The class starts at nine. [Actually, no], it moved to nine thirty.",
+          "say": "The class starts at nine. Actually, no, it moved to nine thirty.",
+          "v": "Lớp học bắt đầu lúc chín giờ. À không, đổi sang chín giờ rưỡi rồi.",
+          "h": "ðə KLÆS START-səʔ NAɪN | ÆK-chə-li | NOH | ɪʔ MOOV tə NAɪN θER-ɾi"
+        },
+        {
+          "w": "We need fifteen chairs. [Sorry, I meant] fifty for the main hall.",
+          "say": "We need fifteen chairs. Sorry, I meant fifty for the main hall.",
+          "v": "Chúng tôi cần mười lăm cái ghế. Xin lỗi, ý tôi là năm mươi cái cho hội trường chính.",
+          "h": "wi NEED fɪf-TEEN CHERZ | SAW-ri | aɪ MEANT FIF-ti fər ðə MAYN HAAL"
+        },
+        {
+          "w": "[Wait a second], that's last month's schedule, not the updated one.",
+          "say": "Wait a second, that's last month's schedule, not the updated one.",
+          "v": "Khoan đã, đó là lịch tháng trước, không phải bản mới cập nhật.",
+          "h": "WAY-ɾə SE-kənd | ðÆTS LÆS MʌNθS SKE-jul | NAAʔ ðə UPDATED WʌN"
+        },
+        {
+          "w": "Put me down for two tickets. Actually, [make that] three adults.",
+          "say": "Put me down for two tickets. Actually, make that three adults.",
+          "v": "Đặt cho tôi hai vé nhé. À thôi, đổi thành ba vé người lớn đi.",
+          "h": "Pʊʔ mi DOWN fər TOO TI-kɪts | ÆK-chə-li | MAYK ðəʔ θREE-yə-DʌLTS"
+        },
+        {
+          "w": "Let's book the window table. [On second thought], the patio is quieter.",
+          "say": "Let's book the window table. On second thought, the patio is quieter.",
+          "v": "Mình đặt bàn gần cửa sổ nhé. Nghĩ lại thì ngoài sân yên tĩnh hơn.",
+          "h": "lets BʊK ðə WIN-do TAY-bəl | an SE-kən θAAT | ðə PATI-oɪ-QUIETER"
+        }
+      ]
+    },
+    {
+      "id": "pf15",
+      "tail": "signpost",
+      "name": "IELTS Part 3-4 Signposting & Contrast",
+      "rule": "Trong IELTS Part 3-4, các cụm chuyển ý như 'On the other hand', 'As a result', 'In terms of', 'Having said that', 'For instance' bị nói lướt rất nhanh nhưng lại là biển báo chỉ thẳng vào đáp án hoặc cú đảo chiều quan điểm.",
+      "yg": [
+        "On the other hand",
+        "Having said that",
+        "In terms of"
+      ],
+      "items": [
+        {
+          "w": "[On the other hand], solar panels still cost a lot upfront.",
+          "say": "On the other hand, solar panels still cost a lot upfront.",
+          "v": "Mặt khác, tấm pin mặt trời vẫn tốn chi phí lắp đặt ban đầu khá cao.",
+          "h": "an ði-Yʌ-ðər HÆND | SOH-lər PÆ-nəlz STIL KAAS-tə LAA-ɾʌp-FRʌNT"
+        },
+        {
+          "w": "[As a result], local fish populations dropped sharply over five years.",
+          "say": "As a result, local fish populations dropped sharply over five years.",
+          "v": "Kết quả là, quần thể cá địa phương giảm mạnh trong năm năm.",
+          "h": "ə-zə rɪ-ZʌLT | LOH-kəl FISH pa-pyə-LAY-shən-DROPPED SHAR-pli-YOH-vər FAɪV YIRZ"
+        },
+        {
+          "w": "[In terms of] speed, the new rail line beats driving easily.",
+          "say": "In terms of speed, the new rail line beats driving easily.",
+          "v": "Xét về tốc độ, tuyến đường sắt mới bỏ xa việc lái xe.",
+          "h": "ɪn TERM-zəv SPEED | ðə NOO RAIL LAɪN BEETS DRAɪ-vɪŋ-EE-zə-li"
+        },
+        {
+          "w": "[Having said that], the survey sample was still quite small.",
+          "say": "Having said that, the survey sample was still quite small.",
+          "v": "Tuy nói vậy, mẫu khảo sát đó vẫn còn khá nhỏ.",
+          "h": "HÆ-vɪŋ SED ðÆT | ðə SER-vey SÆM-pəl wəz STIL KWAɪʔ SMAAL"
+        },
+        {
+          "w": "[For instance], several coastal towns now ban single-use plastic bags.",
+          "say": "For instance, several coastal towns now ban single-use plastic bags.",
+          "v": "Chẳng hạn, nhiều thị trấn ven biển hiện đã cấm túi ni-lông dùng một lần.",
+          "h": "fə-RIN-stəns | SEV-rəl KOH-stəl TOWNZ NOW BÆN sɪŋ-gəl-YOOS PLÆ-stɪk BÆGZ"
+        }
+      ]
+    }
+  ],
+  "weak_pairs": [
+    {
+      "id": "wp01",
+      "name": "of his / of her",
+      "labels": [
+        "of his (-ə-vɪz)",
+        "of her (-ə-vər)"
+      ],
+      "tip": "Cả hai đều rụng /h/ và nối /v/. Đừng tìm âm /h/, hãy nghe đuôi: /ɪz/ (xì nhẹ) là his, /ər/ (cong lưỡi) là her.",
+      "items": [
+        [
+          "They took care of his dog.",
+          "They took care of her dog."
+        ],
+        [
+          "He walked out of his room.",
+          "He walked out of her room."
+        ],
+        [
+          "That's part of his plan.",
+          "That's part of her plan."
+        ],
+        [
+          "I read most of his notes.",
+          "I read most of her notes."
+        ],
+        [
+          "We saw all of his work.",
+          "We saw all of her work."
+        ]
+      ],
+      "hs": [
+        [
+          "ðey Tʊ KE-rə-vɪz DAAG",
+          "ðey Tʊ KE-rə-vər DAAG"
+        ],
+        [
+          "hi WALKE-DOW-ɾə-vɪz ROOM",
+          "hi WALKE-DOW-ɾə-vər ROOM"
+        ],
+        [
+          "ðÆTS PAR-ɾə-vɪz PLÆN",
+          "ðÆTS PAR-ɾə-vər PLÆN"
+        ],
+        [
+          "aɪ REED MOHS-tə-vɪz NAATS",
+          "aɪ REED MOHS-tə-vər NAATS"
+        ],
+        [
+          "wi SAA AA-lə-vɪz WERK",
+          "wi SAA AA-lə-vər WERK"
+        ]
+      ]
+    },
+    {
+      "id": "wp02",
+      "name": "of his / of us",
+      "labels": [
+        "of his (-ə-vɪz)",
+        "of us (-ə-vəs)"
+      ],
+      "tip": "Khung câu giống hệt nhau để luyện tai thuần: nghe nguyên âm /ɪ/ + /z/ rung cho 'of his' đối lập với /ə/ + /s/ xì nhẹ cho 'of us'.",
+      "items": [
+        [
+          "All of his are here.",
+          "All of us are here."
+        ],
+        [
+          "Most of his were ready.",
+          "Most of us were ready."
+        ],
+        [
+          "Some of his got lost.",
+          "Some of us got lost."
+        ],
+        [
+          "Two of his are missing.",
+          "Two of us are missing."
+        ],
+        [
+          "None of his are on the list.",
+          "None of us are on the list."
+        ]
+      ],
+      "hs": [
+        [
+          "AA-lə-vɪ-zər HIR",
+          "AA-lə-və-sər HIR"
+        ],
+        [
+          "MOHS-tə-vɪz wər RE-di",
+          "MOHS-tə-vəs wər RE-di"
+        ],
+        [
+          "sə-mə-vɪz GAAʔ LAAST",
+          "sə-mə-vəs GAAʔ LAAST"
+        ],
+        [
+          "TOO-wə-vɪ-zər MI-sɪŋ",
+          "TOO-wə-və-sər MI-sɪŋ"
+        ],
+        [
+          "Nʌ-nə-vɪ-zə-ran ðə LIST",
+          "Nʌ-nə-və-sə-ran ðə LIST"
+        ]
+      ]
+    },
+    {
+      "id": "wp03",
+      "name": "him / them",
+      "labels": [
+        "him (-ɪm)",
+        "them (-əm)"
+      ],
+      "tip": "'him' rụng /h/ thành -ɪm, 'them' rụng /ð/ thành -əm. Tập trung nghe màu nguyên âm ngắn trước /m/: 'im' cao và gọn hơn 'ơm'.",
+      "items": [
+        [
+          "Tell him right now.",
+          "Tell them right now."
+        ],
+        [
+          "Ask him again later.",
+          "Ask them again later."
+        ],
+        [
+          "Call him back soon.",
+          "Call them back soon."
+        ],
+        [
+          "Give him a minute.",
+          "Give them a minute."
+        ],
+        [
+          "I saw him over there.",
+          "I saw them over there."
+        ]
+      ],
+      "hs": [
+        [
+          "TE-lɪm RAɪʔ NOW",
+          "TE-ləm RAɪʔ NOW"
+        ],
+        [
+          "ÆS-kɪ-mə-GEN LAY-ɾər",
+          "ÆS-kə-mə-GEN LAY-ɾər"
+        ],
+        [
+          "KAA-lɪm BÆK SOON",
+          "KAA-ləm BÆK SOON"
+        ],
+        [
+          "GI-vɪ-mə MI-nɪt",
+          "GI-və-mə MI-nɪt"
+        ],
+        [
+          "aɪ SAA ɪ-MOH-vər ðER",
+          "aɪ SAA ðə-MOH-vər ðER"
+        ]
+      ]
+    },
+    {
+      "id": "wp04",
+      "name": "can / can't",
+      "labels": [
+        "can (kən yếu)",
+        "can't (kænʔ nhấn)"
+      ],
+      "tip": "Đừng chờ âm /t/ bật ra ở 'can't'! Trong giọng Mỹ, 'can' bị nén rất nhanh ('cơn') nhường trọng âm cho động từ, còn 'can't' đọc rõ 'ken' và khựng nhẹ ở cổ họng.",
+      "items": [
+        [
+          "I can come on Monday.",
+          "I can't come on Monday."
+        ],
+        [
+          "She can drive to work.",
+          "She can't drive to work."
+        ],
+        [
+          "We can finish by five.",
+          "We can't finish by five."
+        ],
+        [
+          "He can meet us today.",
+          "He can't meet us today."
+        ],
+        [
+          "They can hear the guide.",
+          "They can't hear the guide."
+        ]
+      ],
+      "hs": [
+        [
+          "aɪ kən Kʌ-man MʌN-dey",
+          "aɪ KÆNʔ Kʌ-man MʌN-dey"
+        ],
+        [
+          "shi kən DRAɪV tə WERK",
+          "shi KÆNʔ DRAɪV tə WERK"
+        ],
+        [
+          "wi kən FI-nɪsh baɪ FAɪV",
+          "wi KÆNʔ FI-nɪsh baɪ FAɪV"
+        ],
+        [
+          "hi kən MEE-ɾəs tə-DAY",
+          "hi KÆNʔ MEE-ɾəs tə-DAY"
+        ],
+        [
+          "ðey kən HIR ðə GAɪD",
+          "ðey KÆNʔ HIR ðə GAɪD"
+        ]
+      ]
+    },
+    {
+      "id": "wp05",
+      "name": "would've / wouldn't",
+      "labels": [
+        "would've (-dəv)",
+        "wouldn't (-dənʔ)"
+      ],
+      "tip": "Động từ đứng sau giữ nguyên hình thức nên không đoán theo ngữ pháp được: nghe đuôi /v/ nhẹ ở 'would've' khác với mũi /n/ + khựng cổ họng ở 'wouldn't'.",
+      "items": [
+        [
+          "I would've let him go.",
+          "I wouldn't let him go."
+        ],
+        [
+          "She would've put it back.",
+          "She wouldn't put it back."
+        ],
+        [
+          "He would've quit that job.",
+          "He wouldn't quit that job."
+        ],
+        [
+          "We would've cut the cost.",
+          "We wouldn't cut the cost."
+        ],
+        [
+          "They would've shut it down.",
+          "They wouldn't shut it down."
+        ]
+      ],
+      "hs": [
+        [
+          "aɪ Wʊ-ɾəv LE-ɾɪm GOH",
+          "aɪ Wʊ-dənʔ LE-ɾɪm GOH"
+        ],
+        [
+          "shi Wʊ-ɾəv Pʊ-ɾɪʔ BÆK",
+          "shi Wʊ-dənʔ Pʊ-ɾɪʔ BÆK"
+        ],
+        [
+          "hi Wʊ-ɾəv KWIʔ ðəʔ JAAB",
+          "hi Wʊ-dənʔ KWIʔ ðəʔ JAAB"
+        ],
+        [
+          "wi Wʊ-ɾəv Kʌʔ ðə KAAST",
+          "wi Wʊ-dənʔ Kʌʔ ðə KAAST"
+        ],
+        [
+          "ðey Wʊ-ɾəv SHʌ-ɾɪʔ DOWN",
+          "ðey Wʊ-dənʔ SHʌ-ɾɪʔ DOWN"
+        ]
+      ]
+    },
+    {
+      "id": "wp06",
+      "name": "has ('s) + V3 / Past simple",
+      "labels": [
+        "'s + V3 (có -z/-s)",
+        "Past simple (không có)"
+      ],
+      "tip": "Trợ động từ 'has' rút chỉ còn một tiếng xì /z/ hoặc /s/ rất mảnh dính ngay sau chủ ngữ. Rèn tai bắt tiếng xì nhỏ này để phân biệt thì hiện tại hoàn thành với quá khứ đơn.",
+      "items": [
+        [
+          "He's lived here for a year.",
+          "He lived here for a year."
+        ],
+        [
+          "She's worked at the bank.",
+          "She worked at the bank."
+        ],
+        [
+          "It's rained all week.",
+          "It rained all week."
+        ],
+        [
+          "He's called three times.",
+          "He called three times."
+        ],
+        [
+          "She's finished the report.",
+          "She finished the report."
+        ]
+      ],
+      "hs": [
+        [
+          "hi-LIVED HIR fə-rə YIR",
+          "hi LIVED HIR fə-rə YIR"
+        ],
+        [
+          "shi-WORKE-dəʔ ðə BÆŋK",
+          "shi WORKE-dəʔ ðə BÆŋK"
+        ],
+        [
+          "ɪt-RAINE-DAAL WEEK",
+          "ɪ-RAINE-DAAL WEEK"
+        ],
+        [
+          "hiz KAAL θREE TAɪMZ",
+          "hi KAAL θREE TAɪMZ"
+        ],
+        [
+          "shiz FI-nɪsht ðə rɪ-PORT",
+          "shi FI-nɪsht ðə rɪ-PORT"
+        ]
+      ]
+    }
+  ]
+}
