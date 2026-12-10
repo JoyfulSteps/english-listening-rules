@@ -27,7 +27,7 @@
   },
   {
    "w": "How *long* have you *lived* here?",
-   "h": "HOW LAAŋ həv yə LIVED HIR",
+   "h": "HOW LAAŋ həv yə LIV HIR",
    "v": "Bạn sống ở đây bao lâu rồi?",
    "hv": "hao LONG ơv-yơ LIVD hia"
   },
@@ -78,25 +78,25 @@
   },
   {
    "w": "*John* *calls* *Mary*.",
-   "h": "YOHN KAALZ ME-ri",
+   "h": "JAAN KAALZ ME-ri",
    "v": "John gọi cho Mary.",
    "hv": "JAN CÔLZ ME-ri"
   },
   {
    "w": "*John* will *call* *Mary*.",
-   "h": "YOHN wəl KAAL ME-ri",
+   "h": "JAAN wəl KAAL ME-ri",
    "v": "John sẽ gọi cho Mary.",
    "hv": "JAN-ơl CÔL ME-ri"
   },
   {
    "w": "*John* is going to *call* *Mary*.",
-   "h": "YOH-nɪz Gʌ-nə KAAL ME-ri",
+   "h": "JAA-nɪz Gʌ-nə KAAL ME-ri",
    "v": "John sắp gọi cho Mary.",
    "hv": "JAN iz-gơ-nơ CÔL ME-ri"
   },
   {
    "w": "*John* should have *called* *Mary*.",
-   "h": "YOHN SHʊ-ɾəv KAAL ME-ri",
+   "h": "JAAN SHʊ-ɾəv KAAL ME-ri",
    "v": "Lẽ ra John nên gọi cho Mary.",
    "hv": "JAN SHU-đơ CÔLD ME-ri"
   }
@@ -272,7 +272,7 @@
   {
    "f": "than · yếu “đơn”",
    "w": "He's older [than] me.",
-   "h": "hi-OLDER ðən mi",
+   "h": "hi-ZOHL-dər ðən mi",
    "v": "Anh ấy lớn tuổi hơn tôi.",
    "hv": "hiz ÂUL-đơ đơn MI"
   },
@@ -737,7 +737,7 @@
   },
   {
    "w": "That['ll] be ten dollars.",
-   "h": "THAT'LL bi TEN DAA-lərz",
+   "h": "ðÆ-ɾəl bi TEN DAA-lərz",
    "v": "Tổng cộng mười đô.",
    "hv": "ĐE-đồ bi TEN ĐA-lơz"
   },
@@ -933,7 +933,7 @@
   {
    "f": "h rụng giữa câu",
    "w": "I told {h}im the truth.",
-   "h": "aɪ TOL-dɪm ðə TROOθ",
+   "h": "aɪ TOHL-dɪm ðə TROOθ",
    "v": "Tôi đã nói thật với anh ấy.",
    "hv": "ai TÂUL-đim đơ CHRUUTH"
   },
@@ -1009,7 +1009,7 @@
   {
    "f": "Lỗi thật của bạn",
    "w": "Poppies remind me [of] soldiers.",
-   "h": "POPPIES rɪ-MAɪN mi-yəv SOHL-jərz",
+   "h": "PAA-piz rɪ-MAɪN mi-yəv SOHL-jərz",
    "v": "Hoa anh túc làm tôi nhớ đến những người lính.",
    "hv": "PA-piz ri-MAIND mi-ơ SÂUL-jơz"
   },
@@ -1092,7 +1092,7 @@
   },
   {
    "w": "Ladies [and] gentlemen.",
-   "h": "LADIE-sə-GENTLEMEN",
+   "h": "LAY-di-zən JE-nəl-mən",
    "v": "Thưa quý vị.",
    "hv": "LÊI-điz-ơn CHEN-tồ-mơn"
   },
@@ -1220,7 +1220,7 @@
   {
    "f": "Lỗi thật của bạn",
    "w": "You [can't] let the dishes pile up.",
-   "h": "yə KÆNʔ LEʔ ðə DI-shɪ-PIL-EʌP",
+   "h": "yə KÆNʔ LEʔ ðə DI-shɪz PAɪ-LʌP",
    "v": "Bạn không được để bát đĩa chất đống.",
    "hv": "yu KENT LET đơ ĐI-shiz PAI-lâp"
   },

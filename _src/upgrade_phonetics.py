@@ -97,8 +97,8 @@ S2H_CARD = {
 }
 
 
-def clean_pron(text: str, lex: dict, wf: dict) -> str:
-    pron, _ = connected.transcribe_sentence(text, lex, wf)
+def clean_pron(text: str, lex: dict, wf: dict, *, accent: str = "us") -> str:
+    pron, _ = connected.transcribe_sentence(text, lex, wf, accent=accent)
     return pron
 
 
@@ -191,22 +191,24 @@ def upgrade_new_datasets(lex: dict, wf: dict) -> None:
     cp.write_text(json.dumps(cdata, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Upgraded collocations.json: {len(cdata['items'])} items")
 
-    # dialogues.json
+    # dialogues.json (respect dialogue accent: us / uk / au)
     dp = HERE / "dialogues.json"
     ddata = json.loads(dp.read_text(encoding="utf-8"))
     turns_n = 0
     for dlg in ddata["dialogues"]:
+        acc = dlg.get("accent", "us")
         for tr in dlg["turns"]:
-            tr["h"] = clean_pron(tr["say"], lex, wf)
+            tr["h"] = clean_pron(tr["say"], lex, wf, accent=acc)
             turns_n += 1
     dp.write_text(json.dumps(ddata, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Upgraded dialogues.json: {len(ddata['dialogues'])} dialogues, {turns_n} turns")
 
-    # ielts_predict.json
+    # ielts_predict.json (respect card accent: us / uk / au)
     ip = HERE / "ielts_predict.json"
     idata = json.loads(ip.read_text(encoding="utf-8"))
     for card in idata["cards"]:
-        card["h"] = clean_pron(card["script"], lex, wf)
+        acc = card.get("accent", "us")
+        card["h"] = clean_pron(card["script"], lex, wf, accent=acc)
     ip.write_text(json.dumps(idata, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Upgraded ielts_predict.json: {len(idata['cards'])} cards")
 

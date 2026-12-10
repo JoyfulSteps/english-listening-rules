@@ -9,7 +9,7 @@
   },
   {
    "w": "My grandfather fough[t]‿in W[or]ld War Two.",
-   "h": "maɪ GRÆN-fa-ðə-FOUGH-tɪn WERL WOR TOO",
+   "h": "maɪ GRÆN-fa-ðər FAW-ɾɪn WERL WOR TOO",
    "v": "Ông tôi từng chiến đấu trong Thế chiến thứ hai.",
    "alt": [
     "My grandfather fought in World War II."
@@ -310,7 +310,7 @@
   },
   {
    "w": "I lo[ck]ed the car.",
-   "h": "aɪ LOCKED ðə KAR",
+   "h": "aɪ LAAK ðə KAR",
    "v": "Tôi khóa xe rồi.",
    "hv": "ai LOK(t) đơ CAR"
   },
@@ -380,7 +380,7 @@
   {
    "f": "Lỗi thật của bạn",
    "w": "We sometimes have s[p]aghetti.",
-   "h": "wi SʌM-taɪmz hə-SPAGHETTI",
+   "h": "wi SʌM-taɪmz həv spə-GE-ɾi",
    "v": "Thỉnh thoảng chúng tôi ăn mì Ý.",
    "hv": "wi SÂM-taimz hev sbơ-GE-đi"
   },
@@ -512,7 +512,7 @@
   {
    "f": "Lỗi thật của bạn",
    "w": "Spring is follow{ed} by summer.",
-   "h": "SPRIŋ-ɪ-FOLLOWED baɪ Sʌ-mər",
+   "h": "SPRIŋ-ɪz FAA-lod baɪ Sʌ-mər",
    "v": "Sau mùa xuân là mùa hè.",
    "hv": "SPRING iz FA-lâu BAI SÂ-mơ"
   },
@@ -850,7 +850,7 @@
   {
    "f": "z + you = “zhu”",
    "w": "I[s]‿your name Tom?",
-   "h": "ɪ-zhər NAY-TOM",
+   "h": "ɪ-zhər NAYM TAAM",
    "v": "Tên bạn là Tom phải không?",
    "hv": "I-zhơ NÊIM TAM"
   },

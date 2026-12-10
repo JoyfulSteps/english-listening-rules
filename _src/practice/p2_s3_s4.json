@@ -15,7 +15,7 @@
   },
   {
    "w": "She [will] have a wand.",
-   "h": "shi wəl hə-və WAND",
+   "h": "shi wəl hə-və WAAND",
    "v": "Cô ấy sẽ có một cây đũa phép.",
    "hv": "shiồ HE-vơ WAND"
   },
@@ -181,7 +181,7 @@
   },
   {
    "w": "[He'd] left before I arrived.",
-   "h": "hid LEF bɪ-FAW-raɪ ARRIVED",
+   "h": "hid LEF bɪ-FAW-raɪ-yə-RAɪVD",
    "v": "Anh ấy đã đi trước khi tôi đến.",
    "hv": "hid LEFT bi-FOR-ai ơ-RAIVD"
   },
@@ -276,7 +276,7 @@
   },
   {
    "w": "You shouldn'{t} worry.",
-   "h": "yə SHOULDN'T WER-i",
+   "h": "yə SHʊ-dənʔ WER-i",
    "v": "Bạn không nên lo.",
    "hv": "yu SHU-đn WƠ-ri"
   },
@@ -346,7 +346,7 @@
   },
   {
    "w": "She must['ve] forgotten.",
-   "h": "shi Mʌ-stə-FORGOTTEN",
+   "h": "shi Mʌ-stəv fər-GAA-tən",
    "v": "Chắc cô ấy quên rồi.",
    "hv": "shi MƠS-tơv fơ-GA-tn"
   },
@@ -358,13 +358,13 @@
   },
   {
    "w": "We should['ve] left earlier.",
-   "h": "wi SHʊ-ɾəv LEF-EARLIER",
+   "h": "wi SHʊ-ɾəv LEF-TER-li-ər",
    "v": "Lẽ ra chúng ta nên đi sớm hơn.",
    "hv": "wi SHU-đơv LEFT Ơ-li-ơ"
   },
   {
    "w": "I would['ve] told you.",
-   "h": "aɪ Wʊ-ɾə-TOL-jə",
+   "h": "aɪ Wʊ-ɾəv TOHL-jə",
    "v": "Lẽ ra tôi đã nói với bạn.",
    "hv": "ai WU-đơv TÂUL-ju"
   },
@@ -377,7 +377,7 @@
   {
    "f": "Phủ định: shouldn't have, couldn't have",
    "w": "I shouldn't [have] said that.",
-   "h": "aɪ SHOULDN'T həv SED ðÆT",
+   "h": "aɪ SHʊ-dənʔ həv SED ðÆT",
    "v": "Lẽ ra tôi không nên nói thế.",
    "hv": "ai SHU-đn-ơv SED ĐET"
   },
@@ -504,7 +504,7 @@
   },
   {
    "w": "That's whe[n]‿it begins to get warmer.",
-   "h": "ðÆTS WE-nɪʔ bɪ-GINZ tə GE-WARMER",
+   "h": "ðÆTS WE-nɪʔ bɪ-GINZ tə GEʔ WOR-mər",
    "v": "Đó là lúc trời bắt đầu ấm lên.",
    "hv": "đets we-nit bi-GHINZ tơ ghet WOR-mơ"
   },

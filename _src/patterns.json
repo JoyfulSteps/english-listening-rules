@@ -21,7 +21,7 @@
           "w": "He pulled the keys [out of his] jacket pocket.",
           "say": "He pulled the keys out of his jacket pocket.",
           "v": "Anh ấy rút chùm chìa khóa ra khỏi túi áo khoác.",
-          "h": "hi PULLED ðə KEE-ZOW-ɾə-vɪz JÆ-kɪʔ PAA-kɪt"
+          "h": "hi PʊL ðə KEE-ZOW-ɾə-vɪz JÆ-kɪʔ PAA-kɪt"
         },
         {
           "w": "Writing clean tests is [part of his] daily routine.",
@@ -33,7 +33,7 @@
           "w": "A close [friend of his] moved to Seattle last year.",
           "say": "A close friend of his moved to Seattle last year.",
           "v": "Một người bạn thân của anh ấy đã chuyển tới Seattle năm ngoái.",
-          "h": "ə KLOHZ FREN-də-vɪz MOOV tə SEATTLE LÆS-CHIR"
+          "h": "ə KLOHZ FREN-də-vɪz MOOV tə si-Æ-ɾəl LÆS-CHIR"
         },
         {
           "w": "He spent [all of his] savings on that trip.",
@@ -58,13 +58,13 @@
           "w": "She still takes [care of her] younger sister after school.",
           "say": "She still takes care of her younger sister after school.",
           "v": "Cô ấy vẫn chăm sóc em gái sau giờ học.",
-          "h": "shi STIL TAYKS KE-rə-və-YOUNGER SI-stə-RÆF-tər SKOOL"
+          "h": "shi STIL TAYKS KE-rə-vər Yʌŋ-gər SI-stə-RÆF-tər SKOOL"
         },
         {
           "w": "Hannah spends [most of her] weekends hiking in the hills.",
           "say": "Hannah spends most of her weekends hiking in the hills.",
           "v": "Hannah dành hầu hết các cuối tuần để đi leo núi.",
-          "h": "HANNAH SPENDZ MOHS-tə-vər WEE-kendz HAɪ-kɪŋ-ɪn ðə HILZ"
+          "h": "HÆ-nə SPENDZ MOHS-tə-vər WEE-kendz HAɪ-kɪŋ-ɪn ðə HILZ"
         },
         {
           "w": "I met a [friend of her] mom at the wedding.",
@@ -76,7 +76,7 @@
           "w": "She laughed at the [top of her] lungs during the show.",
           "say": "She laughed at the top of her lungs during the show.",
           "v": "Cô ấy cười hết cỡ suốt buổi diễn.",
-          "h": "shi LAUGHE-dəʔ ðə TAA-pə-vər LʌŋZ Dʊ-rɪŋ ðə SHOH"
+          "h": "shi LÆF-təʔ ðə TAA-pə-vər LʌŋZ Dʊ-rɪŋ ðə SHOH"
         },
         {
           "w": "She packed [all of her] clothes into one small suitcase.",
@@ -101,13 +101,13 @@
           "w": "I checked the emails, and [all of them] looked urgent.",
           "say": "I checked the emails, and all of them looked urgent.",
           "v": "Tôi đã xem các email và cái nào trông cũng gấp.",
-          "h": "aɪ CHEK ðə EE-meylz | ə-NAA-lə-və-LOOKE-DER-jənt"
+          "h": "aɪ CHEK ði-YEE-meylz | ə-NAA-lə-vəm LʊK-TER-jənt"
         },
         {
           "w": "We interviewed six candidates, and [most of them] were strong.",
           "say": "We interviewed six candidates, and most of them were strong.",
           "v": "Chúng tôi phỏng vấn sáu ứng viên và đa số đều rất khá.",
-          "h": "wi INTERVIEWED SIKS KÆN-dɪ-dəts | ən MOHS-tə-vəm wər STRAAŋ"
+          "h": "wi-YI-nər-vyud SIKS KÆN-dɪ-dəts | ən MOHS-tə-vəm wər STRAAŋ"
         },
         {
           "w": "We tried three local cafes, and [one of them] was amazing.",
@@ -119,7 +119,7 @@
           "w": "I called five repair shops, and [none of them] picked up.",
           "say": "I called five repair shops, and none of them picked up.",
           "v": "Tôi gọi năm tiệm sửa chữa mà chẳng tiệm nào nghe máy.",
-          "h": "aɪ KAAL FAɪV rɪ-PER SHAAPS | ə-Nʌ-nə-və-PICKE-DʌP"
+          "h": "aɪ KAAL FAɪV rɪ-PER SHAAPS | ə-Nʌ-nə-vəm PIK-TʌP"
         },
         {
           "w": "It was tough to get a straight answer [out of them].",
@@ -150,7 +150,7 @@
           "w": "He complained about the noise because he was [tired of it].",
           "say": "He complained about the noise because he was tired of it.",
           "v": "Anh ấy phàn nàn về tiếng ồn vì quá chán ngấy nó rồi.",
-          "h": "hi COMPLAINE-də-BOWʔ ðə NOYZ | bɪ-kə-zi wəz TAɪR-də-vɪt"
+          "h": "hi kəm-PLAYN-də-BOWʔ ðə NOYZ | bɪ-kə-zi wəz TAɪR-də-vɪt"
         },
         {
           "w": "Making mistakes is just [part of it] when you learn fast.",
@@ -193,7 +193,7 @@
           "w": "We ran [out of time] before we finished the last section.",
           "say": "We ran out of time before we finished the last section.",
           "v": "Chúng tôi hết giờ trước khi làm xong phần cuối.",
-          "h": "wi RA-NOW-ɾə TAɪM | bɪ-FOR wi FI-nɪsht ðə LÆS SEK-shən"
+          "h": "wi RÆ-NOW-ɾə TAɪM | bɪ-FOR wi FI-nɪsht ðə LÆS SEK-shən"
         },
         {
           "w": "There are [a lot of other] options we should look into.",
@@ -211,7 +211,7 @@
           "w": "Let's grab [a cup of coffee] right before the morning standup.",
           "say": "Let's grab a cup of coffee right before the morning standup.",
           "v": "Đi làm một ly cà phê ngay trước buổi họp đứng sáng nhé.",
-          "h": "let-GRA-bə Kʌ-pə KAA-fi RAɪT | bɪ-FOR ðə MOR-nɪŋ-STANDUP"
+          "h": "lets GRÆ-bə Kʌ-pə KAA-fi RAɪT | bɪ-FOR ðə MOR-nɪŋ STÆN-dʌp"
         }
       ]
     },
@@ -230,7 +230,7 @@
           "w": "Please [tell him] the client pushed the meeting to Thursday.",
           "say": "Please tell him the client pushed the meeting to Thursday.",
           "v": "Nhờ bạn báo anh ấy là khách hàng dời cuộc họp sang thứ Năm.",
-          "h": "PLEEZ TE-lɪm ðə KLAɪ-ən-PUSHED ðə MEE-ɾɪŋ tə θERZ-dey"
+          "h": "PLEEZ TE-lɪm ðə KLAɪ-ənt PʊSHT ðə MEE-ɾɪŋ tə θERZ-dey"
         },
         {
           "w": "Could you [give her] a quick call before noon today?",
@@ -242,7 +242,7 @@
           "w": "Go [ask him] where he saved the latest backup file.",
           "say": "Go ask him where he saved the latest backup file.",
           "v": "Qua hỏi anh ấy xem đã lưu file sao lưu mới nhất ở đâu.",
-          "h": "GO-WÆS-kɪm WE-ri SAVED ðə LATES BÆ-kʌp FAɪL"
+          "h": "GO-WÆS-kɪm WE-ri SAYV ðə LAY-tɪs BÆ-kʌp FAɪL"
         },
         {
           "w": "Wait, [did he] really finish the whole migration by himself?",
@@ -279,13 +279,13 @@
           "w": "I [would've] joined you for lunch, but I was stuck on a call.",
           "say": "I would've joined you for lunch, but I was stuck on a call.",
           "v": "Đáng lẽ tôi đã đi ăn trưa với bạn, nhưng bị kẹt cuộc gọi.",
-          "h": "aɪ Wʊ-ɾə-YOINE-jə fər LʌNCH | bə-ɾaɪ wə-STUC-ka-nə KAAL"
+          "h": "aɪ Wʊ-ɾəv JOYN-jə fər LʌNCH | bə-ɾaɪ wəz STʌ-ka-nə KAAL"
         },
         {
           "w": "She [could've] taken the express train and saved twenty minutes.",
           "say": "She could've taken the express train and saved twenty minutes.",
           "v": "Cô ấy đáng lẽ đã có thể đi tàu nhanh để tiết kiệm hai mươi phút.",
-          "h": "shi Kʊ-ɾəv TAY-kən ði-yɪk-SPRES TRAY-nə-SAVE TWE-ni MI-nəts"
+          "h": "shi Kʊ-ɾəv TAY-kən ði-yɪk-SPRES TRAY-nən SAYV TWE-ni MI-nəts"
         },
         {
           "w": "Someone [must've] left the back window open all night long.",
@@ -297,7 +297,7 @@
           "w": "I [might've] typed the wrong street number on the delivery form.",
           "say": "I might've typed the wrong street number on the delivery form.",
           "v": "Có thể tôi đã gõ nhầm số nhà trên đơn giao hàng.",
-          "h": "aɪ MAɪ-ɾə-TYPED ðə RAAŋ STREEʔ NʌM-bə-ran ðə dɪ-LI-vər-i FORM"
+          "h": "aɪ MAɪ-ɾəv TAɪP ðə RAAŋ STREEʔ NʌM-bə-ran ðə dɪ-LI-vər-i FORM"
         }
       ]
     },
@@ -334,7 +334,7 @@
           "w": "This dashboard [helps us] spot slow queries in seconds.",
           "say": "This dashboard helps us spot slow queries in seconds.",
           "v": "Bảng điều khiển này giúp chúng tôi phát hiện truy vấn chậm trong vài giây.",
-          "h": "ðɪs DÆSH-bawrd HELP-sə-SPAAʔ SLOH QUERIE-sɪn SE-kəndz"
+          "h": "ðɪs DÆSH-bawrd HELP-sə-SPAAʔ SLOH KWI-ri-zɪn SE-kəndz"
         },
         {
           "w": "Feel free to come [with us] if you finish early tonight.",
@@ -365,7 +365,7 @@
           "w": "It's freezing outside, so grab your coat and [put it on].",
           "say": "It's freezing outside, so grab your coat and put it on.",
           "v": "Ngoài trời lạnh cóng, lấy áo khoác mặc vào đi.",
-          "h": "ɪts FREE-zɪŋ-owt-SAɪD | so GRAB yər KOH-ɾən Pʊ-ɾɪ-ɾAAN"
+          "h": "ɪts FREE-zɪŋ-owt-SAɪD | so GRÆB yər KOH-ɾən Pʊ-ɾɪ-ɾAAN"
         },
         {
           "w": "[What a great] idea to host the workshop online this month!",
@@ -445,7 +445,7 @@
           "w": "I'm [going to] grab some groceries on my way back home.",
           "say": "I'm going to grab some groceries on my way back home.",
           "v": "Trên đường về nhà tôi sẽ ghé mua ít đồ tạp hóa.",
-          "h": "aɪm Gʌ-nə GRAB səm GROHS-ri-zan maɪ WAY BÆK HOHM"
+          "h": "aɪm Gʌ-nə GRÆB səm GROHS-ri-zan maɪ WAY BÆK HOHM"
         },
         {
           "w": "Do you [want to] split a taxi to the airport tomorrow?",
@@ -488,7 +488,7 @@
           "w": "We turned the spare room into a [do-it-yourself] home studio.",
           "say": "We turned the spare room into a do-it-yourself home studio.",
           "v": "Chúng tôi biến phòng trống thành một phòng thu tự làm tại nhà.",
-          "h": "wi TURNED ðə SPER ROO-mɪn-tə ə DOO-wɪ-chʊr-SELF HOHM STOO-di-o"
+          "h": "wi TERN ðə SPER ROO-mɪn-tə ə DOO-wɪ-chʊr-SELF HOHM STOO-di-o"
         },
         {
           "w": "Make sure your passport is [up-to-date] before booking international flights.",
@@ -500,19 +500,19 @@
           "w": "Some tough decisions are much easier to handle [face-to-face].",
           "say": "Some tough decisions are much easier to handle face-to-face.",
           "v": "Một số quyết định khó khăn sẽ dễ xử lý hơn nhiều khi gặp trực tiếp.",
-          "h": "səm TʌF dɪ-SI-zhən-zər Mʌ-EASIER tə HÆN-dəl FAYS-tə-FAYS"
+          "h": "səm TʌF dɪ-SI-zhən-zər Mʌ-CHEE-zi-ər tə HÆN-dəl FAYS-tə-FAYS"
         },
         {
           "w": "The guide walks you through the setup [step-by-step] with screenshots.",
           "say": "The guide walks you through the setup step-by-step with screenshots.",
           "v": "Tài liệu hướng dẫn bạn cài đặt từng bước một kèm ảnh chụp màn hình.",
-          "h": "ðə GAɪD WAAK-shə θROO ðə SETUP STEP-baɪ-STEP wɪ-SCREENSHOTS"
+          "h": "ðə GAɪD WAAK-shə θROO ðə SE-tʌp STEP-baɪ-STEP wɪð SKREEN-shats"
         },
         {
           "w": "She typed the notes [as fast as] she possibly could.",
           "say": "She typed the notes as fast as she possibly could.",
           "v": "Cô ấy gõ ghi chú nhanh hết mức có thể.",
-          "h": "shi TYPED ðə NAAT-səz FÆS-təz shi PAA-sə-bli KʊD"
+          "h": "shi TAɪP ðə NAAT-səz FÆS-təz shi PAA-sə-bli KʊD"
         }
       ]
     },
@@ -549,7 +549,7 @@
           "w": "Sorry, I [didn't see] your message until after the demo.",
           "say": "Sorry, I didn't see your message until after the demo.",
           "v": "Xin lỗi nhé, sau buổi demo tôi mới thấy tin nhắn của bạn.",
-          "h": "SAW-ri | aɪ DI-dənʔ SEE yər ME-sɪj | ən-TI-LÆF-tər ðə DEMO"
+          "h": "SAW-ri | aɪ DI-dənʔ SEE yər ME-sɪj | ən-TI-LÆF-tər ðə DE-mo"
         },
         {
           "w": "That tiny umbrella [isn't going] to survive this heavy wind.",
@@ -580,13 +580,13 @@
           "w": "We need fifteen chairs. [Sorry, I meant] fifty for the main hall.",
           "say": "We need fifteen chairs. Sorry, I meant fifty for the main hall.",
           "v": "Chúng tôi cần mười lăm cái ghế. Xin lỗi, ý tôi là năm mươi cái cho hội trường chính.",
-          "h": "wi NEED fɪf-TEEN CHERZ | SAW-ri | aɪ MEANT FIF-ti fər ðə MAYN HAAL"
+          "h": "wi NEED fɪf-TEEN CHERZ | SAW-ri | aɪ MENT FIF-ti fər ðə MAYN HAAL"
         },
         {
           "w": "[Wait a second], that's last month's schedule, not the updated one.",
           "say": "Wait a second, that's last month's schedule, not the updated one.",
           "v": "Khoan đã, đó là lịch tháng trước, không phải bản mới cập nhật.",
-          "h": "WAY-ɾə SE-kənd | ðÆTS LÆS MʌNθS SKE-jul | NAAʔ ðə UPDATED WʌN"
+          "h": "WAY-ɾə SE-kənd | ðÆTS LÆS MʌNθS SKE-jul | NAAʔ ði-yʌp-DAY-tɪd WʌN"
         },
         {
           "w": "Put me down for two tickets. Actually, [make that] three adults.",
@@ -598,7 +598,7 @@
           "w": "Let's book the window table. [On second thought], the patio is quieter.",
           "say": "Let's book the window table. On second thought, the patio is quieter.",
           "v": "Mình đặt bàn gần cửa sổ nhé. Nghĩ lại thì ngoài sân yên tĩnh hơn.",
-          "h": "lets BʊK ðə WIN-do TAY-bəl | an SE-kən θAAT | ðə PATI-oɪ-QUIETER"
+          "h": "lets BʊK ðə WIN-do TAY-bəl | an SE-kən θAAT | ðə PÆ-ɾi-o-wɪz KWAɪ-ə-tər"
         }
       ]
     },
@@ -623,13 +623,13 @@
           "w": "[As a result], local fish populations dropped sharply over five years.",
           "say": "As a result, local fish populations dropped sharply over five years.",
           "v": "Kết quả là, quần thể cá địa phương giảm mạnh trong năm năm.",
-          "h": "ə-zə rɪ-ZʌLT | LOH-kəl FISH pa-pyə-LAY-shən-DROPPED SHAR-pli-YOH-vər FAɪV YIRZ"
+          "h": "ə-zə rɪ-ZʌLT | LOH-kəl FISH pa-pyə-LAY-shənz DRAAP SHAR-pli-YOH-vər FAɪV YIRZ"
         },
         {
           "w": "[In terms of] speed, the new rail line beats driving easily.",
           "say": "In terms of speed, the new rail line beats driving easily.",
           "v": "Xét về tốc độ, tuyến đường sắt mới bỏ xa việc lái xe.",
-          "h": "ɪn TERM-zəv SPEED | ðə NOO RAIL LAɪN BEETS DRAɪ-vɪŋ-EE-zə-li"
+          "h": "ɪn TERM-zəv SPEED | ðə NOO RAYL LAɪN BEETS DRAɪ-vɪŋ-EE-zə-li"
         },
         {
           "w": "[Having said that], the survey sample was still quite small.",
@@ -683,8 +683,8 @@
           "ðey Tʊ KE-rə-vər DAAG"
         ],
         [
-          "hi WALKE-DOW-ɾə-vɪz ROOM",
-          "hi WALKE-DOW-ɾə-vər ROOM"
+          "hi WAAK-TOW-ɾə-vɪz ROOM",
+          "hi WAAK-TOW-ɾə-vər ROOM"
         ],
         [
           "ðÆTS PAR-ɾə-vɪz PLÆN",
@@ -944,16 +944,16 @@
       ],
       "hs": [
         [
-          "hi-LIVED HIR fə-rə YIR",
-          "hi LIVED HIR fə-rə YIR"
+          "hiz LIV HIR fə-rə YIR",
+          "hi LIV HIR fə-rə YIR"
         ],
         [
-          "shi-WORKE-dəʔ ðə BÆŋK",
-          "shi WORKE-dəʔ ðə BÆŋK"
+          "shiz WERK-təʔ ðə BÆŋK",
+          "shi WERK-təʔ ðə BÆŋK"
         ],
         [
-          "ɪt-RAINE-DAAL WEEK",
-          "ɪ-RAINE-DAAL WEEK"
+          "ɪts RAYN-DAAL WEEK",
+          "ɪʔ RAYN-DAAL WEEK"
         ],
         [
           "hiz KAAL θREE TAɪMZ",

@@ -99,7 +99,7 @@
   {
    "f": "Lỗi thật của bạn",
    "w": "I water[ed] all the plants.",
-   "h": "aɪ WATERE-DAAL ðə PLÆNTS",
+   "h": "aɪ WAA-ɾər-DAAL ðə PLÆNTS",
    "v": "Tôi đã tưới hết cây.",
    "hv": "ai WA-đơr-đol-đơ PLENTS"
   },
@@ -137,19 +137,19 @@
   {
    "f": "-ed = “t” sau p, k, f, s, sh, ch",
    "w": "I wash[ed] my car.",
-   "h": "aɪ WASHED maɪ KAR",
+   "h": "aɪ WAASHT maɪ KAR",
    "v": "Tôi đã rửa xe.",
    "hv": "ai WASH(t) mai CAR"
   },
   {
    "w": "He stopp[ed] the car.",
-   "h": "hi STOPPED ðə KAR",
+   "h": "hi STAAP ðə KAR",
    "v": "Anh ấy dừng xe lại.",
    "hv": "hi STAP(t) đơ CAR"
   },
   {
    "w": "We walk[ed] home.",
-   "h": "wi WALKED HOHM",
+   "h": "wi WAAK HOHM",
    "v": "Chúng tôi đi bộ về nhà.",
    "hv": "wi WOK(t) HÂUM"
   },
@@ -200,7 +200,7 @@
   {
    "f": "Cặp đối: có đuôi / không đuôi",
    "w": "I play[ed] tennis.",
-   "h": "aɪ PLAYE TE-nɪs",
+   "h": "aɪ PLAY TE-nɪs",
    "v": "Tôi đã chơi quần vợt.",
    "hv": "ai PLÊID TE-nis"
   },
@@ -233,7 +233,7 @@
   },
   {
    "w": "It's a gh[o]st story.",
-   "h": "ɪt-sə GHOS STAW-ri",
+   "h": "ɪt-sə GOHS STAW-ri",
    "v": "Đó là một câu chuyện ma.",
    "hv": "its-ơ GÂUST STO-ri"
   },
@@ -294,7 +294,7 @@
   },
   {
    "w": "I spi[ll]ed my mi[l]k.",
-   "h": "aɪ SPILLED maɪ MILK",
+   "h": "aɪ SPIL maɪ MILK",
    "v": "Tôi làm đổ sữa rồi.",
    "hv": "ai SPIU(d) mai MIUK"
   },
@@ -334,7 +334,7 @@
   },
   {
    "w": "The g[ir]ls skip or walk around.",
-   "h": "ðə GERL-SKI-pər WAA-kə-ROWND",
+   "h": "ðə GERLZ SKI-pər WAA-kə-ROWND",
    "v": "Các cô bé nhảy chân sáo hoặc đi dạo quanh.",
    "hv": "đơ GƠLZ SKIP ơ WOK ơ-RAOND"
   },
@@ -443,7 +443,7 @@
   {
    "f": "Lỗi thật của bạn",
    "w": "People recite the poem In [F]landers [F]ields.",
-   "h": "PEE-pəl rɪ-SAɪʔ ðə POH-ə-mɪ-FLANDERS FEELDZ",
+   "h": "PEE-pəl rɪ-SAɪʔ ðə POH-ə-mɪn FLÆN-dərz FEELDZ",
    "v": "Mọi người đọc thuộc lòng bài thơ In Flanders Fields.",
    "hv": "PII-pồ ri-SAIT đơ PÂU-ơm in FLEN-đơz FIULDZ"
   },
@@ -505,7 +505,7 @@
   },
   {
    "w": "We [f]ought hard.",
-   "h": "wi FOUGHT HARD",
+   "h": "wi FAWʔ HARD",
    "v": "Chúng tôi đã chiến đấu hết mình.",
    "hv": "wi FOT HARD"
   },
@@ -570,7 +570,7 @@
   },
   {
    "w": "I need a c[o]p.",
-   "h": "aɪ NEE-də COP",
+   "h": "aɪ NEE-də KAAP",
    "v": "Tôi cần một cảnh sát.",
    "hv": "ai NII-đơ CAP"
   },
@@ -753,7 +753,7 @@
   },
   {
    "w": "I'm [fl]ying to Hanoi.",
-   "h": "aɪm FLAɪ-ɪŋ tə HANOI",
+   "h": "aɪm FLAɪ-ɪŋ tə hæ-NOY",
    "v": "Tôi bay ra Hà Nội.",
    "hv": "aim FLAI-ing tơ HA-noi"
   },
@@ -1023,13 +1023,13 @@
   },
   {
    "w": "My brother | who lives in London | is a doctor.",
-   "h": "maɪ BRʌ-ðər | HOO LIV-zɪ-LONDON | ɪ-zə DAAK-tər",
+   "h": "maɪ BRʌ-ðər | HOO LIV-zɪn LʌN-dən | ɪ-zə DAAK-tər",
    "v": "Anh trai tôi, người sống ở London, là bác sĩ.",
    "hv": "mai BRÂ-đơr | hu LIVZ in LÂN-đơn | i-zơ ĐÁC-tơr"
   },
   {
    "w": "When I was a child | I lived by the sea.",
-   "h": "WE-naɪ wə-zə CHAɪLD | aɪ LIVED baɪ ðə SEE",
+   "h": "WE-naɪ wə-zə CHAɪLD | aɪ LIV baɪ ðə SEE",
    "v": "Hồi nhỏ, tôi sống gần biển.",
    "hv": "wen-ai wơ-zơ CHAILD | ai LIVD bai-đơ SII"
   },

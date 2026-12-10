@@ -160,13 +160,13 @@
         },
         {
           "w": "I didn't say *he* stole it",
-          "h": "aɪ DI-dənʔ SAY-yi STOL-eɪt | aɪ SED shi STOL-eɪt",
+          "h": "aɪ DI-dənʔ SAY-yi STOH-lɪt | aɪ SED shi STOH-lɪt",
           "say": "I didn't say HE stole it, I said SHE stole it.",
           "hv": "ai ĐI-đn sêi HI STÂUL-lit"
         },
         {
           "w": "I *do* like your haircut",
-          "h": "aɪ də LAɪK yər NOO HAIRCUT",
+          "h": "aɪ də LAɪK yər NOO HER-kʌt",
           "say": "I DO like your new haircut!",
           "hv": "ai ĐU lai-kyơ HE-cơt"
         }
@@ -247,7 +247,7 @@
           "say": "She is taller than me.",
           "strong_vi": "đen",
           "weak_vi": "đơn",
-          "h": "shi-yɪ-TALLER ðən mi"
+          "h": "shi-yɪz TAA-lər ðən mi"
         },
         {
           "word": "that (liên từ)",
@@ -607,7 +607,7 @@
           "strong": "ðER",
           "weak": "ðər",
           "say": "They parked their car outside.",
-          "h": "ðey PARKED ðər KAA-rowt-SAɪD"
+          "h": "ðey PARK ðər KAA-rowt-SAɪD"
         },
         {
           "word": "who",
@@ -621,7 +621,7 @@
           "strong": "bɪ-KAWZ",
           "weak": "bɪ-kəz, kəz",
           "say": "I stayed home because it rained.",
-          "h": "aɪ STAYED HOHM bɪ-kə-zɪ-RAINED"
+          "h": "aɪ STAYD HOHM bɪ-kə-zɪʔ RAYND"
         },
         {
           "word": "if",
@@ -994,27 +994,32 @@
         {
           "w": "takes good [care of his] car",
           "say": "Yes, he takes good care of his car.",
-          "h": "YES | hi TAYKS GʊD KE-rə-vɪz KAR"
+          "h": "YES | hi TAYKS GʊD KE-rə-vɪz KAR",
+          "hv": "YES | hi TAYKS GʊD KE-rə-vɪz KAR"
         },
         {
           "w": "got [out of his] car",
           "say": "He got out of his car.",
-          "h": "hi GAA-ɾOW-ɾə-vɪz KAR"
+          "h": "hi GAA-ɾOW-ɾə-vɪz KAR",
+          "hv": "hi GAA-ɾOW-ɾə-vɪz KAR"
         },
         {
           "w": "I [should have] taken a cab",
           "say": "I should have taken a cab!",
-          "h": "aɪ SHʊ-ɾəv TAY-kə-nə KÆB"
+          "h": "aɪ SHʊ-ɾəv TAY-kə-nə KÆB",
+          "hv": "aɪ SHʊ-ɾəv TAY-kə-nə KÆB"
         },
         {
           "w": "I'll [tell them] about it",
           "say": "I'll tell them about it.",
-          "h": "aɪl TE-lə-mə-BOW-ɾɪt"
+          "h": "aɪl TE-lə-mə-BOW-ɾɪt",
+          "hv": "aɪl TE-lə-mə-BOW-ɾɪt"
         },
         {
           "w": "a [do-it-yourself] kit",
           "say": "A do-it-yourself kit.",
-          "h": "ə DOO-wɪ-chʊr-SELF KIT"
+          "h": "ə DOO-wɪ-chʊr-SELF KIT",
+          "hv": "ə DOO-wɪ-chʊr-SELF KIT"
         }
       ],
       "tip": "Mở sang Tab 2 (15 Họ mẫu nối âm) để luyện đủ 75 câu mẫu + YouGlish, và luyện audio người thật trong typing-app (PF01–PF15).",
@@ -1107,7 +1112,7 @@
         },
         {
           "w": "He['s] worked hard",
-          "h": "hi-WORKED HAR-DAAL DAY",
+          "h": "hiz WERK HAR-DAAL DAY",
           "say": "He's worked hard all day.",
           "hv": "hiz WỚCT HARD"
         },
@@ -1231,7 +1236,7 @@
       "ex": [
         {
           "w": "I should['ve] told you",
-          "h": "aɪ SHʊ-ɾə-TOL-jə EARLIER",
+          "h": "aɪ SHʊ-ɾəv TOHL-jə ER-li-ər",
           "say": "I should've told you earlier.",
           "hv": "ai SHU-đơ TÂUL-yơ"
         },
@@ -1243,7 +1248,7 @@
         },
         {
           "w": "We would['ve] won",
-          "h": "wi Wʊ-ɾə-WON",
+          "h": "wi Wʊ-ɾəv WʌN",
           "say": "We would've won.",
           "hv": "wi WU-đơ WÂN"
         },
@@ -1343,7 +1348,7 @@
         },
         {
           "w": "whe[n]‿it begins",
-          "h": "ðÆTS WE-nɪʔ bɪ-GINZ tə GE-WARMER",
+          "h": "ðÆTS WE-nɪʔ bɪ-GINZ tə GEʔ WOR-mər",
           "say": "That's when it begins to get warmer.",
           "slow": "when it begins",
           "hv": "we-nit bi-GHINZ"
@@ -1627,7 +1632,7 @@
           "ex": [
             {
               "w": "a[tt]ACK, ho[t]EL",
-              "h": "ðey ATTACKED ðə ho-TEL",
+              "h": "ðey-yə-TÆK ðə ho-TEL",
               "say": "They attacked the hotel.",
               "hv": "ơ-TẸC, hâu-TEL"
             }
@@ -1728,7 +1733,7 @@
         },
         {
           "w": "moun[t]ain",
-          "h": "wi CLIMBED ðə MOWN-tən",
+          "h": "wi KLAɪM ðə MOWN-tən",
           "say": "We climbed the mountain.",
           "hv": "MAO-ʔn"
         },
@@ -1853,7 +1858,7 @@
         },
         {
           "w": "have s[p]aghetti",
-          "h": "wi SʌM-taɪmz hə-SPAGHETTI",
+          "h": "wi SʌM-taɪmz həv spə-GE-ɾi",
           "say": "We sometimes have spaghetti.",
           "hv": "hev sbơ-GE-đi"
         },
@@ -2050,7 +2055,7 @@
         },
         {
           "w": "{be}cause",
-          "h": "aɪ STAYED HOHM bɪ-kə-zɪʔ wəz RAY-nɪŋ",
+          "h": "aɪ STAYD HOHM bɪ-kə-zɪʔ wəz RAY-nɪŋ",
           "say": "I stayed home because it was raining.",
           "hv": "cơz"
         }
@@ -2337,13 +2342,13 @@
         },
         {
           "w": "I work[ed] hard yesterday",
-          "h": "aɪ WORKED HARD YE-stər-dey",
+          "h": "aɪ WERK HARD YE-stər-dey",
           "say": "I worked hard yesterday.",
           "hv": "ai WỚC HARD YES-tơ-đây"
         },
         {
           "w": "We play[ed]‿all day",
-          "h": "wi PLAYE-DAAL DAY",
+          "h": "wi PLAY-DAAL DAY",
           "say": "We played all day.",
           "hv": "wi PLÊI-đol ĐÂY"
         },
@@ -2449,13 +2454,13 @@
       "ex": [
         {
           "w": "the g[ir]ls skip",
-          "h": "ðə GERL-SKI-pər WAA-kə-ROWND",
+          "h": "ðə GERLZ SKI-pər WAA-kə-ROWND",
           "say": "The girls skip or walk around.",
           "hv": "đơ GƠLZ SKIP"
         },
         {
           "w": "W[or]ld War Two",
-          "h": "maɪ GRÆN-fa-ðə-FOUGH-tɪn WERL WOR TOO",
+          "h": "maɪ GRÆN-fa-ðər FAW-ɾɪn WERL WOR TOO",
           "say": "My grandfather fought in World War Two.",
           "hv": "WƠLD WOR TU"
         },
@@ -2561,7 +2566,7 @@
         },
         {
           "w": "in [F]landers [F]ields",
-          "h": "PEE-pəl rɪ-SAɪʔ ðə POH-ə-mɪ-FLANDERS FEELDZ",
+          "h": "PEE-pəl rɪ-SAɪʔ ðə POH-ə-mɪn FLÆN-dərz FEELDZ",
           "say": "People recite the poem In Flanders Fields.",
           "hv": "in FLEN-đơz FIULDZ"
         }
