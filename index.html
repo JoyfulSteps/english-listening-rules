@@ -228,8 +228,9 @@ select{font:inherit;font-size:15px;min-height:42px;padding:0 10px;border-radius:
 .recbox audio.hide + .btn{display:none}
 /* Chữ máy nghe được khi ghi âm */
 .heard{grid-column:1/-1;display:grid;gap:4px;justify-items:start;margin-top:8px;padding:10px 12px;border:1.5px solid var(--ok);border-radius:10px;background:var(--card);white-space:normal}
-.heard-t{font-size:18px;font-weight:500;line-height:1.35}
+.heard textarea{min-height:58px;font-size:18px;font-weight:500}
 .heard .btn{min-height:38px;font-size:14px}
+.play.sayb{border-color:var(--ok);justify-content:center}
 .send{width:min(94vw,440px);margin:auto auto max(14px,env(safe-area-inset-bottom));padding:0;border:1.5px solid var(--line);border-radius:16px;background:var(--card);color:var(--ink)}
 .send::backdrop{background:rgba(0,0,0,.45)}
 .send-in{display:grid;gap:10px;padding:16px}
@@ -297,7 +298,7 @@ footer{color:var(--mut);font-size:13.5px;border-top:1px solid var(--line)}
       <h2>Cách học nhanh</h2>
       <ol>
         <li>Bấm ▶ <b>Tự nhiên</b> rồi ▶ <b>Từng từ</b>, đối chiếu âm thực tế với dòng <span class="mono">KE-rə-vɪz</span>.</li>
-        <li>Nhại to đúng nhịp: bấm nút đỏ <b>Ghi âm</b> cạnh câu rồi nói. Nói xong máy tự dừng, hiện chữ nó nghe được và phát lại giọng bạn (không lưu, tải lại trang là mất). Bấm <b>Gửi</b> để đưa bản ghi sang Gemini.</li>
+        <li>Nhại to đúng nhịp: bấm nút đỏ <b>Ghi âm</b> cạnh câu rồi nói, bấm <b>■ Dừng</b> là nghe lại giọng mình (không lưu, tải lại trang là mất). Bấm <b>Ra chữ</b> để xem máy nghe bạn nói thành gì; Chrome 160 trở lên thì chữ hiện luôn khi ghi âm. Bấm <b>Gửi</b> để đưa bản ghi sang Gemini.</li>
         <li>Mở <b>YouGlish</b> nghe 3–5 người thật, rồi sang <b>Tab 2 (15 Họ mẫu)</b> và <b>Tab 4 (Dự đoán &amp; Cụm yếu)</b>.</li>
       </ol>
       <div class="filters" role="group" aria-label="Lọc thẻ quy tắc">
@@ -745,7 +746,10 @@ const MIC_OPTS = { echoCancellation: false, noiseSuppression: false, autoGainCon
 const micTakes = new WeakMap();
 let micJob = null, micUrl = null, toastTm = 0;
 const micIco = '<svg viewBox="0 0 24 24"><path d="M12 15a4 4 0 0 0 4-4V6a4 4 0 0 0-8 0v5a4 4 0 0 0 4 4zm7-4a7 7 0 0 1-6 6.9V21h-2v-3.1A7 7 0 0 1 5 11h2a5 5 0 0 0 10 0z"/></svg>';
-const micBtn = (say, ref) => `<span class="mic" data-say="${esc(say)}" data-ref="${esc(ref)}"><button class="play sm micb" aria-label="Ghi âm giọng mình" title="Ghi âm giọng mình (không lưu)"><span>${micIco}</span><span class="t">Ghi âm</span></button><button class="play sm micp" aria-label="Nghe lại giọng mình" title="Nghe lại giọng mình">${tri}<span>Tôi</span></button><button class="play sm mics" title="Gửi bản ghi sang chat AI"><span>Gửi</span></button></span>`;
+/* Chrome Android trước bản 160 bịt tai bộ nghe chữ mỗi khi trang đang ghi âm, nên phải tách hai nút. Chromium sửa ở commit 3946dbc435. */
+const SpeechRec = window.SpeechRecognition || window.webkitSpeechRecognition;
+const MIC_BOTH = !!SpeechRec && (!/Android/i.test(navigator.userAgent) || +(navigator.userAgent.match(/Chrome\/(\d+)/)?.[1] || 0) >= 160);
+const micBtn = (say, ref) => `<span class="mic" data-say="${esc(say)}" data-ref="${esc(ref)}"><button class="play sm micb" aria-label="Ghi âm giọng mình" title="Ghi âm giọng mình (không lưu)"><span>${micIco}</span><span class="t">Ghi âm</span></button><button class="play sm micp" aria-label="Nghe lại giọng mình" title="Nghe lại giọng mình">${tri}<span>Tôi</span></button><button class="play sm mics" title="Gửi bản ghi sang chat AI"><span>Gửi</span></button></span>${MIC_BOTH ? "" : '<button class="play sm sayb" title="Nói tiếng Anh, máy ghi ra chữ"><span>Ra chữ</span></button>'}`;
 const toast = msg => {
   let t = $(".toast");
   if (!t) { t = document.createElement("div"); t.className = "toast"; t.setAttribute("role", "status"); document.body.append(t); }
@@ -786,7 +790,7 @@ const micSilent = async blob => { // bản ghi câm hoàn toàn: điện thoại
   } catch { return false; }
 };
 const micStart = async w => {
-  micStop(false); hush();
+  micStop(false); hearJob?.abort(); hush();
   if (!navigator.mediaDevices?.getUserMedia || !window.MediaRecorder) { toast("Trình duyệt này không ghi âm được. Hãy mở trang bằng Chrome, qua link https."); return; }
   const job = micJob = { w, chunks: [] };
   micPaint(w, "wait");
@@ -826,6 +830,7 @@ const micStart = async w => {
       };
       tick(); job.tick = setInterval(tick, 250);
     };
+    if (!MIC_BOTH) { job.heardEnd(); begin(); return; }
     // bộ nghe bật trước rồi mới ghi, để tiếng "ting" lúc bật không lọt vào bản ghi; nói xong thì tự dừng
     hearStart(w, { ready: begin, quiet: () => setTimeout(() => { if (micJob === job) micStop(true); }, 300), end: job.heardEnd });
     setTimeout(begin, 800);
@@ -885,36 +890,40 @@ $("#sendDlg").addEventListener("click", async e => {
   catch (err) { if (err.name !== "AbortError") { dlg.close(); toast("Không chia sẻ được. Bạn dùng Lưu file nhé."); } }
 });
 
-/* Ra chữ: bộ nghe giọng nói có sẵn trong Chrome chạy cùng lúc với ghi âm, chữ hiện ngay dưới câu. */
-const SpeechRec = window.SpeechRecognition || window.webkitSpeechRecognition;
+/* Ra chữ: bộ nghe giọng nói có sẵn trong Chrome, chữ hiện ngay dưới câu. MIC_BOTH thì chạy cùng lúc với ghi âm. */
 const hearBoxes = new WeakMap();
-let hearJob = null, hearTold = false;
+let hearJob = null;
 const hearBox = w => {
   let b = hearBoxes.get(w);
-  if (!b) { b = document.createElement("div"); b.className = "heard"; b.mic = w; b.setAttribute("aria-live", "polite"); hearBoxes.set(w, b); }
+  if (!b) {
+    b = document.createElement("div"); b.className = "heard"; b.mic = w;
+    b.innerHTML = `<span class="say" role="status"></span><textarea rows="2" lang="en" inputmode="none" placeholder="Nói tiếng Anh, chữ hiện ở đây…" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="Chữ máy nghe được"></textarea><div class="prow"><button class="btn rec heard-go">Nói lại</button><button class="btn heard-kb" title="Mở bàn phím để dùng micro của Gboard">⌨ Gboard</button></div>`;
+    hearBoxes.set(w, b);
+  }
   if (!b.isConnected) (w.closest("tr")?.querySelector(".ex2") || w.closest(".ex,.colcard,.turn") || w.parentElement.parentElement).append(b);
   return b;
 };
 const hearPaint = (w, text, done = false, why = "") => {
   if (!w.isConnected) return;
-  hearBox(w).innerHTML = text ? `<span class="say">Máy nghe được${done ? "" : "…"}</span><div class="heard-t" lang="en">${esc(text)}</div>`
-    : done ? `<span class="say">Máy chưa nghe ra chữ${why ? ` (${esc(why)})` : ""}.</span><button class="btn heard-go">Nói lại, chỉ lấy chữ</button>`
-    : '<span class="say">Đang nghe…</span>';
+  const b = hearBox(w), go = b.querySelector(".heard-go");
+  b.querySelector("textarea").value = text;
+  b.querySelector(".say").textContent = !done ? "Đang nghe…" : text ? "Máy nghe được" : `Máy chưa nghe ra chữ${why ? ` (${why})` : ""}. Bạn nói lại nhé.`;
+  go.classList.toggle("live", !done); go.textContent = done ? "Nói lại" : "■ Dừng";
+  go.classList.toggle("hide", MIC_BOTH && (!done || !!text)); // bản gộp: đã có nút Ghi âm lo việc này
 };
 /* ready: bộ nghe đã bật · quiet: đã nói xong · end: bộ nghe đã nhả micro */
 const hearStart = (w, { ready = () => {}, quiet = () => {}, end = () => {} } = {}) => {
-  hearJob?.abort();
-  if (!SpeechRec) {
-    if (!hearTold) { hearTold = true; toast("Trình duyệt này chỉ ghi âm được, không ra chữ. Bạn mở trang bằng Chrome nhé."); }
-    ready(); end(); return;
-  }
+  if (hearJob) { if (hearJob.mic === w) hearJob.mute = true; hearJob.abort(); }
+  const t = hearBox(w).querySelector("textarea");
+  t.blur(); t.inputMode = "none"; // không bật bàn phím
   const sr = hearJob = new SpeechRec();
-  let text = "", spoke = false, why = "", open = true;
+  sr.mic = w;
+  let text = "", spoke = false, why = "", open = true, still = 0;
   const close = () => {
     if (!open) return;
-    open = false;
+    open = false; clearTimeout(still);
     if (hearJob === sr) hearJob = null;
-    if (!text && why === "aborted") hearBoxes.get(w)?.remove(); else hearPaint(w, text, true, why);
+    if (!sr.mute) { if (!text && why === "aborted") hearBoxes.get(w)?.remove(); else hearPaint(w, text, true, why); }
     ready(); if (text) quiet(); end();
   };
   sr.lang = "en-US"; sr.interimResults = true; sr.maxAlternatives = 1;
@@ -922,15 +931,30 @@ const hearStart = (w, { ready = () => {}, quiet = () => {}, end = () => {} } = {
   sr.onspeechstart = () => { spoke = true; };
   sr.onspeechend = sr.onaudioend = () => { if (spoke || text) quiet(); };
   sr.onresult = e => {
+    if (!open || sr.mute) return;
     // Chrome Android trả cả câu trong kết quả cuối, máy tính thì chia thành nhiều đoạn
     const rs = Array.from(e.results, r => r[0].transcript);
     text = (/Android/i.test(navigator.userAgent) ? rs[rs.length - 1] : rs.join("")).trim() || text;
-    if (open) hearPaint(w, text);
+    hearPaint(w, text);
+    clearTimeout(still); still = setTimeout(() => { if (open) sr.stop(); quiet(); }, 2000); // Chrome 160 đợi im lặng tới 5 giây mới tự dừng
   };
   sr.onerror = e => { why = e.error; };
   sr.onend = close;
   try { sr.start(); hearPaint(w, ""); hearBox(w).scrollIntoView({ behavior: "smooth", block: "nearest" }); }
   catch { why = "start"; close(); }
+};
+const hearKeyboard = w => { // dùng micro của Gboard
+  micStop(false); hush();
+  if (hearJob) { hearJob.mute = true; hearJob.abort(); }
+  hearPaint(w, "", true);
+  const b = hearBox(w), t = b.querySelector("textarea");
+  b.querySelector(".say").textContent = "Bấm micro trên bàn phím rồi nói.";
+  t.blur(); t.inputMode = "text"; t.focus(); // inputmode đổi thì phải focus lại, bàn phím mới hiện
+};
+const hearToggle = w => { // chỉ lấy chữ, không ghi âm
+  if (hearJob?.mic === w) { hearJob.stop(); return; }
+  if (!SpeechRec) { hearKeyboard(w); return; }
+  micStop(false); hush(); hearStart(w);
 };
 
 /* SRS Leitner (4 boxes: 1, 3, 7, 14 days) */
@@ -1702,7 +1726,13 @@ $("#saveOffline").addEventListener("click", () => {
 /* Global delegated clicks & keyboard shortcuts */
 document.addEventListener("click", e => {
   const hb = e.target.closest(".heard");
-  if (hb) { if (e.target.closest(".heard-go")) { micStop(false); hush(); hearStart(hb.mic); } return; }
+  if (hb) {
+    if (e.target.closest(".heard-go")) hearToggle(hb.mic);
+    else if (e.target.closest(".heard-kb")) hearKeyboard(hb.mic);
+    return;
+  }
+  const sb = e.target.closest(".sayb");
+  if (sb) { hearToggle(sb.previousElementSibling); return; }
   const mic = e.target.closest(".mic");
   if (mic) {
     if (e.target.closest(".micp")) micPlay(mic);
