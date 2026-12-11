@@ -1,4 +1,4 @@
-const BUILD = "40c6bc04";
+const BUILD = "02c9e0a5";
 const APP_CACHE = "soundlab-app-" + BUILD;
 const AUDIO_CACHE = "soundlab-audio-v1";
 const APP_FILES = ["./", "./index.html", "./practice.json", "./extras.json", "./manifest.webmanifest", "./icon.svg", "./icon-192.png", "./icon-512.png"];

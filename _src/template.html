@@ -151,7 +151,7 @@ table.wf{border-collapse:collapse;width:100%;font-size:14.5px}
 .wf td.wk{font-family:var(--mono);font-weight:700;color:var(--g)}
 .wf td.stcol{font-family:var(--mono);color:var(--mut)}
 .wf tr.me td.wd::after{content:" ●";color:var(--g)}
-.wf .act{display:flex;gap:6px;align-items:center}
+.wf .act{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
 
 /* Tab 2 & 3: Patterns, Collocations, Dialogues */
 .searchbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:14px}
@@ -226,6 +226,11 @@ select{font:inherit;font-size:15px;min-height:42px;padding:0 10px;border-radius:
 .mic.has .micb{flex:none}
 .mic.has .micb .t,.mic:not(.has) :is(.micp,.mics){display:none}
 .recbox audio.hide + .btn{display:none}
+/* Ô "Ra chữ" */
+.play.sayb{border-color:var(--ok);justify-content:center}
+.heard{grid-column:1/-1;display:grid;gap:8px;margin-top:8px;padding:10px;border:1.5px solid var(--ok);border-radius:10px;background:var(--card);white-space:normal}
+.heard textarea{min-height:58px;font-size:18px}
+.heard .btn{min-height:38px;font-size:14px}
 .send{width:min(94vw,440px);margin:auto auto max(14px,env(safe-area-inset-bottom));padding:0;border:1.5px solid var(--line);border-radius:16px;background:var(--card);color:var(--ink)}
 .send::backdrop{background:rgba(0,0,0,.45)}
 .send-in{display:grid;gap:10px;padding:16px}
@@ -293,7 +298,7 @@ footer{color:var(--mut);font-size:13.5px;border-top:1px solid var(--line)}
       <h2>Cách học nhanh</h2>
       <ol>
         <li>Bấm ▶ <b>Tự nhiên</b> rồi ▶ <b>Từng từ</b>, đối chiếu âm thực tế với dòng <span class="mono">KE-rə-vɪz</span>.</li>
-        <li>Nhại to đúng nhịp: bấm nút đỏ <b>Ghi âm</b> cạnh câu, nói, rồi bấm <b>■ Dừng</b> là nghe lại giọng mình ngay (không lưu, tải lại trang là mất). Bấm <b>Gửi</b> để đưa bản ghi sang Gemini.</li>
+        <li>Nhại to đúng nhịp: bấm nút đỏ <b>Ghi âm</b> cạnh câu, nói, rồi bấm <b>■ Dừng</b> là nghe lại giọng mình ngay (không lưu, tải lại trang là mất). Bấm <b>Gửi</b> để đưa bản ghi sang Gemini, hoặc bấm <b>Ra chữ</b> để xem máy nghe bạn nói thành gì.</li>
         <li>Mở <b>YouGlish</b> nghe 3–5 người thật, rồi sang <b>Tab 2 (15 Họ mẫu)</b> và <b>Tab 4 (Dự đoán &amp; Cụm yếu)</b>.</li>
       </ol>
       <div class="filters" role="group" aria-label="Lọc thẻ quy tắc">
@@ -740,7 +745,7 @@ const MIC_OPTS = { echoCancellation: false, noiseSuppression: false, autoGainCon
 const micTakes = new WeakMap();
 let micJob = null, micUrl = null, toastTm = 0;
 const micIco = '<svg viewBox="0 0 24 24"><path d="M12 15a4 4 0 0 0 4-4V6a4 4 0 0 0-8 0v5a4 4 0 0 0 4 4zm7-4a7 7 0 0 1-6 6.9V21h-2v-3.1A7 7 0 0 1 5 11h2a5 5 0 0 0 10 0z"/></svg>';
-const micBtn = (say, ref) => `<span class="mic" data-say="${esc(say)}" data-ref="${esc(ref)}"><button class="play sm micb" aria-label="Ghi âm giọng mình" title="Ghi âm giọng mình (không lưu)"><span>${micIco}</span><span class="t">Ghi âm</span></button><button class="play sm micp" aria-label="Nghe lại giọng mình" title="Nghe lại giọng mình">${tri}<span>Tôi</span></button><button class="play sm mics" title="Gửi bản ghi sang chat AI"><span>Gửi</span></button></span>`;
+const micBtn = (say, ref) => `<span class="mic" data-say="${esc(say)}" data-ref="${esc(ref)}"><button class="play sm micb" aria-label="Ghi âm giọng mình" title="Ghi âm giọng mình (không lưu)"><span>${micIco}</span><span class="t">Ghi âm</span></button><button class="play sm micp" aria-label="Nghe lại giọng mình" title="Nghe lại giọng mình">${tri}<span>Tôi</span></button><button class="play sm mics" title="Gửi bản ghi sang chat AI"><span>Gửi</span></button></span><button class="play sm sayb" title="Nói tiếng Anh, máy ghi ra chữ"><span>Ra chữ</span></button>`;
 const toast = msg => {
   let t = $(".toast");
   if (!t) { t = document.createElement("div"); t.className = "toast"; t.setAttribute("role", "status"); document.body.append(t); }
@@ -773,7 +778,7 @@ const micStop = replay => {
   if (job.mr && job.mr.state !== "inactive") job.mr.stop();
 };
 const micStart = async w => {
-  micStop(false); hush();
+  micStop(false); sayJob?.abort(); hush();
   if (!navigator.mediaDevices?.getUserMedia || !window.MediaRecorder) { toast("Trình duyệt này không ghi âm được. Hãy mở trang bằng Chrome, qua link https."); return; }
   const job = micJob = { w, chunks: [] };
   micPaint(w, "wait");
@@ -859,6 +864,48 @@ $("#sendDlg").addEventListener("click", async e => {
   try { await navigator.share({ files: [f] }); dlg.close(); }
   catch (err) { if (err.name !== "AbortError") { dlg.close(); toast("Không chia sẻ được. Bạn dùng Lưu file nhé."); } }
 });
+
+/* Nói ra chữ: bộ nghe giọng nói có sẵn trong Chrome ghi thẳng vào ô, không bật bàn phím. Chỉ có một ô, dời tới câu đang luyện. */
+const SpeechRec = window.SpeechRecognition || window.webkitSpeechRecognition;
+let sayJob = null, sayBox = null, sayAt = null;
+const sayPaint = on => { const b = sayBox.querySelector(".heard-go"); b.classList.toggle("live", on); b.textContent = on ? "■ Đang nghe…" : "Nói lại"; };
+const sayKeyboard = () => {
+  sayJob?.abort();
+  const t = sayBox.querySelector("textarea");
+  t.blur(); t.inputMode = "text"; t.focus(); // inputmode đổi thì phải focus lại, bàn phím mới hiện
+};
+const sayStart = () => {
+  const t = sayBox.querySelector("textarea");
+  micStop(false); sayJob?.abort(); hush();
+  t.value = "";
+  if (!SpeechRec) { toast("Trình duyệt này không tự nghe được. Bạn bấm micro trên bàn phím nhé."); sayKeyboard(); return; }
+  t.blur(); t.inputMode = "none";
+  const sr = sayJob = new SpeechRec();
+  sr.lang = "en-US"; sr.interimResults = true; sr.maxAlternatives = 1;
+  sr.onresult = e => {
+    if (sayJob !== sr) return;
+    // Chrome Android trả cả câu trong kết quả cuối, máy tính thì chia thành nhiều đoạn
+    const rs = Array.from(e.results, r => r[0].transcript);
+    t.value = (/Android/i.test(navigator.userAgent) ? rs[rs.length - 1] : rs.join("")).trim();
+  };
+  sr.onerror = e => {
+    if (sayJob !== sr || e.error === "aborted") return;
+    toast({ "no-speech": "Chưa nghe thấy gì. Bấm Nói lại nhé.", "not-allowed": "Trang chưa được dùng micro. Bấm biểu tượng bên trái địa chỉ trang, cho phép Micro, rồi thử lại.", "audio-capture": "Không mở được micro. Có thể ứng dụng khác đang dùng.", network: "Không kết nối được bộ nghe. Kiểm tra mạng, hoặc bấm nút Gboard." }[e.error] || "Không nghe được. Bạn bấm nút Gboard để thử.");
+  };
+  sr.onend = () => { if (sayJob === sr) { sayJob = null; sayPaint(false); } };
+  try { sr.start(); sayPaint(true); } catch { sayJob = null; sayPaint(false); toast("Không bật được bộ nghe. Bạn bấm nút Gboard để thử."); }
+};
+const sayOpen = b => {
+  if (sayJob && sayAt === b) { sayJob.stop(); return; } // bấm lần nữa để dừng
+  if (!sayBox) {
+    sayBox = document.createElement("div"); sayBox.className = "heard";
+    sayBox.innerHTML = `<textarea rows="2" lang="en" inputmode="none" placeholder="Nói tiếng Anh, chữ sẽ hiện ở đây…" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="Chữ máy nghe được"></textarea><div class="prow"><button class="btn rec heard-go">Nói lại</button><button class="btn heard-kb" title="Mở bàn phím để dùng micro của Gboard">⌨ Gboard</button><button class="btn heard-x">Đóng</button></div>`;
+  }
+  sayAt = b;
+  (b.closest("tr")?.querySelector(".ex2") || b.closest(".ex,.colcard,.turn") || b.parentElement.parentElement).append(sayBox);
+  sayStart();
+  sayBox.scrollIntoView({ behavior: "smooth", block: "nearest" });
+};
 
 /* SRS Leitner (4 boxes: 1, 3, 7, 14 days) */
 const SRS_DAYS = [0, 1, 3, 7, 14];
@@ -1628,6 +1675,14 @@ $("#saveOffline").addEventListener("click", () => {
 
 /* Global delegated clicks & keyboard shortcuts */
 document.addEventListener("click", e => {
+  if (e.target.closest(".heard")) {
+    if (e.target.closest(".heard-go")) { if (sayJob) sayJob.stop(); else sayStart(); }
+    else if (e.target.closest(".heard-kb")) sayKeyboard();
+    else if (e.target.closest(".heard-x")) { sayJob?.abort(); sayBox.remove(); }
+    return;
+  }
+  const sb = e.target.closest(".sayb");
+  if (sb) { sayOpen(sb); return; }
   const mic = e.target.closest(".mic");
   if (mic) {
     if (e.target.closest(".micp")) micPlay(mic);
@@ -1637,7 +1692,7 @@ document.addEventListener("click", e => {
     return;
   }
   const b = e.target.closest(".play");
-  if (b) { play(b.dataset.path || src(b.dataset.v, b.dataset.say), b); return; }
+  if (b) { sayJob?.abort(); play(b.dataset.path || src(b.dataset.v, b.dataset.say), b); return; }
   const pr = e.target.closest("[data-prac]");
   if (pr) {
     PS.c = pr.dataset.prac; PS.subf = pr.dataset.pff || ""; PS.f = "all";
