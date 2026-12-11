@@ -897,7 +897,7 @@ const hearBox = w => {
   let b = hearBoxes.get(w);
   if (!b) {
     b = document.createElement("div"); b.className = "heard"; b.mic = w;
-    b.innerHTML = `<span class="say" role="status"></span><textarea rows="2" lang="en" inputmode="none" placeholder="Nói tiếng Anh, chữ hiện ở đây…" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="Chữ máy nghe được"></textarea><div class="prow"><button class="btn rec heard-go">Nói lại</button><button class="btn heard-kb" title="Mở bàn phím để dùng micro của Gboard">⌨ Gboard</button></div>`;
+    b.innerHTML = `<span class="say" role="status"></span><textarea rows="2" lang="en" inputmode="none" placeholder="Nói tiếng Anh, chữ hiện ở đây…" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="Chữ máy nghe được"></textarea><div class="prow"><button class="btn rec heard-go">Nói lại</button><button class="btn heard-kb" title="Mở bàn phím để dùng micro của Gboard">⌨ Gboard</button><button class="btn heard-x">Đóng</button></div>`;
     hearBoxes.set(w, b);
   }
   if (!b.isConnected) (w.closest("tr")?.querySelector(".ex2") || w.closest(".ex,.colcard,.turn") || w.parentElement.parentElement).append(b);
@@ -924,7 +924,7 @@ const hearStart = (w, { ready = () => {}, quiet = () => {}, end = () => {} } = {
     open = false; clearTimeout(still);
     if (hearJob === sr) hearJob = null;
     if (!sr.mute) { if (!text && why === "aborted") hearBoxes.get(w)?.remove(); else hearPaint(w, text, true, why); }
-    ready(); if (text) quiet(); end();
+    ready(); if (text && !sr.mute) quiet(); end();
   };
   sr.lang = "en-US"; sr.interimResults = true; sr.maxAlternatives = 1;
   sr.onstart = sr.onaudiostart = () => ready();
@@ -1729,6 +1729,7 @@ document.addEventListener("click", e => {
   if (hb) {
     if (e.target.closest(".heard-go")) hearToggle(hb.mic);
     else if (e.target.closest(".heard-kb")) hearKeyboard(hb.mic);
+    else if (e.target.closest(".heard-x")) { if (hearJob?.mic === hb.mic) { hearJob.mute = true; hearJob.abort(); } hb.remove(); }
     return;
   }
   const sb = e.target.closest(".sayb");
