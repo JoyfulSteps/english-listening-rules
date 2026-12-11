@@ -218,13 +218,20 @@ select{font:inherit;font-size:15px;min-height:42px;padding:0 10px;border-radius:
 .recbox audio{height:34px;max-width:240px}
 /* Nút ghi âm cạnh mỗi câu */
 .mic{display:inline-flex;gap:5px;min-width:108px}
-.mic .play{flex:1;justify-content:center}
+.mic .play{flex:1 0 auto;justify-content:center}
 .mic .micb{border-color:#dc2626}
 .mic .micb span{display:inline-flex}
 .mic .micb svg{width:16px;height:16px;fill:#dc2626}
 .mic .micb.live{background:#dc2626;color:#fff;font-weight:700;animation:pulse 1s infinite}
 .mic.has .micb{flex:none}
-.mic.has .micb .t,.mic:not(.has) .micp{display:none}
+.mic.has .micb .t,.mic:not(.has) :is(.micp,.mics){display:none}
+.recbox audio.hide + .btn{display:none}
+.send{width:min(94vw,440px);margin:auto auto max(14px,env(safe-area-inset-bottom));padding:0;border:1.5px solid var(--line);border-radius:16px;background:var(--card);color:var(--ink)}
+.send::backdrop{background:rgba(0,0,0,.45)}
+.send-in{display:grid;gap:10px;padding:16px}
+.send-in p{margin:0;font-weight:700}
+.send-row{display:grid;grid-template-columns:5.6em 1fr 1fr;gap:8px;align-items:center}
+.send .btn{justify-content:center}
 .toast{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:40;width:max-content;max-width:min(92vw,460px);padding:11px 15px;border-radius:10px;background:var(--ink);color:var(--bg);font-size:14.5px}
 .ielts-q{font-size:18px;font-weight:700;padding:14px;border-radius:10px;background:var(--soft);border-left:5px solid var(--acc)}
 details summary{cursor:pointer;min-height:40px;display:flex;align-items:center;font-weight:700;margin-top:12px}
@@ -286,7 +293,7 @@ footer{color:var(--mut);font-size:13.5px;border-top:1px solid var(--line)}
       <h2>Cách học nhanh</h2>
       <ol>
         <li>Bấm ▶ <b>Tự nhiên</b> rồi ▶ <b>Từng từ</b>, đối chiếu âm thực tế với dòng <span class="mono">KE-rə-vɪz</span>.</li>
-        <li>Nhại to đúng nhịp: bấm nút đỏ <b>Ghi âm</b> cạnh câu, nói, rồi bấm <b>■ Dừng</b> là nghe lại giọng mình ngay (không lưu, tải lại trang là mất).</li>
+        <li>Nhại to đúng nhịp: bấm nút đỏ <b>Ghi âm</b> cạnh câu, nói, rồi bấm <b>■ Dừng</b> là nghe lại giọng mình ngay (không lưu, tải lại trang là mất). Bấm <b>Gửi</b> để đưa bản ghi sang Gemini.</li>
         <li>Mở <b>YouGlish</b> nghe 3–5 người thật, rồi sang <b>Tab 2 (15 Họ mẫu)</b> và <b>Tab 4 (Dự đoán &amp; Cụm yếu)</b>.</li>
       </ol>
       <div class="filters" role="group" aria-label="Lọc thẻ quy tắc">
@@ -519,7 +526,7 @@ footer{color:var(--mut);font-size:13.5px;border-top:1px solid var(--line)}
           <div class="recbox">
             <button class="btn rec" id="pRecBtn">🎙 Ghi âm giọng mình</button>
             <span class="keys" id="pRecMsg">So trực tiếp với giọng mẫu</span>
-            <audio id="pRecAudio" controls class="hide"></audio>
+            <audio id="pRecAudio" controls class="hide"></audio><button class="btn" id="pRecSend">Gửi</button>
           </div>
           <div class="prow" style="justify-content:space-between">
             <label class="muted" for="pIn" style="font-size:13.5px">Chấm chữ (nói trực tiếp, Gboard hoặc Win+H)</label>
@@ -562,7 +569,7 @@ footer{color:var(--mut);font-size:13.5px;border-top:1px solid var(--line)}
           <div class="recbox">
             <button class="btn rec" id="eRecBtn">🎙 Ghi âm Echo</button>
             <span class="keys" id="eRecMsg">Nghe lại để tự đối chiếu</span>
-            <audio id="eRecAudio" controls class="hide"></audio>
+            <audio id="eRecAudio" controls class="hide"></audio><button class="btn" id="eRecSend">Gửi</button>
           </div>
           <div class="prow" style="justify-content:space-between">
             <label class="muted" for="eIn" style="font-size:13.5px">Bạn nói lại hoặc gõ lại</label>
@@ -633,6 +640,8 @@ footer{color:var(--mut);font-size:13.5px;border-top:1px solid var(--line)}
 </div>
 
 <footer class="band"><div class="wrap">English Listening &amp; Speaking Lab · Phiên âm Hybrid IPA <span class="mono">KE-rə-vɪz</span> sinh từ <span class="mono">typing-app/backend/connected.py</span> · Audio ElevenLabs (<span class="mono">eleven_v4</span>: Jon, Hope, Mark, Jessica · Anh: Archer, Lucy · Úc: Tom, Emma) + YouGlish kiểm chứng giọng thật · Liên kết từ điển: <a href="https://joyfulsteps.github.io/english-words-dictionary/" target="_blank" rel="noopener">English Words Dictionary ↗</a></div></footer>
+
+<dialog class="send" id="sendDlg" aria-label="Gửi bản ghi"></dialog>
 
 <script>
 {
@@ -725,13 +734,13 @@ const playBtn = (v, say, label, cls) => src(v, say) ? `<button class="play ${cls
 const pathBtn = (ref, label, cls = "") => ref ? `<button class="play ${cls}" data-path="${esc(ref)}">${tri}<span>${esc(label)}</span></button>` : "";
 const ygLink = q => `<a href="https://youglish.com/pronounce/${encodeURIComponent(q)}/english/us" target="_blank" rel="noopener">YouGlish: ${esc(q)} ↗</a>`;
 
-/* Ghi âm cạnh mỗi câu. Bản ghi chỉ nằm trong bộ nhớ, gắn với nút của câu đó: không lưu, không gửi đi đâu. */
+/* Ghi âm cạnh mỗi câu. Bản ghi chỉ nằm trong bộ nhớ, gắn với nút của câu đó: không lưu, chỉ rời máy khi bấm Gửi. */
 const MIC_MAX = 60; // giây, tự dừng nếu quên bấm
 const MIC_OPTS = { echoCancellation: false, noiseSuppression: false, autoGainControl: true }; // lọc ồn hay nuốt mất âm cuối s / f / t
 const micTakes = new WeakMap();
 let micJob = null, micUrl = null, toastTm = 0;
 const micIco = '<svg viewBox="0 0 24 24"><path d="M12 15a4 4 0 0 0 4-4V6a4 4 0 0 0-8 0v5a4 4 0 0 0 4 4zm7-4a7 7 0 0 1-6 6.9V21h-2v-3.1A7 7 0 0 1 5 11h2a5 5 0 0 0 10 0z"/></svg>';
-const micBtn = () => `<span class="mic"><button class="play sm micb" aria-label="Ghi âm giọng mình" title="Ghi âm giọng mình (không lưu)"><span>${micIco}</span><span class="t">Ghi âm</span></button><button class="play sm micp" aria-label="Nghe lại giọng mình" title="Nghe lại giọng mình">${tri}<span>Tôi</span></button></span>`;
+const micBtn = (say, ref) => `<span class="mic" data-say="${esc(say)}" data-ref="${esc(ref)}"><button class="play sm micb" aria-label="Ghi âm giọng mình" title="Ghi âm giọng mình (không lưu)"><span>${micIco}</span><span class="t">Ghi âm</span></button><button class="play sm micp" aria-label="Nghe lại giọng mình" title="Nghe lại giọng mình">${tri}<span>Tôi</span></button><button class="play sm mics" title="Gửi bản ghi sang chat AI"><span>Gửi</span></button></span>`;
 const toast = msg => {
   let t = $(".toast");
   if (!t) { t = document.createElement("div"); t.className = "toast"; t.setAttribute("role", "status"); document.body.append(t); }
@@ -798,6 +807,59 @@ const micStart = async w => {
   }
 };
 
+/* Gửi bản ghi sang chat AI: lưu thành file, hoặc mở bảng chia sẻ của điện thoại. Chỉ có âm thanh, không kèm chữ. */
+const WAV_RATE = 24000;
+const toWav = async blob => { // trình duyệt ghi ra webm, còn Gemini nhận wav / mp3 / m4a
+  const buf = await new OfflineAudioContext(1, 1, WAV_RATE).decodeAudioData(await blob.arrayBuffer());
+  const chs = Array.from({ length: buf.numberOfChannels }, (_, i) => buf.getChannelData(i)), bytes = buf.length * 2;
+  const dv = new DataView(new ArrayBuffer(44 + bytes));
+  const str = (o, s) => [...s].forEach((c, i) => dv.setUint8(o + i, c.charCodeAt(0)));
+  str(0, "RIFF"); dv.setUint32(4, 36 + bytes, true); str(8, "WAVEfmt "); dv.setUint32(16, 16, true);
+  dv.setUint16(20, 1, true); dv.setUint16(22, 1, true); dv.setUint32(24, WAV_RATE, true); dv.setUint32(28, WAV_RATE * 2, true);
+  dv.setUint16(32, 2, true); dv.setUint16(34, 16, true); str(36, "data"); dv.setUint32(40, bytes, true);
+  for (let i = 0; i < buf.length; i++) {
+    const v = chs.reduce((a, c) => a + c[i], 0) / chs.length;
+    dv.setInt16(44 + i * 2, Math.max(-1, Math.min(1, v)) * 32767, true);
+  }
+  return new Blob([dv.buffer], { type: "audio/wav" });
+};
+const refBlob = ref => {
+  if (!ref.includes("|")) return fetch(ref).then(r => r.blob());
+  const [n, o, l] = ref.split("|");
+  return pack(n).then(buf => new Blob([buf.slice(+o, +o + +l)], { type: "audio/mpeg" }));
+};
+const canShare = (() => { try { return !!navigator.canShare?.({ files: [new File(["x"], "x.wav", { type: "audio/wav" })] }); } catch { return false; } })();
+let sendFiles = {};
+const sendOpen = (take, say, ref) => {
+  if (!take) return;
+  const slug = String(say || "").replace(/[^A-Za-z0-9]+/g, "-").slice(0, 40).replace(/^-+|-+$/g, "") || "cau";
+  // chuẩn bị sẵn khi mở bảng, vì chia sẻ phải chạy ngay lúc bấm
+  sendFiles = { me: toWav(take).then(b => new File([b], `toi-${slug}.wav`, { type: "audio/wav" })) };
+  if (ref) sendFiles.model = refBlob(ref).then(b => new File([b], `mau-${slug}.mp3`, { type: "audio/mpeg" }));
+  Object.values(sendFiles).forEach(p => p.catch(() => {}));
+  const row = (k, label, pri) => `<div class="send-row"><span>${label}</span><button class="btn${pri}" data-send="save|${k}">Lưu file</button>${canShare ? `<button class="btn" data-send="share|${k}">Chia sẻ</button>` : ""}</div>`;
+  $("#sendDlg").innerHTML = `<div class="send-in"><p>Gửi bản ghi sang chat AI</p>${row("me", "Giọng tôi", " pri")}${ref ? row("model", "Giọng mẫu", "") : ""}<button class="btn" data-send="close">Đóng</button></div>`;
+  $("#sendDlg").showModal();
+};
+$("#sendDlg").addEventListener("click", async e => {
+  const dlg = $("#sendDlg");
+  if (e.target === dlg) { dlg.close(); return; } // bấm ra ngoài
+  const b = e.target.closest("[data-send]"); if (!b) return;
+  const [how, who] = b.dataset.send.split("|");
+  if (how === "close") { dlg.close(); return; }
+  let f;
+  try { f = await sendFiles[who]; } catch { dlg.close(); toast(who === "me" ? "Không tạo được file. Bạn ghi lại rồi thử nhé." : "Không lấy được giọng mẫu. Kiểm tra mạng rồi thử lại."); return; }
+  if (how === "save") {
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(f); a.download = f.name; a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 60000);
+    dlg.close(); toast("Đã lưu vào mục Tải xuống. Trong chat cũ của Gemini, bấm + rồi Files, chọn file mới nhất.");
+    return;
+  }
+  try { await navigator.share({ files: [f] }); dlg.close(); }
+  catch (err) { if (err.name !== "AbortError") { dlg.close(); toast("Không chia sẻ được. Bạn dùng Lưu file nhé."); } }
+});
+
 /* SRS Leitner (4 boxes: 1, 3, 7, 14 days) */
 const SRS_DAYS = [0, 1, 3, 7, 14];
 const todayDay = () => Math.floor(Date.now() / 86400000);
@@ -847,11 +909,11 @@ $("#start").innerHTML =
 $("#start").addEventListener("click", e => { const b = e.target.closest("[data-jump]"); if (b) switchTab(b.dataset.jump); });
 
 const SETS = [];
-const exRow = (c, e, i) => `<div class="ex"><div class="btns">${playBtn("jon", e.say, e.uk ? "Mỹ (Jon)" : "Tự nhiên")}${e.uk ? playBtn("archer", e.say, "Anh (Archer)") : ""}${e.slow ? playBtn("jon", slowText(e.slow), "Từng từ", "slow") : ""}${micBtn()}</div>
+const exRow = (c, e, i) => `<div class="ex"><div class="btns">${playBtn("jon", e.say, e.uk ? "Mỹ (Jon)" : "Tự nhiên")}${e.uk ? playBtn("archer", e.say, "Anh (Archer)") : ""}${e.slow ? playBtn("jon", slowText(e.slow), "Từng từ", "slow") : ""}${micBtn(e.say, src("jon", e.say))}</div>
   <div><div class="w">${mark(e.w)}</div>${e.w.includes("*") ? dots(e.w) : ""}<div class="h">Nghe như: <b>${esc(e.h)}</b></div>${e.hv ? `<div class="hv">Việt cũ: ${esc(e.hv)}</div>` : ""}<div class="say">Câu: ${esc(e.say)}</div></div>
   <button class="flag" data-k="${c.id}|${i}" aria-pressed="${!!S.flag[c.id + "|" + i]}" title="Audio chưa giống người thật">⚑</button></div>`;
 const tableHtml = (c, base) => `<div class="scroll"><table class="wf"><thead><tr><th>Từ (${c.table.length})</th><th>Mạnh</th><th>Yếu (Hybrid)</th><th>Câu ví dụ &amp; KE-rə-vɪz</th><th></th></tr></thead><tbody>` +
-  c.table.map((r, j) => `<tr class="${r.mine ? "me" : ""}"><td class="wd">${esc(r.word)}</td><td class="stcol">${esc(r.strong)}</td><td class="wk">${esc(r.weak)}</td><td class="ex2">${esc(r.say)}${r.h ? `<div class="h"><b>${esc(r.h)}</b></div>` : ""}</td><td class="ac"><div class="act">${playBtn("jon", r.say, "Nghe", "sm")}${micBtn()}<button class="flag" data-k="${c.id}|${base + j}" aria-pressed="${!!S.flag[c.id + "|" + (base + j)]}" style="width:32px;height:32px;font-size:14px">⚑</button></div></td></tr>`).join("") + '</tbody></table></div><p class="say">● = từ bạn đã nghe sai trong sổ lỗi chép chính tả.</p>';
+  c.table.map((r, j) => `<tr class="${r.mine ? "me" : ""}"><td class="wd">${esc(r.word)}</td><td class="stcol">${esc(r.strong)}</td><td class="wk">${esc(r.weak)}</td><td class="ex2">${esc(r.say)}${r.h ? `<div class="h"><b>${esc(r.h)}</b></div>` : ""}</td><td class="ac"><div class="act">${playBtn("jon", r.say, "Nghe", "sm")}${micBtn(r.say, src("jon", r.say))}<button class="flag" data-k="${c.id}|${base + j}" aria-pressed="${!!S.flag[c.id + "|" + (base + j)]}" style="width:32px;height:32px;font-size:14px">⚑</button></div></td></tr>`).join("") + '</tbody></table></div><p class="say">● = từ bạn đã nghe sai trong sổ lỗi chép chính tả.</p>';
 
 $("#groups").innerHTML = DATA.stages.map(st => `<section class="band grp" id="g-${st.id}" style="--g:${st.color}"><div class="wrap"><div class="ghead"><h2>${st.n} · ${esc(st.name)}</h2><p>${esc(st.desc)}</p></div><div class="cards">` +
   DATA.cards.filter(c => c.stage === st.id).map(c => {
@@ -913,7 +975,7 @@ function renderPatterns() {
     <div>${f.items.map((it, k) => {
       const sid = `${f.id}-${k + 1}`;
       const inSrs = !!S.srs[sid];
-      return `<div class="ex"><div class="btns">${pathBtn(it.a, it.vo === "hope" ? "Hope" : "Jon", "sm")}${micBtn()}</div>
+      return `<div class="ex"><div class="btns">${pathBtn(it.a, it.vo === "hope" ? "Hope" : "Jon", "sm")}${micBtn(it.say, it.a)}</div>
         <div><div class="w">${mark(it.w)}</div><div class="h"><b>${esc(it.h)}</b></div><div class="say vi-blur">${esc(it.v)}</div></div>
         <button class="srsbtn${inSrs ? " in" : ""}" data-srs-pf="${sid}">${inSrs ? "✓ SRS" : "+ SRS"}</button></div>`;
     }).join("")}</div>
@@ -970,7 +1032,7 @@ function renderCollocations() {
       <div class="h"><b>${esc(x.h)}</b></div>
       ${x.tip ? `<div class="say">${esc(x.tip)}</div>` : ""}
       <div class="prow" style="margin-top:4px">
-        ${pathBtn(x.a, x.vo, "sm")}${micBtn()}
+        ${pathBtn(x.a, x.vo, "sm")}${micBtn(x.say, x.a)}
         ${x.pp ? `<button class="srsbtn" data-pp-jump="${x.id}">🎯 Đoán</button>` : ""}
         <button class="srsbtn${inSrs ? " in" : ""}" data-srs-col="${x.id}">${inSrs ? "✓ SRS" : "+ SRS"}</button>
         <a class="keys" href="https://youglish.com/pronounce/${encodeURIComponent(x.yg || x.phrase)}/english/us" target="_blank" rel="noopener">YouGlish ↗</a>
@@ -1019,7 +1081,7 @@ function renderDlgPane() {
     <div class="badges">${(d.chunks || []).map(ch => `<span class="badge" style="color:var(--acc)">${esc(ch)}</span>`).join("")}</div>
     <div style="display:grid;gap:9px" id="dlgTurns">${d.turns.map((tr, idx) => `
       <div class="turn ${tr.sp}" id="dturn-${idx}">
-        <div class="turn-h"><b>${esc(d.speakers[tr.sp].name)} (${esc(tr.vo)})</b><span class="prow">${pathBtn(tr.a, "Nghe lượt " + (idx + 1), "sm")}${micBtn()}</span></div>
+        <div class="turn-h"><b>${esc(d.speakers[tr.sp].name)} (${esc(tr.vo)})</b><span class="prow">${pathBtn(tr.a, "Nghe lượt " + (idx + 1), "sm")}${micBtn(tr.say, tr.a)}</span></div>
         <div class="turn-txt"><div class="w" style="font-size:17px">${linkWords(tr.say)}</div><div class="h"><b>${esc(tr.h)}</b></div></div>
         <div class="say vi-blur">${esc(tr.v)}</div>
       </div>`).join("")}</div>`;
@@ -1107,7 +1169,7 @@ function initPausePredict() {
       <div class="h"><b>${esc(it.h)}</b></div>
       <div class="say">Nghĩa: ${esc(it.v)}</div>
       ${it.tip ? `<p class="tip" style="margin-top:6px"><b>Quy tắc dự đoán:</b> ${esc(it.tip)}</p>` : ""}
-      <div class="prow" style="margin-top:8px">${pathBtn(it.a, "Nghe lại cả câu", "sm")}${micBtn()}${ygLink(it.yg || it.phrase)}</div>`;
+      <div class="prow" style="margin-top:8px">${pathBtn(it.a, "Nghe lại cả câu", "sm")}${micBtn(it.say, it.a)}${ygLink(it.yg || it.phrase)}</div>`;
   };
   $("#ppCheck").addEventListener("click", () => checkPP(false));
   $("#ppReveal").addEventListener("click", () => checkPP(true));
@@ -1223,7 +1285,7 @@ function initIeltsPredict() {
       <p class="tip" style="margin-top:6px"><b>Bẫy / Paraphrase:</b> ${esc(c.trap_explain)}</p>
       <div class="w" style="font-size:16px;margin-top:8px">${esc(c.script)}</div>
       <div class="h"><b>${esc(c.h)}</b></div>
-      <div class="prow" style="margin-top:8px">${micBtn()}</div>`;
+      <div class="prow" style="margin-top:8px">${micBtn(c.title, c.a)}</div>`;
   };
   $("#ipCheck").addEventListener("click", checkIP);
   $("#ipIn").addEventListener("keydown", e => { if (e.key === "Enter") { e.preventDefault(); checkIP(); } });
@@ -1275,7 +1337,9 @@ function wireRecorder(btn, msgEl, audioEl) {
         stream.getTracks().forEach(t => t.stop());
         btn.classList.remove("live"); btn.textContent = "🎙 Ghi âm lại";
         if (url) URL.revokeObjectURL(url);
-        url = URL.createObjectURL(new Blob(chunks, { type: rec.mimeType || "audio/webm" }));
+        const take = new Blob(chunks, { type: rec.mimeType || "audio/webm" });
+        micTakes.set(audioEl, take);
+        url = URL.createObjectURL(take);
         audioEl.src = url; audioEl.classList.remove("hide");
         msgEl.textContent = "Đã ghi xong — bấm ▶ nghe giọng mình đối chiếu giọng mẫu!";
       };
@@ -1289,6 +1353,8 @@ function wireRecorder(btn, msgEl, audioEl) {
 }
 wireRecorder($("#pRecBtn"), $("#pRecMsg"), $("#pRecAudio"));
 wireRecorder($("#eRecBtn"), $("#eRecMsg"), $("#eRecAudio"));
+$("#pRecSend").addEventListener("click", () => { const it = PQ[pi]; if (it) sendOpen(micTakes.get($("#pRecAudio")), it.t, it.a); });
+$("#eRecSend").addEventListener("click", () => { const it = EQ[ei]; if (it) sendOpen(micTakes.get($("#eRecAudio")), it.t, it.a); });
 
 /* Web Speech API helper (optional direct speech-to-text, with Gboard/Win+H fallback) */
 function wireMic(btn, inputEl, onDone) {
@@ -1519,7 +1585,7 @@ function renderSrsDeck() {
   const cur = due[0];
   $("#srsBody").innerHTML = `<div style="display:grid;gap:10px">
     <div class="pmeta"><span class="badge">Hộp ${cur.box}/4 (nhắc sau ${SRS_DAYS[cur.box]} ngày)</span><b>${esc(cur.title)}</b></div>
-    <div class="prow">${pathBtn(cur.a, "▶ Nghe (nhớ lại trước khi xem chữ)")}${micBtn()}<button class="btn" id="srsShow">Hiện chữ &amp; KE-rə-vɪz</button></div>
+    <div class="prow">${pathBtn(cur.a, "▶ Nghe (nhớ lại trước khi xem chữ)")}${micBtn(cur.say, cur.a)}<button class="btn" id="srsShow">Hiện chữ &amp; KE-rə-vɪz</button></div>
     <div id="srsAns" class="hide"><div class="w">${esc(cur.say)}</div><div class="h"><b>${esc(cur.h)}</b></div><div class="say">${esc(cur.v)}</div></div>
     <div class="prow"><button class="btn bad" id="srsFailBtn">✗ Quên (về Hộp 1)</button><button class="btn good" id="srsPassBtn">✓ Nhớ tốt (lên Hộp ${Math.min(4, cur.box + 1)})</button><button class="btn" id="srsDelBtn">Xoá khỏi SRS</button></div>
   </div>`;
@@ -1565,6 +1631,7 @@ document.addEventListener("click", e => {
   const mic = e.target.closest(".mic");
   if (mic) {
     if (e.target.closest(".micp")) micPlay(mic);
+    else if (e.target.closest(".mics")) sendOpen(micTakes.get(mic), mic.dataset.say, mic.dataset.ref);
     else if (micJob?.w === mic) micStop(true);
     else if (e.target.closest(".micb")) micStart(mic);
     return;
