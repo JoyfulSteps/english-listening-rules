@@ -1,0 +1,305 @@
+[
+ {
+  "key": "jon/4605bfdf9990.mp3",
+  "nghe": "WER-də-yu WERK",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn WER và WERK; do đọc yếu thành də (không đồng hóa thành j), you đọc nhanh yu; âm k cuối bật nhẹ, ngữ điệu hạ cuối câu hỏi wh-."
+ },
+ {
+  "key": "jon/7ff8b6c3f71a.mp3",
+  "nghe": "HOW-ɾə-yu NOH",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "ɾə",
+    "co_the": [
+     "ɾə",
+     "də"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn HOW và NOH; d của do sau nguyên âm đôi lướt thành flap ɾ (ɾə), you đọc yếu yu; cuối câu hạ giọng kèm chút khàn nhẹ ở NOH."
+ },
+ {
+  "key": "jon/d28067899afd.mp3",
+  "nghe": "YES | aɪ DOO",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn mạnh YES rồi ngắt nhịp ngắn; I đọc yếu aɪ, do ở cuối câu trả lời ngắn giữ dạng mạnh DOO, ngữ điệu hạ dứt khoát."
+ },
+ {
+  "key": "hope/f92c9e3c1d93.mp3",
+  "nghe": "Wʌʔ-də-zɪʔ MEEN",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "Wʌʔ-də",
+    "co_the": [
+     "Wʌʔ-də",
+     "Wʌ-də"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn Wʌʔ và MEEN; t cuối what chặn nhẹ trước d, does đọc yếu dəz nối z sang it (zɪʔ), t cuối it chặn họng ʔ trước m; ngữ điệu hạ cuối câu ở MEEN."
+ },
+ {
+  "key": "hope/2da841346e31.mp3",
+  "nghe": "WEN-dəz ðə SHAA-POH-pən",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "SHAA-POH-pən",
+    "co_the": [
+     "SHAA-POH-pən",
+     "SHAAP OH-pən"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn WEN, SHAA- (shop) và POH- (open); does đọc yếu dəz nối liền sau when, the yếu ðə, p cuối shop nối mượt sang open; ngữ điệu hạ ở cuối câu."
+ },
+ {
+  "key": "jon/8afc91f28aab.mp3",
+  "nghe": "YES | ɪʔ DʌZ",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn YES rồi ngắt nhịp ngắn; it đọc yếu ɪʔ với t chặn trước d, does giữ dạng mạnh DʌZ ở cuối câu trả lời ngắn, hạ giọng cuối câu."
+ },
+ {
+  "key": "hope/2d3008a0ee3d.mp3",
+  "nghe": "wi həv FI-nɪsht",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn chính vào FI- của finished; we đọc yếu wi, have giảm nguyên âm thành həv nhưng vẫn giữ rõ âm h đầu từ (không rụng h, không rút gọn we've); âm cuối -sht bật rõ, hạ giọng cuối câu."
+ },
+ {
+  "key": "jon/0bb0d3975896.mp3",
+  "nghe": "WE-rəv-yu BIN",
+  "chac": "vua",
+  "khong_chac": [
+   {
+    "cho": "WE-rəv-yu",
+    "co_the": [
+     "WE-rəv-yu",
+     "WER-həv-yu"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn WE- (where) và BIN; have đọc rất yếu, âm h gần như rụng hẳn nên r nối thẳng sang əv (chỉ thoáng rất khẽ hơi h nếu có), you yếu yu; been đọc kiểu Mỹ là BIN (/bɪn/), ngữ điệu hạ cuối câu hỏi wh-."
+ },
+ {
+  "key": "jon/d1da0c3ce08a.mp3",
+  "nghe": "YES | aɪ HÆV",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn mạnh YES rồi ngắt nhịp ngắn; I đọc yếu aɪ, have ở cuối câu trả lời ngắn giữ dạng mạnh HÆV đầy đủ âm h và nguyên âm Æ, hạ giọng cuối câu."
+ },
+ {
+  "key": "jon/c40b49110864.mp3",
+  "nghe": "ðə TRAYN həz LEFT",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn TRAYN và LEFT; the yếu ðə, has giảm nguyên âm thành həz nhưng vẫn phát rõ âm h nhẹ (không nuốt h); t cuối left bật nhẹ rõ, ngữ điệu hạ cuối câu."
+ },
+ {
+  "key": "hope/324068c1fef6.mp3",
+  "nghe": "shi həz LAWST hər KEEZ",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "LAWST hər",
+    "co_the": [
+     "LAWST hər",
+     "LAWS-tər"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn LAWST và KEEZ; she yếu shi, has đọc yếu həz giữ rõ h, her đọc yếu hər vẫn nghe nhẹ hơi h ngay sau âm t bật của lost; ngữ điệu hạ cuối câu ở KEEZ."
+ },
+ {
+  "key": "hope/f76efc5e93c3.mp3",
+  "nghe": "YES | shi HÆZ",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn YES rồi ngắt nhịp ngắn; she đọc yếu shi, has ở cuối câu trả lời ngắn giữ dạng mạnh HÆZ đầy đủ h và nguyên âm Æ, hạ giọng dứt khoát."
+ },
+ {
+  "key": "jon/22d4955496b1.mp3",
+  "nghe": "aɪ həd NE-vər SEE-nɪʔ",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "SEE-nɪʔ",
+    "co_the": [
+     "SEE-nɪʔ",
+     "SEE-nɪt"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn NE-vər và SEE-; I yếu aɪ, had giảm yếu həd nhưng vẫn giữ rõ âm h (không rút thành I'd), d cuối had chặn nhẹ trước n; n cuối seen nối sang it thành SEE-nɪʔ (t cuối chặn nhẹ, chỉ hơi thả rất khẽ), hạ giọng cuối câu."
+ },
+ {
+  "key": "hope/ada7ccc83f14.mp3",
+  "nghe": "wi hə-dawl-RE-di EE-ʔən",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "hə-dawl",
+    "co_the": [
+     "hə-dawl",
+     "hə-ɾawl"
+    ]
+   },
+   {
+    "cho": "RE-di EE-ʔən",
+    "co_the": [
+     "RE-di EE-ʔən",
+     "RE-di-yEE-ʔən"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn RE- của already và EE- của eaten; we yếu wi, had giảm yếu həd (giữ rõ h) nối d mượt sang already; eaten đọc kiểu Mỹ có âm chặn họng ʔ rõ rệt ở t (EE-ʔən), hạ giọng cuối câu."
+ },
+ {
+  "key": "jon/744f9b9ddd23.mp3",
+  "nghe": "YES | aɪ WIL",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn YES rồi ngắt nhịp ngắn; I đọc yếu aɪ, will ở cuối câu trả lời ngắn giữ dạng mạnh WIL rõ nguyên âm I và âm l tối, hạ giọng cuối câu."
+ },
+ {
+  "key": "jon/55e836e0ba3a.mp3",
+  "nghe": "aɪ WIL | aɪ PRAA-məs",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "məs",
+    "co_the": [
+     "məs",
+     "mɪs"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn mạnh WIL ở vế đầu rồi ngắt nhịp ngắn; vế sau nhấn PRAA- của promise, hai từ I đều đọc yếu aɪ; hạ giọng mềm ở cuối câu."
+ },
+ {
+  "key": "jon/5d30313e475f.mp3",
+  "nghe": "aɪl bi ðer SOON",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "ðer",
+    "co_the": [
+     "ðer",
+     "ðER"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn mạnh nhất vào SOON; I'll đọc rút gọn nhẹ aɪl (giữ nguyên âm đôi aɪ + l tối), be yếu bi, there giữ nguyên âm /ɛr/ nhẹ ðer thấp hơn SOON; hạ giọng cuối câu."
+ },
+ {
+  "key": "hope/1146f432c95f.mp3",
+  "nghe": "wil SEE",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "wil",
+    "co_the": [
+     "wil",
+     "wɪl"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn chính vào SEE; We'll đọc nhanh không nhấn wil (giữ màu âm i trước l tối); SEE kéo nhẹ rồi hạ giọng tự nhiên ở cuối."
+ },
+ {
+  "key": "hope/8cb12e5204c4.mp3",
+  "nghe": "yul-Lʌ-vɪt",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "yul",
+    "co_the": [
+     "yul",
+     "yʊl"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn mạnh Lʌ- của love; You'll đọc yếu yul nối liền l sang L của love, v cuối love nối sang it thành Lʌ-vɪt với âm t cuối bật nhẹ rõ; ngữ điệu hạ từ Lʌ xuống -vɪt."
+ },
+ {
+  "key": "hope/aad8beb15323.mp3",
+  "nghe": "ɪ-ɾəl bi FAɪN",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn chính vào FAɪN; It'll đọc nhẹ với âm t lướt thành flap ɾ (ɪ-ɾəl), be yếu bi; FAɪN kéo nhẹ và hạ giọng êm ái trấn an."
+ },
+ {
+  "key": "hope/6d17d2088487.mp3",
+  "nghe": "ðæ-ɾəl bi TEN DAA-lərz",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn TEN và DAA- của dollars; That'll đọc nhanh không nhấn với âm t thành flap ɾ (ðæ-ɾəl), be yếu bi; ngữ điệu hạ dứt khoát ở cuối DAA-lərz."
+ },
+ {
+  "key": "jon/7ba40275a378.mp3",
+  "nghe": "maɪ MAAM wəl KAWL yu",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn MAAM và KAWL; my yếu maɪ, will giảm yếu thành wəl (vẫn nghe rõ nhẹ âm w, không rụng thành əl), you yếu yu; hạ giọng cuối câu."
+ },
+ {
+  "key": "jon/56f54ee35df1.mp3",
+  "nghe": "ðə BʌS wəl bi LAYT",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn BʌS và LAYT; the yếu ðə, will giảm yếu wəl (vẫn phát rõ âm w sau s, không nối thành Bʌ-səl), be yếu bi; âm t cuối late bật nhẹ rõ, hạ giọng cuối câu."
+ },
+ {
+  "key": "jon/f1792733eb0f.mp3",
+  "nghe": "ɪz hi-yəʔ HOHM",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn chính vào HOHM; Is yếu ɪz, he vẫn giữ rõ âm h đầu từ (hi, không rụng h thành ɪ-zi), nối lướt y sang at giảm yếu thành yəʔ với t chặn họng ʔ trước h của home; ngữ điệu lên rõ ở cuối câu hỏi yes/no."
+ },
+ {
+  "key": "hope/7b2570661a8e.mp3",
+  "nghe": "Wʌʔ-dɪ-ɾi SAY",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "Wʌʔ-dɪ",
+    "co_the": [
+     "Wʌʔ-dɪ",
+     "Wʌ-dɪ"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn Wʌʔ và SAY; t cuối what chặn nhẹ trước d, he rụng hẳn âm h khiến d cuối did biến thành flap ɾ nối thẳng sang i (dɪ-ɾi); ngữ điệu cuối câu lên giọng tò mò ở SAY."
+ }
+]

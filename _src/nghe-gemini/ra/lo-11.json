@@ -1,0 +1,320 @@
+[
+ {
+  "key": "hope/dc8ea1c73ddc.mp3",
+  "nghe": "hi-ZOHL-dər ðən mi",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "mi",
+    "co_the": [
+     "mi",
+     "MEE"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Giữ rõ h đầu từ he's, nối /z/ sang OHL (hi-ZOHL-dər); nhấn chính vào OHL; than giảm yếu rõ thành ðən; me hạ giọng nhẹ cuối câu (ngữ điệu trần thuật)."
+ },
+ {
+  "key": "hope/fff706bf5dd2.mp3",
+  "nghe": "ɪts BE-ɾər ðən Nʌ-θɪŋ",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "ðən Nʌ-θɪŋ",
+    "co_the": [
+     "ðən Nʌ-θɪŋ",
+     "ðə-Nʌ-θɪŋ"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn chính BE và Nʌ; t trong better đọc flap ɾ rõ; than yếu thành ðən với âm /n/ trượt liền sang N của nothing; kết thúc bằng âm ŋ rõ, hạ giọng cuối câu."
+ },
+ {
+  "key": "hope/c62350f07fbd.mp3",
+  "nghe": "aɪ NOH ðəʔ yər BI-zi",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "ðəʔ yər",
+    "co_the": [
+     "ðəʔ yər",
+     "ðə-chər"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn chính NOH và BI; that đọc yếu ðəʔ (âm t chặn họng/không bật trước y, chưa đồng hóa mạnh thành ch); you're yếu rõ thành yər; hạ giọng nhẹ ở cuối câu."
+ },
+ {
+  "key": "hope/7637082a63d3.mp3",
+  "nghe": "ðə MÆN ðə-ɾaɪ MEʔ | wəz NAɪS",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn MÆN, MEʔ và NAɪS; that I nối flap ɾ rõ (ðə-ɾaɪ) với that đọc yếu; t cuối met chặn họng ʔ, giọng lơ lửng nối tiếp rồi ngắt nhịp rõ trước was (yếu wəz); nice hạ giọng gọn, âm s rõ."
+ },
+ {
+  "key": "jon/60f8f30cda94.mp3",
+  "nghe": "aɪ LAɪK ðÆʔ wʌn",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn mạnh tương phản/chỉ định vào ðÆʔ (nguyên âm mạnh /æ/, cao độ nổi bật nhất câu) và nhấn phụ ở LAɪK; t cuối that chặn họng ʔ trước w; one hạ thấp nhẹ giọng ở cuối câu."
+ },
+ {
+  "key": "jon/efa77680debc.mp3",
+  "nghe": "aɪl MEE-chu-wəʔ NOON",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn MEE và NOON; meet you đồng hóa t+y thành ch rõ với you tròn môi nhẹ u, nối lướt âm -w- sang at yếu (əʔ, t chặn họng trước n); noon hạ giọng trần thuật."
+ },
+ {
+  "key": "jon/b3465f5dcc7c.mp3",
+  "nghe": "aɪ-məʔ ðə Bʌ-stap",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "Bʌ-stap",
+    "co_the": [
+     "Bʌ-stap",
+     "Bʌ-STAAP"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nối m của I'm sang at yếu (aɪ-məʔ, t chặn họng trước ð); trọng âm danh từ ghép rơi rõ vào Bʌ, hai âm s của bus stop gộp thành một (Bʌ-stap), stop hạ thấp giọng nhưng vẫn rõ nguyên âm /ɑː/ và bật nhẹ p cuối."
+ },
+ {
+  "key": "hope/87f9697d16f3.mp3",
+  "nghe": "Wʌ-ɾər-yu Lʊ-kɪ-ŋæt",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "ŋæt",
+    "co_the": [
+     "ŋæt",
+     "ŋÆT"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "What are nối flap ɾ có r nhẹ (Wʌ-ɾər), you đọc nhanh yu; nhấn chính ở Lʊ; âm ŋ cuối looking nối thẳng sang at dạng mạnh nguyên âm /æ/ rõ và bật t nhẹ cuối câu, ngữ điệu câu hỏi WH hạ giọng."
+ },
+ {
+  "key": "hope/b87332655b55.mp3",
+  "nghe": "ðI-sɪz fər YOO",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn rõ ðI và YOO; this is nối âm s mượt (ðI-sɪz); for đọc yếu nhanh fər; you đọc tròn rõ /uː/ và hạ giọng ấm áp cuối câu."
+ },
+ {
+  "key": "hope/83af610882b4.mp3",
+  "nghe": "aɪ WAY-ɾɪd fə-rə-NOW-ər",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn WAY và nhấn biểu cảm rất mạnh ở NOW-ər; waited có flap ɾ rõ; for an nối liên hoàn sang hour (h câm) thành fə-rə-NOW-ər; cuối câu hạ dài hơi có chút hơi thở nhẹ."
+ },
+ {
+  "key": "hope/fc801d7119ec.mp3",
+  "nghe": "HOO-wɪ-zɪʔ FOR",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Giữ h rõ ở HOO, nhấn HOO và FOR; nối lướt -w- giữa Who và is, nối z sang it với t chặn họng ʔ trước f (HOO-wɪ-zɪʔ); for cuối câu đọc dạng mạnh FOR rất rõ, ngữ điệu WH hạ giọng."
+ },
+ {
+  "key": "jon/135071ac4432.mp3",
+  "nghe": "aɪm frəm vi-eʔ-NAAM",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "vi-eʔ-NAAM",
+    "co_the": [
+     "vi-eʔ-NAAM",
+     "vi-əʔ-NAAM"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "from đọc yếu nhẹ frəm; Vietnam đọc 3 âm tiết với t chặn họng ʔ trước n và nhấn chính mạnh vào NAAM (/ɑː/), hạ giọng trần thuật cuối câu."
+ },
+ {
+  "key": "hope/a32132320f90.mp3",
+  "nghe": "aɪ ga-ɾə LE-ɾər frə-maɪ BÆŋK",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "ga-ɾə",
+    "co_the": [
+     "ga-ɾə",
+     "GAA-ɾə"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "got a đọc nhẹ nối flap ɾ (ga-ɾə); nhấn chính ở LE và BÆŋK; letter có flap ɾ rõ; from đọc yếu và gộp m với my thành frə-maɪ; cuối câu bật rõ âm k trong BÆŋK và hạ giọng."
+ },
+ {
+  "key": "jon/c9d83f746c63.mp3",
+  "nghe": "WER dɪ-jə GE-ɾɪʔ frʌm",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "dɪ-jə",
+    "co_the": [
+     "dɪ-jə",
+     "dɪ-ju"
+    ]
+   },
+   {
+    "cho": "frʌm",
+    "co_the": [
+     "frʌm",
+     "FRʌM"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn WER và nhấn chính ở GE; did you đồng hóa d+y thành j rất tự nhiên (dɪ-jə); get it nối flap ɾ với t cuối chặn họng ʔ (GE-ɾɪʔ); from cuối câu đọc dạng mạnh nguyên âm /ʌ/ rõ (frʌm), hạ giọng câu hỏi WH."
+ },
+ {
+  "key": "jon/791707d97239.mp3",
+  "nghe": "MOHS-təv ðə TAɪM",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "təv ðə",
+    "co_the": [
+     "təv ðə",
+     "tə ðə"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn MOHS và TAɪM; âm t cuối most vẫn giữ và nối sang of yếu (MOHS-təv), âm v trước ð nghe rất nhẹ/gần như tan vào ð; time hạ giọng hơi trầm khàn nhẹ cuối câu."
+ },
+ {
+  "key": "hope/b55f2c4d2b55.mp3",
+  "nghe": "aɪm PROW-ɾəv yu",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "PROW-ɾəv",
+    "co_the": [
+     "PROW-ɾəv",
+     "PROW-dəv"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn chính mạnh ở PROW; d cuối proud nối sang of yếu như flap nhẹ ɾ, giữ rõ âm v trước you (PROW-ɾəv); you hạ giọng mềm, không nhấn (yu)."
+ },
+ {
+  "key": "jon/66525a2c4e9f.mp3",
+  "nghe": "Wʌ-ɾɪ-zɪʔ MAY-ɾʌv",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "MAY-ɾʌv",
+    "co_the": [
+     "MAY-ɾʌv",
+     "MAY-dʌv"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "What is it nối liền có flap ɾ và chặn t cuối ʔ (Wʌ-ɾɪ-zɪʔ); nhấn chính ở MAY; d của made nối mượt dạng flap ɾ sang of dạng mạnh nguyên âm /ʌ/ và v rõ (MAY-ɾʌv), hạ giọng cuối câu WH."
+ },
+ {
+  "key": "jon/154916334db5.mp3",
+  "nghe": "aɪ NEE-tə GOH",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn NEE và GOH; d+t giữa need và to gộp thành một pha chặn rồi bật t nhẹ vào schwa yếu (NEE-tə, không phải flap); go hạ giọng trầm hơi khàn/thở nhẹ cuối câu."
+ },
+ {
+  "key": "hope/a8e4fbeb932a.mp3",
+  "nghe": "wi WEN-tə ðə PARK",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn WEN và PARK; hai âm t của went to gộp làm một và giữ rõ t vào to yếu (WEN-tə); the đọc yếu ðə; cuối park bật rõ âm k, hạ giọng trần thuật."
+ },
+ {
+  "key": "hope/29f3e2c2edcc.mp3",
+  "nghe": "frəm NAɪN tə FAɪV",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "From đầu câu đọc yếu nhanh frəm, to đọc yếu rõ t nhẹ tə; nhấn đều ở NAɪN và FAɪV, kết thúc rõ âm v và hạ giọng gọn."
+ },
+ {
+  "key": "jon/8ab5d95aa3ec.mp3",
+  "nghe": "aɪ DOHNʔ WAAN-tu",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "WAAN-tu",
+    "co_the": [
+     "WAAN-tu",
+     "WAAN-TOO"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn DOHNʔ (t chặn họng ʔ trước w) và nhấn chính WAAN; want to gộp hai âm t giữ rõ t và nguyên âm mạnh /uː/ cuối câu (WAAN-tu, không rút thành wanna), hạ giọng nhẹ có chút hơi thở cuối câu."
+ },
+ {
+  "key": "jon/ce419cc67af7.mp3",
+  "nghe": "du-yu WAANʔ səm KAYK",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "du-yu",
+    "co_the": [
+     "du-yu",
+     "də-yu"
+    ]
+   },
+   {
+    "cho": "WAANʔ səm",
+    "co_the": [
+     "WAANʔ səm",
+     "WAAN səm"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Do you đọc nhanh nhẹ (du-yu); nhấn WAAN và KAYK; t cuối want chặn họng/gần nuốt trước s; some đọc yếu rõ səm; cake lên giọng hỏi Yes/No rõ và bật k cuối."
+ },
+ {
+  "key": "hope/0656ec31474b.mp3",
+  "nghe": "aɪ NEED səm HELP",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn NEED và HELP; d của need đóng nhẹ trước s; some đọc yếu nhanh səm; help rõ l tối và bật nhẹ p cuối, hạ giọng trần thuật."
+ },
+ {
+  "key": "jon/03dfde5fee4b.mp3",
+  "nghe": "SʌM PEE-pəl LAɪ-kɪʔ | SʌM DOHNʔ",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Cả hai từ some đều nhấn tương phản bằng dạng mạnh SʌM; like it nối k (LAɪ-kɪʔ, t chặn họng ʔ, giọng lơ lửng) rồi ngắt nhịp rõ ở dấu phẩy; don't nhấn mạnh tương phản, t cuối chặn họng ʔ và hạ giọng dứt khoát."
+ },
+ {
+  "key": "hope/53a8a3f90734.mp3",
+  "nghe": "aɪ jəs GAAʔ HOHM",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "just đọc yếu schwa và nuốt hẳn t cuối trước g (jəs); nhấn GAAʔ (t chặn họng ʔ trước h) và HOHM; giữ rõ âm h đầu từ home, hạ giọng trần thuật cuối câu."
+ }
+]

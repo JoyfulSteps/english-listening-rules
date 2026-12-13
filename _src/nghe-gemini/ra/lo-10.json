@@ -1,0 +1,297 @@
+[
+ {
+  "key": "hope/794bc38c21f4.mp3",
+  "nghe": "JAAN KAWLZ ME-ri",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn đều 3 từ nội dung John, calls, Mary; calls rõ /z/ cuối; Mary đọc kiểu Mỹ /mɛri/ và hạ giọng cuối câu."
+ },
+ {
+  "key": "hope/d40dfe793273.mp3",
+  "nghe": "JAAN wəl KAWL ME-ri",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "will giảm mạnh thành wəl (vẫn nghe nhẹ âm /w/, không rút thành 'll) chen nhanh giữa JAAN và KAWL; hạ giọng tự nhiên cuối câu."
+ },
+ {
+  "key": "hope/dc41c8f77a35.mp3",
+  "nghe": "JAA-nɪz go-ɪŋ tə KAWL ME-ri",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "going",
+    "co_the": [
+     "go-ɪŋ",
+     "go-wɪŋ"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "John is nối phụ âm–nguyên âm thành JAA-nɪz; going to không rút thành gonna mà đọc nhanh không nhấn go-ɪŋ tə (to giảm thành tə); nhấn chính vào JAAN, KAWL, ME-ri, hạ giọng cuối câu."
+ },
+ {
+  "key": "hope/d9c5b171b409.mp3",
+  "nghe": "JAAN shʊ-ɾəv KAWLD ME-ri",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "called",
+    "co_the": [
+     "KAWLD",
+     "KAWL"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "should have rơi h và nối flap d thành shʊ-ɾəv (vẫn nghe nhẹ /v/ cuối); d trong called không bật rõ trước m (rất mờ); nhấn vào JAAN, KAWLD, ME-ri, hạ giọng và có tiếng thở nhẹ cuối câu."
+ },
+ {
+  "key": "hope/4b39b66e2a0c.mp3",
+  "nghe": "aɪ sed TOOZ-dey | naʔ θERZ-dey",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "said",
+    "co_the": [
+     "sed",
+     "se"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn tương phản rất mạnh, cao và kéo dài ở TOOZ (TUESDAY); d trong said không bật rõ trước t; ngắt rõ sau dấu phẩy; not giảm không nhấn và chặn họng t thành naʔ; θERZ có nhấn phụ tương phản rồi hạ giọng xuống -dey cuối câu."
+ },
+ {
+  "key": "jon/51a8a570ad97.mp3",
+  "nghe": "ɪts MAɪ fon | naʔ YORZ",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn tương phản rất rõ vào MAɪ, phone bị hạ thấp không nhấn (fon); ngắt rõ tại dấu phẩy; not chặn họng t (naʔ) không đồng hóa sang ch; YORZ nhấn tương phản thứ hai và hạ giọng dứt khoát cuối câu."
+ },
+ {
+  "key": "jon/20e9d40114a4.mp3",
+  "nghe": "shi DʌZ laɪ-kaw-fi",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "coffee",
+    "co_the": [
+     "kaw-fi",
+     "ka-fi"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn tương phản rất mạnh vào DʌZ; cụm like coffee hạ thấp không nhấn (gộp k+k mượt thành laɪ-kaw-fi), xuống giọng thấp ở cuối câu."
+ },
+ {
+  "key": "jon/19f60ca3fcb9.mp3",
+  "nghe": "aɪ wanʔ ðə RED wʌn",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "want",
+    "co_the": [
+     "wanʔ",
+     "wan"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "t trong want chặn họng/nuốt nhẹ trước ð; the đọc yếu ðə; nhấn tương phản mạnh nhất vào RED, one hạ thấp không nhấn và xuống giọng cuối câu."
+ },
+ {
+  "key": "jon/cd5e694f6797.mp3",
+  "nghe": "wi AR lɪ-sə-nɪŋ",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "listening",
+    "co_the": [
+     "lɪ-sə-nɪŋ",
+     "LI-sə-nɪŋ"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn tương phản rất mạnh, cao và rõ vào AR; listening đọc đủ 3 âm tiết lɪ-sə-nɪŋ (t câm), hạ giọng dứt khoát theo kiểu câu cảm thán sau đỉnh nhấn AR."
+ },
+ {
+  "key": "jon/1068605a56c5.mp3",
+  "nghe": "naʔ ðIS wik | NEKS wik",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "not chặn họng t thành naʔ; nhấn tương phản mạnh vào ðIS và NEKS, cả hai từ week đều hạ thấp không nhấn; ngắt rõ tại dấu phẩy; t cuối trong next bị nuốt hoàn toàn trước w (NEKS wik); hạ giọng cuối câu."
+ },
+ {
+  "key": "jon/a6cba2171c01.mp3",
+  "nghe": "aɪ LAɪK tə SHAAP",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "to giảm rõ thành tə; nhấn chính ở LAɪK và đỉnh hạt nhân ở SHAAP, hạ giọng gọn cuối câu (p cuối khép nhẹ)."
+ },
+ {
+  "key": "hope/8c511915fd58.mp3",
+  "nghe": "ɪʔ kən Rʌ-nəz FÆS-tə-zə PER-sən",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "It chặn họng t (ɪʔ); can giảm yếu kən; cả hai từ as giảm thành əz và nối liên hoàn Rʌ-nəz, FÆS-tə-zə (t trong fast bật nối rõ sang as, z nối sang a); nhấn vào RʌN, FÆS (rất nổi), PER-sən, hạ giọng nhẹ hơi khàn cuối câu."
+ },
+ {
+  "key": "jon/abd4f03010e6.mp3",
+  "nghe": "aɪm Lʊ-kɪŋ fə-rə JAAB",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "I'm đọc nhanh không nhấn (vẫn rõ sắc thái aɪm); for a giảm và nối r mượt thành fə-rə; nhấn chính ở Lʊ và JAAB, hạ giọng cuối câu."
+ },
+ {
+  "key": "hope/1a77c30b0a02.mp3",
+  "nghe": "ɪʔ TAYK-sə-NOW-ər",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "t trong It chặn hơi nhẹ trước t của takes (ɪʔ); an giảm thành ən (âm yếu) và nối chuỗi liên tiếp s+ə+n+OW thành TAYK-sə-NOW-ər; hour đọc 2 âm tiết kiểu Mỹ OW-ər, hạ giọng hơi khàn cuối câu."
+ },
+ {
+  "key": "hope/2f6d60c820e5.mp3",
+  "nghe": "KLOHZ ðə DOR | PLEEZ",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "please",
+    "co_the": [
+     "PLEEZ",
+     "pliz"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Close kết thúc bằng /z/ rõ; the giảm yếu ðə trước phụ âm d; nhấn chính ở KLOHZ và DOR (hạ giọng), ngắt nhẹ tại dấu phẩy rồi PLEEZ lên giọng lịch sự cuối câu."
+ },
+ {
+  "key": "hope/7ab83d547307.mp3",
+  "nghe": "TER-NAWF ði-Yʌ-vən",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Turn off nối n sang off thành TER-NAWF (cả hai đều có trọng âm cụm động từ); the đứng trước nguyên âm đọc rõ ði và nối lướt y sang oven thành ði-Yʌ-vən; hạ giọng cuối câu."
+ },
+ {
+  "key": "hope/b1433075596f.mp3",
+  "nghe": "FI-shən CHIPS",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "and giảm mạnh thành ən (mất hoàn toàn d), nối liền sh của fish thành FI-shən; nhấn ở FI và CHIPS, hạ giọng cuối câu."
+ },
+ {
+  "key": "jon/1094204cec1f.mp3",
+  "nghe": "aɪ KAWLD hər | ən shi KAYM",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "her vẫn giữ âm h nhẹ (hər), không rụng h nối thành KAWL-dər; có ngắt nhịp rõ sau her; and giảm thành ən (mất d); nhấn ở KAWLD và KAYM, hạ giọng cuối câu."
+ },
+ {
+  "key": "hope/3de675cdcb36.mp3",
+  "nghe": "KÆT-sən DAWGZ",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "and",
+    "co_the": [
+     "ən",
+     "æn"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "s cuối cats nối sang and, d cuối and nuốt/gộp vào d của dogs (không bật tách d); and đọc yếu ən (hơi rõ hơn một chút so với fish and chips); nhấn KÆT và DAWGZ, hạ giọng cuối câu."
+ },
+ {
+  "key": "jon/9010f9e73096.mp3",
+  "nghe": "ɪts SMAWL | bəʔ NAɪS",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Có ngắt nhịp ngắn sau SMAWL (dù câu viết không có dấu phẩy) với ngữ điệu hơi mở ở SMAWL; but giảm yếu thành bəʔ (chặn họng t trước n); nhấn chính SMAWL và NAɪS, hạ giọng cuối câu."
+ },
+ {
+  "key": "hope/6f23c4796967.mp3",
+  "nghe": "aɪ WAA-nɪ-tə GOH | bəʔ aɪ wəz TAɪ-ərd",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "wanted to",
+    "co_the": [
+     "WAA-nɪ-tə",
+     "WAA-nɪd tə"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "wanted rơi t sau n kiểu Mỹ và gộp d vào tə thành WAA-nɪ-tə; ngắt hơi rõ kèm tiếng thở dài tự nhiên sau GOH; but giảm thành bəʔ chặn họng t (không flap nối sang I thành bə-ɾaɪ); was đọc yếu wəz; TAɪ-ərd kéo dài và hạ giọng mệt mỏi cuối câu."
+ },
+ {
+  "key": "hope/a697258c1c6a.mp3",
+  "nghe": "də-yu wanʔ TEE or KAW-fi",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "Do you",
+    "co_the": [
+     "də-yu",
+     "du-yu"
+    ]
+   },
+   {
+    "cho": "or",
+    "co_the": [
+     "or",
+     "ər"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Do you đọc nhanh gọn də-yu (không đồng hóa thành jə); t trong want chặn/gộp trước t của tea (wanʔ TEE); or đọc không nhấn nhưng vẫn còn màu âm o (or) thay vì giảm hoàn toàn thành ər; ngữ điệu câu hỏi lựa chọn chuẩn: lên giọng ở TEE, hạ giọng ở KAW-fi."
+ },
+ {
+  "key": "hope/ab2ab9c10ec0.mp3",
+  "nghe": "TOO-wor θREE DAYZ",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "or",
+    "co_the": [
+     "wor",
+     "wər"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Two nối lướt âm w sang or thành TOO-wor (or không nhấn nhưng vẫn giữ nhẹ sắc thái âm o); nhấn rõ TOO, θREE, DAYZ, hạ giọng cuối câu."
+ },
+ {
+  "key": "hope/babf4cb519e5.mp3",
+  "nghe": "shi WERK-sə-zə NERS",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "as và a đều giảm yếu và nối liên tiếp với s của works thành chuỗi WERK-sə-zə; nhấn chính ở WERK và NERS, hạ giọng cuối câu."
+ },
+ {
+  "key": "hope/c24b15c9e0c5.mp3",
+  "nghe": "ɪt-səz KOHL-də-ZAɪS",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Cả hai từ as đều giảm yếu əz và nối phụ âm–nguyên âm liền mạch: It's as → ɪt-səz, cold as ice → KOHL-də-ZAɪS (d nối sang as, z nối sang ice); nhấn mạnh đầy biểu cảm vào KOHL và ZAɪS, hạ giọng gọn cuối câu."
+ }
+]
