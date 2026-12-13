@@ -1,0 +1,367 @@
+[
+ {
+  "key": "hope/41f2d91f4a9e.mp3",
+  "nghe": "ɪts FREE-zɪŋ owʔ-SAɪD | so GRÆB yər KOHʔ ən Pʊ-ɾɪ-ɾAAN",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn mạnh FREE, SAɪD, GRÆB, KOHʔ, Pʊ và AAN; ngắt rõ sau outside. 'your' yếu thành yər, 'and' yếu thành ən (rụng /d/). Chặn họng /t/ ở outside và coat (owʔ, KOHʔ); flap kép rất rõ ở put it on (Pʊ-ɾɪ-ɾAAN). Cuối câu hạ giọng tự nhiên."
+ },
+ {
+  "key": "jon/fc25bea6f96a.mp3",
+  "nghe": "Wʌ-ɾə GRAY-ɾaɪ-DEE-yə tə HOHS ðə WERK-sha-pan-LAɪN ðɪs MʌNθ",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "Wʌ-ɾə",
+    "co_the": [
+     "Wʌ-ɾə",
+     "wʌ-ɾə"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Đọc liền mạch một hơi, không ngắt giữa câu. Flap kép ở What a (Wʌ-ɾə) và great idea (GRAY-ɾaɪ-DEE-yə) kèm âm lướt y trong DEE-yə. 'to' đọc yếu tə, /t/ trong host bị nuốt trước the (HOHS ðə), /p/ cuối workshop nối sang online (sha-pan-LAɪN). Cuối câu hạ giọng hứng khởi ở MʌNθ."
+ },
+ {
+  "key": "jon/14b0b7f7d747.mp3",
+  "nghe": "ər-yu BI-zi RAɪʔ NOW | NOH | NAA-ɾə-ɾAWL | kə-mAA-NIN",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "ər-yu",
+    "co_the": [
+     "ər-yu",
+     "ar-yu"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Ngắt 3 nhịp rõ sau now?, No, và all,. Câu hỏi Yes/No lên giọng ở NOW; 'Are you' yếu (ər-yu), chặn /t/ ở right (RAɪʔ). Flap kép rất rõ ở not at all (NAA-ɾə-ɾAWL). Cụm come on in nối liền kə-mAA-NIN (come yếu kə, nhấn on và in), hạ giọng thân thiện cuối câu."
+ },
+ {
+  "key": "hope/bbceff83392b.mp3",
+  "nghe": "wi STIL hæ-və BI-ɾə ROOM LEF-tɪn ðə TRʌŋK",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Đọc liền một mạch, nhấn STIL, BI, ROOM, LEF và TRʌŋK. 'have' giữ /h/ nhẹ và nối sang 'a' (hæ-və); 'bit of' flap /t/ và nuốt /v/ trước room (BI-ɾə); 'left in' bật rõ /t/ nối sang in (LEF-tɪn). Cuối câu hạ giọng đều."
+ },
+ {
+  "key": "hope/dda9b62174ae.mp3",
+  "nghe": "HAY | dɪ-jə HIR BÆK frəm ðə rɪ-KROO-ɾər YET",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "dɪ-jə",
+    "co_the": [
+     "dɪ-jə",
+     "dɪ-ju"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Ngắt rõ sau Hey,. Đồng hóa d + y → j rất rõ ở did you (dɪ-jə), 'from the' đọc yếu (frəm ðə), flap /t/ ở recruiter (rɪ-KROO-ɾər). Cuối câu hỏi Yes/No lên giọng ở YET, có bật nhẹ /t/ cuối."
+ },
+ {
+  "key": "hope/009e1f169a01.mp3",
+  "nghe": "wʊ-ju MAɪN TER-nɪŋ ðə VAAL-yəm DOW-nə LI-ɾəl BIʔ",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "wʊ-ju",
+    "co_the": [
+     "wʊ-ju",
+     "wʊ-jə"
+    ]
+   },
+   {
+    "cho": "BIʔ",
+    "co_the": [
+     "BIʔ",
+     "BIT"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Đọc liền mạch, đồng hóa d + y → j ở Would you (wʊ-ju). /d/ cuối mind nuốt trước turning (MAɪN TER-nɪŋ); nối âm down a (DOW-nə); flap /t/ ở little (LI-ɾəl). Cuối câu hỏi lịch sự lên giọng ở bit với /t/ chặn nhẹ (BIʔ)."
+ },
+ {
+  "key": "jon/4357ac87053b.mp3",
+  "nghe": "kʊ-ju DRAAP mi-yAWF nɪr ðə MAYN STAY-shən",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "nɪr",
+    "co_the": [
+     "nɪr",
+     "NIR"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Đọc liền mạch, nhấn DRAAP, AWF, MAYN và STAY. Đồng hóa d + y → j rõ ở Could you (kʊ-ju); nối nguyên âm me off có âm lướt y (mi-yAWF); 'near the' đọc nhanh, nhẹ. Cuối câu hỏi Yes/No lên giọng rõ ở STAY-shən."
+ },
+ {
+  "key": "jon/2ff6434305c6.mp3",
+  "nghe": "WAɪ don-chu TAY-kə SHORʔ BRAYK | ən STRE-chər LEGZ",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "don-chu",
+    "co_the": [
+     "don-chu",
+     "don-chə"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Ngắt nhịp rõ sau break. Đồng hóa t + y → ch ở don't you (don-chu), nối take a (TAY-kə), chặn /t/ ở short (SHORʔ). 'and' giảm yếu thành ən (rụng /d/), stretch your hòa âm ch + y → STRE-chər. Cuối câu gợi ý có ngữ điệu lên nhẹ, thân thiện ở LEGZ."
+ },
+ {
+  "key": "jon/74a3cbbd1e5f.mp3",
+  "nghe": "jəs Pʊ-chər BÆ-gʌn-dər ðə SEE-ɾɪn FRʌ-nə-vyu",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "FRʌ-nə-vyu",
+    "co_the": [
+     "FRʌ-nə-vyu",
+     "FRʌN-ɾə-vyu"
+    ]
+   },
+   {
+    "cho": "BÆ-gʌn-dər",
+    "co_the": [
+     "BÆ-gʌn-dər",
+     "BÆ-gʌN-dər"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Đọc liền mạch một hơi. 'Just' yếu và rụng /t/ (jəs); đồng hóa t + y → ch rất rõ ở put your (Pʊ-chər); nối bag under (BÆ-gʌn-dər); flap /t/ ở seat in (SEE-ɾɪn); rụng /t/ sau /n/ ở front of và giữ /v/ nối sang you (FRʌ-nə-vyu). Cuối câu hạ giọng tự nhiên."
+ },
+ {
+  "key": "jon/bde723e63814.mp3",
+  "nghe": "aɪm go-wɪŋ tə GRÆB səm GROH-sri-zan maɪ WAY bæk HOHM",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "bæk",
+    "co_the": [
+     "bæk",
+     "BÆK"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Chú ý giọng đọc KHÔNG rút gọn 'going to' thành gonna mà đọc rõ go-wɪŋ tə. Nhấn GRÆB, GROH, WAY và HOHM; 'some' yếu (səm); groceries đọc 2 âm tiết GROH-sriz và nối /z/ sang on (GROH-sri-zan). Cuối câu hạ giọng gọn ở HOHM."
+ },
+ {
+  "key": "jon/dbb069bce8b9.mp3",
+  "nghe": "du-yu wan-tə SPLI-ɾə TÆK-si tə ði-yER-porʔ tə-MAA-ro",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "du-yu",
+    "co_the": [
+     "du-yu",
+     "də-yu"
+    ]
+   },
+   {
+    "cho": "wan-tə",
+    "co_the": [
+     "wan-tə",
+     "WAAN-tə"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Chú ý giọng đọc KHÔNG rút gọn 'want to' thành wanna mà vẫn có /t/ (wan-tə, gộp hai /t/). 'Do you' đọc nhanh du-yu không đồng hóa; flap /t/ ở split a (SPLI-ɾə); 'the' trước nguyên âm đọc ði kèm lướt y (ði-yER-porʔ); chặn /t/ cuối airport (porʔ). Câu hỏi Yes/No lên giọng ở tə-MAA-ro."
+ },
+ {
+  "key": "jon/da960e57e1a9.mp3",
+  "nghe": "wi hæf-tə səb-MIʔ ðə FAɪ-nəl IN-voys bɪ-for FAɪ-və-KLAAK",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "bɪ-for",
+    "co_the": [
+     "bɪ-for",
+     "bɪ-FOR"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Đọc liền mạch một hơi. 'have to' vô thanh hóa /v/ → /f/ rõ (hæf-tə); /t/ cuối submit chặn trước the (səb-MIʔ); nhấn MIʔ, FAɪ, IN, FAɪ và KLAAK; nối /v/ từ five sang o'clock (FAɪ-və-KLAAK). Cuối câu hạ giọng dứt khoát."
+ },
+ {
+  "key": "hope/1ac3dd089443.mp3",
+  "nghe": "aɪ YOO-stə kə-MYOO-ɾə-NOW-wə-REECH WAY bɪ-for SWI-chɪŋ JAABZ",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "YOO-stə",
+    "co_the": [
+     "YOO-stə",
+     "yu-stə"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Đọc liền mạch, không ngắt rõ giữa câu. 'used to' vô thanh hóa và gộp thành YOO-stə; chuỗi commute an hour each nối liền bằng flap /t/, nối /n/ và nối /r/ (kə-MYOO-ɾə-NOW-wə-REECH). Nhấn rõ YOO, MYOO, NOW, EECH, WAY, SWI, JAABZ; hạ giọng đều cuối câu."
+ },
+ {
+  "key": "hope/e730008dd31e.mp3",
+  "nghe": "ðə NOO ME-tro LAɪ-nɪz sə-POH-stu-wOH-pən LAY-ɾər ðɪs YIR",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Đọc liền mạch. 'new' kiểu Mỹ không có y (NOO); nối line is (LAɪ-nɪz); 'supposed to' vô thanh hóa thành sə-POH-stu và nối âm lướt w sang open (sə-POH-stu-wOH-pən); flap /t/ ở later (LAY-ɾər); 'this year' giữ /s/ rõ chứ không đồng hóa sh (ðɪs YIR). Cuối câu hạ giọng tự nhiên."
+ },
+ {
+  "key": "jon/c4ec296d1bc9.mp3",
+  "nghe": "wi TERN ðə SPER ROO-mɪn-tu-wə DOO-wɪʔ-yər-SELF HOHM STOO-di-yo",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Đọc liền mạch. /d/ cuối turned nuốt trước the (TERN ðə); nối room into a kèm âm lướt w (ROO-mɪn-tu-wə); do-it-yourself nối lướt w giữa do-it, chặn /t/ trước your chứ không đồng hóa ch (DOO-wɪʔ-yər-SELF). 'studio' đọc kiểu Mỹ 3 âm tiết STOO-di-yo, hạ giọng cuối câu."
+ },
+ {
+  "key": "jon/fa6536adcbb3.mp3",
+  "nghe": "MAYK SHER yər PÆS-por-ɾɪ-zʌP-tə-DAYʔ bɪ-for Bʊ-kɪŋ ɪ-nər-NÆ-shə-nəl FLAɪTS",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "SHER",
+    "co_the": [
+     "SHER",
+     "SHʊR"
+    ]
+   },
+   {
+    "cho": "bɪ-for",
+    "co_the": [
+     "bɪ-for",
+     "bɪ-FOR"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Đọc liền mạch một hơi. Flap /t/ ở passport is và nối /z/ sang up-to-date (PÆS-por-ɾɪ-zʌP-tə-DAYʔ), chặn /t/ cuối date trước before. 'international' rụng /t/ sau /n/ kiểu Mỹ (ɪ-nər-NÆ-shə-nəl). Cuối câu hạ giọng rõ và bật sắc /ts/ ở FLAɪTS."
+ },
+ {
+  "key": "hope/b8109b59f7d1.mp3",
+  "nghe": "səm TʌF dɪ-SI-zhən-zər Mʌ-CHEE-zi-yər tə HÆN-dəl FAYS-tə-FAYS",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Đọc liền mạch. 'Some' yếu (səm); nối decisions are với are yếu (dɪ-SI-zhən-zər); nối much easier kèm lướt y (Mʌ-CHEE-zi-yər); 'to' đọc yếu tə, 'handle' giữ rõ /h/ và /d/. Cụm face-to-face nhấn cả hai FAYS với tə yếu ở giữa, hạ giọng dứt khoát cuối câu."
+ },
+ {
+  "key": "hope/805b84d4e92d.mp3",
+  "nghe": "ðə GAɪD WAWKS yu θru ðə SE-ɾʌp | STEP-baɪ-STEP | wɪθ SKREEN-shats",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Có hai chỗ ngắt nhịp ngắn rất rõ bọc lấy cụm nhấn mạnh step-by-step (sau setup và sau step-by-step). 'walks you' giữ /s/ rõ, không đồng hóa sh; flap /t/ ở setup (SE-ɾʌp); trong step-by-step từ 'by' vẫn đọc rõ baɪ; nhấn SKREEN trong screenshots và hạ giọng gọn cuối câu."
+ },
+ {
+  "key": "jon/69e39a12930a.mp3",
+  "nghe": "shi TAɪP ðə NOH-tsəz FÆS-tə-shi PAA-sə-bli KʊD",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Đọc liền mạch một hơi, nhấn mạnh FÆS và PAA. Nuốt /t/ cuối typed trước the (TAɪP ðə); nối notes as (NOH-tsəz); trong fast as she bật rõ /t/ nối sang as (tə) rồi đồng hóa/gộp mất /z/ vào she (FÆS-tə-shi). 'could' cuối câu giữ nguyên dạng mạnh KʊD, hạ giọng rõ."
+ },
+ {
+  "key": "hope/cf261116a23d.mp3",
+  "nghe": "aɪ kən GOH tə-NAɪT | bə-ɾaɪ KÆNʔ GEʔ ðer bɪ-fo-RAYT",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "tə-NAɪT",
+    "co_the": [
+     "tə-NAɪT",
+     "tə-NAɪʔ"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Tương phản can / can't chuẩn kiểu Mỹ: 'can' yếu (kən) còn 'can't' nhấn mạnh rõ nguyên âm Æ và chặn họng /t/ (KÆNʔ). Ngắt rõ sau tonight, (lên nhẹ kiểu tiếp nối, bật nhẹ /t/). Flap /t/ ở but I (bə-ɾaɪ), chặn /t/ ở get (GEʔ), nối /r/ ở before eight (bɪ-fo-RAYT), cuối câu hạ giọng và bật nhẹ /t/."
+ },
+ {
+  "key": "hope/79b688bda4e3.mp3",
+  "nghe": "aɪ DOHNʔ wan-tə RʌSH ðɪs rɪ-LEES wɪ-ðowʔ PRAA-pər TE-stɪŋ",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "wan-tə",
+    "co_the": [
+     "wan-tə",
+     "WAAN-tə"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Đọc liền mạch. Nhấn mạnh phủ định DOHNʔ (chặn họng /t/ trước want), RʌSH, LEES, PRAA và TE. 'want to' KHÔNG rút gọn thành wanna mà vẫn có /t/ (wan-tə). 'without' dùng /ð/ và chặn /t/ trước proper (wɪ-ðowʔ). Cuối câu hạ giọng tự nhiên."
+ },
+ {
+  "key": "hope/43b75a65dc89.mp3",
+  "nghe": "hi SE-di WOHNʔ Kʌ-mɪf ðə STORM gets WERS tə-NAɪT",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "SE-di",
+    "co_the": [
+     "SE-di",
+     "SE-ɾi",
+     "SED hi"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Đọc liền mạch một hơi. 'He' đầu câu giữ /h/, còn 'he' thứ hai sau said rụng /h/ nối trực tiếp (SE-di). Nhấn mạnh phủ định WOHNʔ (chặn /t/ trước come), nối come if (Kʌ-mɪf), nhấn STORM, WERS và NAɪT. Cuối câu hạ giọng và bật rất nhẹ /t/ ở tonight."
+ },
+ {
+  "key": "hope/f3eb40fbb093.mp3",
+  "nghe": "SAA-ri | aɪ DI-dənʔ SEE yər ME-sɪ-jən-tɪl ÆF-tər ðə DE-mo",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "DI-dənʔ",
+    "co_the": [
+     "DI-dənʔ",
+     "DI-ʔənʔ"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Ngắt rõ kèm tiếng thở dài nhẹ rất tự nhiên sau Sorry,. Nhấn DI-dənʔ (chặn /t/ trước see), SEE, ME, ÆF và DE. 'your' yếu (yər), nối /j/ từ message sang until yếu (ME-sɪ-jən-tɪl). Cuối câu hạ giọng nhẹ ở DE-mo."
+ },
+ {
+  "key": "jon/8f9979691f2f.mp3",
+  "nghe": "ðæʔ TAɪ-ni-yəm-BRE-lə | I-zənʔ go-wɪŋ tə sər-VAɪV ðɪs HE-vi WIND",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Ngắt nhịp và lấy hơi rõ sau umbrella. Chặn /t/ ở That (ðæʔ) và isn't (I-zənʔ); nối âm lướt y giữa tiny và umbrella (TAɪ-ni-yəm-BRE-lə). Chú ý 'going to' KHÔNG rút thành gonna mà đọc rõ go-wɪŋ tə. Nhấn TAɪ, BRE, I, VAɪV, HE và WIND; hạ giọng cuối câu."
+ },
+ {
+  "key": "jon/1167a626d443.mp3",
+  "nghe": "ðə KLÆS STAR-tsəʔ NAɪN | ÆK-chə-li | NOH | ɪʔ MOOV tə naɪn θER-ɾi",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "naɪn",
+    "co_the": [
+     "naɪn",
+     "NAɪN"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Ngắt rõ sau nine. (có lấy hơi), ngắt nhẹ sau Actually, và ngắt rõ sau no,. Nối starts at kèm chặn /t/ (STAR-tsəʔ); 'Actually' rút còn 3 âm tiết (ÆK-chə-li); chặn /t/ ở it (ɪʔ) và nuốt /d/ ở moved trước to (MOOV tə). Nhấn tương phản tự sửa rất chuẩn: hạ thấp 'nine' (naɪn) và nhấn bật mạnh vào θER-ɾi (flap /t/), hạ giọng cuối câu."
+ }
+]

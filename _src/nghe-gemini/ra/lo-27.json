@@ -1,0 +1,330 @@
+[
+ {
+  "key": "hope/ac0accf17def.mp3",
+  "nghe": "ɪ-zyər NAYM TAAM",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn NAYM và nhấn chính TAAM; ngữ điệu lên rõ cuối câu hỏi Yes/No. 'Is your' nối mượt ɪ-zyər, âm z giữ khá rõ trước y (không đồng hóa rõ thành zh); 'your' đọc yếu yər."
+ },
+ {
+  "key": "hope/cb300e84daab.mp3",
+  "nghe": "WER-zyər KAR",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn WER và nhấn chính KAR; ngữ điệu hạ cuối câu hỏi WH. 'Where's your' nối WER-zyər, âm z giữ rõ trước y (không biến rõ sang zh); 'your' yếu thành yər."
+ },
+ {
+  "key": "hope/9db88cf23813.mp3",
+  "nghe": "KLOH-zyə-RAɪZ",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "zyə",
+    "co_the": [
+     "zyə",
+     "zhə"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn KLOH và nhấn chính RAɪZ; ngữ điệu hạ cuối câu, âm z cuối rõ. Nối liền cả câu: z nối vào your yếu (z giữ khá rõ, chỉ hơi mềm nhẹ sang zh) rồi r nối sang eyes thành -RAɪZ."
+ },
+ {
+  "key": "jon/78a508d66e18.mp3",
+  "nghe": "aɪ-mɪn BED",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "mɪn",
+    "co_the": [
+     "mɪn",
+     "mɪm"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn chính BED, ngữ điệu hạ cuối câu, d cuối bật rất nhẹ. 'I'm in' đọc yếu và nối phụ âm m sang in (aɪ-mɪn); âm n trước b khá ngắn, hơi khép môi nhưng vẫn nghe gần n."
+ },
+ {
+  "key": "hope/511802a1eeb8.mp3",
+  "nghe": "hi DI-ɾɪ-ɾan PER-pəs",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "ɾan",
+    "co_the": [
+     "ɾan",
+     "ɾam"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn DI và nhấn chính PER; ngữ điệu hạ cuối câu. Âm h đầu từ 'He' đọc rõ; hai âm flap liên tiếp ở 'did it on' (DI-ɾɪ-ɾan); 'on' yếu nguyên âm a, n trước p giữ gần n (chỉ chuyển nhanh sang p)."
+ },
+ {
+  "key": "hope/dc4b3b168a65.mp3",
+  "nghe": "WAYʔ TEN MI-nəts",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "WAYʔ TEN",
+    "co_the": [
+     "WAYʔ TEN",
+     "WAY-TEN"
+    ]
+   },
+   {
+    "cho": "MI-nəts",
+    "co_the": [
+     "MI-nəts",
+     "MI-nɪts"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn WAYʔ, TEN và nhấn chính MI; ngữ điệu hạ cuối câu, cụm ts cuối bật rõ. Âm t cuối 'Wait' chặn hơi trước T của 'ten'; n trong 'ten' trước m vẫn nghe gần n (không đổi rõ sang m)."
+ },
+ {
+  "key": "jon/dbad61b26b6c.mp3",
+  "nghe": "GREEN BEENZ",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn cả GREEN và BEENZ (nhấn chính ở BEENZ), ngữ điệu hạ cuối câu, z cuối hữu thanh rõ. Âm n cuối 'Green' trước b vẫn nghe rõ là n, không đồng hóa rõ sang m."
+ },
+ {
+  "key": "hope/ce03efab9f1e.mp3",
+  "nghe": "SEE-yu-wan MʌN-dey",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "wan",
+    "co_the": [
+     "wan",
+     "wam"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn SEE và MʌN; đuôi -dey hạ nhẹ hơi tươi/thân thiện kiểu chào tạm biệt. 'See you on' nối mượt có âm đệm w (SEE-yu-wan), 'you' giữ yu yếu, 'on' yếu nguyên âm a với n rất nhẹ trước M."
+ },
+ {
+  "key": "jon/7bbcdc4001cb.mp3",
+  "nghe": "BROWN BRED",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn cả BROWN và BRED (nhấn chính ở BRED), ngữ điệu hạ cuối câu, d cuối bật nhẹ. Âm n cuối 'Brown' trước b nghe khá rõ là n, không đổi rõ sang m."
+ },
+ {
+  "key": "jon/bd614b82ea0f.mp3",
+  "nghe": "shi-zɪn KLÆS",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "zɪn",
+    "co_the": [
+     "zɪn",
+     "zɪŋ"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn chính KLÆS, ngữ điệu hạ cuối câu, s cuối rõ. 'She's in' đọc yếu, nhanh và nối z sang in (shi-zɪn); âm n trước k hơi lùi nhẹ nhưng vẫn nghe gần n hơn là ŋ."
+ },
+ {
+  "key": "jon/08b76aef4ed0.mp3",
+  "nghe": "maɪ SʌN-glæ-sɪz",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "SʌN",
+    "co_the": [
+     "SʌN",
+     "Sʌŋ"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn chính SʌN, 'My' yếu maɪ, âm tiết -glæ- hạ bậc rõ và đuôi -sɪz hạ giọng cuối câu, z rõ. Âm n trong 'sun-' trước g nghe gần n, chỉ hơi chuyển nhẹ về ŋ."
+ },
+ {
+  "key": "jon/acc3eb3fa6ab.mp3",
+  "nghe": "ɪn JE-nə-rəl | aɪ-yə-GREE",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "JE-nə-rəl",
+    "co_the": [
+     "JE-nə-rəl",
+     "JE-nrəl"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Ngắt nhịp rõ sau 'general,' với ngữ điệu lửng/hơi nâng nhẹ trước dấu phẩy; 'In' yếu ɪn (n giữ rõ). Cụm sau nối nguyên âm thêm y (aɪ-yə-GREE), nhấn chính GREE và hạ giọng cuối câu."
+ },
+ {
+  "key": "jon/58c2dc543adb.mp3",
+  "nghe": "HOOZ ðæʔ BOY",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn HOOZ (âm h rõ) và nhấn chính BOY; ngữ điệu hạ cuối câu hỏi WH. 'that' đọc yếu hơn nhưng vẫn giữ nguyên âm æ, âm t cuối chặn hơi/không bật (ðæʔ) trước b."
+ },
+ {
+  "key": "jon/988d9229a472.mp3",
+  "nghe": "gʊʔ MOR-nɪŋ",
+  "chac": "vua",
+  "khong_chac": [
+   {
+    "cho": "gʊʔ",
+    "co_the": [
+     "gʊʔ",
+     "gʊ",
+     "gʊb"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn chính MOR, ngữ điệu hạ tự nhiên cuối câu ở -nɪŋ. 'Good' đọc thấp và nhanh hơn, âm d cuối không bật mà chặn/khép môi thẳng vào M (nghe như âm chặn gʊʔ hoặc gần như nuốt vào m)."
+ },
+ {
+  "key": "jon/53d1a3fd2e0f.mp3",
+  "nghe": "wʌʔ KAɪN-də MYOO-zɪk",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "KAɪN-də",
+    "co_the": [
+     "KAɪN-də",
+     "KAɪN-dəv"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn KAɪN và nhấn chính MYOO; ngữ điệu hạ cuối câu hỏi WH, k cuối rõ. 'What' yếu và chặn hơi t (wʌʔ) trước k; 'kind of' nối d sang schwa (KAɪN-də), âm v của 'of' gần như mất hẳn trước M."
+ },
+ {
+  "key": "jon/bbb89f08a487.mp3",
+  "nghe": "PÆS mi ðə RED PEN",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "RED",
+    "co_the": [
+     "RED",
+     "REʔ"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn PÆS, RED và nhấn chính PEN; ngữ điệu hạ cuối câu. 'me the' đọc yếu nhanh (mi ðə); âm d cuối 'red' giữ đóng/không bật trước P của 'pen', không nghe rõ thành b."
+ },
+ {
+  "key": "hope/3ed1522a9bbb.mp3",
+  "nghe": "aɪ LAɪK ðɪ-SHAAP",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "ðɪ-SHAAP",
+    "co_the": [
+     "ðɪ-SHAAP",
+     "ðɪs SHAAP"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn LAɪK và nhấn chính SHAAP; ngữ điệu hạ cuối câu, p cuối bật rõ. 'this' đọc yếu và âm s cuối đồng hóa/gộp mượt vào SH của 'shop' thành ðɪ-SHAAP."
+ },
+ {
+  "key": "hope/dcefe8ce6a61.mp3",
+  "nghe": "NAɪS SHOOZ",
+  "chac": "vua",
+  "khong_chac": [
+   {
+    "cho": "NAɪS SHOOZ",
+    "co_the": [
+     "NAɪS SHOOZ",
+     "NAɪ-SHOOZ"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn cả NAɪS và SHOOZ (nhấn chính rơi vào SHOOZ, ngữ điệu hạ thân thiện, z cuối rõ). Vì 'Nice' được nhấn nên vẫn thoáng nghe tiếng s ngắn chuyển liền sang sh."
+ },
+ {
+  "key": "hope/a843fd9d49c6.mp3",
+  "nghe": "ɪn FÆKT | aɪm RAɪT",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Ngắt hơi rõ sau 'fact,' với ngữ điệu hơi nâng lửng trước dấu phẩy; nhấn FÆKT và nhấn chính RAɪT (hạ giọng chắc chắn cuối câu). Cả hai âm t cuối ở 'fact' và 'right' đều bật rõ."
+ },
+ {
+  "key": "jon/1256b77e0005.mp3",
+  "nghe": "aɪ NEE-ɾə NAɪF",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn NEE và nhấn chính NAɪF; ngữ điệu hạ cuối câu, f cuối rõ. 'I' yếu aɪ; 'need a' nối liền có flap d (NEE-ɾə)."
+ },
+ {
+  "key": "hope/d32e98ae8ca2.mp3",
+  "nghe": "WAA-shyər FAYS",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "WAA-shyər",
+    "co_the": [
+     "WAA-shyər",
+     "WAA-shər"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn WAA (nguyên âm mở Mỹ AA) và nhấn chính FAYS; ngữ điệu hạ cuối câu, s cuối rõ. 'Wash your' nối mượt WAA-shyər, 'your' yếu và âm y rất nhẹ ngay sau sh."
+ },
+ {
+  "key": "jon/55a1b4746564.mp3",
+  "nghe": "aɪ LIV HIR",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn LIV và nhấn chính HIR; ngữ điệu hạ cuối câu, âm r cuối rõ. 'I' yếu aɪ, v trong 'live' rõ, âm h đầu từ 'here' được đọc rõ (không rụng)."
+ },
+ {
+  "key": "jon/6b41cac945d5.mp3",
+  "nghe": "aɪ LAWS maɪ SHOOZ",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "LAWS",
+    "co_the": [
+     "LAWS",
+     "LAAS"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn LAWS (hơi tròn môi AW) và nhấn chính SHOOZ; ngữ điệu hạ nhẹ cuối câu, z cuối rõ. 'I' và 'my' yếu; âm t cuối 'lost' bị nuốt hoàn toàn trước m (LAWS maɪ)."
+ },
+ {
+  "key": "hope/66efefbea243.mp3",
+  "nghe": "ɪ-zɪʔ SAYF",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn chính SAYF với ngữ điệu lên cao rõ cuối câu hỏi Yes/No, f cuối sắc nét. 'Is it' đọc yếu, nối z sang it (ɪ-zɪʔ), âm t cuối 'it' chặn hơi/không bật trước s."
+ },
+ {
+  "key": "jon/d8250c21805a.mp3",
+  "nghe": "aɪ LʌV ðɪs LAɪF",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn mạnh cảm xúc nhất vào LʌV (cao và kéo dài rõ, v rõ) rồi hạ giọng chắc chắn vào LAɪF (f cuối rõ). 'I' và 'this' đọc yếu, nhanh (aɪ, ðɪs)."
+ }
+]

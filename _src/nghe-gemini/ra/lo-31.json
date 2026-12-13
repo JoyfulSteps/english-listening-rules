@@ -1,0 +1,242 @@
+[
+ {
+  "key": "jon/7eaa7af66e70.mp3",
+  "nghe": "ɪt-sə FARM",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "It's a đọc nhanh yếu và nối âm ɪt-sə; trọng âm rơi trọn vào FARM với âm r Mỹ rõ, âm m rõ; ngữ điệu hạ cuối câu."
+ },
+ {
+  "key": "hope/019b9ab79221.mp3",
+  "nghe": "ɪt-sə FORM",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "It's a đọc yếu nối âm ɪt-sə; nhấn chính vào FORM (nguyên âm OR + r Mỹ rõ); ngữ điệu hạ gọn cuối câu."
+ },
+ {
+  "key": "hope/a2e0ae2a193a.mp3",
+  "nghe": "aɪ NEE-ɾə PEN",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "NEE-ɾə",
+    "co_the": [
+     "NEE-ɾə",
+     "NEE-də"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "I đọc yếu aɪ; need nhấn nối sang a với d vỗ nhẹ kiểu flap ɾ (NEE-ɾə); nhấn chính ở PEN với âm p bật hơi rõ, nguyên âm E; ngữ điệu hạ cuối câu."
+ },
+ {
+  "key": "jon/3eefc78fb839.mp3",
+  "nghe": "aɪ NEE-ɾə PÆN",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "I đọc yếu aɪ; need a nối mượt bằng flap ɾ rõ (NEE-ɾə); nhấn chính ở PÆN với p bật hơi và nguyên âm Æ hơi mũi hóa trước n; ngữ điệu hạ trầm cuối câu."
+ },
+ {
+  "key": "hope/f57a3e904890.mp3",
+  "nghe": "ðæt-sə BED",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "That's giữ nguyên âm æ nhưng đọc yếu và nối âm s sang a (ðæt-sə); nhấn chính ở BED với âm d cuối hữu thanh rõ; ngữ điệu hạ cuối câu."
+ },
+ {
+  "key": "jon/a93679c99b82.mp3",
+  "nghe": "ðæts BÆD",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "That's đọc nhanh yếu ðæts; nhấn mạnh kéo dài ở BÆD với ngữ điệu hạ trầm, hơi thở dài nhẹ cuối câu."
+ },
+ {
+  "key": "jon/518a0d8ffff0.mp3",
+  "nghe": "Lʊ-kəʔ ðə SHIP",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "Lʊ-kəʔ",
+    "co_the": [
+     "Lʊ-kəʔ",
+     "Lʊ-kə"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Look nhấn nối k sang at yếu thành Lʊ-kəʔ với âm t chặn họng trước ðə; nhấn chính ở SHIP (nguyên âm I ngắn, âm p cuối bật rất nhẹ); ngữ điệu hạ cuối câu."
+ },
+ {
+  "key": "jon/9aad7cadbcc5.mp3",
+  "nghe": "Lʊ-kəʔ ðə SHEEP",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "Lʊ-kəʔ",
+    "co_the": [
+     "Lʊ-kəʔ",
+     "Lʊ-kə"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Look at nối thành Lʊ-kəʔ với t chặn họng trước ðə; nhấn chính ở SHEEP (nguyên âm EE dài rõ, p cuối bật nhẹ); ngữ điệu hạ cuối câu."
+ },
+ {
+  "key": "jon/2f8ac2f20b28.mp3",
+  "nghe": "aɪ FI-lɪt",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "I đọc yếu aɪ; nhấn chính ở FI (nguyên âm I ngắn), nối l sang it thành FI-lɪt; âm t cuối bật gọn nghe rõ; ngữ điệu hạ cuối câu."
+ },
+ {
+  "key": "jon/464c1028d302.mp3",
+  "nghe": "aɪ FEE-lɪt",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "I đọc yếu aɪ; nhấn chính kéo dài ở FEE (nguyên âm EE dài), nối l sang it thành FEE-lɪt; âm t cuối bật nhẹ kèm hơi thở cuối câu; ngữ điệu hạ trầm."
+ },
+ {
+  "key": "jon/276e5865ce5b.mp3",
+  "nghe": "DOHNʔ FI-lɪt",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Don't nhấn và chặn họng âm t trước f (DOHNʔ); nhấn chính ở FI (I ngắn), nối l sang it (FI-lɪt) với âm t cuối bật rõ; ngữ điệu hạ."
+ },
+ {
+  "key": "jon/9fdf50da2248.mp3",
+  "nghe": "DOHNʔ FAY-lɪt",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Don't nhấn mạnh và chặn họng t trước f (DOHNʔ); nhấn chính ở FAY (nguyên âm đôi AY rõ), nối l sang it (FAY-lɪt), âm t cuối bật gọn; ngữ điệu hạ dứt khoát."
+ },
+ {
+  "key": "jon/4899a4001a81.mp3",
+  "nghe": "ɪt-sə PIN",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "It's a đọc nhanh yếu nối âm ɪt-sə; nhấn chính ở PIN với p bật hơi và nguyên âm I ngắn rõ; ngữ điệu hạ cuối câu."
+ },
+ {
+  "key": "hope/9e88105f6ec7.mp3",
+  "nghe": "ɪt-sə PAYN",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "It's a đọc yếu nối âm ɪt-sə; nhấn chính kéo dài ở PAYN (nguyên âm đôi AY rõ); ngữ điệu hạ kèm hơi thở dài biểu cảm cuối câu."
+ },
+ {
+  "key": "jon/4545f8da02d1.mp3",
+  "nghe": "hiz FʊL",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "He's đọc yếu hiz (giữ âm h đầu câu rõ); nhấn chính ở FʊL với nguyên âm ʊ và âm l tối; ngữ điệu hạ trầm cuối câu."
+ },
+ {
+  "key": "hope/8a29dab74374.mp3",
+  "nghe": "hi-zə FOOL",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "He's giữ âm h đầu câu, đọc yếu và nối z sang a thành hi-zə; nhấn chính ở FOOL với nguyên âm OO dài và l tối; ngữ điệu hạ cuối câu."
+ },
+ {
+  "key": "hope/e3db29c8d927.mp3",
+  "nghe": "GI-vɪ-ɾə PʊL",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Give nhấn nối v sang it và t biến thành flap ɾ nối với a (GI-vɪ-ɾə); nhấn chính ở PʊL với p bật hơi, nguyên âm ʊ và l tối; ngữ điệu hạ cuối câu."
+ },
+ {
+  "key": "jon/ec804a9fcf45.mp3",
+  "nghe": "aɪ LAɪK ðə POOL",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "I yếu aɪ; nhấn ở LAɪK (âm k nhẹ trước ðə) và nhấn chính ở POOL (nguyên âm OO dài + l tối); the đọc yếu ðə; ngữ điệu hạ cuối câu."
+ },
+ {
+  "key": "hope/e44a713f6d47.mp3",
+  "nghe": "aɪ PLAY ðə gɪ-TAR",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "I yếu aɪ, the yếu ðə; nhấn ở PLAY và nhấn chính ở âm tiết hai TAR của gɪ-TAR (t bật hơi, AR + r Mỹ rõ); ngữ điệu hạ cuối câu."
+ },
+ {
+  "key": "jon/c995cfcb483e.mp3",
+  "nghe": "ə GLÆ-səv WAA-ɾər",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "WAA-ɾər",
+    "co_the": [
+     "WAA-ɾər",
+     "WAW-ɾər"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "A yếu ə; glass nhấn nối s sang of yếu thành GLÆ-səv (âm v vẫn nghe nhẹ); nhấn chính ở WAA-ɾər với flap ɾ rõ và đuôi ər kiểu Mỹ; ngữ điệu hạ cuối câu."
+ },
+ {
+  "key": "hope/1390dd8581bb.mp3",
+  "nghe": "FRESH BRED",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Cả hai từ đều nhấn (nhấn chính rơi vào BRED), cụm phụ âm FR và BR phát âm rõ, âm d cuối bật nhẹ; ngữ điệu hạ cuối câu."
+ },
+ {
+  "key": "hope/2443b054a4cc.mp3",
+  "nghe": "KLOHZ ðə WIN-do",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Close nhấn mạnh với âm cuối z hữu thanh rõ (KLOHZ); the yếu ðə; window nhấn âm tiết đầu WIN, âm tiết hai yếu giữ màu o (không rơi về schwa); ngữ điệu hạ cuối câu."
+ },
+ {
+  "key": "hope/8f4dd3525d6c.mp3",
+  "nghe": "aɪm FLAɪ-ɪŋ tə hə-NOY",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "I'm yếu aɪm, to giảm còn tə; nhấn ở FLAɪ-ɪŋ (đuôi ŋ rõ) và nhấn chính ở NOY trong hə-NOY (âm h đầu đọc rõ, âm tiết đầu yếu hə); ngữ điệu hạ cuối câu."
+ },
+ {
+  "key": "jon/a70046292952.mp3",
+  "nghe": "REE-ɾɪ-ɾə-GEN",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nối liền mạch cả câu với hai lần flap ɾ liên tiếp ở Read it và it again (REE-ɾɪ-ɾə-GEN); nhấn ở REE (nguyên âm EE, thì mệnh lệnh) và nhấn chính ở GEN; ngữ điệu hạ cuối câu."
+ },
+ {
+  "key": "jon/67376b25ec26.mp3",
+  "nghe": "ðə ROO-mɪz RE-ɾi",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "RE-ɾi",
+    "co_the": [
+     "RE-ɾi",
+     "RE-di"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "The yếu ðə; room nhấn (OO) nối m sang is thành ROO-mɪz; nhấn chính ở RE trong RE-ɾi với d vỗ nhẹ kiểu flap ɾ và đuôi i yếu; ngữ điệu hạ cuối câu."
+ }
+]

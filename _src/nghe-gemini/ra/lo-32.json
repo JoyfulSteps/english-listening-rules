@@ -1,0 +1,250 @@
+[
+ {
+  "key": "hope/54454cff38fd.mp3",
+  "nghe": "RAɪʔ yər NAYM",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "Write your",
+    "co_the": [
+     "RAɪʔ yər",
+     "RAɪt yər"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn vào RAɪʔ và NAYM; t cuối write chặn hơi/không bật (ʔ), không đồng hóa thành ch; your giảm âm yər; hạ giọng cuối câu."
+ },
+ {
+  "key": "hope/1b4d6ec6aa0e.mp3",
+  "nghe": "kən-yu PLAY",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Can giảm âm kən nối liền yu (rõ âm u, không thành yə); nhấn mạnh PLAY với cụm phụ âm pl rõ; lên giọng cuối câu hỏi Yes/No."
+ },
+ {
+  "key": "hope/ac143b4d817d.mp3",
+  "nghe": "kən-yu PAY",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Can giảm âm kən nối liền yu; nhấn mạnh PAY (p bật hơi rõ); lên giọng cuối câu hỏi Yes/No."
+ },
+ {
+  "key": "jon/0019578d4cef.mp3",
+  "nghe": "MAYK ðə BRED",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn MAYK và nhấn chính BRED (cụm br rõ, d cuối nhẹ); k cuối make giữ hơi nhẹ trước ðə; the yếu ðə; hạ giọng cuối câu."
+ },
+ {
+  "key": "hope/94ec930f8013.mp3",
+  "nghe": "MAYK ðə BED",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn MAYK và nhấn chính BED (d cuối rõ nhẹ); k cuối make không bật mạnh trước ðə; the yếu ðə; hạ giọng cuối câu."
+ },
+ {
+  "key": "jon/ed8cd6e39bbf.mp3",
+  "nghe": "WERZ ðə GLÆS",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn WERZ và GLÆS (cụm gl rõ, nguyên âm Mỹ Æ); the yếu ðə; ngữ điệu câu hỏi Wh hạ giọng ở cuối."
+ },
+ {
+  "key": "hope/bd6bd9d96121.mp3",
+  "nghe": "WERZ ðə GÆS",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn WERZ và GÆS (nguyên âm Mỹ Æ rõ); the yếu ðə; ngữ điệu câu hỏi Wh hạ giọng ở cuối."
+ },
+ {
+  "key": "hope/409b7232ad8b.mp3",
+  "nghe": "aɪm θər-TEEN",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "I'm đọc nhanh yếu aɪm; thirteen nhấn rõ âm tiết hai TEEN (t bật hơi rõ, EE dài, n cuối rõ), âm tiết đầu θər yếu hơn; hạ giọng cuối câu."
+ },
+ {
+  "key": "hope/e69d79cb56cc.mp3",
+  "nghe": "aɪm θER-ɾi",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "I'm yếu aɪm; thirty nhấn mạnh âm tiết đầu θER, t giữa biến thành flap ɾ rõ (θER-ɾi); hạ giọng mạnh ở -ɾi."
+ },
+ {
+  "key": "jon/c490bb51dd7d.mp3",
+  "nghe": "ɪts for-TEEN DAA-lərz",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "It's yếu ɪts; fourteen vẫn nhấn cao ở TEEN (t bật hơi rõ, for đọc nguyên âm or nhưng thấp và ngắn hơn TEEN); dollars nhấn DAA, hạ giọng cuối câu."
+ },
+ {
+  "key": "jon/37b0ac2cf92a.mp3",
+  "nghe": "ɪts FOR-ɾi DAA-lərz",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "It's yếu ɪts; forty nhấn mạnh âm đầu FOR, t biến thành flap ɾ (FOR-ɾi); dollars nhấn DAA; hạ giọng cuối câu."
+ },
+ {
+  "key": "jon/7de1886418a9.mp3",
+  "nghe": "ROOM fɪf-TEEN",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn ROOM (OO căng) và nhấn chính âm tiết hai TEEN của fifteen (t bật hơi, n cuối rõ); fɪf yếu hơn; hạ giọng cuối câu."
+ },
+ {
+  "key": "hope/3070eb0214b9.mp3",
+  "nghe": "ROOM FIF-ti",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn ROOM và nhấn mạnh âm tiết đầu FIF của fifty; t sau f đọc t thường không flap (FIF-ti); hạ giọng ở -ti."
+ },
+ {
+  "key": "jon/2872ce94053b.mp3",
+  "nghe": "TAYK Bʌ-sey-TEEN",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "bus eighteen",
+    "co_the": [
+     "Bʌ-sey-TEEN",
+     "BʌS ey-TEEN"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn TAYK, Bʌ và nhấn chính TEEN; s cuối bus nối mượt sang âm tiết yếu ey- (Bʌ-sey-TEEN); t của TEEN bật hơi rõ; hạ giọng cuối câu."
+ },
+ {
+  "key": "hope/8b7224281dc8.mp3",
+  "nghe": "TAYK BʌS AY-ɾi",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "bus eighty",
+    "co_the": [
+     "BʌS AY-ɾi",
+     "Bʌ-SAY-ɾi"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn TAYK, BʌS và nhấn cao ở âm đầu AY của eighty; do AY khởi phát mạnh nên ranh giới sau BʌS khá tách bạch; t biến thành flap ɾ rõ (AY-ɾi); hạ giọng cuối câu."
+ },
+ {
+  "key": "hope/7c8e396639ca.mp3",
+  "nghe": "sɪks-TEEN PEE-pəl KAYM",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Sixteen nhấn đỉnh cao ở TEEN (t bật hơi rõ, sɪks thấp hơn); nhấn tiếp PEE và KAYM; hạ giọng cuối câu."
+ },
+ {
+  "key": "jon/978958a7942c.mp3",
+  "nghe": "SIKS-ti PEE-pəl KAYM",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Sixty nhấn mạnh âm đầu SIKS, t sau s không flap và không bật hơi mạnh (-ti); nhấn tiếp PEE và KAYM; hạ giọng cuối câu."
+ },
+ {
+  "key": "jon/374b7047749f.mp3",
+  "nghe": "kən-yu rɪ-KORD ðɪs",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "re-",
+    "co_the": [
+     "rɪ-",
+     "rə-"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Can you giảm âm nối liền kən-yu; động từ record nhấn đúng âm tiết hai KORD (re- yếu rɪ-, d nhẹ trước ðɪs); ðɪs là phần đuôi yếu nhưng lên giọng rõ ở cuối câu hỏi Yes/No."
+ },
+ {
+  "key": "hope/8d0ae8afe750.mp3",
+  "nghe": "shi BROHK ðə WERLD RE-kərd",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "She yếu shi, the yếu ðə; nhấn biểu cảm vào BROHK, WERLD (âm d cuối vẫn nghe rõ nhẹ) và danh từ record nhấn đúng âm đầu RE-kərd (-kərd giảm âm schwa+r); hạ giọng cuối câu."
+ },
+ {
+  "key": "hope/ccae1a5201cb.mp3",
+  "nghe": "aɪ LʌV dɪ-ZERT",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "de-",
+    "co_the": [
+     "dɪ-",
+     "də-"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "I yếu aɪ; LʌV được nhấn rất mạnh và kéo dài đầy biểu cảm; dessert nhấn đúng âm tiết hai ZERT (dɪ- yếu, z rõ, t cuối bật nhẹ rõ); hạ giọng cuối câu."
+ },
+ {
+  "key": "jon/526b28bac2fe.mp3",
+  "nghe": "ðə DE-zərt ɪz HAAT",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "desert is",
+    "co_the": [
+     "DE-zərt ɪz",
+     "DE-zərt | ɪz"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "The yếu ðə; desert nhấn đúng âm đầu DE-zərt, t cuối bật nhẹ rõ chứ không flap sang ɪz (có độ tách nhịp rất nhẹ trước ɪz); HAAT đọc chậm, kéo dài, nhấn mạnh, h rõ và t cuối bật hơi rõ; hạ giọng trầm."
+ },
+ {
+  "key": "hope/32fce6685bae.mp3",
+  "nghe": "ɪt-sə GREEN-hows",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "It's a yếu và nối âm ɪt-sə; danh từ ghép greenhouse nhấn đỉnh cao vào GREEN rồi hạ thấp nhanh xuống hows (vẫn giữ âm h rõ); hạ giọng cuối câu."
+ },
+ {
+  "key": "hope/68ee35cf0590.mp3",
+  "nghe": "ɪt-sə GREEN hows",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "Sai nhấn tương phản: giọng đọc nhấn mạnh vào GREEN và hạ thấp house nghe gần giống danh từ ghép greenhouse thay vì nhấn trọng âm chính vào HOUSE.",
+  "ghi_chu": "It's a yếu nối âm ɪt-sə; thực tế giọng đọc đẩy cao độ và lực nhấn vào GREEN rồi hạ tụt xuống hows (giữ âm h rõ), gần như trùng mẫu trọng âm với file greenhouse."
+ },
+ {
+  "key": "jon/db8058604d80.mp3",
+  "nghe": "ɪt-sə FOH-ɾə-græf",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "It's a yếu nối âm ɪt-sə; photograph nhấn mạnh âm đầu FOH, t biến thành flap ɾ rõ (-ɾə-), âm cuối -græf hạ thấp nhưng giữ rõ nguyên âm æ; hạ giọng cuối câu."
+ },
+ {
+  "key": "hope/79668c5e16e0.mp3",
+  "nghe": "hi-zə fə-TAA-grə-fər",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "He's a giữ h đầu câu và nối âm hi-zə; photographer giảm âm tiết đầu fə-, nhấn đỉnh cao vào TAA (t bật hơi rõ), hai âm cuối -grə-fər yếu và hạ giọng cuối câu."
+ }
+]

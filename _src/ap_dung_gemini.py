@@ -23,6 +23,7 @@ GIU_LUAT = {
     "jon/566127f96875.mp3",  # s1c "I love CHOCOLATE." - the voice still stresses LOVE (pitch measured 13/12)
     "jon/84bd516c5bd2.mp3",  # s2b "It's FOR you, not for her." - the voice reads "for" weak
     "jon/e8ca1d6fdd0b.mp3",  # s2b practice "I *was* there, I promise." - "was" read weak (Gemini, lô 14)
+    "hope/68ee35cf0590.mp3",  # s9a practice "It's a green house." - stressed GREEN, sounds like "greenhouse" (Gemini, lô 32)
 }
 
 

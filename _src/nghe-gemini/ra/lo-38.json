@@ -1,0 +1,259 @@
+[
+ {
+  "key": "jon/03cc3fefe7fe.mp3",
+  "nghe": "hi kəm-PLAYN-də-bowʔ ðə NOYZ | bɪ-kə-zi wəz TAɪ-ər-də-vɪt",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn PLAYN, NOYZ, TAɪ; ngắt nhẹ sau noise. Nối complained about -> PLAYN-də-bowʔ (t chặn họng trước ð). Rụng h ở because he -> bɪ-kə-zi. Giữ rõ d và v trong tired of it -> TAɪ-ər-də-vɪt, t cuối bật rất nhẹ; cuối câu hạ giọng."
+ },
+ {
+  "key": "hope/a32a9d31e6da.mp3",
+  "nghe": "MAY-kɪŋ mɪ-STAYK-sɪz jəs PAR-ɾə-vɪʔ wen yə LERN FÆST",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn MAY, STAYK, PAR, LERN, FÆST; đọc liền không ngắt. Nối mistakes is -> mɪ-STAYK-sɪz; nuốt t ở just -> jəs; flap ɾ và giữ v ở part of it -> PAR-ɾə-vɪʔ (t cuối chặn họng trước w); you giảm thành yə; t cuối fast bật rõ, cuối câu hạ giọng."
+ },
+ {
+  "key": "jon/401555410df6.mp3",
+  "nghe": "ðə Sʌ-dən RAYN kaw-ɾAW-lə-vəs kəm-PLEEʔ-li baɪ sər-PRAɪZ",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "caught",
+    "co_the": [
+     "kaw-ɾAW-lə-vəs",
+     "KAW-ɾAW-lə-vəs",
+     "ka-ɾAW-lə-vəs"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn Sʌ, RAYN, AW, PLEEʔ, PRAɪZ; caught thấp và nhanh hơn RAIN/ALL, flap ɾ nối thẳng vào all of us -> kaw-ɾAW-lə-vəs (giữ rõ v). Glottal ʔ trong completely -> kəm-PLEEʔ-li; cuối câu hạ giọng ở PRAɪZ."
+ },
+ {
+  "key": "hope/eb1378cb8412.mp3",
+  "nghe": "AA-nəs-li | MOH-stə-vəs prɪ-FER WER-kɪŋ rɪ-MOHʔ-li TWAɪ-sə WEEK",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nuốt t trong Honestly -> AA-nəs-li và ngắt rõ tại dấu phẩy. Trong most of us, t sau s vẫn nghe bật nhẹ thành MOH-stə-vəs và giữ rõ v. Glottal ʔ trong remotely -> rɪ-MOHʔ-li; nối twice a -> TWAɪ-sə; cuối câu hạ giọng ở WEEK."
+ },
+ {
+  "key": "hope/017f356b5b42.mp3",
+  "nghe": "ði-YE-lə-vey-ɾə-rɪ-ZOW-ɾə-VOR-dər | so lets TAYK ðə STERZ",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Vế đầu nối liền một mạch: the -> ði trượt y vào elevator (flap ɾ), r nối is, z nối out (flap ɾ), of giữ rõ v nối vào order -> VOR-dər. Ngắt rõ kèm hơi thở nhẹ sau order; vế sau nhấn TAYK, STERZ, cuối câu hạ giọng."
+ },
+ {
+  "key": "hope/af2d3928d354.mp3",
+  "nghe": "wi RÆ-NOW-ɾəv TAɪM bɪ-for wi FI-nɪsh ðə LÆS SEK-shən",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "of (out of time)",
+    "co_the": [
+     "RÆ-NOW-ɾəv TAɪM",
+     "RÆ-NOW-ɾə TAɪM"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn RÆ, NOW, TAɪM, FI, LÆS, SEK. Nối ran out of -> RÆ-NOW-ɾəv (flap ɾ, nghe có v rất nhẹ trước t của time). Nuốt t trong finished the -> FI-nɪsh ðə và last section -> LÆS SEK-shən; cuối câu hạ giọng."
+ },
+ {
+  "key": "jon/64072c4bf2c8.mp3",
+  "nghe": "ðe-rə-rə LAA-ɾə-vʌ-ðə-RAAP-shənz wi shəd Lʊ-kɪn-tu",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "There are a lướt nhanh thành ðe-rə-rə; lot of other options nối liền với flap ɾ, giữ rõ v và nối r -> LAA-ɾə-vʌ-ðə-RAAP-shənz. Should giảm yếu (shəd), nhấn Lʊ trong look into -> Lʊ-kɪn-tu, cuối câu hạ giọng với nguyên âm u giữ rõ."
+ },
+ {
+  "key": "jon/70a4013bd0a2.mp3",
+  "nghe": "aɪm KAɪN-dəv TAɪ-ər tə-DAY | so | aɪ maɪʔ HED HOHM ER-li",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "of (kind of tired)",
+    "co_the": [
+     "KAɪN-dəv",
+     "KAɪN-də"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Kind of nghe còn d rõ và v rất nhẹ trước t (KAɪN-dəv); d của tired nhập vào t của today. Sau today có tiếng thở dài rõ rệt và ngắt nhịp, rồi ngừng nhẹ sau so. Might chặn họng (maɪʔ); head và home đều giữ rõ h; cuối câu hạ giọng mỏi mệt ở ER-li."
+ },
+ {
+  "key": "hope/7fc55957bafe.mp3",
+  "nghe": "lets GRÆ-bə Kʌ-pə KAA-fi RAɪʔ bɪ-for ðə MOR-nɪŋ STÆN-dʌp",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nối grab a -> GRÆ-bə; cup of rụng hẳn v thành Kʌ-pə (cuppa). Coffee đọc mở KAA-fi; t trong right chặn họng trước b (RAɪʔ bɪ-for); nhấn MOR và STÆN, cuối câu hạ giọng."
+ },
+ {
+  "key": "hope/91973c8df65a.mp3",
+  "nghe": "PLEEZ TE-ləm ðə KLAɪ-ənʔ PʊSH ðə MEE-ɾɪŋ tə θERZ-dey",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Tell him rụng hẳn h và nối l thành TE-ləm. Client chặn họng ʔ trước p; pushed the nuốt t thành PʊSH ðə; meeting flap ɾ -> MEE-ɾɪŋ; to yếu thành tə; nhấn θERZ ở cuối câu và hạ giọng."
+ },
+ {
+  "key": "jon/ebfb6a9fa09e.mp3",
+  "nghe": "kʊ-jə GI-və-rə KWIK KAWL bɪ-for NOON tə-DAY",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Could you đồng hóa d+y và giảm yếu thành kʊ-jə; give her a rụng hẳn h, nối liền thành GI-və-rə. Hai âm k ở quick call gộp giữ nhịp; before yếu (bɪ-for); nhấn NOON và DAY với ngữ điệu câu hỏi Yes/No lên giọng rõ ở cuối."
+ },
+ {
+  "key": "hope/41dafccfb1a5.mp3",
+  "nghe": "go-WÆS-kəm we-ri SAYV ðə LAY-ɾəs BÆ-kʌp FAɪL",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "where he",
+    "co_the": [
+     "we-ri",
+     "wer hi"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Go nối trượt w sang ask, ask him rụng hẳn h -> go-WÆS-kəm; where he cũng rụng h và nối r -> we-ri (yếu). Saved the nuốt d -> SAYV ðə; latest flap t giữa và nuốt t cuối trước b -> LAY-ɾəs; cuối câu hạ giọng ở FAɪL."
+ },
+ {
+  "key": "jon/dce86f78aec1.mp3",
+  "nghe": "WAYʔ | dɪ-ɾi RI-li FI-nɪsh ðə HOHL maɪ-GRAY-shən baɪ hɪm-SELF",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Wait chặn họng ʔ và ngắt rõ sau dấu phẩy. Did he rụng hẳn h và biến d thành flap ɾ -> dɪ-ɾi. Nhấn mạnh RI-li, HOHL, GRAY, SELF; trong himself vẫn giữ rõ h (hɪm-SELF), cuối câu lên giọng ngạc nhiên rất rõ."
+ },
+ {
+  "key": "jon/6124562a15ca.mp3",
+  "nghe": "rɪ-MAɪN DAY-vɪ tə TAY-kɪz CHAR-jər bɪ-for LAA-kɪŋ ði-YAA-fɪs",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Remind David gộp d vào D, d cuối David hòa vào t của to -> DAY-vɪ tə. Take his rụng hẳn h và nối k -> TAY-kɪz. The trước office đọc ði trượt y -> ði-YAA-fɪs; cuối câu hạ giọng."
+ },
+ {
+  "key": "jon/5e0e64beb758.mp3",
+  "nghe": "wi SHʊ-ɾəv CHEK ðə LAAGZ bɪ-for ri-STAR-ɾɪŋ ðə SER-vər",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "logs",
+    "co_the": [
+     "LAAGZ",
+     "LAWGZ"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Should've có flap ɾ nhưng vẫn giữ rõ âm v -> SHʊ-ɾəv (không rụng thành shoulda). Checked the nuốt t -> CHEK ðə; restarting flap ɾ -> ri-STAR-ɾɪŋ; cuối câu hạ giọng ở SER-vər."
+ },
+ {
+  "key": "jon/35c753a283f6.mp3",
+  "nghe": "aɪ Wʊ-ɾəv JOYN-ju fər LʌNCH | bʌʔ | aɪ wəz STʌ-ka-nə KAWL",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Would've flap ɾ và giữ rõ v -> Wʊ-ɾəv; joined you đồng hóa d+y -> JOYN-ju. Ngắt rõ sau lunch và ngừng ngắn đầy cân nhắc sau but (chặn họng bʌʔ). Nối stuck on a -> STʌ-ka-nə; cuối câu hạ giọng ở KAWL."
+ },
+ {
+  "key": "hope/f6ec8649384f.mp3",
+  "nghe": "shi Kʊ-ɾəv TAY-kən ði-yɪk-SPRES TRAY-nən SAYV TWE-ni MI-nəts",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Could've flap ɾ và giữ rõ v -> Kʊ-ɾəv; the trước express đọc ði trượt nhẹ y -> ði-yɪk-SPRES. Train and nối gọn, rụng d của and -> TRAY-nən; saved nuốt d trước t; twenty rụng t sau n -> TWE-ni; minutes bật rõ ts và hạ giọng cuối câu."
+ },
+ {
+  "key": "hope/c3a96d0ab3b7.mp3",
+  "nghe": "SʌM-wən mʌ-stəv LEF ðə BÆK WIN-do-WOH-pən AWL NAɪʔ LAWŋ",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Must've đọc yếu giữa hai từ nhấn nhưng vẫn giữ cả t lẫn v rõ ràng (mʌ-stəv). Left the nuốt t -> LEF ðə; window open nối trượt w -> WIN-do-WOH-pən; night chặn họng ʔ trước l; cuối câu hạ giọng ở LAWŋ."
+ },
+ {
+  "key": "hope/fb7a41741f98.mp3",
+  "nghe": "aɪ MAɪ-ɾəv TAɪP ðə RAWŋ STREEʔ nʌm-bə-ran ðə dɪ-LI-və-ri form",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "form (mức nhấn cuối câu)",
+    "co_the": [
+     "form",
+     "FORM"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Might've flap ɾ và giữ rõ v -> MAɪ-ɾəv; typed the nuốt t -> TAɪP ðə; street chặn họng ʔ. Danh từ ghép street number và delivery form nhấn mạnh đỉnh ở STREEʔ và LI, còn number và form hạ thấp giọng; number on nối r -> nʌm-bə-ran; cuối câu hạ nhẹ ở form."
+ },
+ {
+  "key": "jon/fefe8334a8a4.mp3",
+  "nghe": "yu shə TEL ðəm ðə BÆD NOO-zə SOO-nəz PAA-sə-bəl",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Should mất/hòa d vào t của tell -> yu shə TEL. Trong tell them vẫn nghe rõ phụ âm ð nhẹ -> TEL ðəm (không rụng thành TE-ləm). Nối news as soon as -> NOO-zə SOO-nəz (z của as đầu gộp vào S); cuối câu hạ giọng ở PAA-sə-bəl."
+ },
+ {
+  "key": "jon/26318175d7f1.mp3",
+  "nghe": "lets GEʔ ðəm səm KOHL DRIŋKS waɪl ðey WAY-ɾowʔ-SAɪD",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Get them chặn họng t và giữ rõ ð -> GEʔ ðəm (không flap thành GE-ɾəm). Cold drinks gộp d vào D -> KOHL DRIŋKS. Wait outside nối flap ɾ -> WAY-ɾowʔ-SAɪD (t giữa chặn họng trước S, nhấn mạnh SAɪD), cuối câu hạ giọng."
+ },
+ {
+  "key": "jon/92940dfa65d9.mp3",
+  "nghe": "dɪ-ju-WÆSK ðəm we-ðər PAR-kɪ-ŋɪz FREE-yan SʌN-deyz",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Did you đồng hóa d+y và trượt w vào ask -> dɪ-ju-WÆSK; them vẫn giữ rõ ð (không rụng thành ÆS-kəm). Nối parking is -> PAR-kɪ-ŋɪz; free on trượt y -> FREE-yan; ngữ điệu câu hỏi Yes/No lên giọng rõ ở SʌN-deyz."
+ },
+ {
+  "key": "hope/af07004a463b.mp3",
+  "nghe": "ðɪs DÆSH-bord HELP-səs SPAAʔ SLOH KWIR-i-zɪn SE-kənz",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Đọc liền mạch không ngắt. Helps us nối s -> HELP-səs; spot chặn họng ʔ trước s; queries in nối z -> KWIR-i-zɪn; seconds nuốt d giữa n và z -> SE-kənz, cuối câu hạ giọng chắc chắn."
+ },
+ {
+  "key": "jon/b67a480ab441.mp3",
+  "nghe": "FEEL FREE-ɾə KʌM wɪ-ðə-sɪf yə FI-nɪsh ER-li tə-NAɪʔ",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "th (with us)",
+    "co_the": [
+     "wɪ-ðə-sɪf",
+     "wɪ-θə-sɪf"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Free to biến t thành flap ɾ giữa hai nguyên âm -> FREE-ɾə. With us if nối liền với ð hữu thanh nhẹ và s -> wɪ-ðə-sɪf; you giảm thành yə; t cuối tonight chặn họng (tə-NAɪʔ), cuối câu hạ giọng thân thiện."
+ },
+ {
+  "key": "hope/16c94bbe2ed9.mp3",
+  "nghe": "TAYK yər TAɪM | ən yəl GE-ɾɪʔ RAɪ-ɾan ðə NEKS TRAɪ",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Your giảm yếu yər; ngắt rõ sau time. And rụng d -> ən, you'll yếu -> yəl; get it flap ɾ ở get và chặn họng ʔ ở it -> GE-ɾɪʔ; right on flap ɾ -> RAɪ-ɾan; next try nuốt/gộp t vào T -> NEKS TRAɪ; cuối câu hạ giọng ấm áp."
+ }
+]

@@ -11,6 +11,7 @@ Trước khi thay audio phải sửa cách lưu đệm gói audio trên điện 
 | s2c câu mẫu, s2a (he) | Did he call? | jon/56860b07e0f1.mp3 | Còn rõ h trong "he" (thẻ dạy h rụng) | Gemini, mức "vừa chắc" |
 | s8h câu mẫu | I'm thirteen years old. | jon/a7e4a0c5c4cf.mp3 | Nhấn THIR-teen (dời trọng âm trước "years"), không cho nghe -TEEN | Gemini |
 | s2b luyện nói | I *was* there, I promise. | jon/e8ca1d6fdd0b.mp3 | "was" đọc yếu wəz, nhấn dồn sang "there" | Gemini (lô 14) |
+| s9a luyện nói | It's a green house. | hope/68ee35cf0590.mp3 | Nhấn GREEN, nghe thành "greenhouse" (nhà kính) thay vì green HOUSE | Gemini (lô 32) |
 
 Câu 1, 2 và câu "I was there" đang giữ dòng phiên âm theo luật (xem `GIU_LUAT` trong `_src/ap_dung_gemini.py`); khi audio mới đạt thì ghi dòng nghe được vào `_src/h_da_duyet.json`.
 

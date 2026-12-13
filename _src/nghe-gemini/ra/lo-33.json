@@ -1,0 +1,345 @@
+[
+ {
+  "key": "hope/174c25770326.mp3",
+  "nghe": "ði-yɪ-KAA-nə-mi-yɪz GRO-wɪŋ",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn chính KAA (economy) và GRO (growing); 'the' đọc yếu ði trước nguyên âm, nối nguyên âm mượt (ði-yɪ, mi-yɪz, GRO-wɪŋ); hạ giọng cuối câu tự nhiên."
+ },
+ {
+  "key": "jon/8a44264487dc.mp3",
+  "nghe": "LEʔ mi-yɪn-trə-DOOS maɪ-SELF",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "Let",
+    "co_the": [
+     "LEʔ",
+     "leʔ"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn mạnh DOOS (introduce) và SELF (myself), nhấn nhẹ mở câu ở LEʔ; âm t của 'let' chặn họng ʔ trước m; 'me' nối nguyên âm sang 'in-' (mi-yɪn); hạ giọng cuối câu."
+ },
+ {
+  "key": "jon/2f0f66b3569b.mp3",
+  "nghe": "aɪ SPEEK chaɪ-NEEZ",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn SPEEK và nhấn chính vào âm tiết cuối NEEZ của 'Chinese' (chaɪ yếu hơn rõ rệt); 'I' đọc yếu aɪ; hạ giọng cuối câu, âm z cuối rõ."
+ },
+ {
+  "key": "jon/d981c6bb359f.mp3",
+  "nghe": "shi-zə-nen-jə-NIR",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "en-",
+    "co_the": [
+     "nen",
+     "nEN"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "'She's an' đọc lướt yếu và nối âm liền mạch sang 'engineer' (shi-zə-nen-jə-NIR); nhấn phụ nhẹ ở en-, nhấn chính nổi bật ở âm tiết cuối NIR với âm r Mỹ rõ; hạ giọng cuối câu."
+ },
+ {
+  "key": "hope/7687c0a3e1d3.mp3",
+  "nghe": "du yu LAɪ-kɪt",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "Do you",
+    "co_the": [
+     "du yu",
+     "du yə"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "'Do you' đọc nhanh yếu nhưng tách rõ hai âm tiết (không gộp thành jə); nhấn LAɪ và nối k sang 'it' (LAɪ-kɪt), âm t cuối bật nhẹ rõ; lên giọng cuối câu hỏi Yes/No."
+ },
+ {
+  "key": "jon/2b7f267e1b95.mp3",
+  "nghe": "Wʌ-ɾə-yu LAɪK",
+  "chac": "vua",
+  "khong_chac": [
+   {
+    "cho": "do you",
+    "co_the": [
+     "ɾə-yu",
+     "ɾu-yə",
+     "də-yu"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn Wʌ và nhấn chính LAɪK; 'What do you' nối lướt với âm flap ɾ ở biên t+d (Wʌ-ɾə-yu); âm k cuối bật rõ; hạ giọng cuối câu hỏi Wh-."
+ },
+ {
+  "key": "jon/bfc5a92aa1c5.mp3",
+  "nghe": "ɪts NAɪS | I-zə-nɪt",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "it cuối câu",
+    "co_the": [
+     "nɪt",
+     "nɪʔ"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn NAɪS rồi ngắt nhịp rõ ở dấu phẩy; trong 'isn't it' nhấn I, nuốt âm t sau n và nối n sang 'it' (I-zə-nɪt), t cuối bật rất nhẹ; hạ giọng cuối câu hỏi đuôi kiểu xác nhận."
+ },
+ {
+  "key": "jon/75a2332c8ed7.mp3",
+  "nghe": "yər Kʌ-mɪŋ | ARN-chu",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "'You're' giảm âm thành yər, nhấn Kʌ rồi ngắt nhịp ở dấu phẩy; 'aren't you' đồng hóa t+y thành ch (ARN-chu), âm r Mỹ rõ; lên giọng rõ ở đuôi hỏi xác minh."
+ },
+ {
+  "key": "jon/2fb158c223e7.mp3",
+  "nghe": "aɪd laɪk TEE | KAW-fi | ən KAYK",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "coffee",
+    "co_the": [
+     "KAW-fi",
+     "KAA-fi"
+    ]
+   },
+   {
+    "cho": "like",
+    "co_the": [
+     "laɪk",
+     "LAɪK"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "'I'd like' lướt nhanh nhẹ trước chuỗi liệt kê; ngắt nhịp rõ ở hai dấu phẩy; lên giọng liệt kê ở TEE và KAW-fi, 'and' giảm thành ən (mất d), hạ giọng dứt câu ở KAYK."
+ },
+ {
+  "key": "jon/5d5aaee75b00.mp3",
+  "nghe": "we-naɪ geʔ HOHM | aɪl KAWL yu",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "get",
+    "co_the": [
+     "geʔ",
+     "GEʔ"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "'When I' nối phụ âm-nguyên âm (we-naɪ); âm t của 'get' chặn hơi ʔ trước h; chữ h của 'home' đọc rõ, nhấn HOHM lên nhẹ cuối mệnh đề phụ rồi ngắt nhịp; nhấn chính KAWL, hạ giọng cuối câu."
+ },
+ {
+  "key": "hope/1e83de0415d4.mp3",
+  "nghe": "WEL | aɪ GE-so",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn kéo dài WEL với ngữ điệu ngập ngừng rồi ngắt nhịp kèm tiếng thở nhẹ tự nhiên; 'guess so' gộp liền âm s (GE-so), nhấn GE và hạ giọng thấp nhẹ ở so."
+ },
+ {
+  "key": "hope/ed3ced14cab3.mp3",
+  "nghe": "REE-li",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "Rea-",
+    "co_the": [
+     "REE",
+     "RI"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Đọc hai âm tiết gọn (REE-li), nhấn âm đầu, ngữ điệu lên giọng cao vút ở cuối câu biểu lộ ngạc nhiên/hỏi lại."
+ },
+ {
+  "key": "jon/24bcadebd049.mp3",
+  "nghe": "ɪf-yu hæv TAɪM | KAWL mi",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "you",
+    "co_the": [
+     "yu",
+     "yə"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "'If you' nối lướt yếu (ɪf-yu); 'have' giữ rõ âm h và nguyên âm æ (hæv); nhấn TAɪM lên nhẹ trước chỗ ngắt ở dấu phẩy; nhấn mạnh KAWL và hạ giọng ở mi."
+ },
+ {
+  "key": "hope/22250b97f3c7.mp3",
+  "nghe": "maɪ BRʌ-ðər | hu LIV-zɪn LʌN-dən | ɪ-zə DAAK-tər",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Ngắt rõ 3 cụm nhịp tại hai dấu phẩy; mệnh đề xen giữa 'who lives in London' giữ âm h của 'who' và nối z sang 'in' (LIV-zɪn), cao độ trầm hơn chút; nối 'is a' (ɪ-zə); t trong 'doctor' bật rõ, âm r Mỹ rõ cuối 'brother/doctor', hạ giọng cuối câu."
+ },
+ {
+  "key": "jon/197234de5080.mp3",
+  "nghe": "we-naɪ wə-zə CHAɪLD | aɪ LIV baɪ ðə SEE",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "lived",
+    "co_the": [
+     "LIV",
+     "LIVD"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nối mượt 'When I' (we-naɪ) và 'was a' (wə-zə); nhấn CHAɪLD giữ âm d cuối rồi ngắt nhịp rõ; âm d trong 'lived by' gần như bị nuốt trước b; nhấn LIV và hạ giọng kết câu ở SEE."
+ },
+ {
+  "key": "hope/55ae1c9b3f7d.mp3",
+  "nghe": "ðə MOR yu PRÆK-tɪs | ðə BE-ɾər yu GET",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "you",
+    "co_the": [
+     "yu",
+     "yə"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn đối xứng MOR, PRÆK, BE, GET; ngắt nhịp rõ ở dấu phẩy với ngữ điệu hơi nâng ở PRÆK-tɪs; 'better' đọc flap ɾ và r Mỹ rõ (BE-ɾər); âm t cuối 'get' bật nhẹ rõ, hạ giọng cuối câu."
+ },
+ {
+  "key": "hope/d1327c5a1ade.mp3",
+  "nghe": "tə bi-yAA-nɪst | aɪ donʔ RI-li LAɪ-kɪt",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "don't",
+    "co_the": [
+     "donʔ",
+     "don"
+    ]
+   },
+   {
+    "cho": "it cuối câu",
+    "co_the": [
+     "kɪt",
+     "kɪʔ"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "'To' giảm thành tə; 'honest' câm h nên 'be' nối y sang (bi-yAA-nɪst), bật rõ st rồi ngắt nhịp kèm tiếng thở nhẹ; 'don't' đọc lướt yếu và chặn t (donʔ); nhấn RI-li và LAɪ-kɪt (nối k sang it, t cuối bật nhẹ), hạ giọng cuối câu."
+ },
+ {
+  "key": "hope/eb554a03b963.mp3",
+  "nghe": "ɪn maɪ-yə-PIN-yən | ɪt-sə Gʊ-ɾaɪ-DEE-ə",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "good idea",
+    "co_the": [
+     "Gʊ-ɾaɪ-DEE-ə",
+     "Gʊ-daɪ-DEE-ə"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "'my' nối nguyên âm mượt sang 'opinion' (maɪ-yə-PIN-yən), nhấn PIN hơi lên rồi ngắt nhịp; nối 'it's a' (ɪt-sə) và 'good idea' với âm d vỗ nhẹ thành flap ɾ (Gʊ-ɾaɪ-DEE-ə); nhấn Gʊ và nhấn chính DEE, hạ giọng cuối câu."
+ },
+ {
+  "key": "jon/41b0b3ec0285.mp3",
+  "nghe": "aɪ KÆNʔ KʌM",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Giọng Mỹ rõ: 'can't' dùng nguyên âm bẹt Æ và chặn họng ʔ trước k (KÆNʔ); nhấn cả KÆNʔ và KʌM, hạ giọng dứt khoát cuối câu."
+ },
+ {
+  "key": "archer/402a41bd1257.mp3",
+  "nghe": "aɪ KAANʔ KʌM",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "can't",
+    "co_the": [
+     "KAANʔ",
+     "KAANT"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Giọng Anh (RP): 'can't' dùng nguyên âm dài mở sau AA (/ɑː/), âm t chặn hơi ʔ trước k (KAANʔ); nhấn cả KAANʔ và KʌM, hạ giọng dứt câu."
+ },
+ {
+  "key": "hope/120a4d15d158.mp3",
+  "nghe": "BE-ɾər LAYʔ ðən NE-vər",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Giọng Mỹ: 'better' dùng flap ɾ và r cuối rõ (BE-ɾər); âm t của 'late' chặn hơi ʔ trước ð; 'than' giảm âm ðən; 'never' có r Mỹ rõ (NE-vər); nhấn BE, LAY, NE, hạ giọng cuối câu."
+ },
+ {
+  "key": "archer/bb9accf88950.mp3",
+  "nghe": "BE-tə LAYʔ ðən NE-və",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "late",
+    "co_the": [
+     "LAYʔ",
+     "LAYT"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Giọng Anh (RP): 'better' bật rõ t không flap và không đọc r cuối (BE-tə); 'late' giữ hơi/chặn t nhẹ trước ð; 'than' giảm âm ðən; 'never' không đọc r cuối (NE-və); hạ giọng cuối câu."
+ },
+ {
+  "key": "jon/55346e8ab3da.mp3",
+  "nghe": "ɪt-sə LAA-ɾəv WERK",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "of",
+    "co_the": [
+     "ɾəv",
+     "ɾə"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Giọng Mỹ: nối 'It's a' (ɪt-sə); 'lot of' nguyên âm mở AA với flap ɾ rõ và còn nghe v nhẹ của 'of' (LAA-ɾəv); 'work' có âm r Mỹ rõ (WERK), k cuối bật rõ; nhấn LAA và WERK, hạ giọng cuối câu."
+ },
+ {
+  "key": "archer/040788a5d435.mp3",
+  "nghe": "ɪt-sə LAW-təv WERK",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Giọng Anh (RP): nối 'It's a' (ɪt-sə); 'lot' nguyên âm tròn môi ngắn /ɒ/ (ghi LAW), bật rõ t không flap nối sang 'of' giữ rõ âm v (LAW-təv), nhấn rất mạnh ở LAW; 'work' đọc /wɜːk/ hoàn toàn không có âm r (ghi WERK theo bảng ký hiệu), k cuối bật rõ, hạ giọng cuối câu."
+ },
+ {
+  "key": "jon/c40fc8d1a45c.mp3",
+  "nghe": "ɪ-zɪʔ FAR frəm HIR",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nối 'Is it' (ɪ-zɪʔ) với âm t chặn hơi ʔ trước f; 'from' giảm âm frəm; nhấn FAR và HIR (giữ rõ h và âm r Mỹ ở cả 'far' lẫn 'here'); lên giọng rõ cuối câu hỏi Yes/No."
+ }
+]

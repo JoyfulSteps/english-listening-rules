@@ -1,0 +1,351 @@
+[
+ {
+  "key": "archer/e397a2f9bcab.mp3",
+  "nghe": "ɪ-zɪʔ FAA frəm HIə",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Giọng Anh không đọc r cuối ở far (FAA) và here (HIə); nối is it với t chặn họng (ɪ-zɪʔ); h trong here rõ; nhấn mạnh FAA, ngữ điệu lên ở HIə do câu hỏi Yes/No."
+ },
+ {
+  "key": "jon/5fdee74a7f5f.mp3",
+  "nghe": "ÆSK ðə DAAK-tər",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Giọng Mỹ đọc Ask với /æ/ (ÆSK), doctor với /ɑː/ và r cuối rõ (DAAK-tər), t bật rõ, the đọc yếu ðə; ngữ điệu hạ cuối câu."
+ },
+ {
+  "key": "archer/b4f3f76100e6.mp3",
+  "nghe": "AASK ðə DAAK-tə",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "DAAK",
+    "co_the": [
+     "DAAK",
+     "DAWK"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Giọng Anh đọc Ask với /ɑː/ dài (AASK), doctor với nguyên âm tròn ngắn Anh /ɒ/ (ghi DAAK theo bảng ký hiệu), t bật sắc và không có r cuối (-tə); ngữ điệu hạ cuối câu."
+ },
+ {
+  "key": "hope/c635017604fa.mp3",
+  "nghe": "kə-naɪ hæ-və BAA-ɾə-ləv WAA-ɾər",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "WAA-ɾər",
+    "co_the": [
+     "WAA-ɾər",
+     "WAW-ɾər"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Giọng Mỹ nối yếu Can I (kə-naɪ) và have a (hæ-və, còn h); cả hai âm t trong bottle và water đều flap ɾ, l nối sang of còn nghe nhẹ v (-ləv), water đọc mở kiểu Mỹ có r cuối; ngữ điệu lên cuối câu hỏi Yes/No."
+ },
+ {
+  "key": "archer/931e68ca12ae.mp3",
+  "nghe": "kə-naɪ hæ-və BAA-tə-ləv WAW-tə",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "BAA-tə-ləv",
+    "co_the": [
+     "BAA-tə-ləv",
+     "BAW-tə-ləv"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Giọng Anh đọc bottle với nguyên âm ngắn tròn /ɒ/ (ghi BAA), t bật rõ không flap, l nối sang of (-ləv); water đọc tròn /ɔː/ (WAW), t bật rõ và không r cuối (-tə); ngữ điệu lên cuối câu hỏi."
+ },
+ {
+  "key": "jon/d5aeeb0ff475.mp3",
+  "nghe": "EE-ðə-rɪz FAɪN",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Giọng Mỹ đọc either là /iː/ (EE-ðər), r nối mượt sang is (EE-ðə-rɪz); nhấn EE và FAɪN; ngữ điệu hạ cuối câu."
+ },
+ {
+  "key": "jon/78ad6c6c75f1.mp3",
+  "nghe": "aɪ KAA-ɾɪʔ",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "KAA-ɾɪʔ",
+    "co_the": [
+     "KAA-ɾɪʔ",
+     "KAA-ɾɪt"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Giọng Mỹ gộp cot-caught nên caught đọc mở KAA, t giữa nguyên âm thành flap ɾ nối sang it, t cuối it chặn họng/không bật (ʔ); ngữ điệu hạ cuối câu."
+ },
+ {
+  "key": "jon/d6e04d52dec4.mp3",
+  "nghe": "TAYK ðɪs ROOT",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Giọng Mỹ đọc route là /ruːt/ (ROOT), âm t cuối bật nhẹ rõ; nhấn TAYK và ROOT; ngữ điệu hạ cuối câu."
+ },
+ {
+  "key": "jon/2d22d4d54f2a.mp3",
+  "nghe": "maɪ ÆN-tɪz HIR",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Giọng Mỹ đọc aunt là /ænt/ (giống ant), âm t giữ rõ và nối sang is (ÆN-tɪz), here có r cuối rõ (HIR); ngữ điệu hạ cuối câu."
+ },
+ {
+  "key": "hope/4536c9ac33bd.mp3",
+  "nghe": "wi YOO-zhə-li hæv DI-nər | ə-ɾə-bowʔ SE-və-nə-KLAAK",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "ə-ɾə-bowʔ",
+    "co_the": [
+     "ə-ɾə-bowʔ",
+     "æ-ɾə-bowʔ"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "usually đọc gọn 3 âm tiết (YOO-zhə-li), have còn h; có ngắt nhịp nhẹ sau dinner; at about nối với flap ɾ, t cuối about chặn họng (ʔ); seven nối n sang o'clock; ngữ điệu hạ cuối câu."
+ },
+ {
+  "key": "hope/986521429f64.mp3",
+  "nghe": "aɪl KAWL-yu-wə-SOO-nə-zaɪ geʔ HOHM",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "KAWL-yu-wə-SOO",
+    "co_the": [
+     "KAWL-yu-wə-SOO",
+     "KAWL-yu ə-SOO"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "you giữ rõ yu và nối trượt w sang as, z của as gộp vào s của soon (ə-SOO), nối mượt soon as I; t trong get chặn họng (ʔ), h trong home rõ; ngữ điệu hạ cuối câu."
+ },
+ {
+  "key": "jon/c811b829b4a8.mp3",
+  "nghe": "kʊ-jə TEL mi wer ðə Bʌ-sta-pɪz",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "kʊ-jə",
+    "co_the": [
+     "kʊ-jə",
+     "kʊ-ju"
+    ]
+   },
+   {
+    "cho": "Bʌ-sta-pɪz",
+    "co_the": [
+     "Bʌ-sta-pɪz",
+     "Bʌ-STAA-pɪz"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Could you đồng hóa d+y thành j và giảm âm (kʊ-jə); bus stop gộp hai âm s và nhấn danh từ ghép ở Bʌ, p nối sang is (-pɪz); ngữ điệu lên cuối câu hỏi lịch sự."
+ },
+ {
+  "key": "hope/fdcd2f3892df.mp3",
+  "nghe": "shiz bɪn WER-kɪŋ hir fə-rə-bowʔ TOO YIRZ",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "been đọc ngắn bɪn kiểu Mỹ, here giữ h nhẹ và không nhấn; for nối r sang about (fə-rə-bowʔ), t cuối about chặn họng trước TOO; nhấn mạnh WER, TOO, YIRZ; ngữ điệu hạ cuối câu."
+ },
+ {
+  "key": "jon/7ffdc78eed4a.mp3",
+  "nghe": "aɪ DI-dən hæv TAɪM tu-wiʔ BREK-fəs ðɪs MOR-nɪŋ",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "tu-wiʔ",
+    "co_the": [
+     "tu-wiʔ",
+     "tu-wEEʔ"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nuốt t cuối didn't trước have (còn h) và nuốt t cuối breakfast trước this; to trước nguyên âm eat đọc tu nối trượt w (tu-wiʔ), t cuối eat chặn họng; ngữ điệu hạ cuối câu ở MOR-nɪŋ."
+ },
+ {
+  "key": "hope/6b4bdd24e340.mp3",
+  "nghe": "Wʌ-ɾə-yu YOO-zhə-li DOO-wəʔ ðə WEE-kend",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "Wʌ-ɾə-yu",
+    "co_the": [
+     "Wʌ-ɾə-yu",
+     "Wʌ-du-yu"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "What do gộp t+d thành flap nhẹ (Wʌ-ɾə-yu), you giữ yu; usually 3 âm tiết; do at nối trượt w và t chặn họng (DOO-wəʔ); ngữ điệu hạ cuối câu hỏi Wh-."
+ },
+ {
+  "key": "hope/9f3b6c32c35b.mp3",
+  "nghe": "ɪʔ wəz RAY-nɪŋ | so wi STAY-ɾəʔ HOHM",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "STAY-ɾəʔ",
+    "co_the": [
+     "STAY-ɾəʔ",
+     "STAY-dəʔ"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "t trong It và at đều chặn họng (ʔ), was giảm wəz; ngắt hơi rõ tại dấu phẩy sau raining; stayed at nối thành flap nhẹ (STAY-ɾəʔ), h trong home rõ; ngữ điệu hạ cuối câu."
+ },
+ {
+  "key": "jon/840d4ee431d0.mp3",
+  "nghe": "aɪv NE-vər bɪn tu-wə KʌN-tri laɪk ðÆʔ bɪ-FOR",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "been đọc ngắn bɪn, to trước a đọc tu nối trượt w (tu-wə); nhấn rõ đại từ that với t chặn họng (ðÆʔ); ngữ điệu hạ cuối câu ở bɪ-FOR."
+ },
+ {
+  "key": "jon/e2d1051b207c.mp3",
+  "nghe": "kən-yu TER-nɪ-ɾAWF wen-yu LEEV ðə ROOM",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "TER-nɪ-ɾAWF",
+    "co_the": [
+     "TER-nɪ-ɾAWF",
+     "TER-nɪ-ɾAAF"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Can giảm kən, cả hai từ you đều đọc rõ yu; turn it off nối liền với n và flap ɾ (TER-nɪ-ɾAWF), nhấn cả TER lẫn AWF; ngữ điệu lên rõ ở ROOM do câu hỏi Yes/No."
+ },
+ {
+  "key": "hope/ee7ac11d72cc.mp3",
+  "nghe": "ðe-rə-rə LAA-ɾə PEE-pə-lɪn ðə SI-ɾi SE-nər",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "There are a đọc đủ 3 âm tiết nối liền (ðe-rə-rə); lot of rút thành LAA-ɾə (flap ɾ, rụng v); people nối l sang in; city flap ɾ (SI-ɾi), center rụng t sau n kiểu Mỹ (SE-nər); ngữ điệu hạ cuối câu."
+ },
+ {
+  "key": "hope/b6fe1127cd68.mp3",
+  "nghe": "hi SED hid MEE-ɾə-səʔ ðə KAA-fi shap",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "KAA-fi",
+    "co_the": [
+     "KAA-fi",
+     "KAW-fi"
+    ]
+   },
+   {
+    "cho": "shap",
+    "co_the": [
+     "shap",
+     "SHAAP"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "he'd vẫn giữ h nhẹ (hid); meet us at nối liền với flap ɾ và t chặn họng (MEE-ɾə-səʔ); cụm danh từ ghép nhấn ở KAA-fi, shop đọc thấp nhẹ hơn; ngữ điệu hạ cuối câu."
+ },
+ {
+  "key": "hope/c904c7854ff4.mp3",
+  "nghe": "aɪ NEE-tə ge-ɾʌ-PER-li fər WERK tə-MAA-ro",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "need to gộp d+t (NEE-tə); get up early nối liên hoàn với flap ɾ và p sang ER (ge-ɾʌ-PER-li); for giảm fər; tomorrow đọc giọng Mỹ tə-MAA-ro, ngữ điệu hạ nhẹ và hơi nhỏ dần ở cuối."
+ },
+ {
+  "key": "hope/185cf5d8b690.mp3",
+  "nghe": "MOH-stəv maɪ FRENZ LI-vɪn ðə SAY-ME-ri-ə",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "MOH-stəv",
+    "co_the": [
+     "MOH-stəv",
+     "MOH-stə"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Most of giữ rõ t và nghe nhẹ v (MOH-stəv); friends nuốt d (FRENZ); nối v trong live in (LI-vɪn) và nối m trong same area (SAY-ME-ri-ə); ngữ điệu hạ cuối câu."
+ },
+ {
+  "key": "jon/6674ea44a0d0.mp3",
+  "nghe": "də-yə WAA-nə go-wOWʔ fə-rə WAAK LAY-ɾər",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "də-yə",
+    "co_the": [
+     "də-yə",
+     "du-yə"
+    ]
+   },
+   {
+    "cho": "WAAK",
+    "co_the": [
+     "WAAK",
+     "WAWK"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Do you giảm rất nhanh (də-yə); want to rút thành WAA-nə; go out nối trượt w và t chặn họng (go-wOWʔ); for a nối r (fə-rə); walk đọc mở kiểu Mỹ WAAK; later flap ɾ, ngữ điệu lên cuối câu hỏi Yes/No."
+ },
+ {
+  "key": "hope/cfa97c08790d.mp3",
+  "nghe": "aɪ θIŋ-kɪts go-wɪŋ tə bi-yə RI-li HAAʔ DAY",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "RI-li",
+    "co_the": [
+     "RI-li",
+     "REE-li"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "think nối k sang it's (θIŋ-kɪts); going to đọc đầy đủ go-wɪŋ tə (không rút gonna); be a nối trượt y (bi-yə); nhấn mạnh RI-li, HAAʔ (t chặn họng), DAY; ngữ điệu hạ cuối câu."
+ },
+ {
+  "key": "jon/ced83d151953.mp3",
+  "nghe": "wi hæ-tə WAYʔ fə-rə-NOW-ə-rəʔ ði-yER-port",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "ER-port",
+    "co_the": [
+     "ER-port",
+     "ER-porʔ"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "had to gộp d+t (hæ-tə); t cuối wait và at chặn họng (ʔ); nối liên hoàn for an hour at (fə-rə-NOW-ə-rəʔ); the trước nguyên âm airport đọc ði nối trượt y (ði-yER-port), t cuối bật nhẹ; ngữ điệu hạ cuối câu."
+ }
+]
