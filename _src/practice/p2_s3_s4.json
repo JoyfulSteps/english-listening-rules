@@ -5,111 +5,129 @@
    "w": "[I'll] feel better soon.",
    "h": "aɪl FEEL BE-ɾər SOON",
    "v": "Tôi sẽ sớm khỏe lại.",
-   "hv": "ao FIU BE-đơ SUUN"
+   "hv": "ao FIU BE-đơ SUUN",
+   "h0": "aɪl FEEL BE-ɾər SOON"
   },
   {
    "w": "I [will] dry them.",
    "h": "aɪ wəl DRAɪ ðəm",
    "v": "Tôi sẽ lau khô chúng.",
-   "hv": "ai-ơl JRAI-đơm"
+   "hv": "ai-ơl JRAI-đơm",
+   "h0": "aɪ wəl DRAɪ ðəm"
   },
   {
    "w": "She [will] have a wand.",
    "h": "shi wəl hə-və WAAND",
    "v": "Cô ấy sẽ có một cây đũa phép.",
-   "hv": "shiồ HE-vơ WAND"
+   "hv": "shiồ HE-vơ WAND",
+   "h0": "shi wəl hə-və WAAND"
   },
   {
    "f": "Đại từ + be",
    "w": "[I'm] hungry.",
    "h": "aɪm Hʌŋ-gri",
    "v": "Tôi đói.",
-   "hv": "aim HÂNG-gri"
+   "hv": "aim HÂNG-gri",
+   "h0": "aɪm Hʌŋ-gri"
   },
   {
    "w": "[You're] late.",
    "h": "yər LAYT",
    "v": "Bạn đến muộn.",
-   "hv": "yor LÊIT"
+   "hv": "yor LÊIT",
+   "h0": "yər LAYT"
   },
   {
    "w": "[He's] my teacher.",
    "h": "hiz maɪ TEE-chər",
    "v": "Thầy ấy là giáo viên của tôi.",
-   "hv": "hiz mai TII-chơ"
+   "hv": "hiz mai TII-chơ",
+   "h0": "hiz maɪ TEE-chər"
   },
   {
    "w": "[It's] raining.",
    "h": "ɪts RAY-nɪŋ",
    "v": "Trời đang mưa.",
-   "hv": "its REI-ning"
+   "hv": "its REI-ning",
+   "h0": "ɪts RAY-nɪŋ"
   },
   {
    "w": "[We're] almost there.",
    "h": "wɪ-RAAL-mos ðER",
    "v": "Chúng ta sắp tới rồi.",
-   "hv": "wia OL-mâus ĐE"
+   "hv": "wia OL-mâus ĐE",
+   "h0": "wɪ-RAAL-mos ðER"
   },
   {
    "w": "[They're] coming tomorrow.",
    "h": "ðər Kʌ-mɪŋ tə-MAW-ro",
    "v": "Ngày mai họ đến.",
-   "hv": "đe CÂ-ming tơ-MA-râu"
+   "hv": "đe CÂ-ming tơ-MA-râu",
+   "h0": "ðər Kʌ-mɪŋ tə-MAW-ro"
   },
   {
    "w": "[There's] a problem.",
    "h": "ðər-zə PRAA-bləm",
    "v": "Có một vấn đề.",
-   "hv": "đe-zơ PRAB-lơm"
+   "hv": "đe-zơ PRAB-lơm",
+   "h0": "ðər-zə PRAA-bləm"
   },
   {
    "w": "[That's] right.",
    "h": "ðÆTS RAɪT",
    "v": "Đúng rồi.",
-   "hv": "đets RAIT"
+   "hv": "đets RAIT",
+   "h0": "ðÆTS RAɪT"
   },
   {
    "f": "Đại từ + have, will, would; let's",
    "w": "[I've] lost my phone.",
    "h": "aɪv LAAS maɪ FOHN",
    "v": "Tôi làm mất điện thoại rồi.",
-   "hv": "aiv LOST mai FÂUN"
+   "hv": "aiv LOST mai FÂUN",
+   "h0": "aɪv LAAS maɪ FOHN"
   },
   {
    "w": "[We've] got time.",
    "h": "wiv GAA TAɪM",
    "v": "Chúng ta còn thời gian.",
-   "hv": "wiv GÁT TAIM"
+   "hv": "wiv GÁT TAIM",
+   "h0": "wiv GAA TAɪM"
   },
   {
    "w": "[I'll] text you.",
    "h": "aɪl TEKS-chə",
    "v": "Tôi sẽ nhắn tin cho bạn.",
-   "hv": "ao TEX-chu"
+   "hv": "ao TEX-chu",
+   "h0": "aɪl TEKS-chə"
   },
   {
    "w": "[She'll] be fine.",
    "h": "shil bi FAɪN",
    "v": "Cô ấy sẽ ổn thôi.",
-   "hv": "shiồ bi FAIN"
+   "hv": "shiồ bi FAIN",
+   "h0": "shil bi FAɪN"
   },
   {
    "w": "[They'll] help us.",
    "h": "ðel HEL-pəs",
    "v": "Họ sẽ giúp chúng ta.",
-   "hv": "đêồ HEL-pơs"
+   "hv": "đêồ HEL-pơs",
+   "h0": "ðel HEL-pəs"
   },
   {
    "w": "[I'd] like a coffee.",
    "h": "aɪd LAɪ-kə KAA-fi",
    "v": "Tôi muốn một ly cà phê.",
-   "hv": "aid LAI-kơ CO-fi"
+   "hv": "aid LAI-kơ CO-fi",
+   "h0": "aɪd LAɪ-kə KAA-fi"
   },
   {
    "w": "[Let's] eat.",
    "h": "let-SEET",
    "v": "Ăn thôi.",
-   "hv": "LET-SIIT"
+   "hv": "LET-SIIT",
+   "h0": "let-SEET"
   }
  ],
  "s3b": [
@@ -118,122 +136,141 @@
    "w": "[You'd] better not drive then!",
    "h": "yəd BE-ɾər NAAʔ DRAɪV ðEN",
    "v": "Vậy thì bạn đừng lái xe nhé!",
-   "hv": "yud BE-đơ NAT JRAIV ĐEN"
+   "hv": "yud BE-đơ NAT JRAIV ĐEN",
+   "h0": "yəd BE-ɾər NAAʔ DRAɪV ðEN"
   },
   {
    "f": "'s = is (+ V-ing, tính từ)",
    "w": "[She's] cooking dinner.",
    "h": "shiz Kʊ-kɪŋ DI-nər",
    "v": "Cô ấy đang nấu bữa tối.",
-   "hv": "shiz CÚ-king ĐI-nơ"
+   "hv": "shiz CÚ-king ĐI-nơ",
+   "h0": "shiz Kʊ-kɪŋ DI-nər"
   },
   {
    "w": "[It's] cold outside.",
    "h": "ɪts KOHL-dowt-SAɪD",
    "v": "Bên ngoài trời lạnh.",
-   "hv": "its CÂULD ao-SAID"
+   "hv": "its CÂULD ao-SAID",
+   "h0": "ɪts KOHL-dowt-SAɪD"
   },
   {
    "f": "'s = has (+ V3)",
    "w": "[She's] cooked dinner.",
    "h": "shiz KʊK DI-nər",
    "v": "Cô ấy nấu xong bữa tối rồi.",
-   "hv": "shiz CUKT ĐI-nơ"
+   "hv": "shiz CUKT ĐI-nơ",
+   "h0": "shiz KʊK DI-nər"
   },
   {
    "w": "[It's] been cold all week.",
    "h": "ɪts bən KOHL-DAAL WEEK",
    "v": "Trời lạnh cả tuần nay.",
-   "hv": "its-bin CÂULD ol WIIK"
+   "hv": "its-bin CÂULD ol WIIK",
+   "h0": "ɪts bən KOHL-DAAL WEEK"
   },
   {
    "w": "[He's] got a new job.",
    "h": "hiz GAA-ɾə NOO JAAB",
    "v": "Anh ấy có việc mới rồi.",
-   "hv": "hiz GA-đơ NIU CHÁB"
+   "hv": "hiz GA-đơ NIU CHÁB",
+   "h0": "hiz GAA-ɾə NOO JAAB"
   },
   {
    "f": "'d = would (+ V)",
    "w": "[I'd] love to come.",
    "h": "aɪd LʌV tə KʌM",
    "v": "Tôi rất muốn đến.",
-   "hv": "aid LÂV tơ CÂM"
+   "hv": "aid LÂV tơ CÂM",
+   "h0": "aɪd LʌV tə KʌM"
   },
   {
    "w": "[She'd] like to see you.",
    "h": "shid LAɪK tə SEE yə",
    "v": "Cô ấy muốn gặp bạn.",
-   "hv": "shid LAIK tơ SII-yu"
+   "hv": "shid LAIK tơ SII-yu",
+   "h0": "shid LAɪK tə SEE yə"
   },
   {
    "f": "'d better = had better",
    "w": "[We'd] better hurry.",
    "h": "wid BE-ɾər HER-i",
    "v": "Chúng ta nên nhanh lên.",
-   "hv": "wid BE-đơ HƠ-ri"
+   "hv": "wid BE-đơ HƠ-ri",
+   "h0": "wid BE-ɾər HER-i"
   },
   {
    "f": "'d = had (+ V3)",
    "w": "[I'd] already eaten.",
    "h": "aɪ-dal-RE-di-YEE-tən",
    "v": "Lúc đó tôi đã ăn rồi.",
-   "hv": "aid ol-RE-đi II-tơn"
+   "hv": "aid ol-RE-đi II-tơn",
+   "h0": "aɪ-dal-RE-di-YEE-tən"
   },
   {
    "w": "[He'd] left before I arrived.",
    "h": "hid LEF bɪ-FAW-raɪ-yə-RAɪVD",
    "v": "Anh ấy đã đi trước khi tôi đến.",
-   "hv": "hid LEFT bi-FOR-ai ơ-RAIVD"
+   "hv": "hid LEFT bi-FOR-ai ơ-RAIVD",
+   "h0": "hid LEF bɪ-FAW-raɪ-yə-RAɪVD"
   },
   {
    "f": "Cặp đối: 's = is / has",
    "w": "[He's] eating.",
    "h": "hi-ZEE-tɪŋ",
    "v": "Anh ấy đang ăn.",
-   "hv": "hiz II-đing"
+   "hv": "hiz II-đing",
+   "h0": "hi-ZEE-tɪŋ"
   },
   {
    "w": "[He's] eaten.",
    "h": "hi-ZEE-tən",
    "v": "Anh ấy ăn rồi.",
-   "hv": "hiz II-tn"
+   "hv": "hiz II-tn",
+   "h0": "hi-ZEE-tən"
   },
   {
    "w": "[She's] taking it.",
    "h": "shiz TAY-kɪŋ-ɪt",
    "v": "Cô ấy đang lấy nó.",
-   "hv": "shiz TÊI-king-it"
+   "hv": "shiz TÊI-king-it",
+   "h0": "shiz TAY-kɪŋ-ɪt"
   },
   {
    "w": "[She's] taken it.",
    "h": "shiz TAY-kə-nɪt",
    "v": "Cô ấy lấy nó rồi.",
-   "hv": "shiz TÊI-kơ-nit"
+   "hv": "shiz TÊI-kơ-nit",
+   "h0": "shiz TAY-kə-nɪt"
   },
   {
    "f": "Cặp đối: 'd = would / had",
    "w": "[I'd] call her.",
    "h": "aɪd KAA-lər",
    "v": "Tôi sẽ gọi cho cô ấy.",
-   "hv": "aid CÔ-lơ"
+   "hv": "aid CÔ-lơ",
+   "h0": "aɪd KAA-lər"
   },
   {
    "w": "[I'd] called her.",
    "h": "aɪd KAAL-dər",
    "v": "Tôi đã gọi cho cô ấy rồi.",
-   "hv": "aid CÔL-đơ"
+   "hv": "aid CÔL-đơ",
+   "h0": "aɪd KAAL-dər"
   },
   {
    "w": "[They'd] go.",
    "h": "ðed GOH",
    "v": "Họ sẽ đi.",
-   "hv": "đêid GÂU"
+   "hv": "đêid GÂU",
+   "h0": "ðed GOH"
   },
   {
    "w": "[They'd] gone.",
    "h": "ðed GAAN",
    "v": "Họ đã đi rồi.",
-   "hv": "đêid GON"
+   "hv": "đêid GON",
+   "h0": "ðed GAAN"
   }
  ],
  "s3c": [
@@ -242,86 +279,100 @@
    "w": "I don'{t} like it.",
    "h": "aɪ DOHNʔ LAɪ-kɪt",
    "v": "Tôi không thích nó.",
-   "hv": "ai ĐÔN LAI-kit"
+   "hv": "ai ĐÔN LAI-kit",
+   "h0": "aɪ DOHNʔ LAɪ-kɪt"
   },
   {
    "w": "She doesn'{t} eat meat.",
    "h": "shi Dʌ-zən-TEEʔ MEET",
    "v": "Cô ấy không ăn thịt.",
-   "hv": "shi ĐÂ-zn IIT MIIT"
+   "hv": "shi ĐÂ-zn IIT MIIT",
+   "h0": "shi Dʌ-zən-TEEʔ MEET"
   },
   {
    "w": "We didn'{t} have time.",
    "h": "wi DI-dənʔ həv TAɪM",
    "v": "Chúng tôi không có thời gian.",
-   "hv": "wi ĐI-đn hev TAIM"
+   "hv": "wi ĐI-đn hev TAIM",
+   "h0": "wi DI-dənʔ həv TAɪM"
   },
   {
    "w": "It isn'{t} far.",
    "h": "ɪ-ɾI-zənʔ FAR",
    "v": "Không xa đâu.",
-   "hv": "it I-zn FAR"
+   "hv": "it I-zn FAR",
+   "h0": "ɪ-ɾI-zənʔ FAR"
   },
   {
    "w": "They aren'{t} here yet.",
    "h": "ðey-YARNT HIR YET",
    "v": "Họ chưa tới.",
-   "hv": "đêi ARN HIA YET"
+   "hv": "đêi ARN HIA YET",
+   "h0": "ðey-YARNT HIR YET"
   },
   {
    "w": "I wasn'{t} ready.",
    "h": "aɪ WAA-zənʔ RE-di",
    "v": "Lúc đó tôi chưa sẵn sàng.",
-   "hv": "ai WÂ-zn RE-đi"
+   "hv": "ai WÂ-zn RE-đi",
+   "h0": "aɪ WAA-zənʔ RE-di"
   },
   {
    "w": "You shouldn'{t} worry.",
    "h": "yə SHʊ-dənʔ WER-i",
    "v": "Bạn không nên lo.",
-   "hv": "yu SHU-đn WƠ-ri"
+   "hv": "yu SHU-đn WƠ-ri",
+   "h0": "yə SHʊ-dənʔ WER-i"
   },
   {
    "w": "I haven'{t} seen it.",
    "h": "aɪ HÆ-vənʔ SEE-nɪt",
    "v": "Tôi chưa xem nó.",
-   "hv": "ai HE-vn SIIN-it"
+   "hv": "ai HE-vn SIIN-it",
+   "h0": "aɪ HÆ-vənʔ SEE-nɪt"
   },
   {
    "w": "Don'{t} worry.",
    "h": "DOHNʔ WER-i",
    "v": "Đừng lo.",
-   "hv": "ĐÔN WƠ-ri"
+   "hv": "ĐÔN WƠ-ri",
+   "h0": "DOHNʔ WER-i"
   },
   {
    "w": "It won'{t} take long.",
    "h": "ɪʔ WOHN TAYK LAAŋ",
    "v": "Sẽ không lâu đâu.",
-   "hv": "it WÔN TÊIK LONG"
+   "hv": "it WÔN TÊIK LONG",
+   "h0": "ɪʔ WOHN TAYK LAAŋ"
   },
   {
    "f": "Cặp đối: want “a” mở / won't “ô” tròn môi",
    "w": "They [want] to stay.",
    "h": "ðey WAA-nə STAY",
    "v": "Họ muốn ở lại.",
-   "hv": "đêi WAN-tơ STÊI"
+   "hv": "đêi WAN-tơ STÊI",
+   "h0": "ðey WAA-nə STAY"
   },
   {
    "w": "They [won't] stay.",
    "h": "ðey WOHNʔ STAY",
    "v": "Họ sẽ không ở lại.",
-   "hv": "đêi WÔN STÊI"
+   "hv": "đêi WÔN STÊI",
+   "h0": "ðey WOHNʔ STAY"
   },
   {
    "w": "I [want] to go.",
    "h": "aɪ WAA-nə GOH",
    "v": "Tôi muốn đi.",
-   "hv": "ai WA-nơ GÂU"
+   "hv": "ai WA-nơ GÂU",
+   "h0": "aɪ WAA-nə GOH"
   },
   {
    "w": "I [won't] go.",
    "h": "aɪ WOHNʔ GOH",
    "v": "Tôi sẽ không đi.",
-   "hv": "ai WÔN GÂU"
+   "hv": "ai WÔN GÂU",
+   "h0": "aɪ WOHNʔ GOH"
   }
  ],
  "s3d": [
@@ -330,62 +381,72 @@
    "w": "You should['ve] asked me.",
    "h": "yə SHʊ-ɾə-VÆSK-mi",
    "v": "Lẽ ra bạn nên hỏi tôi.",
-   "hv": "yu SHU-đơv EST-mi"
+   "hv": "yu SHU-đơv EST-mi",
+   "h0": "yə SHʊ-ɾə-VÆSK-mi"
   },
   {
    "w": "I could['ve] helped you.",
    "h": "aɪ Kʊ-ɾəv HELP-chə",
    "v": "Lẽ ra tôi đã có thể giúp bạn.",
-   "hv": "ai CU-đơv HELP-chu"
+   "hv": "ai CU-đơv HELP-chu",
+   "h0": "aɪ Kʊ-ɾəv HELP-chə"
   },
   {
    "w": "It would['ve] been fun.",
    "h": "ɪʔ Wʊ-ɾəv bən FʌN",
    "v": "Lẽ ra đã vui lắm.",
-   "hv": "it WU-đơv bin FÂN"
+   "hv": "it WU-đơv bin FÂN",
+   "h0": "ɪʔ Wʊ-ɾəv bən FʌN"
   },
   {
    "w": "She must['ve] forgotten.",
    "h": "shi Mʌ-stəv fər-GAA-tən",
    "v": "Chắc cô ấy quên rồi.",
-   "hv": "shi MƠS-tơv fơ-GA-tn"
+   "hv": "shi MƠS-tơv fơ-GA-tn",
+   "h0": "shi Mʌ-stəv fər-GAA-tən"
   },
   {
    "w": "They might['ve] missed the bus.",
    "h": "ðey MAɪ-ɾəv MIS ðə BʌS",
    "v": "Có lẽ họ lỡ xe buýt rồi.",
-   "hv": "đêi MAI-đơv MIST-đơ BƠS"
+   "hv": "đêi MAI-đơv MIST-đơ BƠS",
+   "h0": "ðey MAɪ-ɾəv MIS ðə BʌS"
   },
   {
    "w": "We should['ve] left earlier.",
    "h": "wi SHʊ-ɾəv LEF-TER-li-ər",
    "v": "Lẽ ra chúng ta nên đi sớm hơn.",
-   "hv": "wi SHU-đơv LEFT Ơ-li-ơ"
+   "hv": "wi SHU-đơv LEFT Ơ-li-ơ",
+   "h0": "wi SHʊ-ɾəv LEF-TER-li-ər"
   },
   {
    "w": "I would['ve] told you.",
    "h": "aɪ Wʊ-ɾəv TOHL-jə",
    "v": "Lẽ ra tôi đã nói với bạn.",
-   "hv": "ai WU-đơv TÂUL-ju"
+   "hv": "ai WU-đơv TÂUL-ju",
+   "h0": "aɪ Wʊ-ɾəv TOHL-jə"
   },
   {
    "w": "He must['ve] been tired.",
    "h": "hi Mʌ-stəv bən TAɪRD",
    "v": "Chắc anh ấy đã mệt lắm.",
-   "hv": "hi MƠS-tơv-bin TAI-ơd"
+   "hv": "hi MƠS-tơv-bin TAI-ơd",
+   "h0": "hi Mʌ-stəv bən TAɪRD"
   },
   {
    "f": "Phủ định: shouldn't have, couldn't have",
    "w": "I shouldn't [have] said that.",
    "h": "aɪ SHʊ-dənʔ həv SED ðÆT",
    "v": "Lẽ ra tôi không nên nói thế.",
-   "hv": "ai SHU-đn-ơv SED ĐET"
+   "hv": "ai SHU-đn-ơv SED ĐET",
+   "h0": "aɪ SHʊ-dənʔ həv SED ðÆT"
   },
   {
    "w": "You couldn't [have] known.",
    "h": "yə Kʊ-dənʔ həv NOHN",
    "v": "Bạn không thể nào biết được.",
-   "hv": "yu CU-đn-ơv NÂUN"
+   "hv": "yu CU-đn-ơv NÂUN",
+   "h0": "yə Kʊ-dənʔ həv NOHN"
   }
  ],
  "s3e": [
@@ -395,103 +456,118 @@
    "say": "I'm gonna study tonight.",
    "h": "aɪm Gʌ-nə STʌ-di tə-NAɪT",
    "v": "Tối nay tôi sẽ học.",
-   "hv": "aim GƠ-nơ STÂ-đi tơ-NAIT"
+   "hv": "aim GƠ-nơ STÂ-đi tơ-NAIT",
+   "h0": "aɪm Gʌ-nə STʌ-di tə-NAɪT"
   },
   {
    "w": "It's [going to] rain.",
    "say": "It's gonna rain.",
    "h": "ɪts Gʌ-nə RAYN",
    "v": "Trời sắp mưa.",
-   "hv": "its GƠ-nơ REIN"
+   "hv": "its GƠ-nơ REIN",
+   "h0": "ɪts Gʌ-nə RAYN"
   },
   {
    "w": "Are you [going to] eat that?",
    "say": "Are you gonna eat that?",
    "h": "ər yə Gʌ-nə EEʔ ðÆT",
    "v": "Bạn có định ăn cái đó không?",
-   "hv": "ơ-yơ GƠ-nơ IIT ĐET"
+   "hv": "ơ-yơ GƠ-nơ IIT ĐET",
+   "h0": "ər yə Gʌ-nə EEʔ ðÆT"
   },
   {
    "w": "Do you [want to] dance?",
    "say": "Do you wanna dance?",
    "h": "də yə WAA-nə DÆNS",
    "v": "Bạn muốn nhảy không?",
-   "hv": "đơ-yơ WA-nơ ĐENS"
+   "hv": "đơ-yơ WA-nơ ĐENS",
+   "h0": "də yə WAA-nə DÆNS"
   },
   {
    "w": "I don't [want to] go.",
    "say": "I don't wanna go.",
    "h": "aɪ DOHNʔ WAA-nə GOH",
    "v": "Tôi không muốn đi.",
-   "hv": "ai ĐÔN WA-nơ GÂU"
+   "hv": "ai ĐÔN WA-nơ GÂU",
+   "h0": "aɪ DOHNʔ WAA-nə GOH"
   },
   {
    "w": "I've [got to] go.",
    "say": "I've gotta go.",
    "h": "aɪv GAA-ɾə GOH",
    "v": "Tôi phải đi rồi.",
-   "hv": "aiv GA-đơ GÂU"
+   "hv": "aiv GA-đơ GÂU",
+   "h0": "aɪv GAA-ɾə GOH"
   },
   {
    "w": "I'm [kind of] tired.",
    "say": "I'm kinda tired.",
    "h": "aɪm KAɪN-də TAɪRD",
    "v": "Tôi hơi mệt.",
-   "hv": "aim KAI-nơ TAI-ơd"
+   "hv": "aim KAI-nơ TAI-ơd",
+   "h0": "aɪm KAɪN-də TAɪRD"
   },
   {
    "w": "[Let me] think.",
    "say": "Lemme think.",
    "h": "LE-mi θIŋK",
    "v": "Để tôi nghĩ đã.",
-   "hv": "LE-mi THINK"
+   "hv": "LE-mi THINK",
+   "h0": "LE-mi θIŋK"
   },
   {
    "w": "[Give me] a minute.",
    "say": "Gimme a minute.",
    "h": "GI-mi-yə MI-nɪt",
    "v": "Cho tôi một phút.",
-   "hv": "GI-mi-ơ MI-nit"
+   "hv": "GI-mi-ơ MI-nit",
+   "h0": "GI-mi-yə MI-nɪt"
   },
   {
    "w": "I [don't know].",
    "say": "I dunno.",
    "h": "aɪ DOHNʔ NOH",
    "v": "Tôi không biết.",
-   "hv": "ai đơ-NÂU"
+   "hv": "ai đơ-NÂU",
+   "h0": "aɪ DOHNʔ NOH"
   },
   {
    "w": "[Got you].",
    "say": "Gotcha.",
    "h": "GAA-chə",
    "v": "Hiểu rồi.",
-   "hv": "GA-chơ"
+   "hv": "GA-chơ",
+   "h0": "GAA-chə"
   },
   {
    "f": "have to, has to: đọc mạnh “HÁP-tơ, HÉS-tơ”",
    "w": "You [have to] try it.",
    "h": "yə HÆF-tə TRAɪ-yɪt",
    "v": "Bạn phải thử nó.",
-   "hv": "yu HÁP-tơ CHRAI-it"
+   "hv": "yu HÁP-tơ CHRAI-it",
+   "h0": "yə HÆF-tə TRAɪ-yɪt"
   },
   {
    "w": "She [has to] work today.",
    "h": "shi HÆ-stə WERK tə-DAY",
    "v": "Hôm nay cô ấy phải làm việc.",
-   "hv": "shi HÉS-tơ WỚC tơ-ĐÊI"
+   "hv": "shi HÉS-tơ WỚC tơ-ĐÊI",
+   "h0": "shi HÆ-stə WERK tə-DAY"
   },
   {
    "f": "What do you, What are you = “WA-đơ-yơ”",
    "w": "[What do you] mean?",
    "h": "Wʌʔ də yə MEEN",
    "v": "Ý bạn là gì?",
-   "hv": "WA-đơ-yơ MIIN"
+   "hv": "WA-đơ-yơ MIIN",
+   "h0": "Wʌʔ də yə MEEN"
   },
   {
    "w": "[What are you] doing?",
    "h": "Wʌ-ɾər-yə DOO-ɪŋ",
    "v": "Bạn đang làm gì vậy?",
-   "hv": "WA-đơ-yơ ĐU-ing"
+   "hv": "WA-đơ-yơ ĐU-ing",
+   "h0": "Wʌ-ɾər-yə DOO-ɪŋ"
   }
  ],
  "s4a": [
@@ -500,104 +576,121 @@
    "w": "We li[n]e‿up at the door.",
    "h": "wi LAɪ-Nʌ-pəʔ ðə DOR",
    "v": "Chúng tôi xếp hàng ở cửa.",
-   "hv": "wi lai-NÁP ơ-đơ ĐOR"
+   "hv": "wi lai-NÁP ơ-đơ ĐOR",
+   "h0": "wi LAɪ-Nʌ-pəʔ ðə DOR"
   },
   {
    "w": "That's whe[n]‿it begins to get warmer.",
    "h": "ðÆTS WE-nɪʔ bɪ-GINZ tə GEʔ WOR-mər",
    "v": "Đó là lúc trời bắt đầu ấm lên.",
-   "hv": "đets we-nit bi-GHINZ tơ ghet WOR-mơ"
+   "hv": "đets we-nit bi-GHINZ tơ ghet WOR-mơ",
+   "h0": "ðÆTS WE-nɪʔ bɪ-GINZ tə GEʔ WOR-mər"
   },
   {
    "w": "Do you want toas[t]‿or cereal?",
    "h": "də yə WAAN TOHS-tər SI-ri-əl",
    "v": "Bạn muốn bánh mì nướng hay ngũ cốc?",
-   "hv": "đơ-yơ want TÂUS-tơ SI-ri-ồ"
+   "hv": "đơ-yơ want TÂUS-tơ SI-ri-ồ",
+   "h0": "də yə WAAN TOHS-tər SI-ri-əl"
   },
   {
    "w": "Can you give me [a] ride?",
    "h": "kən yə GI-mi-yə RAɪD",
    "v": "Bạn cho tôi đi nhờ được không?",
-   "hv": "cơn-yơ GI-mi-ơ RAID"
+   "hv": "cơn-yơ GI-mi-ơ RAID",
+   "h0": "kən yə GI-mi-yə RAɪD"
   },
   {
    "w": "Doe[s]‿it help?",
    "h": "də-zɪʔ HELP",
    "v": "Nó có giúp được không?",
-   "hv": "ĐƠ-zit HELP"
+   "hv": "ĐƠ-zit HELP",
+   "h0": "də-zɪʔ HELP"
   },
   {
    "f": "Phụ âm cuối kéo sang nguyên âm sau",
    "w": "Co[m]e‿in.",
    "h": "Kʌ-MIN",
    "v": "Mời vào.",
-   "hv": "CÂ-MIN"
+   "hv": "CÂ-MIN",
+   "h0": "Kʌ-MIN"
   },
   {
    "w": "Loo[k]‿at this.",
    "h": "Lʊ-kəʔ ðIS",
    "v": "Nhìn cái này này.",
-   "hv": "LÚ-kơt ĐIS"
+   "hv": "LÚ-kơt ĐIS",
+   "h0": "Lʊ-kəʔ ðIS"
   },
   {
    "w": "Hol[d]‿on.",
    "h": "HOHL-DAAN",
    "v": "Đợi chút.",
-   "hv": "hâul-ĐON"
+   "hv": "hâul-ĐON",
+   "h0": "HOHL-DAAN"
   },
   {
    "w": "Clea[n]‿up your room.",
    "h": "KLEE-NʌP-yər ROOM",
    "v": "Dọn phòng của bạn đi.",
-   "hv": "kli-NÁP yơ RUUM"
+   "hv": "kli-NÁP yơ RUUM",
+   "h0": "KLEE-NʌP-yər ROOM"
   },
   {
    "w": "Wa[k]e‿up early.",
    "h": "WAY-Kʌ-PER-li",
    "v": "Dậy sớm đi.",
-   "hv": "wêi-KÁP Ơ-li"
+   "hv": "wêi-KÁP Ơ-li",
+   "h0": "WAY-Kʌ-PER-li"
   },
   {
    "w": "I ha[d]‿a great time.",
    "h": "aɪ hə-də GRAY TAɪM",
    "v": "Tôi đã rất vui.",
-   "hv": "ai HE-đơ GRÊIT TAIM"
+   "hv": "ai HE-đơ GRÊIT TAIM",
+   "h0": "aɪ hə-də GRAY TAɪM"
   },
   {
    "w": "Thi[s]‿i[s]‿easy.",
    "h": "ðɪ-sɪ-ZEE-zi",
    "v": "Cái này dễ.",
-   "hv": "đi-si-ZII-zi"
+   "hv": "đi-si-ZII-zi",
+   "h0": "ðɪ-sɪ-ZEE-zi"
   },
   {
    "w": "Sto[p]‿it.",
    "h": "STAA-pɪt",
    "v": "Dừng lại đi.",
-   "hv": "STA-pit"
+   "hv": "STA-pit",
+   "h0": "STAA-pɪt"
   },
   {
    "w": "I wor[k]‿i[n]‿an office.",
    "h": "aɪ WER-kɪ-nə-NAA-fɪs",
    "v": "Tôi làm việc trong văn phòng.",
-   "hv": "ai WỚ-ki-nơ-NO-fis"
+   "hv": "ai WỚ-ki-nơ-NO-fis",
+   "h0": "aɪ WER-kɪ-nə-NAA-fɪs"
   },
   {
    "w": "Ha[s]‿anyone seen my keys?",
    "h": "hə-ZE-ni-wʌn SEEN maɪ KEEZ",
    "v": "Có ai thấy chìa khóa của tôi không?",
-   "hv": "he-ZE-ni-wân SIIN mai KIIZ"
+   "hv": "he-ZE-ni-wân SIIN mai KIIZ",
+   "h0": "hə-ZE-ni-wʌn SEEN maɪ KEEZ"
   },
   {
    "w": "Ta[k]e‿a look.",
    "h": "TAY-kə LʊK",
    "v": "Xem thử đi.",
-   "hv": "têi-kơ-LÚK"
+   "hv": "têi-kơ-LÚK",
+   "h0": "TAY-kə LʊK"
   },
   {
    "w": "Thin[k]‿about it.",
    "h": "θIŋ-kə-BOW-ɾɪt",
    "v": "Hãy suy nghĩ về nó.",
-   "hv": "THING-kơ-BAO-đit"
+   "hv": "THING-kơ-BAO-đit",
+   "h0": "θIŋ-kə-BOW-ɾɪt"
   }
  ],
  "s4b": [
@@ -606,81 +699,94 @@
    "w": "The clothes go‿(w)into the washing machine.",
    "h": "ðə KLOHðZ GO-wɪn-tə ðə WAA-shɪŋ mə-SHEEN",
    "v": "Quần áo cho vào máy giặt.",
-   "hv": "đơ CLÂUZ GÂU-WIN-tu đơ WA-shing mơ-SHIIN"
+   "hv": "đơ CLÂUZ GÂU-WIN-tu đơ WA-shing mơ-SHIIN",
+   "h0": "ðə KLOHðZ GO-wɪn-tə ðə WAA-shɪŋ mə-SHEEN"
   },
   {
    "f": "Chen y (sau i, ê-i, ai, oi)",
    "w": "He‿(y)is busy.",
    "h": "hi-yɪz BI-zi",
    "v": "Anh ấy bận.",
-   "hv": "hi-YIZ BI-zi"
+   "hv": "hi-YIZ BI-zi",
+   "h0": "hi-yɪz BI-zi"
   },
   {
    "w": "I‿(y)am fine.",
    "h": "aɪ-yəm FAɪN",
    "v": "Tôi khỏe.",
-   "hv": "ai-YEM FAIN"
+   "hv": "ai-YEM FAIN",
+   "h0": "aɪ-yəm FAɪN"
   },
   {
    "w": "Say‿(y)it again.",
    "h": "SAY-yɪ-ɾə-GEN",
    "v": "Nói lại lần nữa đi.",
-   "hv": "SÊI-yit ơ-GHEN"
+   "hv": "SÊI-yit ơ-GHEN",
+   "h0": "SAY-yɪ-ɾə-GEN"
   },
   {
    "w": "Eat the‿(y)apple.",
    "h": "EEʔ ði-YÆ-pəl",
    "v": "Ăn quả táo đi.",
-   "hv": "IIT đi-YE-pồ"
+   "hv": "IIT đi-YE-pồ",
+   "h0": "EEʔ ði-YÆ-pəl"
   },
   {
    "w": "Why‿(y)are you late?",
    "h": "WAɪ-yər-yə LAYT",
    "v": "Sao bạn đến muộn?",
-   "hv": "wai-yơ-yơ LÊIT"
+   "hv": "wai-yơ-yơ LÊIT",
+   "h0": "WAɪ-yər-yə LAYT"
   },
   {
    "w": "My‿(y)uncle lives here.",
    "h": "maɪ-Yʌŋ-kəl LIVZ HIR",
    "v": "Chú tôi sống ở đây.",
-   "hv": "mai-YÂNG-kồ LIVZ HIA"
+   "hv": "mai-YÂNG-kồ LIVZ HIA",
+   "h0": "maɪ-Yʌŋ-kəl LIVZ HIR"
   },
   {
    "f": "Chen w (sau u, âu, ao)",
    "w": "Who‿(w)is it?",
    "h": "HOO-wɪ-zɪt",
    "v": "Ai đấy?",
-   "hv": "HU-wiz-it"
+   "hv": "HU-wiz-it",
+   "h0": "HOO-wɪ-zɪt"
   },
   {
    "w": "So‿(w)I left.",
    "h": "so-waɪ LEFT",
    "v": "Thế là tôi đi.",
-   "hv": "SÂU-wai LEFT"
+   "hv": "SÂU-wai LEFT",
+   "h0": "so-waɪ LEFT"
   },
   {
    "w": "Go‿(w)away!",
    "h": "GO-wə-WAY",
    "v": "Đi đi!",
-   "hv": "GÂU-wơ-WÊI"
+   "hv": "GÂU-wơ-WÊI",
+   "h0": "GO-wə-WAY"
   },
   {
    "w": "How‿(w)old are you?",
    "h": "HOW-WOHL-dər-yə",
    "v": "Bạn bao nhiêu tuổi?",
-   "hv": "HAO-wâul-đơ-yu"
+   "hv": "HAO-wâul-đơ-yu",
+   "h0": "HOW-WOHL-dər-yə"
   },
   {
    "w": "Two‿(w)eggs, please.",
    "h": "TOO-WEGZ | PLEEZ",
    "v": "Cho tôi hai quả trứng.",
-   "hv": "TU-wegz, PLIIZ"
+   "hv": "TU-wegz, PLIIZ",
+   "h0": "TOO-WEGZ | PLEEZ"
   },
   {
    "w": "Now‿(w)I know.",
    "h": "NOW-waɪ NOH",
    "v": "Giờ thì tôi biết rồi.",
-   "hv": "NAO-wai NÂU"
+   "hv": "NAO-wai NÂU",
+   "h0": "NOW-waɪ NOH"
   }
  ],
  "s4c": [
@@ -689,86 +795,100 @@
    "w": "Ho[t]‿tea and honey.",
    "h": "HAA TEE-yən Hʌ-ni",
    "v": "Trà nóng với mật ong.",
-   "hv": "ha-TII ơn HÂ-ni"
+   "hv": "ha-TII ơn HÂ-ni",
+   "h0": "HAA TEE-yən Hʌ-ni"
   },
   {
    "w": "We ha[ve]‿physical education today.",
    "h": "wi həv FI-zɪ-kə-le-jə-KAY-shən tə-DAY",
    "v": "Hôm nay chúng tôi có giờ thể dục.",
-   "hv": "wi HE-FI-zi-cồ e-ju-KÊI-shơn tơ-ĐÊI"
+   "hv": "wi HE-FI-zi-cồ e-ju-KÊI-shơn tơ-ĐÊI",
+   "h0": "wi həv FI-zɪ-kə-le-jə-KAY-shən tə-DAY"
   },
   {
    "w": "We also have orang[e]‿juice.",
    "h": "wi-YAAL-so hə-VAW-rɪnj JOOS",
    "v": "Chúng tôi cũng có nước cam.",
-   "hv": "wi OL-sâu hev ORN-JUUS"
+   "hv": "wi OL-sâu hev ORN-JUUS",
+   "h0": "wi-YAAL-so hə-VAW-rɪnj JOOS"
   },
   {
    "f": "Hai âm giống nhau: đọc một lần, giữ lâu hơn",
    "w": "A bla[ck]‿cat.",
    "h": "ə BLÆ KÆT",
    "v": "Một con mèo đen.",
-   "hv": "ơ BLE-KET"
+   "hv": "ơ BLE-KET",
+   "h0": "ə BLÆ KÆT"
   },
   {
    "w": "Have a goo[d]‿day.",
    "h": "hə-və Gʊ DAY",
    "v": "Chúc một ngày tốt lành.",
-   "hv": "HE-vơ GU-ĐÊI"
+   "hv": "HE-vơ GU-ĐÊI",
+   "h0": "hə-və Gʊ DAY"
   },
   {
    "w": "I like thi[s]‿song.",
    "h": "aɪ LAɪK ðɪ-SAAŋ",
    "v": "Tôi thích bài hát này.",
-   "hv": "ai LAIK đi-SONG"
+   "hv": "ai LAIK đi-SONG",
+   "h0": "aɪ LAɪK ðɪ-SAAŋ"
   },
   {
    "w": "Sto[p]‿pushing!",
    "h": "STAA Pʊ-shɪŋ",
    "v": "Đừng đẩy nữa!",
-   "hv": "STA-PU-shing"
+   "hv": "STA-PU-shing",
+   "h0": "STAA Pʊ-shɪŋ"
   },
   {
    "w": "Go wi[th]‿them.",
    "h": "GO-wɪ-ðəm",
    "v": "Đi với họ đi.",
-   "hv": "GÂU wi-ĐEM"
+   "hv": "GÂU wi-ĐEM",
+   "h0": "GO-wɪ-ðəm"
   },
   {
    "w": "I need so[me]‿money.",
    "h": "aɪ NEED sə-Mʌ-ni",
    "v": "Tôi cần ít tiền.",
-   "hv": "ai NIID sơ-MÂ-ni"
+   "hv": "ai NIID sơ-MÂ-ni",
+   "h0": "aɪ NEED sə-Mʌ-ni"
   },
   {
    "w": "Her re[d]‿dress.",
    "h": "hər RE DRES",
    "v": "Chiếc váy đỏ của cô ấy.",
-   "hv": "hơ RE-ĐRES"
+   "hv": "hơ RE-ĐRES",
+   "h0": "hər RE DRES"
   },
   {
    "w": "The ga[s]‿station.",
    "h": "ðə GÆS STAY-shən",
    "v": "Trạm xăng.",
-   "hv": "đơ GE-STÊI-shơn"
+   "hv": "đơ GE-STÊI-shơn",
+   "h0": "ðə GÆS STAY-shən"
   },
   {
    "w": "We wan[t]‿to help.",
    "h": "wi WAA-nə HELP",
    "v": "Chúng tôi muốn giúp.",
-   "hv": "wi WAN-tơ HELP"
+   "hv": "wi WAN-tơ HELP",
+   "h0": "wi WAA-nə HELP"
   },
   {
    "w": "Wha[t]‿time is it?",
    "h": "Wʌ TAɪ-mɪ-zɪt",
    "v": "Mấy giờ rồi?",
-   "hv": "wa-TAIM-i-zit"
+   "hv": "wa-TAIM-i-zit",
+   "h0": "Wʌ TAɪ-mɪ-zɪt"
   },
   {
    "w": "I fee[l]‿lucky today.",
    "h": "aɪ FEEL Lʌ-ki tə-DAY",
    "v": "Hôm nay tôi thấy may mắn.",
-   "hv": "ai FII-LÂ-ki tơ-ĐÊI"
+   "hv": "ai FII-LÂ-ki tơ-ĐÊI",
+   "h0": "aɪ FEEL Lʌ-ki tə-DAY"
   }
  ],
  "s4d": [
@@ -777,62 +897,72 @@
    "w": "It's too hard fo[r]‿us.",
    "h": "ɪts TOO HARD fə-rəs",
    "v": "Nó quá khó với chúng tôi.",
-   "hv": "its TU HARD fo-rơs"
+   "hv": "its TU HARD fo-rơs",
+   "h0": "ɪts TOO HARD fə-rəs"
   },
   {
    "f": "r cuối nối sang nguyên âm sau",
    "w": "Fo[r]‿example.",
    "h": "fə-rɪg-ZÆM-pəl",
    "v": "Ví dụ.",
-   "hv": "fơ-rig-ZEM-pồ"
+   "hv": "fơ-rig-ZEM-pồ",
+   "h0": "fə-rɪg-ZÆM-pəl"
   },
   {
    "w": "Afte[r]‿all.",
    "h": "ÆF-tə-RAAL",
    "v": "Dù sao thì.",
-   "hv": "ÉP-tơ-ROL"
+   "hv": "ÉP-tơ-ROL",
+   "h0": "ÆF-tə-RAAL"
   },
   {
    "w": "You'[re]‿a star.",
    "h": "yə-rə STAR",
    "v": "Bạn là ngôi sao.",
-   "hv": "yo-rơ STAR"
+   "hv": "yo-rơ STAR",
+   "h0": "yə-rə STAR"
   },
   {
    "w": "The doo[r]‿is open.",
    "h": "ðə DAW-rɪ-ZOH-pən",
    "v": "Cửa đang mở.",
-   "hv": "đơ ĐO-riz ÂU-pơn"
+   "hv": "đơ ĐO-riz ÂU-pơn",
+   "h0": "ðə DAW-rɪ-ZOH-pən"
   },
   {
    "w": "Whe[re]‿is it?",
    "h": "WE-rɪ-zɪt",
    "v": "Nó ở đâu?",
-   "hv": "WE-ri-zit"
+   "hv": "WE-ri-zit",
+   "h0": "WE-rɪ-zɪt"
   },
   {
    "w": "Neve[r]‿again.",
    "h": "NE-və-rə-GEN",
    "v": "Không bao giờ nữa.",
-   "hv": "NE-vơ-rơ-GHEN"
+   "hv": "NE-vơ-rơ-GHEN",
+   "h0": "NE-və-rə-GEN"
   },
   {
    "w": "You[r]‿order is ready.",
    "h": "yə-ROR-də-rɪz RE-di",
    "v": "Món của bạn xong rồi.",
-   "hv": "yo-ROR-đơ-riz RE-đi"
+   "hv": "yo-ROR-đơ-riz RE-đi",
+   "h0": "yə-ROR-də-rɪz RE-di"
   },
   {
    "w": "They'[re]‿at home.",
    "h": "ðə-rəʔ HOHM",
    "v": "Họ đang ở nhà.",
-   "hv": "đe-rơt HÂUM"
+   "hv": "đe-rơt HÂUM",
+   "h0": "ðə-rəʔ HOHM"
   },
   {
    "w": "Mo[re]‿and more.",
    "h": "MAW-rən MOR",
    "v": "Ngày càng nhiều.",
-   "hv": "MO-rơn MOR"
+   "hv": "MO-rơn MOR",
+   "h0": "MAW-rən MOR"
   }
  ]
 }

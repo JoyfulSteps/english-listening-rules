@@ -5,49 +5,57 @@
    "w": "I *need* to *buy* some *milk*.",
    "h": "aɪ NEE-tə BAɪ sə-MILK",
    "v": "Tôi cần mua ít sữa.",
-   "hv": "ai NIID tơ BAI sơm MIUK"
+   "hv": "ai NIID tơ BAI sơm MIUK",
+   "h0": "aɪ NEE-tə BAɪ sə-MILK"
   },
   {
    "w": "She *works* at a *bank* in the *city*.",
    "h": "shi WERK-sə-ɾə BÆŋ-kɪn ðə SI-ɾi",
    "v": "Cô ấy làm ở một ngân hàng trong thành phố.",
-   "hv": "shi WỚCS ơ-tơ BENK in-nơ SI-đi"
+   "hv": "shi WỚCS ơ-tơ BENK in-nơ SI-đi",
+   "h0": "shi WERK-sə-ɾə BÆŋ-kɪn ðə SI-ɾi"
   },
   {
    "w": "Can you *pass* me the *salt*?",
    "h": "kən yə PÆS mi ðə SAALT",
    "v": "Bạn đưa giúp tôi lọ muối được không?",
-   "hv": "cơn-yơ PES mi-đơ SOLT"
+   "hv": "cơn-yơ PES mi-đơ SOLT",
+   "h0": "kən yə PÆS mi ðə SAALT"
   },
   {
    "w": "We *went* to the *beach* last *week*.",
    "h": "wi WEN-tə ðə BEECH LÆS WEEK",
    "v": "Tuần trước chúng tôi đi biển.",
-   "hv": "wi WENT tơ-đơ BIICH las WIIK"
+   "hv": "wi WENT tơ-đơ BIICH las WIIK",
+   "h0": "wi WEN-tə ðə BEECH LÆS WEEK"
   },
   {
    "w": "How *long* have you *lived* here?",
    "h": "HOW LAAŋ həv yə LIV HIR",
    "v": "Bạn sống ở đây bao lâu rồi?",
-   "hv": "hao LONG ơv-yơ LIVD hia"
+   "hv": "hao LONG ơv-yơ LIVD hia",
+   "h0": "HOW LAAŋ həv yə LIV HIR"
   },
   {
    "w": "I *don't* *think* it's a *good* *idea*.",
    "h": "aɪ DOHNʔ θIŋ-kɪt-sə Gʊ-daɪ-DEE-ə",
    "v": "Tôi không nghĩ đó là ý hay.",
-   "hv": "ai ĐÔN THINK its-ơ GUD ai-ĐIA"
+   "hv": "ai ĐÔN THINK its-ơ GUD ai-ĐIA",
+   "h0": "aɪ DOHNʔ θIŋ-kɪt-sə Gʊ-daɪ-DEE-ə"
   },
   {
    "w": "My *brother* is a *doctor*.",
    "h": "maɪ BRʌ-ðə-rɪ-zə DAAK-tər",
    "v": "Anh trai tôi là bác sĩ.",
-   "hv": "mai BRÂ-đơ i-zơ ĐÁC-tơ"
+   "hv": "mai BRÂ-đơ i-zơ ĐÁC-tơ",
+   "h0": "maɪ BRʌ-ðə-rɪ-zə DAAK-tər"
   },
   {
    "w": "What *time* does the *movie* *start*?",
    "h": "Wʌ TAɪM dəz ðə MOO-vi START",
    "v": "Phim bắt đầu lúc mấy giờ?",
-   "hv": "wat TAIM đơz-đơ MU-vi START"
+   "hv": "wat TAIM đơz-đơ MU-vi START",
+   "h0": "Wʌ TAɪM dəz ðə MOO-vi START"
   }
  ],
  "s1b": [
@@ -56,49 +64,57 @@
    "w": "*Dogs* *chase* *cats*.",
    "h": "DAAGZ CHAYS KÆTS",
    "v": "Chó đuổi mèo.",
-   "hv": "ĐOGZ CHÊIS KETS"
+   "hv": "ĐOGZ CHÊIS KETS",
+   "h0": "DAAGZ CHAYS KÆTS"
   },
   {
    "w": "The *dogs* *chase* the *cats*.",
    "h": "ðə DAAGZ CHAYS ðə KÆTS",
    "v": "Những con chó đuổi những con mèo.",
-   "hv": "đơ ĐOGZ CHÊIS đơ KETS"
+   "hv": "đơ ĐOGZ CHÊIS đơ KETS",
+   "h0": "ðə DAAGZ CHAYS ðə KÆTS"
   },
   {
    "w": "The *dogs* will *chase* the *cats*.",
    "h": "ðə DAAGZ wəl CHAYS ðə KÆTS",
    "v": "Những con chó sẽ đuổi những con mèo.",
-   "hv": "đơ ĐOGZ-ơl CHÊIS đơ KETS"
+   "hv": "đơ ĐOGZ-ơl CHÊIS đơ KETS",
+   "h0": "ðə DAAGZ wəl CHAYS ðə KÆTS"
   },
   {
    "w": "The *dogs* have been *chasing* the *cats*.",
    "h": "ðə DAAGZ həv bən CHAY-sɪŋ ðə KÆTS",
    "v": "Những con chó cứ đuổi những con mèo suốt.",
-   "hv": "đơ ĐOGZ-ơv-bin CHÊI-sing đơ KETS"
+   "hv": "đơ ĐOGZ-ơv-bin CHÊI-sing đơ KETS",
+   "h0": "ðə DAAGZ həv bən CHAY-sɪŋ ðə KÆTS"
   },
   {
    "w": "*John* *calls* *Mary*.",
    "h": "JAAN KAALZ ME-ri",
    "v": "John gọi cho Mary.",
-   "hv": "JAN CÔLZ ME-ri"
+   "hv": "JAN CÔLZ ME-ri",
+   "h0": "JAAN KAALZ ME-ri"
   },
   {
    "w": "*John* will *call* *Mary*.",
    "h": "JAAN wəl KAAL ME-ri",
    "v": "John sẽ gọi cho Mary.",
-   "hv": "JAN-ơl CÔL ME-ri"
+   "hv": "JAN-ơl CÔL ME-ri",
+   "h0": "JAAN wəl KAAL ME-ri"
   },
   {
    "w": "*John* is going to *call* *Mary*.",
    "h": "JAA-nɪz Gʌ-nə KAAL ME-ri",
    "v": "John sắp gọi cho Mary.",
-   "hv": "JAN iz-gơ-nơ CÔL ME-ri"
+   "hv": "JAN iz-gơ-nơ CÔL ME-ri",
+   "h0": "JAA-nɪz Gʌ-nə KAAL ME-ri"
   },
   {
    "w": "*John* should have *called* *Mary*.",
    "h": "JAAN SHʊ-ɾəv KAAL ME-ri",
    "v": "Lẽ ra John nên gọi cho Mary.",
-   "hv": "JAN SHU-đơ CÔLD ME-ri"
+   "hv": "JAN SHU-đơ CÔLD ME-ri",
+   "h0": "JAAN SHʊ-ɾəv KAAL ME-ri"
   }
  ],
  "s1c": [
@@ -108,42 +124,48 @@
    "h": "aɪ SE TOOZ-dey | NAAʔ θERZ-dey",
    "v": "Tôi nói thứ Ba, không phải thứ Năm.",
    "say": "I said TUESDAY, not Thursday.",
-   "hv": "ai sed TUZ-đây, nat THƠZ-đây"
+   "hv": "ai sed TUZ-đây, nat THƠZ-đây",
+   "h0": "aɪ SE TOOZ-dey | NAAʔ θERZ-dey"
   },
   {
    "w": "It's *my* phone, not yours.",
-   "h": "ɪts maɪ FOHN | NAA-CHʊRZ",
+   "h": "ɪts MAɪ FOHN | NAA-CHʊRZ",
    "v": "Đó là điện thoại của tôi, không phải của bạn.",
    "say": "It's MY phone, not yours.",
-   "hv": "its MAI fâun, nat yorz"
+   "hv": "its MAI fâun, nat yorz",
+   "h0": "ɪts maɪ FOHN | NAA-CHʊRZ"
   },
   {
    "w": "She *does* like coffee.",
-   "h": "shi dəz LAɪ KAA-fi",
+   "h": "shi DʌZ LAɪ KAA-fi",
    "v": "Cô ấy thích cà phê thật mà.",
    "say": "She DOES like coffee.",
-   "hv": "shi ĐÂZ laik CO-fi"
+   "hv": "shi ĐÂZ laik CO-fi",
+   "h0": "shi dəz LAɪ KAA-fi"
   },
   {
    "w": "I want the *red* one.",
    "h": "aɪ WAANT ðə RED WʌN",
    "v": "Tôi muốn cái màu đỏ.",
    "say": "I want the RED one.",
-   "hv": "ai want-đơ RED wân"
+   "hv": "ai want-đơ RED wân",
+   "h0": "aɪ WAANT ðə RED WʌN"
   },
   {
    "w": "We *are* listening!",
-   "h": "wi-yər LI-snɪŋ",
+   "h": "wi-YAR LI-snɪŋ",
    "v": "Chúng tôi đang nghe mà!",
    "say": "We ARE listening!",
-   "hv": "wi AR li-sơ-ning"
+   "hv": "wi AR li-sơ-ning",
+   "h0": "wi-yər LI-snɪŋ"
   },
   {
    "w": "Not *this* week, *next* week.",
-   "h": "NAAʔ ðɪs WEEK | NEKS WEEK",
+   "h": "NAAʔ ðIS WEEK | NEKS WEEK",
    "v": "Không phải tuần này, mà tuần sau.",
    "say": "Not THIS week, NEXT week.",
-   "hv": "nat ĐIS wiik, NEXT wiik"
+   "hv": "nat ĐIS wiik, NEXT wiik",
+   "h0": "NAAʔ ðɪs WEEK | NEKS WEEK"
   }
  ],
  "s2a": [
@@ -152,195 +174,225 @@
    "w": "It helps [us] remember.",
    "h": "ɪʔ HELP-səs rɪ-MEM-bər",
    "v": "Nó giúp chúng ta ghi nhớ.",
-   "hv": "it HELP-sơs ri-MEM-bơ"
+   "hv": "it HELP-sơs ri-MEM-bơ",
+   "h0": "ɪʔ HELP-səs rɪ-MEM-bər"
   },
   {
    "w": "Today we had cookies with [our] lunch.",
    "h": "tə-DAY wi həd Kʊ-kiz wɪ-ðar LʌNCH",
    "v": "Hôm nay chúng tôi ăn bánh quy cùng bữa trưa.",
-   "hv": "tơ-ĐÊI wi HED CÚ-kiz wi-đar LÂNCH"
+   "hv": "tơ-ĐÊI wi HED CÚ-kiz wi-đar LÂNCH",
+   "h0": "tə-DAY wi həd Kʊ-kiz wɪ-ðar LʌNCH"
   },
   {
    "w": "My father [just] has a cup [of] coffee.",
    "h": "maɪ FAA-ðər JʌS hə-zə Kʌ-pə KAA-fi",
    "v": "Bố tôi chỉ uống một tách cà phê.",
-   "hv": "mai FA-đơ chơs HE-zơ CÁP-pơ CO-fi"
+   "hv": "mai FA-đơ chơs HE-zơ CÁP-pơ CO-fi",
+   "h0": "maɪ FAA-ðər JʌS hə-zə Kʌ-pə KAA-fi"
   },
   {
    "w": "I like [to] shop.",
    "h": "aɪ LAɪK tə SHAAP",
    "v": "Tôi thích đi mua sắm.",
-   "hv": "ai LAIK-tơ SHAP"
+   "hv": "ai LAIK-tơ SHAP",
+   "h0": "aɪ LAɪK tə SHAAP"
   },
   {
    "w": "It can run [as] fast [as] a person.",
    "h": "ɪʔ kən Rʌ-nəz FÆS-tə-zə PER-sən",
    "v": "Nó có thể chạy nhanh như một người.",
-   "hv": "it cơn RÂN ơz FEST ơ-zơ PƠ-sn"
+   "hv": "it cơn RÂN ơz FEST ơ-zơ PƠ-sn",
+   "h0": "ɪʔ kən Rʌ-nəz FÆS-tə-zə PER-sən"
   },
   {
    "w": "What [are] you taking for your throat?",
    "h": "Wʌ-ɾər-yə TAY-kɪŋ fər-yər θROHT",
    "v": "Bạn đang uống thuốc gì cho cổ họng?",
-   "hv": "WA-đơ-yơ TÊI-king fơ-yơ THRÂUT"
+   "hv": "WA-đơ-yơ TÊI-king fơ-yơ THRÂUT",
+   "h0": "Wʌ-ɾər-yə TAY-kɪŋ fər-yər θROHT"
   },
   {
    "f": "a, an · yếu “ơ, ơn”",
    "w": "I'm looking for [a] job.",
    "h": "aɪm Lʊ-kɪŋ fə-rə JAAB",
    "v": "Tôi đang tìm việc.",
-   "hv": "aim LÚ-king fơ-rơ CHÁB"
+   "hv": "aim LÚ-king fơ-rơ CHÁB",
+   "h0": "aɪm Lʊ-kɪŋ fə-rə JAAB"
   },
   {
    "w": "It takes [an] hour.",
    "h": "ɪ-TAYK-sə-NOWR",
    "v": "Mất một tiếng.",
-   "hv": "it TÊIKS ơ-NAO-ơ"
+   "hv": "it TÊIKS ơ-NAO-ơ",
+   "h0": "ɪ-TAYK-sə-NOWR"
   },
   {
    "f": "the · yếu “đơ”",
    "w": "Close [the] door, please.",
    "h": "KLOHZ ðə DOR | PLEEZ",
    "v": "Làm ơn đóng cửa lại.",
-   "hv": "CLÂUZ đơ ĐOR, pliiz"
+   "hv": "CLÂUZ đơ ĐOR, pliiz",
+   "h0": "KLOHZ ðə DOR | PLEEZ"
   },
   {
    "f": "the · trước nguyên âm “đi”",
    "w": "Turn off [the] oven.",
    "h": "TER-NAAF ði-Yʌ-vən",
    "v": "Tắt lò nướng đi.",
-   "hv": "tơ-NOF đi ÂV-vơn"
+   "hv": "tơ-NOF đi ÂV-vơn",
+   "h0": "TER-NAAF ði-Yʌ-vən"
   },
   {
    "f": "and · yếu “ơn, n”",
    "w": "Fish [and] chips.",
    "h": "FI-shən CHIPS",
    "v": "Cá và khoai tây chiên.",
-   "hv": "FISH-ơn CHIPS"
+   "hv": "FISH-ơn CHIPS",
+   "h0": "FI-shən CHIPS"
   },
   {
    "w": "I called her [and] she came.",
    "h": "aɪ KAAL-də-rən shi KAYM",
    "v": "Tôi gọi cô ấy và cô ấy đến.",
-   "hv": "ai CÔL-đơ ơn-shi KÊIM"
+   "hv": "ai CÔL-đơ ơn-shi KÊIM",
+   "h0": "aɪ KAAL-də-rən shi KAYM"
   },
   {
    "w": "Cats [and] dogs.",
    "h": "KÆT-sən DAAGZ",
    "v": "Chó và mèo.",
-   "hv": "KETS-ơn ĐOGZ"
+   "hv": "KETS-ơn ĐOGZ",
+   "h0": "KÆT-sən DAAGZ"
   },
   {
    "f": "but · yếu “bơt”",
    "w": "It's small [but] nice.",
    "h": "ɪt-SMAAL bəʔ NAɪS",
    "v": "Nó nhỏ nhưng đẹp.",
-   "hv": "its SMOL bơt NAIS"
+   "hv": "its SMOL bơt NAIS",
+   "h0": "ɪt-SMAAL bəʔ NAɪS"
   },
   {
    "w": "I wanted to go, [but] I was tired.",
    "h": "aɪ WAA-nɪ-tə GOH | bə-ɾaɪ wəz TAɪRD",
    "v": "Tôi muốn đi, nhưng tôi mệt.",
-   "hv": "ai WA-nịd tơ GÂU, bơ-đai wơz TAI-ơd"
+   "hv": "ai WA-nịd tơ GÂU, bơ-đai wơz TAI-ơd",
+   "h0": "aɪ WAA-nɪ-tə GOH | bə-ɾaɪ wəz TAɪRD"
   },
   {
    "f": "or · yếu “ơ”",
    "w": "Do you want tea [or] coffee?",
    "h": "də yə WAAN TEE-yər KAA-fi",
    "v": "Bạn muốn uống trà hay cà phê?",
-   "hv": "đơ-yơ want TII ơ CO-fi"
+   "hv": "đơ-yơ want TII ơ CO-fi",
+   "h0": "də yə WAAN TEE-yər KAA-fi"
   },
   {
    "w": "Two [or] three days.",
    "h": "TOO-wər θREE DAYZ",
    "v": "Hai hoặc ba ngày.",
-   "hv": "TU ơ THRII ĐÊIZ"
+   "hv": "TU ơ THRII ĐÊIZ",
+   "h0": "TOO-wər θREE DAYZ"
   },
   {
    "f": "as · yếu “ơz”",
    "w": "She works [as] a nurse.",
    "h": "shi WERK-sə-zə NERS",
    "v": "Cô ấy làm y tá.",
-   "hv": "shi WỚCS ơ-zơ NƠRS"
+   "hv": "shi WỚCS ơ-zơ NƠRS",
+   "h0": "shi WERK-sə-zə NERS"
   },
   {
    "w": "It's [as] cold [as] ice.",
    "h": "ɪt-səz KOHL-də-ZAɪS",
    "v": "Lạnh như băng.",
-   "hv": "its ơz CÂULD ơ-ZAIS"
+   "hv": "its ơz CÂULD ơ-ZAIS",
+   "h0": "ɪt-səz KOHL-də-ZAɪS"
   },
   {
    "f": "than · yếu “đơn”",
    "w": "He's older [than] me.",
    "h": "hi-ZOHL-dər ðən mi",
    "v": "Anh ấy lớn tuổi hơn tôi.",
-   "hv": "hiz ÂUL-đơ đơn MI"
+   "hv": "hiz ÂUL-đơ đơn MI",
+   "h0": "hi-ZOHL-dər ðən mi"
   },
   {
    "w": "It's better [than] nothing.",
    "h": "ɪts BE-ɾər ðə-Nʌ-θɪŋ",
    "v": "Có còn hơn không.",
-   "hv": "its BE-đơ đơn NÂ-thing"
+   "hv": "its BE-đơ đơn NÂ-thing",
+   "h0": "ɪts BE-ɾər ðə-Nʌ-θɪŋ"
   },
   {
    "f": "that (liên từ) · yếu “đơt”",
    "w": "I know [that] you're busy.",
    "h": "aɪ NOH ðə-chər BI-zi",
    "v": "Tôi biết là bạn bận.",
-   "hv": "ai NÂU đơ-chơ BI-zi"
+   "hv": "ai NÂU đơ-chơ BI-zi",
+   "h0": "aɪ NOH ðə-chər BI-zi"
   },
   {
    "w": "The man [that] I met was nice.",
    "h": "ðə MÆN ðə-ɾaɪ MEʔ wəz NAɪS",
    "v": "Người đàn ông mà tôi gặp rất dễ mến.",
-   "hv": "đơ MEN đơ-đai MET wơz NAIS"
+   "hv": "đơ MEN đơ-đai MET wơz NAIS",
+   "h0": "ðə MÆN ðə-ɾaɪ MEʔ wəz NAɪS"
   },
   {
    "f": "that (chỉ định) · luôn mạnh “ĐẸT”",
    "w": "I like *that* one.",
    "h": "aɪ LAɪK ðÆʔ WʌN",
    "v": "Tôi thích cái đó.",
-   "hv": "ai LAIK ĐẸT wân"
+   "hv": "ai LAIK ĐẸT wân",
+   "h0": "aɪ LAɪK ðÆʔ WʌN"
   },
   {
    "f": "at · yếu “ơt”",
    "w": "I'll meet you [at] noon.",
    "h": "aɪl MEE-chə əʔ NOON",
    "v": "Tôi sẽ gặp bạn lúc trưa.",
-   "hv": "ao MII-chu ơt NUUN"
+   "hv": "ao MII-chu ơt NUUN",
+   "h0": "aɪl MEE-chə əʔ NOON"
   },
   {
    "w": "I'm [at] the bus stop.",
    "h": "aɪ-məʔ ðə BʌS STAAP",
    "v": "Tôi đang ở trạm xe buýt.",
-   "hv": "aim ơt-đơ BƠS-tap"
+   "hv": "aim ơt-đơ BƠS-tap",
+   "h0": "aɪ-məʔ ðə BʌS STAAP"
   },
   {
    "f": "at · cuối câu, mạnh “ET”",
    "w": "What are you looking *at*?",
    "h": "Wʌ-ɾər-yə Lʊ-kɪŋ-ÆT",
    "v": "Bạn đang nhìn gì thế?",
-   "hv": "WA-đơ-yơ LÚ-king ET"
+   "hv": "WA-đơ-yơ LÚ-king ET",
+   "h0": "Wʌ-ɾər-yə Lʊ-kɪŋ-ÆT"
   },
   {
    "f": "for · yếu “fơ”",
    "w": "This is [for] you.",
    "h": "ðɪ-sɪz fər-yə",
    "v": "Cái này dành cho bạn.",
-   "hv": "ĐI-sis fơ YU"
+   "hv": "ĐI-sis fơ YU",
+   "h0": "ðɪ-sɪz fər-yə"
   },
   {
    "w": "I waited [for] an hour.",
    "h": "aɪ WAY-ɾɪd fə-rə-NOWR",
    "v": "Tôi đã đợi một tiếng.",
-   "hv": "ai WÊI-địd fơ-rơ-NAO-ơ"
+   "hv": "ai WÊI-địd fơ-rơ-NAO-ơ",
+   "h0": "aɪ WAY-ɾɪd fə-rə-NOWR"
   },
   {
    "f": "for · cuối câu, mạnh “FOR”",
    "w": "Who is it *for*?",
    "h": "HOO-wɪ-zɪʔ FOR",
    "v": "Cái này cho ai vậy?",
-   "hv": "HU-iz-it FOR"
+   "hv": "HU-iz-it FOR",
+   "h0": "HOO-wɪ-zɪʔ FOR"
   },
   {
    "f": "from · yếu “frơm”",
@@ -350,513 +402,591 @@
    "alt": [
     "I'm from Viet Nam."
    ],
-   "hv": "aim frơm viet-NAM"
+   "hv": "aim frơm viet-NAM",
+   "h0": "aɪm frəm vi-et-NAAM"
   },
   {
    "w": "I got a letter [from] my bank.",
    "h": "aɪ GAA-ɾə LE-ɾər frə-maɪ BÆŋK",
    "v": "Tôi nhận được thư từ ngân hàng.",
-   "hv": "ai GA-đơ LE-đơ frơm-mai BENK"
+   "hv": "ai GA-đơ LE-đơ frơm-mai BENK",
+   "h0": "aɪ GAA-ɾə LE-ɾər frə-maɪ BÆŋK"
   },
   {
    "f": "from · cuối câu, mạnh “FRÂM”",
    "w": "Where did you get it *from*?",
    "h": "WER dɪ-jə GE-ɾɪʔ FRʌM",
    "v": "Bạn lấy nó ở đâu ra?",
-   "hv": "WE đi-ju GHE-đit FRÂM"
+   "hv": "WE đi-ju GHE-đit FRÂM",
+   "h0": "WER dɪ-jə GE-ɾɪʔ FRʌM"
   },
   {
    "f": "of · yếu “ơ, ơv”",
    "w": "Most [of] the time.",
    "h": "MOHS-təv ðə TAɪM",
    "v": "Phần lớn thời gian.",
-   "hv": "MÂUS-tơ-đơ TAIM"
+   "hv": "MÂUS-tơ-đơ TAIM",
+   "h0": "MOHS-təv ðə TAɪM"
   },
   {
    "w": "I'm proud [of] you.",
    "h": "aɪm PROW-dəv-yə",
    "v": "Tôi tự hào về bạn.",
-   "hv": "aim PRAO-đơ-vyơ"
+   "hv": "aim PRAO-đơ-vyơ",
+   "h0": "aɪm PROW-dəv-yə"
   },
   {
    "f": "of · cuối câu, mạnh “ÂV”",
    "w": "What is it made *of*?",
    "h": "Wʌ-ɾɪ-zɪʔ MAY-DʌV",
    "v": "Nó làm bằng gì?",
-   "hv": "WA-đi-zit MÊID ÂV"
+   "hv": "WA-đi-zit MÊID ÂV",
+   "h0": "Wʌ-ɾɪ-zɪʔ MAY-DʌV"
   },
   {
    "f": "to · yếu “tơ”",
    "w": "I need [to] go.",
    "h": "aɪ NEE-tə GOH",
    "v": "Tôi cần đi.",
-   "hv": "ai NIID-tơ GÂU"
+   "hv": "ai NIID-tơ GÂU",
+   "h0": "aɪ NEE-tə GOH"
   },
   {
    "w": "We went [to] the park.",
    "h": "wi WEN-tə ðə PARK",
    "v": "Chúng tôi đi công viên.",
-   "hv": "wi WEN-tơ-đơ PARK"
+   "hv": "wi WEN-tơ-đơ PARK",
+   "h0": "wi WEN-tə ðə PARK"
   },
   {
    "w": "From nine [to] five.",
    "h": "frəm NAɪN tə FAɪV",
    "v": "Từ chín giờ đến năm giờ.",
-   "hv": "frơm NAIN tơ FAIV"
+   "hv": "frơm NAIN tơ FAIV",
+   "h0": "frəm NAɪN tə FAɪV"
   },
   {
    "f": "to · cuối câu, mạnh “TU”",
    "w": "I don't want *to*.",
    "h": "aɪ DOHNʔ WAAN-TOO",
    "v": "Tôi không muốn.",
-   "hv": "ai ĐÔN WAN TU"
+   "hv": "ai ĐÔN WAN TU",
+   "h0": "aɪ DOHNʔ WAAN-TOO"
   },
   {
    "f": "some · yếu “sơm”",
    "w": "Do you want [some] cake?",
    "h": "də yə WAANT səm KAYK",
    "v": "Bạn muốn ăn chút bánh không?",
-   "hv": "đơ-yơ want-sơm KÊIK"
+   "hv": "đơ-yơ want-sơm KÊIK",
+   "h0": "də yə WAANT səm KAYK"
   },
   {
    "w": "I need [some] help.",
    "h": "aɪ NEED səm HELP",
    "v": "Tôi cần giúp một chút.",
-   "hv": "ai NIID sơm HELP"
+   "hv": "ai NIID sơm HELP",
+   "h0": "aɪ NEED səm HELP"
   },
   {
    "f": "some · nghĩa “có người, một số”, mạnh “SÂM”",
    "w": "*Some* people like it, *some* don't.",
-   "h": "səm PEE-pəl LAɪ-kɪt | səm DOHNT",
+   "h": "SʌM PEE-pəl LAɪ-kɪt | SʌM DOHNT",
    "v": "Có người thích, có người không.",
-   "hv": "SÂM PII-pồ LAI-kit, SÂM ĐÔNT"
+   "hv": "SÂM PII-pồ LAI-kit, SÂM ĐÔNT",
+   "h0": "səm PEE-pəl LAɪ-kɪt | səm DOHNT"
   },
   {
    "f": "just · yếu “chơs”",
    "w": "I [just] got home.",
    "h": "aɪ JʌS GAAʔ HOHM",
    "v": "Tôi vừa về đến nhà.",
-   "hv": "ai chơs GÁT HÂUM"
+   "hv": "ai chơs GÁT HÂUM",
+   "h0": "aɪ JʌS GAAʔ HOHM"
   },
   {
    "w": "It's [just] a game.",
    "h": "ɪts JʌS-tə GAYM",
    "v": "Chỉ là trò chơi thôi.",
-   "hv": "its chơs-tơ GÊIM"
+   "hv": "its chơs-tơ GÊIM",
+   "h0": "ɪts JʌS-tə GAYM"
   },
   {
    "f": "are · yếu “ơ”",
    "w": "How [are] your parents?",
    "h": "HOW-wər-yər PE-rənts",
    "v": "Bố mẹ bạn khỏe không?",
-   "hv": "HAO-ơ-yơ PE-rơnts"
+   "hv": "HAO-ơ-yơ PE-rơnts",
+   "h0": "HOW-wər-yər PE-rənts"
   },
   {
    "w": "The kids [are] asleep.",
    "h": "ðə KID-zə-rə-SLEEP",
    "v": "Bọn trẻ ngủ rồi.",
-   "hv": "đơ KIDZ-ơ-rơ-SLIIP"
+   "hv": "đơ KIDZ-ơ-rơ-SLIIP",
+   "h0": "ðə KID-zə-rə-SLEEP"
   },
   {
    "f": "are · trả lời ngắn, mạnh “AR”",
    "w": "Yes, we *are*.",
    "h": "YES | wi-YAR",
    "v": "Vâng, đúng vậy.",
-   "hv": "YES, wi AR"
+   "hv": "YES, wi AR",
+   "h0": "YES | wi-YAR"
   },
   {
    "f": "was · yếu “wơz”",
    "w": "It [was] a long day.",
    "h": "ɪʔ wə-zə LAAŋ DAY",
    "v": "Đó là một ngày dài.",
-   "hv": "it-wơ-zơ LONG ĐÊI"
+   "hv": "it-wơ-zơ LONG ĐÊI",
+   "h0": "ɪʔ wə-zə LAAŋ DAY"
   },
   {
    "w": "She [was] late again.",
    "h": "shi wəz LAY-ɾə-GEN",
    "v": "Cô ấy lại đến muộn.",
-   "hv": "shi wơz LÊIT ơ-GHEN"
+   "hv": "shi wơz LÊIT ơ-GHEN",
+   "h0": "shi wəz LAY-ɾə-GEN"
   },
   {
    "f": "was · trả lời ngắn, mạnh “WÂZ”",
    "w": "Yes, it *was*.",
    "h": "YES | ɪʔ WAAZ",
    "v": "Vâng, đúng thế.",
-   "hv": "YES, it WÂZ"
+   "hv": "YES, it WÂZ",
+   "h0": "YES | ɪʔ WAAZ"
   },
   {
    "f": "were · yếu “wơ”",
    "w": "We [were] at home.",
    "h": "wi wə-rəʔ HOHM",
    "v": "Chúng tôi đã ở nhà.",
-   "hv": "wi wơ-rơt HÂUM"
+   "hv": "wi wơ-rơt HÂUM",
+   "h0": "wi wə-rəʔ HOHM"
   },
   {
    "w": "Where [were] you?",
    "h": "WER wər yə",
    "v": "Bạn đã ở đâu?",
-   "hv": "WE-wơ YU"
+   "hv": "WE-wơ YU",
+   "h0": "WER wər yə"
   },
   {
    "f": "been · yếu “bịn”",
    "w": "I've [been] busy.",
    "h": "aɪv bən BI-zi",
    "v": "Dạo này tôi bận.",
-   "hv": "aiv-bịn BI-zi"
+   "hv": "aiv-bịn BI-zi",
+   "h0": "aɪv bən BI-zi"
   },
   {
    "w": "Have you [been] to Japan?",
    "h": "həv yə bən tə jə-PÆN",
    "v": "Bạn đã từng đến Nhật chưa?",
-   "hv": "ơv-yơ bịn tơ chơ-PEN"
+   "hv": "ơv-yơ bịn tơ chơ-PEN",
+   "h0": "həv yə bən tə jə-PÆN"
   },
   {
    "f": "can · yếu “cơn”",
    "w": "You [can] sit here.",
    "h": "yə kən SIʔ HIR",
    "v": "Bạn có thể ngồi đây.",
-   "hv": "yơ cơn SIT HIA"
+   "hv": "yơ cơn SIT HIA",
+   "h0": "yə kən SIʔ HIR"
   },
   {
    "w": "[Can] I help you?",
    "h": "kə-naɪ HELP yə",
    "v": "Tôi giúp gì được cho bạn?",
-   "hv": "cơn-ai HEL-pyu"
+   "hv": "cơn-ai HEL-pyu",
+   "h0": "kə-naɪ HELP yə"
   },
   {
    "f": "can · cuối câu, mạnh “KEN”",
    "w": "I think I *can*.",
    "h": "aɪ θIŋ-kaɪ KÆN",
    "v": "Tôi nghĩ là tôi làm được.",
-   "hv": "ai THINK ai KEN"
+   "hv": "ai THINK ai KEN",
+   "h0": "aɪ θIŋ-kaɪ KÆN"
   },
   {
    "f": "could · yếu “cơd”",
    "w": "[Could] you open the window?",
    "h": "kə-jə OH-pən ðə WIN-do",
    "v": "Bạn mở cửa sổ giúp tôi được không?",
-   "hv": "cơ-jơ ÂU-pơn đơ WIN-đâu"
+   "hv": "cơ-jơ ÂU-pơn đơ WIN-đâu",
+   "h0": "kə-jə OH-pən ðə WIN-do"
   },
   {
    "w": "It [could] rain later.",
    "h": "ɪʔ kəd RAYN LAY-ɾər",
    "v": "Lát nữa có thể mưa.",
-   "hv": "it cơd REIN LÊI-đơ"
+   "hv": "it cơd REIN LÊI-đơ",
+   "h0": "ɪʔ kəd RAYN LAY-ɾər"
   },
   {
    "f": "could · cuối câu, mạnh “CUD”",
    "w": "I wish I *could*.",
    "h": "aɪ WI-shaɪ KʊD",
    "v": "Ước gì tôi làm được.",
-   "hv": "ai WISH ai CUD"
+   "hv": "ai WISH ai CUD",
+   "h0": "aɪ WI-shaɪ KʊD"
   },
   {
    "f": "should · yếu “shơd”",
    "w": "We [should] leave now.",
    "h": "wi shəd LEEV NOW",
    "v": "Chúng ta nên đi bây giờ.",
-   "hv": "wi shơd LIIV NAO"
+   "hv": "wi shơd LIIV NAO",
+   "h0": "wi shəd LEEV NOW"
   },
   {
    "w": "What [should] I do?",
    "h": "Wʌʔ shə-daɪ DOO",
    "v": "Tôi nên làm gì?",
-   "hv": "WAT shơ-đai ĐU"
+   "hv": "WAT shơ-đai ĐU",
+   "h0": "Wʌʔ shə-daɪ DOO"
   },
   {
    "f": "should · trả lời ngắn, mạnh “SHUD”",
    "w": "Yes, you *should*.",
    "h": "YES | yə SHʊD",
    "v": "Có, bạn nên làm vậy.",
-   "hv": "YES, yu SHUD"
+   "hv": "YES, yu SHUD",
+   "h0": "YES | yə SHʊD"
   },
   {
    "f": "would · yếu “wơd, ơd”",
    "w": "[Would] you like some tea?",
    "h": "wə-jə LAɪK səm TEE",
    "v": "Bạn có muốn uống chút trà không?",
-   "hv": "wơ-jơ LAIK sơm TII"
+   "hv": "wơ-jơ LAIK sơm TII",
+   "h0": "wə-jə LAɪK səm TEE"
   },
   {
    "w": "That [would] be great.",
    "h": "ðÆʔ wəd bi GRAYT",
    "v": "Như vậy thì tuyệt quá.",
-   "hv": "ĐE-đơd bi GRÊIT"
+   "hv": "ĐE-đơd bi GRÊIT",
+   "h0": "ðÆʔ wəd bi GRAYT"
   },
   {
    "f": "would · mạnh “WUD”",
    "w": "I *would* if I *could*.",
-   "h": "aɪ wə-də-faɪ KʊD",
+   "h": "aɪ Wʊ-də-faɪ KʊD",
    "v": "Tôi sẽ làm nếu tôi có thể.",
-   "hv": "ai WUD if-ai CUD"
+   "hv": "ai WUD if-ai CUD",
+   "h0": "aɪ wə-də-faɪ KʊD"
   },
   {
    "f": "must · yếu “mơs”",
    "w": "You [must] be tired.",
    "h": "yə məs bi TAɪRD",
    "v": "Chắc bạn mệt lắm.",
-   "hv": "yơ mơs-bi TAI-ơd"
+   "hv": "yơ mơs-bi TAI-ơd",
+   "h0": "yə məs bi TAɪRD"
   },
   {
    "w": "We [must] go.",
    "h": "wi məs GOH",
    "v": "Chúng ta phải đi.",
-   "hv": "wi mơs GÂU"
+   "hv": "wi mơs GÂU",
+   "h0": "wi məs GOH"
   },
   {
    "f": "do · yếu “đơ”",
    "w": "Where [do] you work?",
    "h": "WER də yə WERK",
    "v": "Bạn làm việc ở đâu?",
-   "hv": "WE-đơ-yơ WỚC"
+   "hv": "WE-đơ-yơ WỚC",
+   "h0": "WER də yə WERK"
   },
   {
    "w": "How [do] you know?",
    "h": "HOW də yə NOH",
    "v": "Sao bạn biết?",
-   "hv": "HAO-đơ-yơ NÂU"
+   "hv": "HAO-đơ-yơ NÂU",
+   "h0": "HOW də yə NOH"
   },
   {
    "f": "do · trả lời ngắn, mạnh “ĐU”",
    "w": "Yes, I *do*.",
    "h": "YES | aɪ DOO",
    "v": "Có.",
-   "hv": "YES, ai ĐU"
+   "hv": "YES, ai ĐU",
+   "h0": "YES | aɪ DOO"
   },
   {
    "f": "does · yếu “đơz”",
    "w": "What [does] it mean?",
    "h": "Wʌʔ də-zɪʔ MEEN",
    "v": "Nó nghĩa là gì?",
-   "hv": "WAT-đơ-zit MIIN"
+   "hv": "WAT-đơ-zit MIIN",
+   "h0": "Wʌʔ də-zɪʔ MEEN"
   },
   {
    "w": "When [does] the shop open?",
    "h": "WEN dəz ðə SHAA-POH-pən",
    "v": "Khi nào cửa hàng mở cửa?",
-   "hv": "WEN đơz-đơ SHÁP ÂU-pơn"
+   "hv": "WEN đơz-đơ SHÁP ÂU-pơn",
+   "h0": "WEN dəz ðə SHAA-POH-pən"
   },
   {
    "f": "does · trả lời ngắn, mạnh “ĐÂZ”",
    "w": "Yes, it *does*.",
    "h": "YES | ɪʔ DʌZ",
    "v": "Có, đúng vậy.",
-   "hv": "YES, it ĐÂZ"
+   "hv": "YES, it ĐÂZ",
+   "h0": "YES | ɪʔ DʌZ"
   },
   {
    "f": "have (trợ động từ) · yếu “ơv”",
    "w": "We [have] finished.",
    "h": "wi həv FI-nɪsht",
    "v": "Chúng tôi xong rồi.",
-   "hv": "wi-ơv FI-nisht"
+   "hv": "wi-ơv FI-nisht",
+   "h0": "wi həv FI-nɪsht"
   },
   {
    "w": "Where [have] you been?",
    "h": "WER həv yə BIN",
    "v": "Bạn đã ở đâu vậy?",
-   "hv": "WE-rơv-yơ BIN"
+   "hv": "WE-rơv-yơ BIN",
+   "h0": "WER həv yə BIN"
   },
   {
    "f": "have · trả lời ngắn, mạnh “HEV”",
    "w": "Yes, I *have*.",
    "h": "YES | aɪ HÆV",
    "v": "Rồi, tôi làm rồi.",
-   "hv": "YES, ai HEV"
+   "hv": "YES, ai HEV",
+   "h0": "YES | aɪ HÆV"
   },
   {
    "f": "has · yếu “ơz”",
    "w": "The train [has] left.",
    "h": "ðə TRAYN həz LEFT",
    "v": "Tàu đi mất rồi.",
-   "hv": "đơ CHREIN-ơz LEFT"
+   "hv": "đơ CHREIN-ơz LEFT",
+   "h0": "ðə TRAYN həz LEFT"
   },
   {
    "w": "She [has] lost her keys.",
    "h": "shi həz LAAS-tər KEEZ",
    "v": "Cô ấy làm mất chìa khóa rồi.",
-   "hv": "shi-ơz LOST-ơ KIIZ"
+   "hv": "shi-ơz LOST-ơ KIIZ",
+   "h0": "shi həz LAAS-tər KEEZ"
   },
   {
    "f": "has · trả lời ngắn, mạnh “HEZ”",
    "w": "Yes, she *has*.",
    "h": "YES | shi HÆZ",
    "v": "Vâng, cô ấy làm rồi.",
-   "hv": "YES, shi HEZ"
+   "hv": "YES, shi HEZ",
+   "h0": "YES | shi HÆZ"
   },
   {
    "f": "had · yếu “ơd”",
    "w": "I [had] never seen it.",
    "h": "aɪ həd NE-vər SEE-nɪt",
    "v": "Trước đó tôi chưa từng thấy nó.",
-   "hv": "ai-ơd NE-vơ SIIN-it"
+   "hv": "ai-ơd NE-vơ SIIN-it",
+   "h0": "aɪ həd NE-vər SEE-nɪt"
   },
   {
    "w": "We [had] already eaten.",
    "h": "wi hə-dal-RE-di-YEE-tən",
    "v": "Lúc đó chúng tôi đã ăn rồi.",
-   "hv": "wi-ơd ol-RE-đi II-tơn"
+   "hv": "wi-ơd ol-RE-đi II-tơn",
+   "h0": "wi hə-dal-RE-di-YEE-tən"
   },
   {
    "f": "will · mạnh “WIL”",
    "w": "Yes, I *will*.",
    "h": "YES | aɪ WIL",
    "v": "Vâng, tôi sẽ làm.",
-   "hv": "YES, ai WIL"
+   "hv": "YES, ai WIL",
+   "h0": "YES | aɪ WIL"
   },
   {
    "w": "I *will*, I promise.",
    "h": "aɪ WIL | aɪ PRAA-mɪs",
    "v": "Tôi sẽ làm, tôi hứa.",
-   "hv": "ai WIL, ai PRA-mis"
+   "hv": "ai WIL, ai PRA-mis",
+   "h0": "aɪ WIL | aɪ PRAA-mɪs"
   },
   {
    "f": "will · 'll sau đại từ “ồ”",
    "w": "[I'll] be there soon.",
    "h": "aɪl bi ðER SOON",
    "v": "Tôi sẽ đến đó sớm.",
-   "hv": "ao bi ĐE SUUN"
+   "hv": "ao bi ĐE SUUN",
+   "h0": "aɪl bi ðER SOON"
   },
   {
    "w": "[We'll] see.",
    "h": "wil SEE",
    "v": "Để xem đã.",
-   "hv": "WIỒ SII"
+   "hv": "WIỒ SII",
+   "h0": "wil SEE"
   },
   {
    "w": "[You'll] love it.",
    "h": "yə-Lʌ-vɪt",
    "v": "Bạn sẽ thích lắm.",
-   "hv": "yuồ LÂ-vit"
+   "hv": "yuồ LÂ-vit",
+   "h0": "yə-Lʌ-vɪt"
   },
   {
    "f": "will · sau phụ âm “ơl”",
    "w": "It['ll] be fine.",
    "h": "ɪ-ɾəl bi FAɪN",
    "v": "Sẽ ổn thôi.",
-   "hv": "I-đồ bi FAIN"
+   "hv": "I-đồ bi FAIN",
+   "h0": "ɪ-ɾəl bi FAɪN"
   },
   {
    "w": "That['ll] be ten dollars.",
    "h": "ðÆ-ɾəl bi TEN DAA-lərz",
    "v": "Tổng cộng mười đô.",
-   "hv": "ĐE-đồ bi TEN ĐA-lơz"
+   "hv": "ĐE-đồ bi TEN ĐA-lơz",
+   "h0": "ðÆ-ɾəl bi TEN DAA-lərz"
   },
   {
    "w": "My mom [will] call you.",
    "h": "maɪ MAAM wəl KAAL yə",
    "v": "Mẹ tôi sẽ gọi cho bạn.",
-   "hv": "mai MAM-ơl CÔL-yu"
+   "hv": "mai MAM-ơl CÔL-yu",
+   "h0": "maɪ MAAM wəl KAAL yə"
   },
   {
    "w": "The bus [will] be late.",
    "h": "ðə BʌS wəl bi LAYT",
    "v": "Xe buýt sẽ đến muộn.",
-   "hv": "đơ BƠS-ơl bi LÊIT"
+   "hv": "đơ BƠS-ơl bi LÊIT",
+   "h0": "ðə BʌS wəl bi LAYT"
   },
   {
    "f": "he · yếu “i”",
    "w": "Is [he] at home?",
    "h": "ɪ-zi-yəʔ HOHM",
    "v": "Anh ấy có nhà không?",
-   "hv": "I-zi ơt HÂUM"
+   "hv": "I-zi ơt HÂUM",
+   "h0": "ɪ-zi-yəʔ HOHM"
   },
   {
    "w": "What did [he] say?",
    "h": "Wʌʔ dɪ-di SAY",
    "v": "Anh ấy đã nói gì?",
-   "hv": "WAT đi-đi SÊI"
+   "hv": "WAT đi-đi SÊI",
+   "h0": "Wʌʔ dɪ-di SAY"
   },
   {
    "f": "him · yếu “im”",
    "w": "I saw [him] yesterday.",
    "h": "aɪ SAA ɪm YE-stər-dey",
    "v": "Hôm qua tôi gặp anh ấy.",
-   "hv": "ai SO-im YES-tơ-đây"
+   "hv": "ai SO-im YES-tơ-đây",
+   "h0": "aɪ SAA ɪm YE-stər-dey"
   },
   {
    "f": "her · yếu “ơ”",
    "w": "Do you know [her]?",
    "h": "də yə NO-wər",
    "v": "Bạn có biết cô ấy không?",
-   "hv": "đơ-yơ NÂU-ơ"
+   "hv": "đơ-yơ NÂU-ơ",
+   "h0": "də yə NO-wər"
   },
   {
    "f": "his · yếu “iz”",
    "w": "He lost [his] job.",
    "h": "hi LAAS-tɪz JAAB",
    "v": "Anh ấy mất việc.",
-   "hv": "hi LOS-tiz CHÁB"
+   "hv": "hi LOS-tiz CHÁB",
+   "h0": "hi LAAS-tɪz JAAB"
   },
   {
    "f": "us · yếu “ơs”",
    "w": "Come with [us].",
    "h": "KʌM wɪ-ðəs",
    "v": "Đi cùng chúng tôi nhé.",
-   "hv": "CÂM wi-đơs"
+   "hv": "CÂM wi-đơs",
+   "h0": "KʌM wɪ-ðəs"
   },
   {
    "w": "Tell [us] a story.",
    "h": "TE-lə-sə STAW-ri",
    "v": "Kể cho chúng tôi một câu chuyện đi.",
-   "hv": "TE-lơ-sơ STO-ri"
+   "hv": "TE-lơ-sơ STO-ri",
+   "h0": "TE-lə-sə STAW-ri"
   },
   {
    "f": "them · yếu “ơm”",
    "w": "I don't like [them].",
    "h": "aɪ DOHNʔ LAɪ-kəm",
    "v": "Tôi không thích chúng.",
-   "hv": "ai ĐÔN LAI-kơm"
+   "hv": "ai ĐÔN LAI-kơm",
+   "h0": "aɪ DOHNʔ LAɪ-kəm"
   },
   {
    "w": "Ask [them] to wait.",
    "h": "ÆS-kəm tə WAYT",
    "v": "Bảo họ đợi.",
-   "hv": "ES-kơm tơ WÊIT"
+   "hv": "ES-kơm tơ WÊIT",
+   "h0": "ÆS-kəm tə WAYT"
   },
   {
    "f": "you · yếu “yơ”",
    "w": "Nice to meet [you].",
    "h": "NAɪS tə MEE-chə",
    "v": "Rất vui được gặp bạn.",
-   "hv": "NAIS tơ MII-chu"
+   "hv": "NAIS tơ MII-chu",
+   "h0": "NAɪS tə MEE-chə"
   },
   {
    "w": "Are [you] okay?",
    "h": "ər yə o-KAY",
    "v": "Bạn ổn chứ?",
-   "hv": "ơ-yơ âu-KÊI"
+   "hv": "ơ-yơ âu-KÊI",
+   "h0": "ər yə o-KAY"
   },
   {
    "w": "See [you] tomorrow.",
    "h": "SEE yə tə-MAW-ro",
    "v": "Mai gặp lại nhé.",
-   "hv": "SII-yơ tơ-MA-râu"
+   "hv": "SII-yơ tơ-MA-râu",
+   "h0": "SEE yə tə-MAW-ro"
   },
   {
    "f": "your · yếu “yơ”",
    "w": "What's [your] name?",
    "h": "WʌT-shər NAYM",
    "v": "Bạn tên gì?",
-   "hv": "WAT-chơ NÊIM"
+   "hv": "WAT-chơ NÊIM",
+   "h0": "WʌT-shər NAYM"
   },
   {
    "w": "Wash [your] hands.",
    "h": "WAASH yər HÆNDZ",
    "v": "Rửa tay đi.",
-   "hv": "WASH-yơ HENDZ"
+   "hv": "WASH-yơ HENDZ",
+   "h0": "WAASH yər HÆNDZ"
   },
   {
    "f": "our · yếu “ar”",
    "w": "This is [our] house.",
    "h": "ðɪ-sɪ-zar HOWS",
    "v": "Đây là nhà chúng tôi.",
-   "hv": "ĐI-sis ar HAOS"
+   "hv": "ĐI-sis ar HAOS",
+   "h0": "ðɪ-sɪ-zar HOWS"
   },
   {
    "w": "We love [our] teacher.",
    "h": "wi Lʌ-var TEE-chər",
    "v": "Chúng tôi quý thầy cô của mình.",
-   "hv": "wi LÂV-ar TII-chơ"
+   "hv": "wi LÂV-ar TII-chơ",
+   "h0": "wi Lʌ-var TEE-chər"
   }
  ],
  "s2b": [
@@ -865,55 +995,64 @@
    "w": "Who are you waiting *for*?",
    "h": "HOO-wər-yə WAY-ɾɪŋ FOR",
    "v": "Bạn đang đợi ai?",
-   "hv": "HU ơ-yơ WÊI-đing FOR"
+   "hv": "HU ơ-yơ WÊI-đing FOR",
+   "h0": "HOO-wər-yə WAY-ɾɪŋ FOR"
   },
   {
    "w": "What are you talking *about*?",
    "h": "Wʌ-ɾər-yə TAA-kɪŋ-ə-BOWT",
    "v": "Bạn đang nói về chuyện gì vậy?",
-   "hv": "WA-đơ-yơ TO-king ơ-BAOT"
+   "hv": "WA-đơ-yơ TO-king ơ-BAOT",
+   "h0": "Wʌ-ɾər-yə TAA-kɪŋ-ə-BOWT"
   },
   {
    "w": "Who did you go *with*?",
    "h": "HOO dɪ-jə GO-WIð",
    "v": "Bạn đi với ai?",
-   "hv": "HU đi-ju GÂU WITH"
+   "hv": "HU đi-ju GÂU WITH",
+   "h0": "HOO dɪ-jə GO-WIð"
   },
   {
    "w": "Where does she come *from*?",
    "h": "WER dəz shi KʌM FRʌM",
    "v": "Cô ấy đến từ đâu?",
-   "hv": "WE đơz-shi CÂM FRÂM"
+   "hv": "WE đơz-shi CÂM FRÂM",
+   "h0": "WER dəz shi KʌM FRʌM"
   },
   {
    "w": "What is this used *for*?",
    "h": "Wʌ-ɾɪz ðɪs YOOS FOR",
    "v": "Cái này dùng để làm gì?",
-   "hv": "WA-đi-zis YUUZD FOR"
+   "hv": "WA-đi-zis YUUZD FOR",
+   "h0": "Wʌ-ɾɪz ðɪs YOOS FOR"
   },
   {
    "w": "No, I *can't*, but she *can*.",
    "h": "NOH | aɪ KÆNT | bəʔ shi KÆN",
    "v": "Không, tôi không làm được, nhưng cô ấy thì được.",
-   "hv": "NÂU, ai KENT, bơt shi KEN"
+   "hv": "NÂU, ai KENT, bơt shi KEN",
+   "h0": "NOH | aɪ KÆNT | bəʔ shi KÆN"
   },
   {
    "w": "Are you ready? Yes, I *am*.",
    "h": "ər yə RE-di | YES | aɪ-YÆM",
    "v": "Bạn sẵn sàng chưa? Rồi.",
-   "hv": "ơ-yơ RE-đi? YES, ai EM"
+   "hv": "ơ-yơ RE-đi? YES, ai EM",
+   "h0": "ər yə RE-di | YES | aɪ-YÆM"
   },
   {
    "w": "I *was* there, I promise.",
-   "h": "aɪ wəz ðER | aɪ PRAA-mɪs",
+   "h": "aɪ WAAZ ðER | aɪ PRAA-mɪs",
    "v": "Tôi đã ở đó thật mà, tôi hứa.",
-   "hv": "ai WÂZ ĐE, ai PRA-mis"
+   "hv": "ai WÂZ ĐE, ai PRA-mis",
+   "h0": "aɪ wəz ðER | aɪ PRAA-mɪs"
   },
   {
    "w": "It's not *from* him, it's *to* him.",
-   "h": "ɪts NAAʔ frə-mɪm | ɪts tə ɪm",
+   "h": "ɪts NAAʔ FRʌ-mɪm | ɪts TOO-wɪm",
    "v": "Không phải từ anh ấy, mà là gửi cho anh ấy.",
-   "hv": "its NAT FRÂM-im, its TU-im"
+   "hv": "its NAT FRÂM-im, its TU-im",
+   "h0": "ɪts NAAʔ frə-mɪm | ɪts tə ɪm"
   }
  ],
  "s2c": [
@@ -922,87 +1061,101 @@
    "w": "I'll give {h}im the message.",
    "h": "aɪl GI-vɪm ðə ME-sɪj",
    "v": "Tôi sẽ chuyển lời cho anh ấy.",
-   "hv": "ao GI-vim đơ ME-sịch"
+   "hv": "ao GI-vim đơ ME-sịch",
+   "h0": "aɪl GI-vɪm ðə ME-sɪj"
   },
   {
    "w": "He takes good care of {h}is car.",
    "h": "hi TAYKS GʊD KE-rə-vɪz KAR",
    "v": "Anh ấy chăm chút chiếc xe của mình.",
-   "hv": "hi TÊIKS GUD CE-ơ-vịz CAR"
+   "hv": "hi TÊIKS GUD CE-ơ-vịz CAR",
+   "h0": "hi TAYKS GʊD KE-rə-vɪz KAR"
   },
   {
    "f": "h rụng giữa câu",
    "w": "I told {h}im the truth.",
    "h": "aɪ TOHL-dɪm ðə TROOθ",
    "v": "Tôi đã nói thật với anh ấy.",
-   "hv": "ai TÂUL-đim đơ CHRUUTH"
+   "hv": "ai TÂUL-đim đơ CHRUUTH",
+   "h0": "aɪ TOHL-dɪm ðə TROOθ"
   },
   {
    "w": "Call {h}er tonight.",
    "h": "KAA-lər tə-NAɪT",
    "v": "Tối nay gọi cho cô ấy đi.",
-   "hv": "CÔ-lơ tơ-NAIT"
+   "hv": "CÔ-lơ tơ-NAIT",
+   "h0": "KAA-lər tə-NAɪT"
   },
   {
    "w": "What's {h}is name?",
    "h": "WʌT-sɪz NAYM",
    "v": "Anh ấy tên gì?",
-   "hv": "WAT-siz NÊIM"
+   "hv": "WAT-siz NÊIM",
+   "h0": "WʌT-sɪz NAYM"
   },
   {
    "w": "Where did {h}e go?",
    "h": "WER dɪ-di GOH",
    "v": "Anh ấy đi đâu rồi?",
-   "hv": "WE đi-đi GÂU"
+   "hv": "WE đi-đi GÂU",
+   "h0": "WER dɪ-di GOH"
   },
   {
    "w": "I met {h}er brother.",
    "h": "aɪ ME-ɾər BRʌ-ðər",
    "v": "Tôi đã gặp anh trai cô ấy.",
-   "hv": "ai ME-đơ BRÂ-đơ"
+   "hv": "ai ME-đơ BRÂ-đơ",
+   "h0": "aɪ ME-ɾər BRʌ-ðər"
   },
   {
    "w": "Does {h}e know?",
    "h": "də-zi NOH",
    "v": "Anh ấy có biết không?",
-   "hv": "ĐƠ-zi NÂU"
+   "hv": "ĐƠ-zi NÂU",
+   "h0": "də-zi NOH"
   },
   {
    "w": "She {h}as already left.",
    "h": "shi hə-zal-RE-di LEFT",
    "v": "Cô ấy đi rồi.",
-   "hv": "shi-ơz ol-RE-đi LEFT"
+   "hv": "shi-ơz ol-RE-đi LEFT",
+   "h0": "shi hə-zal-RE-di LEFT"
   },
   {
    "w": "Ask {h}im to wait.",
    "h": "ÆS-kɪm tə WAYT",
    "v": "Bảo anh ấy đợi.",
-   "hv": "ES-kim tơ WÊIT"
+   "hv": "ES-kim tơ WÊIT",
+   "h0": "ÆS-kɪm tə WAYT"
   },
   {
    "w": "I love {h}er smile.",
    "h": "aɪ Lʌ-vər SMAɪL",
    "v": "Tôi thích nụ cười của cô ấy.",
-   "hv": "ai LÂ-vơ SMAIL"
+   "hv": "ai LÂ-vơ SMAIL",
+   "h0": "aɪ Lʌ-vər SMAɪL"
   },
   {
    "w": "Did you see {h}is new car?",
    "h": "dɪ-jə SEE-yɪz NOO KAR",
    "v": "Bạn thấy xe mới của anh ấy chưa?",
-   "hv": "đi-ju SII-iz NIU CAR"
+   "hv": "đi-ju SII-iz NIU CAR",
+   "h0": "dɪ-jə SEE-yɪz NOO KAR"
   },
   {
    "f": "Giữ h: đầu câu hoặc khi được nhấn",
    "w": "[H]e's my best friend.",
    "h": "hiz maɪ BES FREND",
    "v": "Anh ấy là bạn thân nhất của tôi.",
-   "hv": "HIZ mai BES FREND"
+   "hv": "HIZ mai BES FREND",
+   "h0": "hiz maɪ BES FREND"
   },
   {
    "w": "*He* did it, not me.",
-   "h": "hi dɪ-dɪt | NAAʔ mi",
+   "h": "HEE dɪ-dɪt | NAAʔ mi",
    "v": "Chính anh ấy làm, không phải tôi.",
-   "hv": "HI ĐI-đit, nat MI"
+   "hv": "HI ĐI-đit, nat MI",
+   "h0": "hi dɪ-dɪt | NAAʔ mi"
   }
  ],
  "s2d": [
@@ -1011,69 +1164,80 @@
    "w": "Poppies remind me [of] soldiers.",
    "h": "PAA-piz rɪ-MAɪN mi-yəv SOHL-jərz",
    "v": "Hoa anh túc làm tôi nhớ đến những người lính.",
-   "hv": "PA-piz ri-MAIND mi-ơ SÂUL-jơz"
+   "hv": "PA-piz ri-MAIND mi-ơ SÂUL-jơz",
+   "h0": "PAA-piz rɪ-MAɪN mi-yəv SOHL-jərz"
   },
   {
    "w": "My mother packs a lunch for all [of]‿us.",
    "h": "maɪ Mʌ-ðər PÆK-sə LʌNCH fə-RAA-lə-vəs",
    "v": "Mẹ tôi chuẩn bị đồ ăn trưa cho tất cả chúng tôi.",
-   "hv": "mai MÂ-đơ PEKS-ơ LÂNCH fơ-RO-lơ-vơs"
+   "hv": "mai MÂ-đơ PEKS-ơ LÂNCH fơ-RO-lơ-vơs",
+   "h0": "maɪ Mʌ-ðər PÆK-sə LʌNCH fə-RAA-lə-vəs"
   },
   {
    "f": "Trước phụ âm: chỉ còn “ơ”",
    "w": "A bottle [of] water.",
    "h": "ə BAA-ɾə-ləv WAA-ɾər",
    "v": "Một chai nước.",
-   "hv": "ơ BA-đồ-ơ WA-đơ"
+   "hv": "ơ BA-đồ-ơ WA-đơ",
+   "h0": "ə BAA-ɾə-ləv WAA-ɾər"
   },
   {
    "w": "A cup [of] coffee.",
    "h": "ə Kʌ-pə KAA-fi",
    "v": "Một tách cà phê.",
-   "hv": "ơ CÁP-pơ CO-fi"
+   "hv": "ơ CÁP-pơ CO-fi",
+   "h0": "ə Kʌ-pə KAA-fi"
   },
   {
    "w": "It's kind [of] hot.",
    "h": "ɪts KAɪN-də HAAT",
    "v": "Trời hơi nóng.",
-   "hv": "its KAIN-đơ HAT"
+   "hv": "its KAIN-đơ HAT",
+   "h0": "ɪts KAɪN-də HAAT"
   },
   {
    "w": "The end [of] the movie.",
    "h": "ði-YEN-dəv ðə MOO-vi",
    "v": "Đoạn kết của bộ phim.",
-   "hv": "đi EN-đơ-đơ MU-vi"
+   "hv": "đi EN-đơ-đơ MU-vi",
+   "h0": "ði-YEN-dəv ðə MOO-vi"
   },
   {
    "w": "Some [of] my friends.",
    "h": "sə-məv maɪ FRENDZ",
    "v": "Vài người bạn của tôi.",
-   "hv": "SÂM-ơ mai FRENDZ"
+   "hv": "SÂM-ơ mai FRENDZ",
+   "h0": "sə-məv maɪ FRENDZ"
   },
   {
    "w": "We're out [of] time.",
    "h": "wɪ-ROW-ɾə TAɪM",
    "v": "Chúng ta hết giờ rồi.",
-   "hv": "wia AO-đơ TAIM"
+   "hv": "wia AO-đơ TAIM",
+   "h0": "wɪ-ROW-ɾə TAɪM"
   },
   {
    "f": "Trước nguyên âm: giữ v, nối sang",
    "w": "Most [of]‿us agree.",
    "h": "MOHS-tə-və-sə-GREE",
    "v": "Hầu hết chúng tôi đồng ý.",
-   "hv": "MÂUS-tơ-vơs ơ-GRII"
+   "hv": "MÂUS-tơ-vơs ơ-GRII",
+   "h0": "MOHS-tə-və-sə-GREE"
   },
   {
    "w": "One [of]‿our teachers.",
    "h": "Wʌ-nə-var TEE-chərz",
    "v": "Một thầy cô của chúng tôi.",
-   "hv": "WÂ-nơ-var TII-chơz"
+   "hv": "WÂ-nơ-var TII-chơz",
+   "h0": "Wʌ-nə-var TEE-chərz"
   },
   {
    "w": "Think [of]‿a number.",
    "h": "θIŋ-kə-və NʌM-bər",
    "v": "Hãy nghĩ ra một con số.",
-   "hv": "THINK-ơ-vơ NÂM-bơ"
+   "hv": "THINK-ơ-vơ NÂM-bơ",
+   "h0": "θIŋ-kə-və NʌM-bər"
   }
  ],
  "s2e": [
@@ -1082,55 +1246,64 @@
    "w": "Black [and] white.",
    "h": "BLÆ-kən WAɪT",
    "v": "Đen và trắng.",
-   "hv": "BLEK-ơn WAIT"
+   "hv": "BLEK-ơn WAIT",
+   "h0": "BLÆ-kən WAɪT"
   },
   {
    "w": "Up [and] down.",
    "h": "ʌ-pən DOWN",
    "v": "Lên và xuống.",
-   "hv": "ÁP-ơn ĐAON"
+   "hv": "ÁP-ơn ĐAON",
+   "h0": "ʌ-pən DOWN"
   },
   {
    "w": "Ladies [and] gentlemen.",
    "h": "LAY-di-zən JE-nəl-mən",
    "v": "Thưa quý vị.",
-   "hv": "LÊI-điz-ơn CHEN-tồ-mơn"
+   "hv": "LÊI-điz-ơn CHEN-tồ-mơn",
+   "h0": "LAY-di-zən JE-nəl-mən"
   },
   {
    "w": "Come [and] see.",
    "h": "Kʌ-mən SEE",
    "v": "Đến mà xem.",
-   "hv": "CÂM-ơn SII"
+   "hv": "CÂM-ơn SII",
+   "h0": "Kʌ-mən SEE"
   },
   {
    "w": "Nice [and] warm.",
    "h": "NAɪ-sən WORM",
    "v": "Ấm áp dễ chịu.",
-   "hv": "NAIS-n WORM"
+   "hv": "NAIS-n WORM",
+   "h0": "NAɪ-sən WORM"
   },
   {
    "w": "Rice [and] beans.",
    "h": "RAɪ-sən BEENZ",
    "v": "Cơm và đậu.",
-   "hv": "RAIS-n BIINZ"
+   "hv": "RAIS-n BIINZ",
+   "h0": "RAɪ-sən BEENZ"
   },
   {
    "w": "Try [and] relax.",
    "h": "TRAɪ-yən rɪ-LÆKS",
    "v": "Cố thư giãn đi.",
-   "hv": "CHRAI-ơn ri-LEX"
+   "hv": "CHRAI-ơn ri-LEX",
+   "h0": "TRAɪ-yən rɪ-LÆKS"
   },
   {
    "w": "Wait [and] see.",
    "h": "WAY-ɾən SEE",
    "v": "Cứ chờ xem.",
-   "hv": "WÊIT-n SII"
+   "hv": "WÊIT-n SII",
+   "h0": "WAY-ɾən SEE"
   },
   {
    "w": "Mom [and] Dad are here.",
    "h": "MAA-mən DÆ-dər HIR",
    "v": "Bố mẹ đến rồi.",
-   "hv": "MAM-ơn ĐED ơ HIA"
+   "hv": "MAM-ơn ĐED ơ HIA",
+   "h0": "MAA-mən DÆ-dər HIR"
   }
  ],
  "s2f": [
@@ -1139,81 +1312,94 @@
    "w": "The rain makes [the] flowers grow.",
    "h": "ðə RAYN MAYKS ðə FLOW-ərz GROH",
    "v": "Mưa làm hoa lớn lên.",
-   "hv": "đơ REIN MÊIKS-đơ FLAO-ơz GRÂU"
+   "hv": "đơ REIN MÊIKS-đơ FLAO-ơz GRÂU",
+   "h0": "ðə RAYN MAYKS ðə FLOW-ərz GROH"
   },
   {
    "w": "We think of [their] sacrifice.",
    "h": "wi θIŋ-kəv ðər SÆ-krə-faɪs",
    "v": "Chúng ta nghĩ về sự hy sinh của họ.",
-   "hv": "wi THINK-ơ đe SE-crơ-fais"
+   "hv": "wi THINK-ơ đe SE-crơ-fais",
+   "h0": "wi θIŋ-kəv ðər SÆ-krə-faɪs"
   },
   {
    "w": "Turn left at [the] next corner.",
    "h": "TERN LEF-təʔ ðə NEKS KOR-nər",
    "v": "Rẽ trái ở góc đường tiếp theo.",
-   "hv": "TƠN LEFT ét-đơ NEX COR-nơ"
+   "hv": "TƠN LEFT ét-đơ NEX COR-nơ",
+   "h0": "TERN LEF-təʔ ðə NEKS KOR-nər"
   },
   {
    "f": "Sau n, l: ð hoà vào âm trước",
    "w": "It's on [the] floor.",
    "h": "ɪt-san ðə FLOR",
    "v": "Nó ở trên sàn.",
-   "hv": "its ON-nơ FLOR"
+   "hv": "its ON-nơ FLOR",
+   "h0": "ɪt-san ðə FLOR"
   },
   {
    "w": "I'm in [the] kitchen.",
    "h": "aɪ-mɪn ðə KI-chən",
    "v": "Tôi đang ở trong bếp.",
-   "hv": "aim IN-nơ KI-chơn"
+   "hv": "aim IN-nơ KI-chơn",
+   "h0": "aɪ-mɪn ðə KI-chən"
   },
   {
    "w": "All [the] best.",
    "h": "AAL ðə BEST",
    "v": "Chúc mọi điều tốt đẹp.",
-   "hv": "OL-lơ BEST"
+   "hv": "OL-lơ BEST",
+   "h0": "AAL ðə BEST"
   },
   {
    "w": "Tell [them] the truth.",
    "h": "TE-ləm ðə TROOθ",
    "v": "Hãy nói thật với họ.",
-   "hv": "TEL-lơm đơ CHRUUTH"
+   "hv": "TEL-lơm đơ CHRUUTH",
+   "h0": "TE-ləm ðə TROOθ"
   },
   {
    "w": "I'll call [them] later.",
    "h": "aɪl KAA-ləm LAY-ɾər",
    "v": "Lát tôi sẽ gọi cho họ.",
-   "hv": "ao CÔL-lơm LÊI-đơ"
+   "hv": "ao CÔL-lơm LÊI-đơ",
+   "h0": "aɪl KAA-ləm LAY-ɾər"
   },
   {
    "f": "Sau phụ âm khác: “đơ”; them = “ơm”",
    "w": "What's [the] matter?",
    "h": "WʌTS ðə MÆ-ɾər",
    "v": "Có chuyện gì vậy?",
-   "hv": "WAT-sơ ME-đơ"
+   "hv": "WAT-sơ ME-đơ",
+   "h0": "WʌTS ðə MÆ-ɾər"
   },
   {
    "w": "Did you see [the] news?",
    "h": "dɪ-jə SEE ðə NOOZ",
    "v": "Bạn xem tin tức chưa?",
-   "hv": "đi-ju SII-đơ NUUZ"
+   "hv": "đi-ju SII-đơ NUUZ",
+   "h0": "dɪ-jə SEE ðə NOOZ"
   },
   {
    "w": "Read [the] question again.",
    "h": "REED ðə KWES-chə-nə-GEN",
    "v": "Đọc lại câu hỏi đi.",
-   "hv": "RIID-đơ KWES-chơn ơ-GHEN"
+   "hv": "RIID-đơ KWES-chơn ơ-GHEN",
+   "h0": "REED ðə KWES-chə-nə-GEN"
   },
   {
    "w": "Thank [them] for me.",
    "h": "θÆŋ-kəm fər-mi",
    "v": "Cảm ơn họ giúp tôi nhé.",
-   "hv": "THENG-kơm fơ MI"
+   "hv": "THENG-kơm fơ MI",
+   "h0": "θÆŋ-kəm fər-mi"
   },
   {
    "w": "Is [this] yours?",
    "h": "ɪz ðɪ-SHʊRZ",
    "v": "Cái này của bạn à?",
-   "hv": "I-zis YORZ"
+   "hv": "I-zis YORZ",
+   "h0": "ɪz ðɪ-SHʊRZ"
   }
  ],
  "s2g": [
@@ -1222,75 +1408,87 @@
    "w": "You [can't] let the dishes pile up.",
    "h": "yə KÆNʔ LEʔ ðə DI-shɪz PAɪ-LʌP",
    "v": "Bạn không được để bát đĩa chất đống.",
-   "hv": "yu KENT LET đơ ĐI-shiz PAI-lâp"
+   "hv": "yu KENT LET đơ ĐI-shiz PAI-lâp",
+   "h0": "yə KÆNʔ LEʔ ðə DI-shɪz PAɪ-LʌP"
   },
   {
    "f": "Cặp đối: can “cơn” / can't “KENT”",
    "w": "I [can] drive.",
    "h": "aɪ kən DRAɪV",
    "v": "Tôi biết lái xe.",
-   "hv": "ai cơn JRAIV"
+   "hv": "ai cơn JRAIV",
+   "h0": "aɪ kən DRAɪV"
   },
   {
    "w": "I [can't] drive.",
    "h": "aɪ KÆNʔ DRAɪV",
    "v": "Tôi không biết lái xe.",
-   "hv": "ai KENT JRAIV"
+   "hv": "ai KENT JRAIV",
+   "h0": "aɪ KÆNʔ DRAɪV"
   },
   {
    "w": "She [can] come today.",
    "h": "shi kən KʌM tə-DAY",
    "v": "Hôm nay cô ấy đến được.",
-   "hv": "shi cơn CÂM tơ-ĐÊI"
+   "hv": "shi cơn CÂM tơ-ĐÊI",
+   "h0": "shi kən KʌM tə-DAY"
   },
   {
    "w": "She [can't] come today.",
    "h": "shi KÆNʔ KʌM tə-DAY",
    "v": "Hôm nay cô ấy không đến được.",
-   "hv": "shi KENT CÂM tơ-ĐÊI"
+   "hv": "shi KENT CÂM tơ-ĐÊI",
+   "h0": "shi KÆNʔ KʌM tə-DAY"
   },
   {
    "w": "You [can] park here.",
    "h": "yə kən PARK HIR",
    "v": "Bạn được đỗ xe ở đây.",
-   "hv": "yơ cơn PARK HIA"
+   "hv": "yơ cơn PARK HIA",
+   "h0": "yə kən PARK HIR"
   },
   {
    "w": "You [can't] park here.",
    "h": "yə KÆNʔ PARK HIR",
    "v": "Bạn không được đỗ xe ở đây.",
-   "hv": "yu KENT PARK HIA"
+   "hv": "yu KENT PARK HIA",
+   "h0": "yə KÆNʔ PARK HIR"
   },
   {
    "w": "I [can] hear you.",
    "h": "aɪ kən HIR yə",
    "v": "Tôi nghe thấy bạn.",
-   "hv": "ai cơn HIA-yu"
+   "hv": "ai cơn HIA-yu",
+   "h0": "aɪ kən HIR yə"
   },
   {
    "w": "I [can't] hear you.",
    "h": "aɪ KÆNʔ HIR yə",
    "v": "Tôi không nghe thấy bạn.",
-   "hv": "ai KENT HIA-yu"
+   "hv": "ai KENT HIA-yu",
+   "h0": "aɪ KÆNʔ HIR yə"
   },
   {
    "w": "We [can] see the sea.",
    "h": "wi kən SEE ðə SEE",
    "v": "Chúng tôi nhìn thấy biển.",
-   "hv": "wi cơn SII đơ SII"
+   "hv": "wi cơn SII đơ SII",
+   "h0": "wi kən SEE ðə SEE"
   },
   {
    "w": "We [can't] see the sea.",
    "h": "wi KÆNʔ SEE ðə SEE",
    "v": "Chúng tôi không nhìn thấy biển.",
-   "hv": "wi KENT SII đơ SII"
+   "hv": "wi KENT SII đơ SII",
+   "h0": "wi KÆNʔ SEE ðə SEE"
   },
   {
    "f": "can trong câu hỏi: vẫn yếu",
    "w": "[Can] you hear me?",
    "h": "kən yə HIR mi",
    "v": "Bạn nghe tôi nói không?",
-   "hv": "cơn-yơ HIA mi"
+   "hv": "cơn-yơ HIA mi",
+   "h0": "kən yə HIR mi"
   }
  ]
 }

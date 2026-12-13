@@ -1,0 +1,330 @@
+[
+ {
+  "key": "jon/121a57f7a938.mp3",
+  "nghe": "aɪ HÆF-tə GOH NOW",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "HÆF-tə",
+    "co_the": [
+     "HÆF-tə",
+     "hæf-tə"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn chính ở GOH và NOW, HÆF khá rõ; 'have to' đồng hóa vô thanh /v/→/f/ và giảm 'to' thành tə; giữ rõ /h/ đầu 'have'; ngữ điệu hạ tự nhiên ở NOW."
+ },
+ {
+  "key": "jon/aab0eadbb4f0.mp3",
+  "nghe": "LEʔ-mi SEE",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn ở LEʔ và kéo dài mạnh ở SEE; /t/ cuối 'let' chặn họng ʔ rõ trước /m/ (không đọc trơn kiểu 'lemme'); 'me' đọc yếu mi; ngữ điệu cuối câu hạ nhẹ kéo dài, hơi trầm ngâm."
+ },
+ {
+  "key": "jon/f5565c25d7d4.mp3",
+  "nghe": "Wʌ-ɾə-yu WAANT",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "-yu",
+    "co_the": [
+     "-yu",
+     "-yə"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn ở Wʌ và WAANT; 'what do' gộp /t+d/ thành flap ɾ với 'do' giảm thành ə; 'you' đọc nhanh gọn yu; /t/ cuối 'want' bật nhẹ rõ; ngữ điệu câu hỏi Wh hạ ở WAANT."
+ },
+ {
+  "key": "jon/5a5a1b955a9e.mp3",
+  "nghe": "wi LAɪ-Nʌ-pəʔ ðə DOR",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn ở LAɪ, Nʌ và mạnh nhất ở DOR; nối phụ âm–nguyên âm liên hoàn 'line up at' (n→ʌ, p→ə); 'at' giảm thành əʔ với /t/ chặn họng trước 'the' (ðə); giữ r Mỹ rõ ở DOR; ngữ điệu hạ cuối câu."
+ },
+ {
+  "key": "jon/c7dad3586548.mp3",
+  "nghe": "PI-kɪ-ɾʌP | PLEEZ",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn ở PI, ɾʌP và PLEEZ; nối /k/ sang 'it' (kɪ) và flap /t/ của 'it' sang 'up' (ɾʌP); có ngắt nhịp rõ trước 'please'; ngữ điệu hạ ở 'up' rồi lên nhẹ lịch sự ở cuối PLEEZ."
+ },
+ {
+  "key": "jon/cb820fd1786b.mp3",
+  "nghe": "aɪd LAɪ-kə-NÆ-pəl",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "aɪd",
+    "co_the": [
+     "aɪd",
+     "aɪ"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn ở LAɪ và chính ở NÆ; /d/ trong 'I'd' giữ nhẹ trước /l/; nối liên hoàn 'like an apple' (k→ə, n→Æ), 'an' giảm thành ən; ngữ điệu hạ tự nhiên ở NÆ-pəl."
+ },
+ {
+  "key": "jon/32e86846e1d9.mp3",
+  "nghe": "ðÆTS we-nɪʔ bɪ-GINZ tə geʔ WOR-mər",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "we-nɪʔ",
+    "co_the": [
+     "we-nɪʔ",
+     "WE-nɪʔ"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Đọc liền một hơi không ngắt; nhấn ở ðÆTS, GINZ và mạnh nhất ở WOR; nối /n/ của 'when' sang 'it' (we-nɪʔ); /t/ ở 'it' và 'get' đều chặn họng ʔ trước phụ âm; 'to' giảm thành tə; giữ r Mỹ ở WOR-mər; ngữ điệu hạ cuối câu."
+ },
+ {
+  "key": "jon/5b86a582233a.mp3",
+  "nghe": "SHEE-yɪz maɪ SIS-tər",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "SHEE-yɪz",
+    "co_the": [
+     "SHEE-yɪz",
+     "shi-yɪz"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn vừa ở SHEE và nhấn chính ở SIS; nối nguyên âm–nguyên âm 'she is' bằng âm lướt /y/ mượt mà (SHEE-yɪz); 'my' yếu maɪ; /t/ sau /s/ trong 'sister' giữ rõ không flap; ngữ điệu hạ ở SIS-tər."
+ },
+ {
+  "key": "jon/a0661c22655e.mp3",
+  "nghe": "aɪ-yə-GREE wɪθ yu",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "wɪθ",
+    "co_the": [
+     "wɪθ",
+     "wɪð"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn chính duy nhất ở GREE; 'I agree' nối mượt bằng âm lướt /y/ (aɪ-yə-GREE); 'with' yếu, nghe thiên về vô thanh wɪθ; 'you' đọc ngắn gọn yu và hạ giọng nhẹ cuối câu."
+ },
+ {
+  "key": "jon/dddc4eb4e2d6.mp3",
+  "nghe": "GO-wɪn-tə ðə ROOM",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn ở GO và ROOM; nối nguyên âm–nguyên âm 'go into' bằng âm lướt /w/ rõ (GO-wɪn-tə); giữ rõ /t/ trong 'into' và giảm nguyên âm cuối 'into' thành ə trước 'the' (ðə); ngữ điệu hạ cuối câu ở ROOM."
+ },
+ {
+  "key": "jon/cc77044a6798.mp3",
+  "nghe": "jʌs DOO-wɪt",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "jʌs",
+    "co_the": [
+     "jʌs",
+     "JʌS"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn mạnh nhất ở DOO, 'just' mở đầu rõ nguyên âm ʌ nhưng nhẹ hơn DOO; nuốt hoàn toàn /t/ cuối 'just' trước /d/; nối 'do it' bằng âm lướt /w/ rất rõ (DOO-wɪt); /t/ cuối 'it' bật nhẹ rõ; ngữ điệu hạ ở wɪt."
+ },
+ {
+  "key": "jon/734fba5a8a95.mp3",
+  "nghe": "HAAʔ TEE ən Hʌ-ni",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "TEE ən",
+    "co_the": [
+     "TEE ən",
+     "TEE-yən"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn ở HAAʔ, TEE và Hʌ; cụm /t+t/ 'hot tea' giữ chặn hơi trước khi bật /t/ của 'tea' (không bật 2 lần); sau TEE hơi nhấc giọng nhẹ rồi sang 'and' giảm thành ən (rụng /d/); giữ rõ /h/ đầu 'hot' và 'honey'; ngữ điệu hạ ở Hʌ-ni."
+ },
+ {
+  "key": "jon/d60283872496.mp3",
+  "nghe": "wi-YAWL-so hæ-VOR-ɪn-JOOS",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "wi-YAWL-so",
+    "co_the": [
+     "wi-YAWL-so",
+     "wi AWL-so"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn ở YAWL, OR và JOOS; 'we also' lướt mượt bằng /y/; 'have' yếu giữ rõ /h/ và nối /v/ sang 'orange'; 'orange' 2 âm tiết và gộp cặp phụ âm giống /dʒ+dʒ/ với 'juice' thành một âm J mượt (OR-ɪn-JOOS); ngữ điệu hạ cuối câu ở JOOS."
+ },
+ {
+  "key": "jon/ce9719a2c7f9.mp3",
+  "nghe": "MEEʔ mi-yəʔ ðə BʌS-TAAP",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "BʌS-TAAP",
+    "co_the": [
+     "BʌS-TAAP",
+     "BʌS-tap"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn ở MEEʔ và nhấn chính cụm danh từ ở BʌS, TAAP trầm hơn nhưng vẫn rõ nguyên âm dài AA và bật nhẹ /p/ cuối; /t/ ở 'meet' và 'at' đều chặn họng ʔ; 'me at' nối lướt /y/ (mi-yəʔ); 'bus stop' gộp hai âm /s/ thành một âm /s/ kéo nhẹ; ngữ điệu hạ cuối câu."
+ },
+ {
+  "key": "jon/cdd0a396595a.mp3",
+  "nghe": "ɪts NAAʔ FAR-ə-WAY",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn ở NAAʔ, FAR và mạnh nhất ở WAY; /t/ cuối 'not' chặn họng ʔ trước /f/; /r/ Mỹ cuối 'far' nối liền trực tiếp sang nguyên âm yếu ə của 'away' (FAR-ə-WAY); ngữ điệu hạ dứt khoát ở WAY."
+ },
+ {
+  "key": "jon/9f723ffe5ea8.mp3",
+  "nghe": "aɪ BAAʔ FOR-Æ-pəlz",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "BAAʔ",
+    "co_the": [
+     "BAAʔ",
+     "BAWʔ"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn ở BAAʔ, nhấn nổi bật nhất ở FOR, rồi Æ-pəlz; /t/ cuối 'bought' chặn họng ʔ trước /f/; /r/ Mỹ cuối 'four' nối trực tiếp sang 'apples' (FOR-Æ-pəlz); cuối 'apples' rõ /z/ hữu thanh và hạ giọng."
+ },
+ {
+  "key": "jon/c9021bb0dcae.mp3",
+  "nghe": "WE-rər yu GO-wɪŋ",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn ở WE và GO; 'where are' nối /r/ sang 'are' dạng yếu ər tạo thành WE-rər rõ 2 âm r; 'you' đọc ngắn yu; 'going' có âm lướt /w/ và giữ rõ đuôi ŋ (không rơi thành -ɪn); ngữ điệu câu hỏi Wh hạ ở cuối GO-wɪŋ."
+ },
+ {
+  "key": "jon/57a90841e4c6.mp3",
+  "nghe": "kə-naɪ hæv səm WAA-ɾər",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn chính duy nhất ở WAA; 'can' giảm mạnh thành kən và nối /n/ sang 'I' (kə-naɪ); 'have' yếu nhưng vẫn giữ /h/ nhẹ và nguyên âm æ; 'some' giảm thành səm; /t/ trong 'water' đọc flap ɾ rõ (WAA-ɾər); ngữ điệu câu hỏi Yes/No đi lên rõ ở cuối -ɾər."
+ },
+ {
+  "key": "jon/c678663f4c26.mp3",
+  "nghe": "ðə PAR-ɾi wəz FʌN",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn ở PAR và mạnh nhất ở FʌN; /t/ sau /r/ trong 'party' flap rõ thành ɾ (PAR-ɾi); 'the' và 'was' đọc yếu (ðə, wəz); ngữ điệu hạ dứt khoát ở FʌN."
+ },
+ {
+  "key": "jon/08bbfe2b11b9.mp3",
+  "nghe": "jʌs-tə LI-ɾəl BIʔ",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "jʌs-tə",
+    "co_the": [
+     "jʌs-tə",
+     "JʌS-tə"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn ở LI và BIʔ, 'just' nhẹ hơn; /t/ cuối 'just' giữ rõ và nối sang 'a' thành jʌs-tə (không rụng /t/); /tt/ trong 'little' đọc flap ɾ rõ (LI-ɾəl); /t/ cuối 'bit' chặn/không bật hơi rõ (BIʔ); ngữ điệu hạ trầm, nhẹ dần ở cuối."
+ },
+ {
+  "key": "jon/0fb657e5b870.mp3",
+  "nghe": "wi ge-ɾOW-ɾəv SKOO-ləʔ θREE",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "ge-ɾOW",
+    "co_the": [
+     "ge-ɾOW",
+     "GE-ɾOW"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Đọc liền mạch một hơi; nhấn ở OW, SKOO và mạnh nhất ở θREE; hai âm /t/ liên tiếp trong 'get out of' đều flap rõ (ge-ɾOW-ɾəv), 'of' giảm thành əv nhưng vẫn nghe rõ /v/ nhẹ trước 'school' (không thành 'outta'); nối /l/ của 'school' sang 'at' giảm âm với /t/ chặn họng (-ləʔ); ngữ điệu hạ ở θREE."
+ },
+ {
+  "key": "jon/542e382053a5.mp3",
+  "nghe": "aɪ hæ-və LAA-ɾəv HOHM-wərk",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "LAA-ɾəv",
+    "co_the": [
+     "LAA-ɾəv",
+     "LAA-ɾə"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn rất mạnh và cao vào LAA (giọng hơi thở than nhẹ), nhấn phụ ở HOHM; giữ rõ /h/ ở cả 'have' và 'homework'; nối /v/ của 'have' sang 'a' (hæ-və); /t/ của 'lot' flap sang 'of' (LAA-ɾəv), còn nghe /v/ rất nhẹ trước /h/; /k/ cuối 'homework' bật nhẹ rõ; ngữ điệu hạ chậm cuối câu."
+ },
+ {
+  "key": "jon/1edc9e886c20.mp3",
+  "nghe": "NAA-ɾə-ɾAWL",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "NAA-ɾə-ɾAWL",
+    "co_the": [
+     "NAA-ɾə-ɾAWL",
+     "na-ɾə-ɾAWL"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn vừa ở NAA và nhấn chính ở AWL; cả hai âm /t/ ở 'not' và 'at' đều biến thành flap ɾ nối liền cả cụm thành một khối mượt (NAA-ɾə-ɾAWL); 'at' giảm thành ə; ngữ điệu hạ ấm áp, thân thiện ở cuối AWL."
+ },
+ {
+  "key": "jon/06922d0480f5.mp3",
+  "nghe": "aɪ NEE-tə FAɪN-DOWʔ wʌʔ HÆ-pənd",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Đọc liền không ngắt; nhấn ở NEE, FAɪN, DOWʔ và mạnh nhất ở HÆ; 'need to' gộp /d+t/ thành một âm /t/ sạch với 'to' giảm thành tə (NEE-tə); 'find out' giữ và nối /d/ sang 'out' (FAɪN-DOWʔ); /t/ cuối 'out' và 'what' đều chặn họng ʔ; giữ rõ /h/ đầu 'happened' và bật nhẹ rõ /d/ cuối; ngữ điệu hạ trầm ở cuối câu."
+ },
+ {
+  "key": "jon/a5b0cc4a27d2.mp3",
+  "nghe": "aɪ GE-ɾʌ-pəʔ SIKS",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "GE-ɾʌ",
+    "co_the": [
+     "GE-ɾʌ",
+     "ge-ɾʌ"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn ở GE, ɾʌ và nhấn chính ở SIKS; nối liên hoàn 'get up at': /t/ của 'get' flap sang 'up' (ɾʌ), /p/ của 'up' nối sang 'at' giảm âm (-pəʔ) với /t/ chặn họng trước /s/; ngữ điệu hạ dứt khoát ở SIKS."
+ }
+]

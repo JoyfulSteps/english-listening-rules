@@ -1,0 +1,313 @@
+[
+ {
+  "key": "jon/cb18f9877174.mp3",
+  "nghe": "Wʌ-ɾər-yu TAY-kɪŋ fər yər θROHT",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "Wʌ-ɾər-yu",
+    "co_the": [
+     "Wʌ-ɾər-yu",
+     "wʌ-ɾər-yu"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn mở đầu nhẹ ở Wʌ, nhấn chính ở TAY và θROHT; t của what thành flap ɾ nối với are yếu (ɾər), you đọc rõ yu; for your đều giảm yếu thành fər yər; t cuối throat bật nhẹ; ngữ điệu hạ cuối câu hỏi Wh."
+ },
+ {
+  "key": "jon/afc68bcc4e9f.mp3",
+  "nghe": "hi wəz HIR",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Chỉ nhấn chính ở HIR; he giữ h đầu câu và đọc yếu hi; was giảm yếu rõ thành wəz; h của here giữ rõ; ngữ điệu hạ nhẹ cuối câu trần thuật."
+ },
+ {
+  "key": "jon/69d6ce6c6124.mp3",
+  "nghe": "ðey wər LAYT",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Chỉ nhấn chính ở LAYT; they đọc yếu ðey, were giảm yếu rõ thành wər; t cuối late bật nhẹ rõ; ngữ điệu hạ cuối câu."
+ },
+ {
+  "key": "jon/76edab56f22b.mp3",
+  "nghe": "aɪv bɪn ðER",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn chính ở ðER; I've đọc lướt aɪv (v nhẹ trước b), been đọc dạng yếu Mỹ bɪn (không đọc biːn); ngữ điệu hạ cuối câu."
+ },
+ {
+  "key": "jon/70aa3e391876.mp3",
+  "nghe": "aɪ kən DOO-wɪt",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn chính ở DOO; can giảm yếu rõ thành kən; do it nối nguyên âm bằng âm lướt w thành DOO-wɪt; t cuối it bật nhẹ; ngữ điệu hạ từ DOO xuống wɪt."
+ },
+ {
+  "key": "jon/926b786e23b6.mp3",
+  "nghe": "kʊ-ju HELP mi",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "kʊ-ju",
+    "co_the": [
+     "kʊ-ju",
+     "kə-ju"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn chính ở HELP; could you đồng hóa d+y thành j (kʊ-ju, you vẫn giữ âm u chứ không thành jə); p trong help khép môi chuyển thẳng sang m của me; ngữ điệu lên rõ ở mi cuối câu hỏi Yes/No."
+ },
+ {
+  "key": "jon/e812221d5e20.mp3",
+  "nghe": "yu shə-DÆSK",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "shə-DÆSK",
+    "co_the": [
+     "shə-DÆSK",
+     "shʊ-DÆSK"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn chính ở ÆSK; you đọc yếu yu, should giảm yếu shəd và nối phụ âm d sang ask thành shə-DÆSK; k cuối ask bật nhẹ rõ; ngữ điệu hạ cuối câu."
+ },
+ {
+  "key": "jon/56fb9050aaf3.mp3",
+  "nghe": "wʊ-ju LAɪK sʌm",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "wʊ-ju",
+    "co_the": [
+     "wʊ-ju",
+     "wə-ju"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn chính ở LAɪK; would you đồng hóa d+y thành j (wʊ-ju, you giữ âm u); some ở cuối câu giữ nguyên âm ʌ (sʌm, không giảm thành səm) và lên giọng rõ kiểu câu hỏi Yes/No."
+ },
+ {
+  "key": "jon/8dc854e79271.mp3",
+  "nghe": "yu MʌST TRAɪ-yɪt",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Lưu ý: giọng đọc nhấn cực mạnh MʌST (dạng mạnh, không giảm yếu məs dù thẻ dạy từ yếu must); t cuối must giữ ngắn rồi chuyển sang TRAɪ; try it nối bằng âm lướt y thành TRAɪ-yɪt; t cuối it bật nhẹ rõ; ngữ điệu hạ cuối câu."
+ },
+ {
+  "key": "jon/68b539d33754.mp3",
+  "nghe": "Wʌ-ɾə-yu θIŋK",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn mở đầu ở Wʌ và nhấn chính ở θIŋK; t của what gộp với d của do thành một âm flap ɾ kèm schwa (Wʌ-ɾə-yu), you vẫn giữ âm yu (không thành yə); k cuối think bật nhẹ; ngữ điệu hạ cuối câu hỏi Wh."
+ },
+ {
+  "key": "jon/b6aba77166f5.mp3",
+  "nghe": "də-zɪʔ HERT",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "də-zɪʔ",
+    "co_the": [
+     "də-zɪʔ",
+     "dʌ-zɪʔ"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn chính ở HERT; does đọc yếu nối z sang it (də-zɪʔ); t cuối it chặn họng ʔ trước h của hurt; h của hurt rõ, t cuối bật nhẹ; ngữ điệu lên rõ cuối câu hỏi Yes/No."
+ },
+ {
+  "key": "jon/7bebbf466abc.mp3",
+  "nghe": "aɪ həv SEE-nɪt",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "həv",
+    "co_the": [
+     "həv",
+     "hæv"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn chính ở SEE; have đọc yếu không nhấn nhưng vẫn giữ h nhẹ (həv, không rụng h thành əv); seen it nối âm n thành SEE-nɪt; t cuối it bật nhẹ; ngữ điệu hạ cuối câu."
+ },
+ {
+  "key": "jon/708be16e9a76.mp3",
+  "nghe": "shi həz FI-nɪsht",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn chính ở FI; she đọc yếu shi, has giảm nguyên âm yếu nhưng vẫn giữ h nhẹ (həz, không rụng h); đuôi -ed của finished đọc t bật nhẹ sau sh; ngữ điệu hạ cuối câu."
+ },
+ {
+  "key": "jon/d275dc7e0243.mp3",
+  "nghe": "ðey həd LEFT",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn chính ở LEFT; they đọc yếu ðey, had giảm nguyên âm yếu nhưng vẫn giữ h nhẹ (həd, không rụng h), d của had khép nhẹ trước l; t cuối left bật nhẹ; ngữ điệu hạ cuối câu."
+ },
+ {
+  "key": "jon/95dd77eff009.mp3",
+  "nghe": "ɪʔ wəl RAYN",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "wəl",
+    "co_the": [
+     "wəl",
+     "wɪl"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn chính ở RAYN; t cuối it chặn họng ʔ trước w; will giảm yếu thành wəl nhưng vẫn phát âm rõ phụ âm w (không rút thành it'll / ɪ-ɾəl); ngữ điệu hạ cuối câu."
+ },
+ {
+  "key": "jon/56860b07e0f1.mp3",
+  "nghe": "dɪd hi KAWL",
+  "chac": "vua",
+  "khong_chac": [
+   {
+    "cho": "dɪd hi",
+    "co_the": [
+     "dɪd hi",
+     "dɪ-ɾi"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn chính ở KAWL; did he đọc nhanh yếu, d cuối did nhẹ và vẫn còn thoáng hơi h nhẹ ở hi (không rụng h hoàn toàn rõ như Tell him / Ask her); ngữ điệu lên rõ ở KAWL cuối câu hỏi Yes/No."
+ },
+ {
+  "key": "jon/d4d7a8df0a1d.mp3",
+  "nghe": "TE-lə-maɪ sed HAɪ",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn ở TE và nhấn chính ở HAɪ; him rụng hoàn toàn h và nối liền l-əm-aɪ thành TE-lə-maɪ; said đọc nhanh yếu sed (d nhẹ trước h); h của hi giữ rõ; ngữ điệu hạ cuối câu."
+ },
+ {
+  "key": "jon/d111f1e9d9e6.mp3",
+  "nghe": "ÆS-kər",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn chính ở ÆS; her rụng hoàn toàn h và nối thẳng phụ âm k sang ər thành ÆS-kər (nghe như asker); ngữ điệu hạ xuống ở kər."
+ },
+ {
+  "key": "jon/1b218935cc06.mp3",
+  "nghe": "ɪts HIZ kar",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "kar",
+    "co_the": [
+     "kar",
+     "KAR"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Lưu ý: giọng đọc nhấn tương phản rất mạnh vào HIZ (giữ đầy đủ h và nguyên âm I, không đọc yếu/rụng h dù thẻ dạy từ yếu his); car hạ thấp giọng và bị giảm nhấn (kar) sau tiêu điểm HIZ; ngữ điệu hạ cuối câu."
+ },
+ {
+  "key": "jon/90b0b48aca4a.mp3",
+  "nghe": "ɪʔ HELP-səs rɪ-MEM-bər",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "rɪ-MEM-bər",
+    "co_the": [
+     "rɪ-MEM-bər",
+     "rə-MEM-bər"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn ở HELP và nhấn chính ở MEM; t cuối it chặn họng ʔ trước h của helps; s cuối helps nối liền sang us yếu thành HELP-səs; không ngắt nhịp giữa câu; ngữ điệu hạ từ MEM xuống bər."
+ },
+ {
+  "key": "jon/826d8adc0e23.mp3",
+  "nghe": "TEL ðəm NOW",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn ở TEL và nhấn chính ở NOW; them giảm nguyên âm yếu thành ðəm nhưng vẫn giữ rõ âm ð (không rụng ð thành TE-ləm); ngữ điệu hạ rõ ở NOW."
+ },
+ {
+  "key": "jon/18c7dd65395b.mp3",
+  "nghe": "SEE-yə LAY-ɾər",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn ở SEE và nhấn chính ở LAY; you giảm yếu rõ thành yə nối liền SEE-yə; t trong later thành flap ɾ (LAY-ɾər); ngữ điệu hạ thân mật ở cuối câu."
+ },
+ {
+  "key": "jon/74dd16fbe6b3.mp3",
+  "nghe": "ər-yu TAY-kɪŋ E-ni-θɪŋ fər yər KOHLD",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "ər-yu",
+    "co_the": [
+     "ər-yu",
+     "ar-yu"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn ở TAY, E và nhấn chính ở KOHLD; are you đọc yếu nhanh ər-yu (you giữ yu); for your giảm yếu rõ thành fər yər; d cuối cold bật nhẹ; ngữ điệu lên rõ ở KOHLD cuối câu hỏi Yes/No."
+ },
+ {
+  "key": "jon/6aa9aa6ccf4b.mp3",
+  "nghe": "tə-DAY | wi hæd Kʊ-kiz wɪ-ðar LʌNCH",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "hæd",
+    "co_the": [
+     "hæd",
+     "həd"
+    ]
+   },
+   {
+    "cho": "wɪ-ðar",
+    "co_the": [
+     "wɪ-ðar",
+     "wɪ-ðər"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Có ngắt nhịp rõ (|) sau tə-DAY dù câu viết không có dấu phẩy; nhấn ở DAY, Kʊ và nhấn chính ở LʌNCH; had (động từ chính) đọc nhanh không nhấn nhưng giữ h và sắc thái æ nhẹ (d khép trước k); with nối âm ð hữu thanh sang our rút gọn 1 âm tiết (wɪ-ðar, không đọc 2 âm tiết OW-ər); ngữ điệu hạ cuối câu."
+ },
+ {
+  "key": "jon/356900d65f3b.mp3",
+  "nghe": "æ-maɪ LAYʔ fər ðə MEE-ɾɪŋ",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "æ-maɪ",
+    "co_the": [
+     "æ-maɪ",
+     "ə-maɪ"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn ở LAYʔ và nhấn chính ở MEE; am nối m sang I (æ-maɪ, không nhấn nhưng vẫn còn hơi sắc thái æ ngắn đầu câu); t cuối late chặn họng ʔ trước f; for the giảm yếu rõ thành fər ðə; t trong meeting thành flap ɾ (MEE-ɾɪŋ); ngữ điệu lên rõ cuối câu hỏi Yes/No."
+ }
+]

@@ -25,6 +25,23 @@ sys.path.insert(0, str(HERE))
 import gen_audio
 import practice_lib
 
+# Transcriptions checked against the audio, keyed by audio file ("jon/3d08aa9ce445.mp3"):
+#   {"jon/…mp3": {"h": "<KE-rə-vɪz line>", "nguon": "<who checked, when>", "ghi_chu": "<optional>"}}
+# They win over the rule-based `h` in the _src JSON files, and upgrade_phonetics.py never touches this file.
+DUYET_PATH = HERE / "h_da_duyet.json"
+DUYET: dict[str, dict] = json.loads(DUYET_PATH.read_text(encoding="utf-8")) if DUYET_PATH.exists() else {}
+
+
+def settle(o: dict, rel: str) -> dict:
+    """Put the final line in o["h"] (audio-checked if there is one) and keep the pre-13/12 line `h0`
+    only where it differs, so the page offers "Xem bản cũ" just on those sentences."""
+    ok = DUYET.get(rel.removeprefix("audio/")) if rel else None
+    if ok and ok.get("h"):
+        o["h"] = ok["h"]
+    if not o.get("h0") or o["h0"] in (o.get("h"), o.get("hv")):
+        o.pop("h0", None)
+    return o
+
 
 def make_png_icon(size: int) -> bytes:
     """Pure-Python PNG icon (rounded indigo square with warm amber soundwave bars)."""
@@ -172,6 +189,9 @@ def main() -> None:
     ddata = json.loads((HERE / "dialogues.json").read_text(encoding="utf-8"))
     idata = json.loads((HERE / "ielts_predict.json").read_text(encoding="utf-8"))
     ts_cache = json.loads((HERE / "timestamps.json").read_text(encoding="utf-8")) if (HERE / "timestamps.json").exists() else {}
+    for c in data["cards"]:
+        for e in list(c.get("ex", [])) + [e for cs in c.get("cases", []) for e in cs["ex"]] + list(c.get("table", [])):
+            settle(e, "" if c["id"] == "s10a" else "audio/" + practice_lib.fname("jon", e["say"]))
 
     PACKS = ROOT / "packs"
     if PACKS.exists():
@@ -233,15 +253,16 @@ def main() -> None:
     echo = practice_lib.load_echo(base_jobs)
     echo_raw = json.loads((HERE / "echo.json").read_text(encoding="utf-8"))
     echo_h_map = {practice_lib.strip(x["w"].replace(" |", "")): x.get("h", "") for x in echo_raw}
+    echo_h0_map = {practice_lib.strip(x["w"].replace(" |", "")): x.get("h0", "") for x in echo_raw}
     for lv in (1, 2, 3):
         make_pack(f"e-{lv}.mp3", ["audio/" + practice_lib.fname(e["voice"], e["say"]) for e in echo if e["lv"] == lv])
     data["echo"] = [
-        {
-            "id": e["id"], "w": e["w"], "t": e["t"], "h": echo_h_map.get(e["t"], ""),
+        settle({
+            "id": e["id"], "w": e["w"], "t": e["t"], "h": echo_h_map.get(e["t"], ""), "h0": echo_h0_map.get(e["t"], ""),
             "v": e["v"], "n": e["n"], "lv": e["lv"], "vo": e["voice"],
             "a": ref_of.get("audio/" + practice_lib.fname(e["voice"], e["say"]), ""),
             **({"alt": e["alt"]} if e["alt"] else {}),
-        }
+        }, "audio/" + practice_lib.fname(e["voice"], e["say"]))
         for e in echo
     ]
 
@@ -263,10 +284,11 @@ def main() -> None:
         built_items = []
         for idx, v, rel, it in fam_items:
             ref = ref_of.get(rel, "")
-            built_items.append({"w": it["w"], "say": it["say"], "h": it.get("h", ""), "v": it["v"], "vo": v, "a": ref})
-            fam_items_off.append({"w": it["w"], "say": it["say"], "h": it.get("h", ""), "v": it["v"], "vo": v, "a": rel if (ROOT / rel).exists() else ""})
+            hh = settle({"h": it.get("h", ""), "h0": it.get("h0", "")}, rel)
+            built_items.append({"w": it["w"], "say": it["say"], **hh, "v": it["v"], "vo": v, "a": ref})
+            fam_items_off.append({"w": it["w"], "say": it["say"], **hh, "v": it["v"], "vo": v, "a": rel if (ROOT / rel).exists() else ""})
             pid = f"{fam['id']}-{idx}"
-            prow = {"id": pid, "c": "_pf", "f": f"{fam['tail']} · {fam['name']}", "w": it["w"], "t": it["say"], "h": it.get("h", ""), "v": it["v"], "a": ref, "vo": v}
+            prow = {"id": pid, "c": "_pf", "f": f"{fam['tail']} · {fam['name']}", "w": it["w"], "t": it["say"], **hh, "v": it["v"], "a": ref, "vo": v}
             pf_practice_rows.append(prow)
             pf_practice_off.append({**prow, "a": rel if (ROOT / rel).exists() else ""})
         pf_out.append({**{k: fam[k] for k in ("id", "tail", "name", "rule", "yg")}, "items": built_items})
@@ -311,9 +333,10 @@ def main() -> None:
         rel = "audio/" + practice_lib.fname(v, it["say"])
         ref = ref_of.get(rel, "")
         ts = ts_cache.get(it["id"])
+        hh = settle({"h": it.get("h", ""), "h0": it.get("h0", "")}, rel)
         rec = {
             "id": it["id"], "grp": it["grp"], "phrase": it["phrase"], "say": it["say"],
-            "target": it["target"], "h": it.get("h", ""), "v": it["v"], "tip": it.get("tip", ""),
+            "target": it["target"], **hh, "v": it["v"], "tip": it.get("tip", ""),
             "yg": it.get("yg", it["phrase"]), "vo": v, "a": ref,
             **({"pp": 1, "ts": ts} if it.get("pp") else {}),
         }
@@ -322,7 +345,7 @@ def main() -> None:
         prow = {
             "id": it["id"], "c": "_col", "f": f"Collocation · {grp_names.get(it['grp'], it['grp'])} ({it['phrase']})",
             "w": it["say"].replace(it["target"], f"[{it['target']}]", 1) if it["target"] in it["say"] else it["say"],
-            "t": it["say"], "h": it.get("h", ""), "v": f"{it['phrase']} — {it['v']}", "a": ref, "vo": v,
+            "t": it["say"], **hh, "v": f"{it['phrase']} — {it['v']}", "a": ref, "vo": v,
         }
         col_practice_rows.append(prow)
         col_practice_off.append({**prow, "a": rel if (ROOT / rel).exists() else ""})
@@ -338,8 +361,8 @@ def main() -> None:
         for tr in dlg["turns"]:
             v = sp_map[tr["sp"]]
             rel = "audio/" + practice_lib.fname(v, tr["say"])
-            turns_b.append({**tr, "vo": v, "a": ref_of.get(rel, "")})
-            turns_o.append({**tr, "vo": v, "a": rel if (ROOT / rel).exists() else ""})
+            turns_b.append(settle({**tr, "vo": v, "a": ref_of.get(rel, "")}, rel))
+            turns_o.append(settle({**tr, "vo": v, "a": rel if (ROOT / rel).exists() else ""}, rel))
         dlg_out.append({**dlg, "turns": turns_b})
         dlg_off.append({**dlg, "turns": turns_o})
 
@@ -349,8 +372,8 @@ def main() -> None:
     ip_out, ip_off = [], []
     for c in idata["cards"]:
         rel = "audio/" + practice_lib.fname(c["voice"], c["script"])
-        ip_out.append({**c, "a": ref_of.get(rel, "")})
-        ip_off.append({**c, "a": rel if (ROOT / rel).exists() else ""})
+        ip_out.append(settle({**c, "a": ref_of.get(rel, "")}, rel))
+        ip_off.append(settle({**c, "a": rel if (ROOT / rel).exists() else ""}, rel))
 
     # Build practice.json (654 rules + 75 patterns + 200 collocations = 929)
     raw_hv_map = {}
@@ -372,6 +395,8 @@ def main() -> None:
         }
         if it["id"] in raw_hv_map:
             row["hv"] = raw_hv_map[it["id"]]
+        row["h0"] = it["h0"]
+        settle(row, it["pa"])
         if not row["a"]:
             missing += 1
         if it["pu"] and it["pu"] in ref_of:

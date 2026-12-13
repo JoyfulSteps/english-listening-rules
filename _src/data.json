@@ -85,19 +85,22 @@
           "w": "I *went* to the *store* to *buy* some *bread*",
           "h": "aɪ WEN-tə ðə STOR tə BAɪ səm BRED",
           "say": "I went to the store to buy some bread.",
-          "hv": "ai WENT tơ-đơ STOR tơ BAI sơm BRED"
+          "hv": "ai WENT tơ-đơ STOR tơ BAI sơm BRED",
+          "h0": "aɪ WEN-tə ðə STOR tə BAɪ səm BRED"
         },
         {
           "w": "*What* are you *do*ing to*mor*row",
           "h": "Wʌ-ɾər-yə DOO-ɪŋ tə-MAW-ro",
           "say": "What are you doing tomorrow?",
-          "hv": "WA-đơ-yơ ĐU-ing tơ-MO-râu"
+          "hv": "WA-đơ-yơ ĐU-ing tơ-MO-râu",
+          "h0": "Wʌ-ɾər-yə DOO-ɪŋ tə-MAW-ro"
         },
         {
           "w": "*Where* have you *been* all *day*",
-          "h": "WER həv yə bə-NAAL DAY",
+          "h": "WER həv yə BI-NAAL DAY",
           "say": "Where have you been all day?",
-          "hv": "WE-ơv-yơ BIN ol ĐÂY"
+          "hv": "WE-ơv-yơ BIN ol ĐÂY",
+          "h0": "WER həv yə bə-NAAL DAY"
         }
       ],
       "tip": "Nghe chắc 2–3 từ nhấn của mỗi câu trước, rồi dùng ngữ pháp lấp phần nhẹ ở giữa.",
@@ -118,19 +121,22 @@
           "w": "*Cats* *eat* *mice*",
           "h": "KÆT-SEEʔ MAɪS",
           "say": "Cats eat mice.",
-          "hv": "KETS IT MAIS"
+          "hv": "KETS IT MAIS",
+          "h0": "KÆT-SEEʔ MAɪS"
         },
         {
           "w": "The *cats* will *eat* the *mice*",
           "h": "ðə KÆTS wə-LEEʔ ðə MAɪS",
           "say": "The cats will eat the mice.",
-          "hv": "đơ KETS-ơl IT-đơ MAIS"
+          "hv": "đơ KETS-ơl IT-đơ MAIS",
+          "h0": "ðə KÆTS wə-LEEʔ ðə MAɪS"
         },
         {
           "w": "The *cats* must have *eat*en the *mice*",
           "h": "ðə KÆTS Mʌ-stə-VEE-tən ðə MAɪS",
           "say": "The cats must have eaten the mice.",
-          "hv": "đơ KETS-mơs-tơv I-tơn-đơ MAIS"
+          "hv": "đơ KETS-mơs-tơv I-tơn-đơ MAIS",
+          "h0": "ðə KÆTS Mʌ-stə-VEE-tən ðə MAɪS"
         }
       ],
       "tip": "Vỗ tay 3 nhịp cho cả 3 câu. Câu dài hơn mà vẫn 3 nhịp. Đếm nhịp giúp phát hiện từ yếu bị thiếu khi chép chính tả."
@@ -150,25 +156,29 @@
           "w": "I *love* chocolate",
           "h": "aɪ LʌV CHAA-klət",
           "say": "I LOVE chocolate.",
-          "hv": "ai LÂV chóc-lợt"
+          "hv": "ai LÂV chóc-lợt",
+          "h0": "aɪ LʌV CHAA-klət"
         },
         {
           "w": "I love *chocolate*",
           "h": "aɪ LʌV CHAA-klət",
           "say": "I love CHOCOLATE.",
-          "hv": "ai lâv CHÓC-lợt"
+          "hv": "ai lâv CHÓC-lợt",
+          "h0": "aɪ LʌV CHAA-klət"
         },
         {
           "w": "I didn't say *he* stole it",
-          "h": "aɪ DI-dənʔ SAY-yi STOH-lɪt | aɪ SED shi STOH-lɪt",
+          "h": "aɪ DI-dənʔ SAY HEE STOH-lɪt | aɪ SED SHEE STOH-lɪt",
           "say": "I didn't say HE stole it, I said SHE stole it.",
-          "hv": "ai ĐI-đn sêi HI STÂUL-lit"
+          "hv": "ai ĐI-đn sêi HI STÂUL-lit",
+          "h0": "aɪ DI-dənʔ SAY-yi STOH-lɪt | aɪ SED shi STOH-lɪt"
         },
         {
-          "w": "I *do* like your haircut",
-          "h": "aɪ də LAɪK yər NOO HER-kʌt",
+          "w": "I *do* like your new haircut",
+          "h": "aɪ DOO LAɪK yər NOO HER-kʌt",
           "say": "I DO like your new haircut!",
-          "hv": "ai ĐU lai-kyơ HE-cơt"
+          "hv": "ai ĐU lai-kyơ HE-cơt",
+          "h0": "aɪ də LAɪK yər NOO HER-kʌt"
         }
       ]
     },
@@ -192,7 +202,8 @@
           "say": "I need a book.",
           "strong_vi": "ây, en",
           "weak_vi": "ơ, ơn",
-          "h": "aɪ NEE-də BʊK"
+          "h": "aɪ NEE-də BʊK",
+          "h0": "aɪ NEE-də BʊK"
         },
         {
           "word": "the",
@@ -201,7 +212,8 @@
           "say": "Open the window.",
           "strong_vi": "đi",
           "weak_vi": "đơ (trước nguyên âm: đi)",
-          "h": "OH-pən ðə WIN-do"
+          "h": "OH-pən ðə WIN-do",
+          "h0": "OH-pən ðə WIN-do"
         },
         {
           "word": "and",
@@ -210,7 +222,8 @@
           "say": "I like bread and butter.",
           "strong_vi": "end",
           "weak_vi": "ơn, n",
-          "h": "aɪ LAɪK BRE-dən Bʌ-ɾər"
+          "h": "aɪ LAɪK BRE-dən Bʌ-ɾər",
+          "h0": "aɪ LAɪK BRE-dən Bʌ-ɾər"
         },
         {
           "word": "but",
@@ -219,7 +232,8 @@
           "say": "I tried, but I failed.",
           "strong_vi": "bât",
           "weak_vi": "bơt",
-          "h": "aɪ TRAɪD | bə-ɾaɪ FAYLD"
+          "h": "aɪ TRAɪD | bə-ɾaɪ FAYLD",
+          "h0": "aɪ TRAɪD | bə-ɾaɪ FAYLD"
         },
         {
           "word": "or",
@@ -228,7 +242,8 @@
           "say": "Tea or coffee?",
           "strong_vi": "or",
           "weak_vi": "ơ",
-          "h": "TEE-yər KAA-fi"
+          "h": "TEE-yər KAA-fi",
+          "h0": "TEE-yər KAA-fi"
         },
         {
           "word": "as",
@@ -238,7 +253,8 @@
           "mine": true,
           "strong_vi": "ez",
           "weak_vi": "ơz",
-          "h": "aɪ DOHNʔ WAA-kəz FÆS-tə-zhə"
+          "h": "aɪ DOHNʔ WAA-kəz FÆS-tə-zhə",
+          "h0": "aɪ DOHNʔ WAA-kəz FÆS-tə-zhə"
         },
         {
           "word": "than",
@@ -247,7 +263,8 @@
           "say": "She is taller than me.",
           "strong_vi": "đen",
           "weak_vi": "đơn",
-          "h": "shi-yɪz TAA-lər ðən mi"
+          "h": "shi-yɪz TAA-lər ðən mi",
+          "h0": "shi-yɪz TAA-lər ðən mi"
         },
         {
           "word": "that (liên từ)",
@@ -256,7 +273,8 @@
           "say": "I think that he knows.",
           "strong_vi": "đet",
           "weak_vi": "đơt",
-          "h": "aɪ θIŋK ðə-ɾi NOHZ"
+          "h": "aɪ θIŋK ðə-ɾi NOHZ",
+          "h0": "aɪ θIŋK ðə-ɾi NOHZ"
         },
         {
           "word": "at",
@@ -265,7 +283,8 @@
           "say": "Look at me.",
           "strong_vi": "et",
           "weak_vi": "ơt",
-          "h": "Lʊ-kəʔ-mi"
+          "h": "Lʊ-kəʔ-mi",
+          "h0": "Lʊ-kəʔ-mi"
         },
         {
           "word": "for",
@@ -274,7 +293,8 @@
           "say": "Wait for me.",
           "strong_vi": "for",
           "weak_vi": "fơ",
-          "h": "WAYʔ fər-mi"
+          "h": "WAYʔ fər-mi",
+          "h0": "WAYʔ fər-mi"
         },
         {
           "word": "from",
@@ -283,7 +303,8 @@
           "say": "He came from home.",
           "strong_vi": "frâm",
           "weak_vi": "frơm",
-          "h": "hi KAYM frəm HOHM"
+          "h": "hi KAYM frəm HOHM",
+          "h0": "hi KAYM frəm HOHM"
         },
         {
           "word": "of",
@@ -293,7 +314,8 @@
           "mine": true,
           "strong_vi": "âv",
           "weak_vi": "ơv, ơ",
-          "h": "wə-jə LAɪ-kə Kʌ-pə TEE"
+          "h": "wə-jə LAɪ-kə Kʌ-pə TEE",
+          "h0": "wə-jə LAɪ-kə Kʌ-pə TEE"
         },
         {
           "word": "to",
@@ -303,7 +325,8 @@
           "mine": true,
           "strong_vi": "tu",
           "weak_vi": "tơ",
-          "h": "aɪ WAA-nə GOH HOHM"
+          "h": "aɪ WAA-nə GOH HOHM",
+          "h0": "aɪ WAA-nə GOH HOHM"
         },
         {
           "word": "some",
@@ -312,7 +335,8 @@
           "say": "Give me some water.",
           "strong_vi": "sâm",
           "weak_vi": "sơm",
-          "h": "GI-mi səm WAA-ɾər"
+          "h": "GI-mi səm WAA-ɾər",
+          "h0": "GI-mi səm WAA-ɾər"
         },
         {
           "word": "just",
@@ -322,7 +346,8 @@
           "mine": true,
           "strong_vi": "châst",
           "weak_vi": "chơs",
-          "h": "maɪ FAA-ðər JʌS hə-zə Kʌ-pə KAA-fi"
+          "h": "maɪ FAA-ðər JʌS hə-zə Kʌ-pə KAA-fi",
+          "h0": "maɪ FAA-ðər JʌS hə-zə Kʌ-pə KAA-fi"
         },
         {
           "word": "are",
@@ -332,7 +357,8 @@
           "mine": true,
           "strong_vi": "ar",
           "weak_vi": "ơ",
-          "h": "Wʌ-ɾər-yə TAY-kɪŋ fər-yər θROHT"
+          "h": "Wʌ-ɾər-yə TAY-kɪŋ fər-yər θROHT",
+          "h0": "Wʌ-ɾər-yə TAY-kɪŋ fər-yər θROHT"
         },
         {
           "word": "was",
@@ -341,7 +367,8 @@
           "say": "He was here.",
           "strong_vi": "wâz",
           "weak_vi": "wơz",
-          "h": "hi wəz HIR"
+          "h": "hi wəz HIR",
+          "h0": "hi wəz HIR"
         },
         {
           "word": "were",
@@ -350,7 +377,8 @@
           "say": "They were late.",
           "strong_vi": "wơ",
           "weak_vi": "wơ (rất ngắn)",
-          "h": "ðey wər LAYT"
+          "h": "ðey wər LAYT",
+          "h0": "ðey wər LAYT"
         },
         {
           "word": "been",
@@ -359,7 +387,8 @@
           "say": "I've been there.",
           "strong_vi": "bin",
           "weak_vi": "bịn",
-          "h": "aɪv bən ðER"
+          "h": "aɪv bən ðER",
+          "h0": "aɪv bən ðER"
         },
         {
           "word": "can",
@@ -368,7 +397,8 @@
           "say": "I can do it.",
           "strong_vi": "ken",
           "weak_vi": "cơn",
-          "h": "aɪ kən du-wɪt"
+          "h": "aɪ kən du-wɪt",
+          "h0": "aɪ kən du-wɪt"
         },
         {
           "word": "could",
@@ -377,7 +407,8 @@
           "say": "Could you help me?",
           "strong_vi": "cud",
           "weak_vi": "cơd",
-          "h": "kə-jə HELP mi"
+          "h": "kə-jə HELP mi",
+          "h0": "kə-jə HELP mi"
         },
         {
           "word": "should",
@@ -386,7 +417,8 @@
           "say": "You should ask.",
           "strong_vi": "shud",
           "weak_vi": "shơd",
-          "h": "yə shə-DÆSK"
+          "h": "yə shə-DÆSK",
+          "h0": "yə shə-DÆSK"
         },
         {
           "word": "would",
@@ -395,7 +427,8 @@
           "say": "Would you like some?",
           "strong_vi": "wud",
           "weak_vi": "wơd, ơd",
-          "h": "wə-jə LAɪK SʌM"
+          "h": "wə-jə LAɪK SʌM",
+          "h0": "wə-jə LAɪK SʌM"
         },
         {
           "word": "must",
@@ -404,7 +437,8 @@
           "say": "You must try it.",
           "strong_vi": "mâst",
           "weak_vi": "mơs",
-          "h": "yə məs TRAɪ-yɪt"
+          "h": "yə məs TRAɪ-yɪt",
+          "h0": "yə məs TRAɪ-yɪt"
         },
         {
           "word": "do",
@@ -413,7 +447,8 @@
           "say": "What do you think?",
           "strong_vi": "đu",
           "weak_vi": "đơ",
-          "h": "Wʌʔ də yə θIŋK"
+          "h": "Wʌʔ də yə θIŋK",
+          "h0": "Wʌʔ də yə θIŋK"
         },
         {
           "word": "does",
@@ -423,7 +458,8 @@
           "mine": true,
           "strong_vi": "đâz",
           "weak_vi": "đơz",
-          "h": "də-zɪʔ HERT"
+          "h": "də-zɪʔ HERT",
+          "h0": "də-zɪʔ HERT"
         },
         {
           "word": "have (trợ động từ)",
@@ -432,7 +468,8 @@
           "say": "I have seen it.",
           "strong_vi": "hev",
           "weak_vi": "ơv, v",
-          "h": "aɪ həv SEE-nɪt"
+          "h": "aɪ həv SEE-nɪt",
+          "h0": "aɪ həv SEE-nɪt"
         },
         {
           "word": "has",
@@ -441,7 +478,8 @@
           "say": "She has finished.",
           "strong_vi": "hez",
           "weak_vi": "ơz, z",
-          "h": "shi həz FI-nɪsht"
+          "h": "shi həz FI-nɪsht",
+          "h0": "shi həz FI-nɪsht"
         },
         {
           "word": "had",
@@ -450,7 +488,8 @@
           "say": "They had left.",
           "strong_vi": "hed",
           "weak_vi": "ơd, d",
-          "h": "ðey həd LEFT"
+          "h": "ðey həd LEFT",
+          "h0": "ðey həd LEFT"
         },
         {
           "word": "will",
@@ -460,7 +499,8 @@
           "mine": true,
           "strong_vi": "wiu",
           "weak_vi": "ơl, l",
-          "h": "ɪʔ wəl RAYN"
+          "h": "ɪʔ wəl RAYN",
+          "h0": "ɪʔ wəl RAYN"
         },
         {
           "word": "he",
@@ -469,7 +509,8 @@
           "say": "Did he call?",
           "strong_vi": "hi",
           "weak_vi": "i",
-          "h": "dɪ-di KAAL"
+          "h": "dɪ-di KAAL",
+          "h0": "dɪ-di KAAL"
         },
         {
           "word": "him",
@@ -478,7 +519,8 @@
           "say": "Tell him I said hi.",
           "strong_vi": "him",
           "weak_vi": "im",
-          "h": "TE-lɪ-maɪ SED HAɪ"
+          "h": "TE-lɪ-maɪ SED HAɪ",
+          "h0": "TE-lɪ-maɪ SED HAɪ"
         },
         {
           "word": "her",
@@ -487,7 +529,8 @@
           "say": "Ask her.",
           "strong_vi": "hơ",
           "weak_vi": "ơ",
-          "h": "ÆS-kər"
+          "h": "ÆS-kər",
+          "h0": "ÆS-kər"
         },
         {
           "word": "his",
@@ -496,7 +539,8 @@
           "say": "It's his car.",
           "strong_vi": "hiz",
           "weak_vi": "iz",
-          "h": "ɪt-sɪz KAR"
+          "h": "ɪt-sɪz KAR",
+          "h0": "ɪt-sɪz KAR"
         },
         {
           "word": "us",
@@ -506,7 +550,8 @@
           "mine": true,
           "strong_vi": "âs",
           "weak_vi": "ơs",
-          "h": "ɪʔ HELP-səs rɪ-MEM-bər"
+          "h": "ɪʔ HELP-səs rɪ-MEM-bər",
+          "h0": "ɪʔ HELP-səs rɪ-MEM-bər"
         },
         {
           "word": "them",
@@ -515,7 +560,8 @@
           "say": "Tell them now.",
           "strong_vi": "đem",
           "weak_vi": "đơm, ơm",
-          "h": "TE-ləm NOW"
+          "h": "TE-ləm NOW",
+          "h0": "TE-ləm NOW"
         },
         {
           "word": "you",
@@ -524,7 +570,8 @@
           "say": "See you later.",
           "strong_vi": "yu",
           "weak_vi": "yơ",
-          "h": "SEE yə LAY-ɾər"
+          "h": "SEE yə LAY-ɾər",
+          "h0": "SEE yə LAY-ɾər"
         },
         {
           "word": "your",
@@ -534,7 +581,8 @@
           "mine": true,
           "strong_vi": "yor",
           "weak_vi": "yơ",
-          "h": "ər yə TAY-kɪŋ-E-ni-θɪŋ fər-yər KOHLD"
+          "h": "ər yə TAY-kɪŋ-E-ni-θɪŋ fər-yər KOHLD",
+          "h0": "ər yə TAY-kɪŋ-E-ni-θɪŋ fər-yər KOHLD"
         },
         {
           "word": "our (bổ sung)",
@@ -544,91 +592,128 @@
           "mine": true,
           "strong_vi": "ao-ơ",
           "weak_vi": "ar",
-          "h": "tə-DAY wi həd Kʊ-kiz wɪ-ðar LʌNCH"
+          "h": "tə-DAY wi həd Kʊ-kiz wɪ-ðar LʌNCH",
+          "h0": "tə-DAY wi həd Kʊ-kiz wɪ-ðar LʌNCH"
         },
         {
           "word": "am",
           "strong": "ÆM",
           "weak": "əm, m",
           "say": "Am I late for the meeting?",
-          "h": "ə-maɪ LAYʔ fər ðə MEE-ɾɪŋ"
+          "h": "ə-maɪ LAYʔ fər ðə MEE-ɾɪŋ",
+          "strong_vi": "em",
+          "weak_vi": "ơm, m",
+          "h0": "ə-maɪ LAYʔ fər ðə MEE-ɾɪŋ"
         },
         {
           "word": "there",
           "strong": "ðER",
           "weak": "ðər",
           "say": "There are two messages for you.",
-          "h": "ðE-rər TOO ME-sɪ-jɪz fər-yə"
+          "h": "ðE-rər TOO ME-sɪ-jɪz fər-yə",
+          "strong_vi": "đe",
+          "weak_vi": "đơ",
+          "h0": "ðE-rər TOO ME-sɪ-jɪz fər-yə"
         },
         {
           "word": "be",
           "strong": "BEE",
           "weak": "bi",
           "say": "It will be fine tomorrow.",
-          "h": "ɪʔ wəl bi FAɪN tə-MAW-ro"
+          "h": "ɪʔ wəl bi FAɪN tə-MAW-ro",
+          "strong_vi": "bi",
+          "weak_vi": "bi (ngắn)",
+          "h0": "ɪʔ wəl bi FAɪN tə-MAW-ro"
         },
         {
           "word": "shall",
           "strong": "SHÆL",
           "weak": "shəl",
           "say": "We shall see what happens.",
-          "h": "wi shəl SEE Wʌʔ HÆ-pənz"
+          "h": "wi shəl SEE Wʌʔ HÆ-pənz",
+          "strong_vi": "shel",
+          "weak_vi": "shơl",
+          "h0": "wi shəl SEE Wʌʔ HÆ-pənz"
         },
         {
           "word": "she",
           "strong": "SHEE",
           "weak": "shi",
           "say": "Did she call you back?",
-          "h": "dɪd shi KAAL yə BÆK"
+          "h": "dɪd shi KAAL yə BÆK",
+          "strong_vi": "shi",
+          "weak_vi": "shi (ngắn)",
+          "h0": "dɪd shi KAAL yə BÆK"
         },
         {
           "word": "we",
           "strong": "WEE",
           "weak": "wi",
           "say": "We can leave whenever you're ready.",
-          "h": "wi kən LEEV we-NE-vər yər RE-di"
+          "h": "wi kən LEEV we-NE-vər yər RE-di",
+          "strong_vi": "wi",
+          "weak_vi": "wi (ngắn)",
+          "h0": "wi kən LEEV we-NE-vər yər RE-di"
         },
         {
           "word": "me",
           "strong": "MEE",
           "weak": "mi",
           "say": "Give me a second to check.",
-          "h": "GI-mi-yə SE-kən tə CHEK"
+          "h": "GI-mi-yə SE-kən tə CHEK",
+          "strong_vi": "mi",
+          "weak_vi": "mi (ngắn)",
+          "h0": "GI-mi-yə SE-kən tə CHEK"
         },
         {
           "word": "my",
           "strong": "MAɪ",
           "weak": "mə, maɪ",
           "say": "My friend lives near the station.",
-          "h": "maɪ FREN LIVZ NIR ðə STAY-shən"
+          "h": "maɪ FREN LIVZ NIR ðə STAY-shən",
+          "strong_vi": "mai",
+          "weak_vi": "mơ, mai",
+          "h0": "maɪ FREN LIVZ NIR ðə STAY-shən"
         },
         {
           "word": "their",
           "strong": "ðER",
           "weak": "ðər",
           "say": "They parked their car outside.",
-          "h": "ðey PARK ðər KAA-rowt-SAɪD"
+          "h": "ðey PARK ðər KAA-rowt-SAɪD",
+          "strong_vi": "đe",
+          "weak_vi": "đơ",
+          "h0": "ðey PARK ðər KAA-rowt-SAɪD"
         },
         {
           "word": "who",
           "strong": "HOO",
           "weak": "hu",
           "say": "Who is waiting at the door?",
-          "h": "HOO-wɪz WAY-ɾɪŋ-əʔ ðə DOR"
+          "h": "HOO-wɪz WAY-ɾɪŋ-əʔ ðə DOR",
+          "strong_vi": "hu",
+          "weak_vi": "hu (ngắn)",
+          "h0": "HOO-wɪz WAY-ɾɪŋ-əʔ ðə DOR"
         },
         {
           "word": "because",
           "strong": "bɪ-KAWZ",
           "weak": "bɪ-kəz, kəz",
           "say": "I stayed home because it rained.",
-          "h": "aɪ STAYD HOHM bɪ-kə-zɪʔ RAYND"
+          "h": "aɪ STAYD HOHM bɪ-kə-zɪʔ RAYND",
+          "strong_vi": "bi-côz",
+          "weak_vi": "bi-cơz, cơz",
+          "h0": "aɪ STAYD HOHM bɪ-kə-zɪʔ RAYND"
         },
         {
           "word": "if",
           "strong": "IF",
           "weak": "əf",
           "say": "Let me know if you're free.",
-          "h": "LE-mi NO-wəf-yər FREE"
+          "h": "LE-mi NO-wəf-yər FREE",
+          "strong_vi": "if",
+          "weak_vi": "ơf",
+          "h0": "LE-mi NO-wəf-yər FREE"
         }
       ],
       "tip": "Vỗ tay đếm nhịp; thiếu nhịp yếu nghĩa là có từ yếu bị nén. Riêng “have to” (= phải) đọc mạnh “HÁP-tơ”, và “that” chỉ định (that man) luôn mạnh.",
@@ -688,25 +773,29 @@
           "w": "What are you looking *for*",
           "h": "Wʌ-ɾər-yə Lʊ-kɪŋ FOR",
           "say": "What are you looking for?",
-          "hv": "WA-đơ-yơ LÚ-king FOR"
+          "hv": "WA-đơ-yơ LÚ-king FOR",
+          "h0": "Wʌ-ɾər-yə Lʊ-kɪŋ FOR"
         },
         {
           "w": "Yes, I *can*",
           "h": "YES | aɪ KÆN",
           "say": "Yes, I can.",
-          "hv": "YES ai KEN"
+          "hv": "YES ai KEN",
+          "h0": "YES | aɪ KÆN"
         },
         {
           "w": "Where are you *from*",
           "h": "WE-rər-yə FRʌM",
           "say": "Where are you from?",
-          "hv": "WE-rơ-yơ FRÂM"
+          "hv": "WE-rơ-yơ FRÂM",
+          "h0": "WE-rər-yə FRʌM"
         },
         {
           "w": "It's *for* you, not for her",
-          "h": "ɪts fər-yə | NAAʔ fə-rər",
+          "h": "ɪts FOR-yə | NAAʔ fə-rər",
           "say": "It's FOR you, not for her.",
-          "hv": "its FOR yu, nat fơ hơ"
+          "hv": "its FOR yu, nat fơ hơ",
+          "h0": "ɪts fər-yə | NAAʔ fə-rər"
         }
       ],
       "tip": "Cuối câu mà nghe một từ ngắn nhưng rõ (for, from, to, at, of, can) thì đó là từ chức năng đọc mạnh, đừng bỏ."
@@ -728,28 +817,32 @@
           "h": "TE-lɪ-maɪ SED HAɪ",
           "say": "Tell him I said hi.",
           "slow": "tell him",
-          "hv": "TE-lim"
+          "hv": "TE-lim",
+          "h0": "TE-lɪ-maɪ SED HAɪ"
         },
         {
           "w": "Give [h]er",
           "h": "GI-vər ðə BʊK",
           "say": "Give her the book.",
           "slow": "give her",
-          "hv": "GI-vơ"
+          "hv": "GI-vơ",
+          "h0": "GI-vər ðə BʊK"
         },
         {
           "w": "care of [h]is car",
           "h": "hi TAYKS GʊD KE-rə-vɪz KAR",
           "say": "He takes good care of his car.",
           "slow": "care of his car",
-          "hv": "CE-ơ-vịz CAR"
+          "hv": "CE-ơ-vịz CAR",
+          "h0": "hi TAYKS GʊD KE-rə-vɪz KAR"
         },
         {
           "w": "Did [h]e call",
           "h": "dɪ-di KAAL",
           "say": "Did he call?",
           "slow": "did he call",
-          "hv": "ĐI-đi CÔL"
+          "hv": "ĐI-đi CÔL",
+          "h0": "dɪ-di KAAL"
         }
       ],
       "tip": "Câu thiếu tân ngữ hoặc sở hữu thì thử chèn him, his, her vào chỗ “im / iz / ơ”.",
@@ -785,21 +878,24 @@
           "h": "wə-jə LAɪ-kə Kʌ-pə TEE",
           "say": "Would you like a cup of tea?",
           "slow": "a cup of tea",
-          "hv": "ơ CÁP-pơ TI"
+          "hv": "ơ CÁP-pơ TI",
+          "h0": "wə-jə LAɪ-kə Kʌ-pə TEE"
         },
         {
           "w": "a piece [of] cake",
           "h": "ɪt-sə PEE-səv KAYK",
           "say": "It's a piece of cake.",
           "slow": "a piece of cake",
-          "hv": "ơ PI-xơ KÊIK"
+          "hv": "ơ PI-xơ KÊIK",
+          "h0": "ɪt-sə PEE-səv KAYK"
         },
         {
           "w": "all [of]‿us",
           "h": "maɪ Mʌ-ðər PÆK-sə LʌNCH fə-RAA-lə-vəs",
           "say": "My mother packs a lunch for all of us.",
           "slow": "all of us",
-          "hv": "O-lơ-vơs"
+          "hv": "O-lơ-vơs",
+          "h0": "maɪ Mʌ-ðər PÆK-sə LʌNCH fə-RAA-lə-vəs"
         }
       ],
       "tip": "Nghe “…pơ / …xơ / …đơ” giữa hai danh từ, hoặc sau a lot, a cup, a piece, kind, out thì thử of.",
@@ -832,21 +928,24 @@
           "h": "ɪts JʌS-chə ən mi",
           "say": "It's just you and me.",
           "slow": "you and me",
-          "hv": "YU-ơn-MI"
+          "hv": "YU-ơn-MI",
+          "h0": "ɪts JʌS-chə ən mi"
         },
         {
           "w": "bread [and] butter",
           "h": "aɪ LAɪK BRE-dən Bʌ-ɾər",
           "say": "I like bread and butter.",
           "slow": "bread and butter",
-          "hv": "BRED-n BƠ-đơ"
+          "hv": "BRED-n BƠ-đơ",
+          "h0": "aɪ LAɪK BRE-dən Bʌ-ɾər"
         },
         {
           "w": "salt [and] pepper",
           "h": "PÆS ðə SAAL-tən PE-pər | PLEEZ",
           "say": "Pass the salt and pepper, please.",
           "slow": "salt and pepper",
-          "hv": "SOLT-n PE-pơ"
+          "hv": "SOLT-n PE-pơ",
+          "h0": "PÆS ðə SAAL-tən PE-pər | PLEEZ"
         }
       ],
       "tip": "Nghe một tiếng “n” lơ lửng giữa hai danh từ thì đó là and.",
@@ -872,28 +971,32 @@
           "h": "ɪt-sɪn ðə BAAKS",
           "say": "It's in the box.",
           "slow": "in the box",
-          "hv": "in-nơ BOX"
+          "hv": "in-nơ BOX",
+          "h0": "ɪt-sɪn ðə BAAKS"
         },
         {
           "w": "all [the] time",
           "h": "aɪ SEE-yɪ-MAAL ðə TAɪM",
           "say": "I see him all the time.",
           "slow": "all the time",
-          "hv": "AL-lơ TAIM"
+          "hv": "AL-lơ TAIM",
+          "h0": "aɪ SEE-yɪ-MAAL ðə TAɪM"
         },
         {
           "w": "at [the] door",
           "h": "SʌM-wʌ-nɪ-zəʔ ðə DOR",
           "say": "Someone is at the door.",
           "slow": "at the door",
-          "hv": "ét-đơ ĐOR"
+          "hv": "ét-đơ ĐOR",
+          "h0": "SʌM-wʌ-nɪ-zəʔ ðə DOR"
         },
         {
           "w": "get [them]",
           "h": "GO-wən GE-ɾəm",
           "say": "Go and get them.",
           "slow": "get them",
-          "hv": "GHÉ-đơm"
+          "hv": "GHÉ-đơm",
+          "h0": "GO-wən GE-ɾəm"
         }
       ],
       "tip": "Nghe “nơ / lơ / đơ” nhẹ sau in, on, all, at thì thử the. Nghe “ơm” sau động từ thì thử them.",
@@ -932,13 +1035,15 @@
           "w": "I [can] go",
           "h": "aɪ kən GOH tə-MAW-ro",
           "say": "I can go tomorrow.",
-          "hv": "ai cơn GÂU"
+          "hv": "ai cơn GÂU",
+          "h0": "aɪ kən GOH tə-MAW-ro"
         },
         {
           "w": "I [can't] go",
           "h": "aɪ KÆNʔ GOH tə-MAW-ro",
           "say": "I can't go tomorrow.",
-          "hv": "ai KÉT GÂU"
+          "hv": "ai KÉT GÂU",
+          "h0": "aɪ KÆNʔ GOH tə-MAW-ro"
         }
       ],
       "pairs": [
@@ -995,31 +1100,31 @@
           "w": "takes good [care of his] car",
           "say": "Yes, he takes good care of his car.",
           "h": "YES | hi TAYKS GʊD KE-rə-vɪz KAR",
-          "hv": "YES | hi TAYKS GʊD KE-rə-vɪz KAR"
+          "h0": "YES | hi TAYKS GʊD KE-rə-vɪz KAR"
         },
         {
           "w": "got [out of his] car",
           "say": "He got out of his car.",
           "h": "hi GAA-ɾOW-ɾə-vɪz KAR",
-          "hv": "hi GAA-ɾOW-ɾə-vɪz KAR"
+          "h0": "hi GAA-ɾOW-ɾə-vɪz KAR"
         },
         {
           "w": "I [should have] taken a cab",
           "say": "I should have taken a cab!",
           "h": "aɪ SHʊ-ɾəv TAY-kə-nə KÆB",
-          "hv": "aɪ SHʊ-ɾəv TAY-kə-nə KÆB"
+          "h0": "aɪ SHʊ-ɾəv TAY-kə-nə KÆB"
         },
         {
           "w": "I'll [tell them] about it",
           "say": "I'll tell them about it.",
           "h": "aɪl TE-lə-mə-BOW-ɾɪt",
-          "hv": "aɪl TE-lə-mə-BOW-ɾɪt"
+          "h0": "aɪl TE-lə-mə-BOW-ɾɪt"
         },
         {
           "w": "a [do-it-yourself] kit",
           "say": "A do-it-yourself kit.",
           "h": "ə DOO-wɪ-chʊr-SELF KIT",
-          "hv": "ə DOO-wɪ-chʊr-SELF KIT"
+          "h0": "ə DOO-wɪ-chʊr-SELF KIT"
         }
       ],
       "tip": "Mở sang Tab 2 (15 Họ mẫu nối âm) để luyện đủ 75 câu mẫu + YouGlish, và luyện audio người thật trong typing-app (PF01–PF15).",
@@ -1047,25 +1152,29 @@
           "h": "aɪl KAAL yə LAY-ɾər",
           "say": "I'll call you later.",
           "slow": "I will call you",
-          "hv": "ao CÔ-lyu"
+          "hv": "ao CÔ-lyu",
+          "h0": "aɪl KAAL yə LAY-ɾər"
         },
         {
           "w": "[We're] ready",
           "h": "wɪ-RE-di tə GOH",
           "say": "We're ready to go.",
-          "hv": "wia RE-đi"
+          "hv": "wia RE-đi",
+          "h0": "wɪ-RE-di tə GOH"
         },
         {
           "w": "[I've] seen it",
           "h": "aɪv SEE-nɪʔ bɪ-FOR",
           "say": "I've seen it before.",
-          "hv": "aiv SIN-it"
+          "hv": "aiv SIN-it",
+          "h0": "aɪv SEE-nɪʔ bɪ-FOR"
         },
         {
           "w": "[Let's] go",
           "h": "lets GOH tə ðə BEECH",
           "say": "Let's go to the beach.",
-          "hv": "LETS GÂU"
+          "hv": "LETS GÂU",
+          "h0": "lets GOH tə ðə BEECH"
         }
       ],
       "tip": "Đại từ đứng trước một động từ nguyên mẫu thì thường có 'll hoặc 'd bị nuốt ở giữa. Kiểm tra bằng ngữ pháp.",
@@ -1108,25 +1217,29 @@
           "w": "He['s] working",
           "h": "hiz WER-kɪŋ NOW",
           "say": "He's working now.",
-          "hv": "hiz WỚC-king"
+          "hv": "hiz WỚC-king",
+          "h0": "hiz WER-kɪŋ NOW"
         },
         {
           "w": "He['s] worked hard",
           "h": "hiz WERK HAR-DAAL DAY",
           "say": "He's worked hard all day.",
-          "hv": "hiz WỚCT HARD"
+          "hv": "hiz WỚCT HARD",
+          "h0": "hiz WERK HAR-DAAL DAY"
         },
         {
           "w": "I['d] go",
           "h": "aɪd GO-wə-faɪ KʊD",
           "say": "I'd go if I could.",
-          "hv": "aid GÂU"
+          "hv": "aid GÂU",
+          "h0": "aɪd GO-wə-faɪ KʊD"
         },
         {
           "w": "You['d] better not",
           "h": "yəd BE-ɾər NAAʔ DRAɪV ðEN",
           "say": "You'd better not drive then!",
-          "hv": "yud BE-đơ NÁT"
+          "hv": "yud BE-đơ NÁT",
+          "h0": "yəd BE-ɾər NAAʔ DRAɪV ðEN"
         }
       ],
       "pairs": [
@@ -1198,25 +1311,29 @@
           "w": "I don'[t] know",
           "h": "aɪ DOHNʔ NOH",
           "say": "I don't know.",
-          "hv": "ai ĐÔN NÂU"
+          "hv": "ai ĐÔN NÂU",
+          "h0": "aɪ DOHNʔ NOH"
         },
         {
           "w": "I didn'[t] see it",
           "h": "aɪ DI-dənʔ SEE-yɪt",
           "say": "I didn't see it.",
-          "hv": "ai ĐI-đn SI-it"
+          "hv": "ai ĐI-đn SI-it",
+          "h0": "aɪ DI-dənʔ SEE-yɪt"
         },
         {
           "w": "Isn'[t] she coming",
           "h": "I-zənʔ shi Kʌ-mɪŋ",
           "say": "Isn't she coming?",
-          "hv": "IZ-ơn shi CÂM-ming"
+          "hv": "IZ-ơn shi CÂM-ming",
+          "h0": "I-zənʔ shi Kʌ-mɪŋ"
         },
         {
           "w": "I won'[t] go",
           "h": "aɪ WOHNʔ GOH",
           "say": "I won't go.",
-          "hv": "ai WÔN GÂU"
+          "hv": "ai WÔN GÂU",
+          "h0": "aɪ WOHNʔ GOH"
         }
       ],
       "tip": "won't có “ô” tròn môi, want có “a” mở to.",
@@ -1238,25 +1355,29 @@
           "w": "I should['ve] told you",
           "h": "aɪ SHʊ-ɾəv TOHL-jə ER-li-ər",
           "say": "I should've told you earlier.",
-          "hv": "ai SHU-đơ TÂUL-yơ"
+          "hv": "ai SHU-đơ TÂUL-yơ",
+          "h0": "aɪ SHʊ-ɾəv TOHL-jə ER-li-ər"
         },
         {
           "w": "You could['ve] called",
           "h": "yə Kʊ-ɾəv KAAL mi",
           "say": "You could've called me.",
-          "hv": "yơ CU-đơv CÔLD"
+          "hv": "yơ CU-đơv CÔLD",
+          "h0": "yə Kʊ-ɾəv KAAL mi"
         },
         {
           "w": "We would['ve] won",
           "h": "wi Wʊ-ɾəv WʌN",
           "say": "We would've won.",
-          "hv": "wi WU-đơ WÂN"
+          "hv": "wi WU-đơ WÂN",
+          "h0": "wi Wʊ-ɾəv WʌN"
         },
         {
           "w": "They must['ve] left",
           "h": "ðey Mʌ-stəv LEF-tal-RE-di",
           "say": "They must've left already.",
-          "hv": "đêi MƠS-tơv LEFT"
+          "hv": "đêi MƠS-tơv LEFT",
+          "h0": "ðey Mʌ-stəv LEF-tal-RE-di"
         }
       ],
       "tip": "Nghe modal + “ơ” + động từ V3 thì chắc chắn là have.",
@@ -1279,31 +1400,36 @@
           "w": "I'm [going to] call you",
           "h": "aɪm GAA-nə KAAL yə tə-NAɪT",
           "say": "I'm gonna call you tonight.",
-          "hv": "aim GƠ-nơ CÔ-lyu"
+          "hv": "aim GƠ-nơ CÔ-lyu",
+          "h0": "aɪm GAA-nə KAAL yə tə-NAɪT"
         },
         {
           "w": "I [want to] go home",
           "h": "aɪ WAA-nə GOH HOHM",
           "say": "I wanna go home.",
-          "hv": "ai WA-nơ GÂU HÂUM"
+          "hv": "ai WA-nơ GÂU HÂUM",
+          "h0": "aɪ WAA-nə GOH HOHM"
         },
         {
           "w": "I [have to] go",
           "h": "aɪ HÆF-tə GOH NOW",
           "say": "I have to go now.",
-          "hv": "ai HÁP-tơ GÂU"
+          "hv": "ai HÁP-tơ GÂU",
+          "h0": "aɪ HÆF-tə GOH NOW"
         },
         {
           "w": "[Let me] see",
           "h": "LE-mi SEE",
           "say": "Let me see.",
-          "hv": "LE-mi SI"
+          "hv": "LE-mi SI",
+          "h0": "LE-mi SEE"
         },
         {
           "w": "[What do you] want",
           "h": "Wʌʔ də yə WAANT",
           "say": "What do you want?",
-          "hv": "WA-đơ-yơ WANT"
+          "hv": "WA-đơ-yơ WANT",
+          "h0": "Wʌʔ də yə WAANT"
         }
       ],
       "yg": [
@@ -1330,28 +1456,32 @@
           "h": "wi LAɪ-Nʌ-pəʔ ðə DOR",
           "say": "We line up at the door.",
           "slow": "line up",
-          "hv": "lai-NÁP"
+          "hv": "lai-NÁP",
+          "h0": "wi LAɪ-Nʌ-pəʔ ðə DOR"
         },
         {
           "w": "pi[ck]‿i[t]‿up",
           "h": "PI-kɪ-ɾʌP | PLEEZ",
           "say": "Pick it up, please.",
           "slow": "pick it up",
-          "hv": "PI-ki-ĐÁP"
+          "hv": "PI-ki-ĐÁP",
+          "h0": "PI-kɪ-ɾʌP | PLEEZ"
         },
         {
           "w": "a[n]‿apple",
           "h": "aɪd LAɪ-kə-NÆ-pəl",
           "say": "I'd like an apple.",
           "slow": "an apple",
-          "hv": "ơ-NÉP-pồ"
+          "hv": "ơ-NÉP-pồ",
+          "h0": "aɪd LAɪ-kə-NÆ-pəl"
         },
         {
           "w": "whe[n]‿it begins",
           "h": "ðÆTS WE-nɪʔ bɪ-GINZ tə GEʔ WOR-mər",
           "say": "That's when it begins to get warmer.",
           "slow": "when it begins",
-          "hv": "we-nit bi-GHINZ"
+          "hv": "we-nit bi-GHINZ",
+          "h0": "ðÆTS WE-nɪʔ bɪ-GINZ tə GEʔ WOR-mər"
         }
       ],
       "tip": "Mẹo của bạn: nghe từ bắt đầu bằng phụ âm mà vô nghĩa thì trả phụ âm đó về từ trước (lai nap = line up, we nít = when it).",
@@ -1403,14 +1533,16 @@
               "h": "shi-yɪz maɪ SI-stər",
               "say": "She is my sister.",
               "slow": "she is",
-              "hv": "shi-YIZ"
+              "hv": "shi-YIZ",
+              "h0": "shi-yɪz maɪ SI-stər"
             },
             {
               "w": "I‿(y)agree",
               "h": "aɪ-yə-GREE wɪð-yə",
               "say": "I agree with you.",
               "slow": "I agree",
-              "hv": "ai-yơ-GRI"
+              "hv": "ai-yơ-GRI",
+              "h0": "aɪ-yə-GREE wɪð-yə"
             }
           ]
         },
@@ -1422,14 +1554,16 @@
               "h": "GO-wɪn-tə ðə ROOM",
               "say": "Go into the room.",
               "slow": "go into",
-              "hv": "GÂU-WIN-tu"
+              "hv": "GÂU-WIN-tu",
+              "h0": "GO-wɪn-tə ðə ROOM"
             },
             {
               "w": "do‿(w)it",
               "h": "JʌS du-wɪt",
               "say": "Just do it.",
               "slow": "do it",
-              "hv": "ĐU-wit"
+              "hv": "ĐU-wit",
+              "h0": "JʌS du-wɪt"
             }
           ]
         }
@@ -1463,21 +1597,24 @@
           "h": "HAA TEE-yən Hʌ-ni",
           "say": "Hot tea and honey.",
           "slow": "hot tea",
-          "hv": "ha-TI"
+          "hv": "ha-TI",
+          "h0": "HAA TEE-yən Hʌ-ni"
         },
         {
           "w": "orang[e]‿juice",
           "h": "wi-YAAL-so hə-VAW-rɪnj JOOS",
           "say": "We also have orange juice.",
           "slow": "orange juice",
-          "hv": "ORN-chuus"
+          "hv": "ORN-chuus",
+          "h0": "wi-YAAL-so hə-VAW-rɪnj JOOS"
         },
         {
           "w": "bu[s]‿stop",
           "h": "MEEʔ mi-yəʔ ðə BʌS STAAP",
           "say": "Meet me at the bus stop.",
           "slow": "bus stop",
-          "hv": "BƠ-STAP"
+          "hv": "BƠ-STAP",
+          "h0": "MEEʔ mi-yəʔ ðə BʌS STAAP"
         }
       ],
       "tip": "Đếm nhịp: nghe một âm mà nghĩa cần hai từ thì tách ra.",
@@ -1517,21 +1654,24 @@
           "h": "ɪts NAAʔ FAA-rə-WAY",
           "say": "It's not far away.",
           "slow": "far away",
-          "hv": "FA-rơ-WÂY"
+          "hv": "FA-rơ-WÂY",
+          "h0": "ɪts NAAʔ FAA-rə-WAY"
         },
         {
           "w": "fou[r]‿apples",
           "h": "aɪ BAAʔ FAW-RÆ-pəlz",
           "say": "I bought four apples.",
           "slow": "four apples",
-          "hv": "fo-RÉ-pồz"
+          "hv": "fo-RÉ-pồz",
+          "h0": "aɪ BAAʔ FAW-RÆ-pəlz"
         },
         {
           "w": "whe[r]e‿are you",
           "h": "WE-rər-yə GOH-ɪŋ",
           "say": "Where are you going?",
           "slow": "where are you",
-          "hv": "WE-rơ-yơ"
+          "hv": "WE-rơ-yơ",
+          "h0": "WE-rər-yə GOH-ɪŋ"
         }
       ],
       "tip": "Nghe “r + nguyên âm” mà không ra từ nào thì thử trả r về từ trước (for us = “fo-rơs”).",
@@ -1566,19 +1706,22 @@
               "w": "wa[t]er",
               "h": "kə-naɪ həv səm WAA-ɾər",
               "say": "Can I have some water?",
-              "hv": "WA-đơ"
+              "hv": "WA-đơ",
+              "h0": "kə-naɪ həv səm WAA-ɾər"
             },
             {
               "w": "par[t]y",
               "h": "ðə PAR-ɾi wəz FʌN",
               "say": "The party was fun.",
-              "hv": "PAR-đi"
+              "hv": "PAR-đi",
+              "h0": "ðə PAR-ɾi wəz FʌN"
             },
             {
               "w": "li[tt]le",
               "h": "JʌS-tə LI-ɾəl BIT",
               "say": "Just a little bit.",
-              "hv": "LI-đồ"
+              "hv": "LI-đồ",
+              "h0": "JʌS-tə LI-ɾəl BIT"
             }
           ]
         },
@@ -1590,21 +1733,24 @@
               "h": "wi GE-ɾOW-ɾə SKOO-ləʔ θREE",
               "say": "We get out of school at three.",
               "slow": "get out of",
-              "hv": "ghe-ĐAO-đơ"
+              "hv": "ghe-ĐAO-đơ",
+              "h0": "wi GE-ɾOW-ɾə SKOO-ləʔ θREE"
             },
             {
               "w": "a lo[t]‿of",
               "h": "aɪ hə-və LAA-ɾə HOHM-wərk",
               "say": "I have a lot of homework.",
               "slow": "a lot of",
-              "hv": "ơ-LA-đơ"
+              "hv": "ơ-LA-đơ",
+              "h0": "aɪ hə-və LAA-ɾə HOHM-wərk"
             },
             {
               "w": "no[t]‿a[t]‿all",
               "h": "NAA-ɾə-ɾAAL",
               "say": "Not at all.",
               "slow": "not at all",
-              "hv": "na-đơ-ĐOL"
+              "hv": "na-đơ-ĐOL",
+              "h0": "NAA-ɾə-ɾAAL"
             }
           ]
         },
@@ -1616,14 +1762,16 @@
               "h": "aɪ NEE-tə FAɪN-DOWʔ Wʌʔ HÆ-pənd",
               "say": "I need to find out what happened.",
               "slow": "find out",
-              "hv": "fain-ĐAO"
+              "hv": "fain-ĐAO",
+              "h0": "aɪ NEE-tə FAɪN-DOWʔ Wʌʔ HÆ-pənd"
             },
             {
               "w": "ge[t]‿UP",
               "h": "aɪ GE-ɾʌ-pəʔ SIKS",
               "say": "I get up at six.",
               "slow": "get up",
-              "hv": "ghe-ĐÁP"
+              "hv": "ghe-ĐÁP",
+              "h0": "aɪ GE-ɾʌ-pəʔ SIKS"
             }
           ]
         },
@@ -1634,7 +1782,8 @@
               "w": "a[tt]ACK, ho[t]EL",
               "h": "ðey-yə-TÆK ðə ho-TEL",
               "say": "They attacked the hotel.",
-              "hv": "ơ-TẸC, hâu-TEL"
+              "hv": "ơ-TẸC, hâu-TEL",
+              "h0": "ðey-yə-TÆK ðə ho-TEL"
             }
           ]
         }
@@ -1688,19 +1837,22 @@
           "w": "every win{t}er",
           "h": "aɪ GE-ɾə KOHL-DEV-ri WI-nər",
           "say": "I get a cold every winter.",
-          "hv": "E-vri WI-nơ"
+          "hv": "E-vri WI-nơ",
+          "h0": "aɪ GE-ɾə KOHL-DEV-ri WI-nər"
         },
         {
           "w": "twen{t}y",
           "h": "shi-yɪz TWE-ni YIR-ZOHLD",
           "say": "She is twenty years old.",
-          "hv": "TUE-ni"
+          "hv": "TUE-ni",
+          "h0": "shi-yɪz TWE-ni YIR-ZOHLD"
         },
         {
           "w": "the in{t}ernet",
           "h": "aɪ FOWN-dɪ-ɾan ði-YI-nər-net",
           "say": "I found it on the internet.",
-          "hv": "đi I-nơ-net"
+          "hv": "đi I-nơ-net",
+          "h0": "aɪ FOWN-dɪ-ɾan ði-YI-nər-net"
         }
       ],
       "tip": "Nghe “…nơ / …ni” mà không ra từ nào thì thử chèn t sau n.",
@@ -1729,25 +1881,29 @@
           "w": "bu[tt]on",
           "h": "PRES ðə Bʌ-tən",
           "say": "Press the button.",
-          "hv": "BƠ-ʔn"
+          "hv": "BƠ-ʔn",
+          "h0": "PRES ðə Bʌ-tən"
         },
         {
           "w": "moun[t]ain",
           "h": "wi KLAɪM ðə MOWN-tən",
           "say": "We climbed the mountain.",
-          "hv": "MAO-ʔn"
+          "hv": "MAO-ʔn",
+          "h0": "wi KLAɪM ðə MOWN-tən"
         },
         {
           "w": "no[t] now",
           "h": "NAAʔ NOW | PLEEZ",
           "say": "Not now, please.",
-          "hv": "NAʔ NAO"
+          "hv": "NAʔ NAO",
+          "h0": "NAAʔ NOW | PLEEZ"
         },
         {
           "w": "tha[t] one",
           "h": "aɪ WAANT ðəʔ WʌN",
           "say": "I want that one.",
-          "hv": "ĐẸʔ WÂN"
+          "hv": "ĐẸʔ WÂN",
+          "h0": "aɪ WAANT ðəʔ WʌN"
         }
       ],
       "tip": "Từ nghe như bị cụt (“bơʔn”, “naʔ”) thì thử thêm t.",
@@ -1774,13 +1930,15 @@
           "w": "a whi[t]e dress",
           "h": "shi hə-zə WAɪʔ DRES",
           "say": "She has a white dress.",
-          "hv": "ơ WAI(t) DRES"
+          "hv": "ơ WAI(t) DRES",
+          "h0": "shi hə-zə WAɪʔ DRES"
         },
         {
           "w": "I swep[t] the floor",
           "h": "aɪ SWEP ðə FLOR",
           "say": "I swept the floor.",
-          "hv": "ai SWEP(t) đơ FLOR"
+          "hv": "ai SWEP(t) đơ FLOR",
+          "h0": "aɪ SWEP ðə FLOR"
         }
       ],
       "pairs": [
@@ -1854,19 +2012,22 @@
           "w": "[p]en, [t]op, [c]at",
           "h": "PEN | TAAP | KÆT",
           "say": "Pen. Top. Cat.",
-          "hv": "pʰen, tʰáp, kʰét"
+          "hv": "pʰen, tʰáp, kʰét",
+          "h0": "PEN | TAAP | KÆT"
         },
         {
           "w": "have s[p]aghetti",
           "h": "wi SʌM-taɪmz həv spə-GE-ɾi",
           "say": "We sometimes have spaghetti.",
-          "hv": "hev sbơ-GE-đi"
+          "hv": "hev sbơ-GE-đi",
+          "h0": "wi SʌM-taɪmz həv spə-GE-ɾi"
         },
         {
           "w": "a s[t]ory",
           "h": "TEL mi-yə STAW-ri",
           "say": "Tell me a story.",
-          "hv": "ơ SĐO-ri"
+          "hv": "ơ SĐO-ri",
+          "h0": "TEL mi-yə STAW-ri"
         }
       ],
       "tip": "Thử với tờ giấy trước miệng: pin làm giấy bay, spin thì không.",
@@ -1897,19 +2058,22 @@
           "w": "a t[r]ee",
           "h": "ðE-rɪ-zə TAAL TREE",
           "say": "There is a tall tree.",
-          "hv": "ơ CHRI"
+          "hv": "ơ CHRI",
+          "h0": "ðE-rɪ-zə TAAL TREE"
         },
         {
           "w": "the t[r]ain",
           "h": "ðə TRAY-nɪz LAYT",
           "say": "The train is late.",
-          "hv": "đơ CHREIN"
+          "hv": "đơ CHREIN",
+          "h0": "ðə TRAY-nɪz LAYT"
         },
         {
           "w": "I d[r]ive",
           "h": "aɪ DRAɪV tə WERK",
           "say": "I drive to work.",
-          "hv": "ai JRAIV"
+          "hv": "ai JRAIV",
+          "h0": "aɪ DRAɪV tə WERK"
         }
       ],
       "tip": "Nghe “ch / j” đầu từ mà không ra từ nào thì thử tr / dr.",
@@ -1935,26 +2099,30 @@
           "h": "aɪ SAA ər LÆS NAɪT",
           "say": "I saw her last night.",
           "slow": "last night",
-          "hv": "LAS NAIT"
+          "hv": "LAS NAIT",
+          "h0": "aɪ SAA ər LÆS NAɪT"
         },
         {
           "w": "ol{d} man",
           "h": "hi-zə-NOHL MÆN",
           "say": "He's an old man.",
           "slow": "old man",
-          "hv": "ÂUL MEN"
+          "hv": "ÂUL MEN",
+          "h0": "hi-zə-NOHL MÆN"
         },
         {
           "w": "an{d} then",
           "h": "ən ðEN wi WENT HOHM",
           "say": "And then we went home.",
-          "hv": "ơn ĐEN"
+          "hv": "ơn ĐEN",
+          "h0": "ən ðEN wi WENT HOHM"
         },
         {
           "w": "wes{t} side",
           "h": "wi LI-van ðə WES SAɪD",
           "say": "We live on the west side.",
-          "hv": "WES SAID"
+          "hv": "WES SAID",
+          "h0": "wi LI-van ðə WES SAɪD"
         }
       ],
       "tip": "Ngữ pháp cần quá khứ hoặc tính từ mà không nghe -t / -d thì cứ điền vào.",
@@ -1989,25 +2157,29 @@
           "w": "about the pas{t}",
           "h": "aɪ LAɪK LER-nɪŋ-ə-BOWʔ ðə PÆST",
           "say": "I like learning about the past.",
-          "hv": "ơ-BAO đơ PAS"
+          "hv": "ơ-BAO đơ PAS",
+          "h0": "aɪ LAɪK LER-nɪŋ-ə-BOWʔ ðə PÆST"
         },
         {
           "w": "I mus{t} go now",
           "h": "aɪ məs GOH NOW",
           "say": "I must go now.",
-          "hv": "ai MƠS GÂU NAO"
+          "hv": "ai MƠS GÂU NAO",
+          "h0": "aɪ məs GOH NOW"
         },
         {
           "w": "nex{t} week",
           "h": "SEE yə NEKS WEEK",
           "say": "See you next week.",
-          "hv": "NEX WIK"
+          "hv": "NEX WIK",
+          "h0": "SEE yə NEKS WEEK"
         },
         {
           "w": "lef{t} hand",
           "h": "RAY-zhər LEF HÆND",
           "say": "Raise your left hand.",
-          "hv": "LEF HEND"
+          "hv": "LEF HEND",
+          "h0": "RAY-zhər LEF HÆND"
         }
       ],
       "tip": "Nghe tiếng xì rõ ở cuối thì là s hoặc st, không phải th.",
@@ -2039,25 +2211,29 @@
           "w": "cam{e}ra",
           "h": "aɪ BAA-ɾə NOO KÆM-rə",
           "say": "I bought a new camera.",
-          "hv": "KEM-rơ"
+          "hv": "KEM-rơ",
+          "h0": "aɪ BAA-ɾə NOO KÆM-rə"
         },
         {
           "w": "choc{o}late bars",
           "h": "maɪ MAAM BAɪZ CHAA-kləʔ BARZ",
           "say": "My mom buys chocolate bars.",
-          "hv": "CHÓC-lợt BARZ"
+          "hv": "CHÓC-lợt BARZ",
+          "h0": "maɪ MAAM BAɪZ CHAA-kləʔ BARZ"
         },
         {
           "w": "fam{i}ly",
           "h": "maɪ FÆM-li-yɪz BIG",
           "say": "My family is big.",
-          "hv": "FEM-li"
+          "hv": "FEM-li",
+          "h0": "maɪ FÆM-li-yɪz BIG"
         },
         {
           "w": "{be}cause",
           "h": "aɪ STAYD HOHM bɪ-kə-zɪʔ wəz RAY-nɪŋ",
           "say": "I stayed home because it was raining.",
-          "hv": "cơz"
+          "hv": "cơz",
+          "h0": "aɪ STAYD HOHM bɪ-kə-zɪʔ wəz RAY-nɪŋ"
         }
       ],
       "tip": "Đếm âm tiết thấy thiếu một thì nghĩ đến từ có “ơ” bị nuốt.",
@@ -2081,13 +2257,15 @@
           "w": "as{k}ed",
           "h": "shi-YÆSK-mi-yə KWES-chən",
           "say": "She asked me a question.",
-          "hv": "EST"
+          "hv": "EST",
+          "h0": "shi-YÆSK-mi-yə KWES-chən"
         },
         {
           "w": "mon{th}s",
           "h": "ɪ-TʊK θREE MʌNθS",
           "say": "It took three months.",
-          "hv": "MÂNS"
+          "hv": "MÂNS",
+          "h0": "ɪ-TʊK θREE MʌNθS"
         }
       ],
       "yg": [
@@ -2112,21 +2290,24 @@
               "h": "DOHN-chə LAɪ-kɪt",
               "say": "Don't you like it?",
               "slow": "don't you",
-              "hv": "ĐÔN-chu"
+              "hv": "ĐÔN-chu",
+              "h0": "DOHN-chə LAɪ-kɪt"
             },
             {
               "w": "Di[d]‿you",
               "h": "dɪ-jə SEE-yɪt",
               "say": "Did you see it?",
               "slow": "did you",
-              "hv": "ĐI-ju"
+              "hv": "ĐI-ju",
+              "h0": "dɪ-jə SEE-yɪt"
             },
             {
               "w": "Woul[d]‿you",
               "h": "wə-jə LAɪ-kə RAɪD",
               "say": "Would you like a ride?",
               "slow": "would you",
-              "hv": "WU-ju"
+              "hv": "WU-ju",
+              "h0": "wə-jə LAɪ-kə RAɪD"
             }
           ]
         },
@@ -2137,21 +2318,24 @@
               "w": "Bles[s]‿you",
               "h": "BLE-shə",
               "say": "Bless you!",
-              "hv": "BLE-shu"
+              "hv": "BLE-shu",
+              "h0": "BLE-shə"
             },
             {
               "w": "How'[s]‿your mom",
               "h": "HOW-zhər MAAM",
               "say": "How's your mom?",
               "slow": "how's your",
-              "hv": "HAO-zhơ MAM"
+              "hv": "HAO-zhơ MAM",
+              "h0": "HOW-zhər MAAM"
             },
             {
               "w": "a[s]‿you know",
               "h": "ə-zhə NOH | ɪts LAYT",
               "say": "As you know, it's late.",
               "slow": "as you know",
-              "hv": "ơ-zhu NÂU"
+              "hv": "ơ-zhu NÂU",
+              "h0": "ə-zhə NOH | ɪts LAYT"
             }
           ]
         }
@@ -2176,25 +2360,29 @@
           "w": "i[n] person",
           "h": "lets TAA-kɪn PER-sən",
           "say": "Let's talk in person.",
-          "hv": "im-PƠ-sn"
+          "hv": "im-PƠ-sn",
+          "h0": "lets TAA-kɪn PER-sən"
         },
         {
           "w": "te[n] people",
           "h": "ðER wər TEN PEE-pəl",
           "say": "There were ten people.",
-          "hv": "tem PI-pồ"
+          "hv": "tem PI-pồ",
+          "h0": "ðER wər TEN PEE-pəl"
         },
         {
           "w": "i[n] case",
           "h": "TAY-kə-nʌm-BRE-lə ɪn KAY-sɪʔ RAYNZ",
           "say": "Take an umbrella in case it rains.",
-          "hv": "ing KÊIS"
+          "hv": "ing KÊIS",
+          "h0": "TAY-kə-nʌm-BRE-lə ɪn KAY-sɪʔ RAYNZ"
         },
         {
           "w": "gree[n] car",
           "h": "hi hə-zə GREEN KAR",
           "say": "He has a green car.",
-          "hv": "GRING CAR"
+          "hv": "GRING CAR",
+          "h0": "hi hə-zə GREEN KAR"
         }
       ],
       "tip": "Nghe “m” hoặc “ng” lạ trước p, b, k, g thì thử đổi về n (im thành in, tem thành ten).",
@@ -2217,19 +2405,22 @@
           "w": "tha[t] person",
           "h": "HOO-wɪz ðÆʔ PER-sən",
           "say": "Who is that person?",
-          "hv": "ĐẸP PƠ-sn"
+          "hv": "ĐẸP PƠ-sn",
+          "h0": "HOO-wɪz ðÆʔ PER-sən"
         },
         {
           "w": "goo[d] boy",
           "h": "GʊD BOY",
           "say": "Good boy!",
-          "hv": "GUB BOI"
+          "hv": "GUB BOI",
+          "h0": "GʊD BOY"
         },
         {
           "w": "thi[s] ship",
           "h": "ðɪs SHI-pɪz HYOOJ",
           "say": "This ship is huge.",
-          "hv": "đi-SHIP"
+          "hv": "đi-SHIP",
+          "h0": "ðɪs SHI-pɪz HYOOJ"
         }
       ]
     },
@@ -2249,13 +2440,15 @@
           "w": "five relative[s]",
           "h": "aɪ həv FAɪV RE-lə-ɾɪvz",
           "say": "I have five relatives.",
-          "hv": "FAIV RE-lơ-tivz"
+          "hv": "FAIV RE-lơ-tivz",
+          "h0": "aɪ həv FAɪV RE-lə-ɾɪvz"
         },
         {
           "w": "orange jui[c]e",
           "h": "ə GLÆ-sə-VAW-rɪnj JOOS",
           "say": "A glass of orange juice.",
-          "hv": "ORN-chuus"
+          "hv": "ORN-chuus",
+          "h0": "ə GLÆ-sə-VAW-rɪnj JOOS"
         }
       ],
       "pairs": [
@@ -2338,25 +2531,29 @@
           "w": "I need[ed] help",
           "h": "aɪ NEE-dɪd HELP",
           "say": "I needed help.",
-          "hv": "ai NI-địd HELP"
+          "hv": "ai NI-địd HELP",
+          "h0": "aɪ NEE-dɪd HELP"
         },
         {
           "w": "I work[ed] hard yesterday",
           "h": "aɪ WERK HARD YE-stər-dey",
           "say": "I worked hard yesterday.",
-          "hv": "ai WỚC HARD YES-tơ-đây"
+          "hv": "ai WỚC HARD YES-tơ-đây",
+          "h0": "aɪ WERK HARD YE-stər-dey"
         },
         {
           "w": "We play[ed]‿all day",
           "h": "wi PLAY-DAAL DAY",
           "say": "We played all day.",
-          "hv": "wi PLÊI-đol ĐÂY"
+          "hv": "wi PLÊI-đol ĐÂY",
+          "h0": "wi PLAY-DAAL DAY"
         },
         {
           "w": "cat[s], dog[s], bus[es]",
           "h": "KÆTS | DAAGZ | ən Bʌ-sɪz",
           "say": "Cats, dogs, and buses.",
-          "hv": "KETS, ĐOGZ, BƠ-siz"
+          "hv": "KETS, ĐOGZ, BƠ-siz",
+          "h0": "KÆTS | DAAGZ | ən Bʌ-sɪz"
         }
       ],
       "tip": "Không nghe thấy đuôi thì nhìn ngữ pháp: yesterday, last week, was ___ by thì cần -ed; số nhiều, ngôi thứ 3 thì cần -s.",
@@ -2399,25 +2596,29 @@
           "w": "her vei[l]",
           "h": "shi PʊT-sa-nər VAYL",
           "say": "She puts on her veil.",
-          "hv": "hơ VÊÔ"
+          "hv": "hơ VÊÔ",
+          "h0": "shi PʊT-sa-nər VAYL"
         },
         {
           "w": "a glass of mi[l]k",
           "h": "aɪd LAɪ-kə GLÆ-səv MILK",
           "say": "I'd like a glass of milk.",
-          "hv": "ơ GLAS ơ MIUK"
+          "hv": "ơ GLAS ơ MIUK",
+          "h0": "aɪd LAɪ-kə GLÆ-səv MILK"
         },
         {
           "w": "I fee[l] better",
           "h": "aɪ FEEL BE-ɾər tə-DAY",
           "say": "I feel better today.",
-          "hv": "ai FIU BE-đơ"
+          "hv": "ai FIU BE-đơ",
+          "h0": "aɪ FEEL BE-ɾər tə-DAY"
         },
         {
           "w": "on the tab[le]",
           "h": "Pʊ-ɾɪ-ɾan ðə TAY-bəl",
           "say": "Put it on the table.",
-          "hv": "on-nơ TÊI-bồ"
+          "hv": "on-nơ TÊI-bồ",
+          "h0": "Pʊ-ɾɪ-ɾan ðə TAY-bəl"
         }
       ],
       "tip": "Nghe “ô / ư” kéo ở cuối từ thì có thể là l: milk = “miuk”, people = “PI-pồ”.",
@@ -2456,25 +2657,29 @@
           "w": "the g[ir]ls skip",
           "h": "ðə GERLZ SKI-pər WAA-kə-ROWND",
           "say": "The girls skip or walk around.",
-          "hv": "đơ GƠLZ SKIP"
+          "hv": "đơ GƠLZ SKIP",
+          "h0": "ðə GERLZ SKI-pər WAA-kə-ROWND"
         },
         {
           "w": "W[or]ld War Two",
           "h": "maɪ GRÆN-fa-ðər FAW-ɾɪn WERL WOR TOO",
           "say": "My grandfather fought in World War Two.",
-          "hv": "WƠLD WOR TU"
+          "hv": "WƠLD WOR TU",
+          "h0": "maɪ GRÆN-fa-ðər FAW-ɾɪn WERL WOR TOO"
         },
         {
           "w": "teach[er]",
           "h": "maɪ TEE-chə-rɪz NAɪS",
           "say": "My teacher is nice.",
-          "hv": "TI-chơ"
+          "hv": "TI-chơ",
+          "h0": "maɪ TEE-chə-rɪz NAɪS"
         },
         {
           "w": "her hai[r] done",
           "h": "shi-yɪz GE-ɾɪŋ-ər HER DʌN",
           "say": "She is getting her hair done.",
-          "hv": "hơ HE-ơ DÂN"
+          "hv": "hơ HE-ơ DÂN",
+          "h0": "shi-yɪz GE-ɾɪŋ-ər HER DʌN"
         }
       ],
       "pairs": [
@@ -2562,13 +2767,15 @@
           "w": "you [f]eel better",
           "h": "aɪ HOHP yə FEEL BE-ɾər SOON",
           "say": "I hope you feel better soon.",
-          "hv": "yơ FIU BE-đơ"
+          "hv": "yơ FIU BE-đơ",
+          "h0": "aɪ HOHP yə FEEL BE-ɾər SOON"
         },
         {
           "w": "in [F]landers [F]ields",
           "h": "PEE-pəl rɪ-SAɪʔ ðə POH-ə-mɪn FLÆN-dərz FEELDZ",
           "say": "People recite the poem In Flanders Fields.",
-          "hv": "in FLEN-đơz FIULDZ"
+          "hv": "in FLEN-đơz FIULDZ",
+          "h0": "PEE-pəl rɪ-SAɪʔ ðə POH-ə-mɪn FLÆN-dərz FEELDZ"
         }
       ],
       "pairs": [
@@ -2660,7 +2867,8 @@
               "w": "good l[u]ck",
               "h": "ɪʔ wəl BRIŋ-ər GʊD LʌK",
               "say": "It will bring her good luck.",
-              "hv": "GUD LÂK"
+              "hv": "GUD LÂK",
+              "h0": "ɪʔ wəl BRIŋ-ər GʊD LʌK"
             }
           ]
         },
@@ -2671,7 +2879,8 @@
               "w": "a st[ar] on top",
               "h": "ðey Pʊ-ɾə STAA-ran TAA-pəv ðə TREE",
               "say": "They put a star on top of the tree.",
-              "hv": "ơ STAR on TÁP"
+              "hv": "ơ STAR on TÁP",
+              "h0": "ðey Pʊ-ɾə STAA-ran TAA-pəv ðə TREE"
             }
           ]
         },
@@ -2682,7 +2891,8 @@
               "w": "a m[e]ss",
               "h": "hɪz ROO-mɪ-zə MES",
               "say": "His room is a mess.",
-              "hv": "ơ MES"
+              "hv": "ơ MES",
+              "h0": "hɪz ROO-mɪ-zə MES"
             }
           ]
         },
@@ -2693,7 +2903,8 @@
               "w": "I m[i]x the bread",
               "h": "aɪ MIKS ðə BRE-dən SPAɪ-sɪz",
               "say": "I mix the bread and spices.",
-              "hv": "ai MIX đơ BRED"
+              "hv": "ai MIX đơ BRED",
+              "h0": "aɪ MIKS ðə BRE-dən SPAɪ-sɪz"
             }
           ]
         },
@@ -2704,7 +2915,8 @@
               "w": "a b[oo]k / f[oo]d",
               "h": "aɪ REE-də Bʊ-kə-BOWʔ FOOD",
               "say": "I read a book about food.",
-              "hv": "ơ BUK / FUUD"
+              "hv": "ơ BUK / FUUD",
+              "h0": "aɪ REE-də Bʊ-kə-BOWʔ FOOD"
             }
           ]
         }
@@ -2909,19 +3121,22 @@
           "w": "two b[l]ocks",
           "h": "WAA-kə-BOW TOO BLAAKS",
           "say": "Walk about two blocks.",
-          "hv": "TU BLOCKS"
+          "hv": "TU BLOCKS",
+          "h0": "WAA-kə-BOW TOO BLAAKS"
         },
         {
           "w": "I like to [wr]ite",
           "h": "aɪ LAɪK tə RAɪʔ POH-əmz",
           "say": "I like to write poems.",
-          "hv": "ai LAI-tơ WRAIT"
+          "hv": "ai LAI-tơ WRAIT",
+          "h0": "aɪ LAɪK tə RAɪʔ POH-əmz"
         },
         {
           "w": "Turn [r]ight",
           "h": "TERN RAɪ-ɾəʔ ðə KOR-nər",
           "say": "Turn right at the corner.",
-          "hv": "TƠN WRAIT"
+          "hv": "TƠN WRAIT",
+          "h0": "TERN RAɪ-ɾəʔ ðə KOR-nər"
         }
       ],
       "pairs": [
@@ -2983,13 +3198,15 @@
           "w": "I'm thir[teen]",
           "h": "aɪm θər-TEEN YIR-ZOHLD",
           "say": "I'm thirteen years old.",
-          "hv": "aim thơ-TIIN"
+          "hv": "aim thơ-TIIN",
+          "h0": "aɪm θər-TEEN YIR-ZOHLD"
         },
         {
           "w": "eigh[ty] dollars",
           "h": "ɪʔ KAAST-SAY-ɾi DAA-lərz",
           "say": "It costs eighty dollars.",
-          "hv": "ÂY-đi ĐA-lơz"
+          "hv": "ÂY-đi ĐA-lơz",
+          "h0": "ɪʔ KAAST-SAY-ɾi DAA-lərz"
         }
       ],
       "pairs": [
@@ -3048,13 +3265,15 @@
               "w": "re*CORD* a *RE*cord",
               "h": "aɪ WAA-nə rɪ-KOR-də NOO rɪ-KORD",
               "say": "I want to record a new record.",
-              "hv": "ri-CORD ơ RE-cơd"
+              "hv": "ri-CORD ơ RE-cơd",
+              "h0": "aɪ WAA-nə rɪ-KOR-də NOO rɪ-KORD"
             },
             {
               "w": "pre*SENT* the *PRE*sent",
               "h": "LE-mi PRE-zənt ðə PRE-zənt",
               "say": "Let me present the present.",
-              "hv": "pri-ZENT đơ PRE-zơnt"
+              "hv": "pri-ZENT đơ PRE-zơnt",
+              "h0": "LE-mi PRE-zənt ðə PRE-zənt"
             }
           ]
         },
@@ -3065,7 +3284,8 @@
               "w": "*PHO*tograph, pho*TO*graphy",
               "h": "aɪ LʌV fə-TAA-grə-fi | TAY-kə FOH-ɾo-græf",
               "say": "I love photography. Take a photograph.",
-              "hv": "FÂU-đơ-graf, fơ-TA-grơ-fi"
+              "hv": "FÂU-đơ-graf, fơ-TA-grơ-fi",
+              "h0": "aɪ LʌV fə-TAA-grə-fi | TAY-kə FOH-ɾo-græf"
             }
           ]
         },
@@ -3076,13 +3296,15 @@
               "w": "employ*EE*, engi*NEER*",
               "h": "ðə NOO-wɪm-PLOY-i-yɪ-zə nen-jɪ-NIR",
               "say": "The new employee is an engineer.",
-              "hv": "im-ploi-I, en-giơ-NIA"
+              "hv": "im-ploi-I, en-giơ-NIA",
+              "h0": "ðə NOO-wɪm-PLOY-i-yɪ-zə nen-jɪ-NIR"
             },
             {
               "w": "*BUS* stop, *AIR*port",
               "h": "TAYK ðə BʌS frəm ðə BʌS STAAP tə ði-YER-pawrt",
               "say": "Take the bus from the bus stop to the airport.",
-              "hv": "BƠS-stap, E-port"
+              "hv": "BƠS-stap, E-port",
+              "h0": "TAYK ðə BʌS frəm ðə BʌS STAAP tə ði-YER-pawrt"
             }
           ]
         }
@@ -3110,13 +3332,15 @@
               "w": "Where do you live ↘",
               "h": "WER də yə LIV",
               "say": "Where do you live?",
-              "hv": "WE-đơ-yơ LIV ↘"
+              "hv": "WE-đơ-yơ LIV ↘",
+              "h0": "WER də yə LIV"
             },
             {
               "w": "It's cold today, isn't it ↘",
               "h": "ɪts KOHL tə-DAY | I-zən-tɪt",
               "say": "It's cold today, isn't it.",
-              "hv": "its CÂULD tơ-ĐÂY, IZ-nit ↘"
+              "hv": "its CÂULD tơ-ĐÂY, IZ-nit ↘",
+              "h0": "ɪts KOHL tə-DAY | I-zən-tɪt"
             }
           ]
         },
@@ -3127,19 +3351,22 @@
               "w": "Are you ready ↗",
               "h": "ər yə RE-di",
               "say": "Are you ready?",
-              "hv": "ơ-yơ RE-đi ↗"
+              "hv": "ơ-yơ RE-đi ↗",
+              "h0": "ər yə RE-di"
             },
             {
               "w": "You're new here, aren't you ↗",
               "h": "yər NOO HIR | ARN-chə",
               "say": "You're new here, aren't you?",
-              "hv": "yơ NIU HIA, AR-chu ↗"
+              "hv": "yơ NIU HIA, AR-chu ↗",
+              "h0": "yər NOO HIR | ARN-chə"
             },
             {
               "w": "If it rains ↗, we'll cancel ↘",
               "h": "ə-fɪʔ RAYNZ tə-MAW-ro | wil KÆN-səl ðə PIK-nɪk",
               "say": "If it rains tomorrow, we'll cancel the picnic.",
-              "hv": "if-it REINZ ↗, wiu KEN-sồ ↘"
+              "hv": "if-it REINZ ↗, wiu KEN-sồ ↘",
+              "h0": "ə-fɪʔ RAYNZ tə-MAW-ro | wil KÆN-səl ðə PIK-nɪk"
             }
           ]
         },
@@ -3150,7 +3377,8 @@
               "w": "I think so ↘↗",
               "h": "WEL | aɪ θIŋK SOH",
               "say": "Well... I think so.",
-              "hv": "ai THINK SÂU ↘↗"
+              "hv": "ai THINK SÂU ↘↗",
+              "h0": "WEL | aɪ θIŋK SOH"
             }
           ]
         }
@@ -3174,13 +3402,15 @@
           "w": "Because it was raining | we decided to stay home",
           "h": "bɪ-kə-zɪʔ wəz RAY-nɪŋ | wi dɪ-SAɪ-dɪ-tə STAY HOHM",
           "say": "Because it was raining, we decided to stay home.",
-          "hv": "bi-CƠZ-it-wơz-REI-ning | wi đi-SAI-địd tơ STÊI HÂUM"
+          "hv": "bi-CƠZ-it-wơz-REI-ning | wi đi-SAI-địd tơ STÊI HÂUM",
+          "h0": "bɪ-kə-zɪʔ wəz RAY-nɪŋ | wi dɪ-SAɪ-dɪ-tə STAY HOHM"
         },
         {
           "w": "The book | which I bought yesterday | is on the table",
           "h": "ðə BʊK | WI-chaɪ BAAʔ YE-stər-dey | ɪ-zan ðə TAY-bəl",
           "say": "The book, which I bought yesterday, is on the table.",
-          "hv": "đơ BUK | wich-ai BOT YES-tơ-đây | iz on-nơ TÊI-bồ"
+          "hv": "đơ BUK | wich-ai BOT YES-tơ-đây | iz on-nơ TÊI-bồ",
+          "h0": "ðə BʊK | WI-chaɪ BAAʔ YE-stər-dey | ɪ-zan ðə TAY-bəl"
         }
       ],
       "tip": "Trí nhớ ngắn của bạn giữ khoảng 8–10 từ: hãy chép theo từng cụm ý, đừng cố giữ cả câu."

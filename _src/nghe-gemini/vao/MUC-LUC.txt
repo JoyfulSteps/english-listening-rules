@@ -1,0 +1,55 @@
+lo-01.json: 25 câu · Tab 1 · thẻ s1a · câu mẫu → Tab 1 · thẻ s2a · bảng từ yếu (just)
+lo-02.json: 25 câu · Tab 1 · thẻ s2a · bảng từ yếu (are) → Tab 1 · thẻ s2a · bảng từ yếu (am)
+lo-03.json: 25 câu · Tab 1 · thẻ s2a · bảng từ yếu (there) → Tab 1 · thẻ s2f · câu mẫu
+lo-04.json: 25 câu · Tab 1 · thẻ s2g · câu mẫu → Tab 1 · thẻ s3e · câu mẫu
+lo-05.json: 25 câu · Tab 1 · thẻ s3e · câu mẫu → Tab 1 · thẻ s5a · câu mẫu
+lo-06.json: 25 câu · Tab 1 · thẻ s5a · câu mẫu → Tab 1 · thẻ s6c · câu mẫu
+lo-07.json: 25 câu · Tab 1 · thẻ s6c · câu mẫu → Tab 1 · thẻ s8c · câu mẫu
+lo-08.json: 25 câu · Tab 1 · thẻ s8c · câu mẫu → Tab 1 · thẻ s9b · câu mẫu
+lo-09.json: 25 câu · Tab 1 · thẻ s9b · câu mẫu → Tab 5 · luyện nói · thẻ s1b
+lo-10.json: 25 câu · Tab 5 · luyện nói · thẻ s1b → Tab 5 · luyện nói · thẻ s2a
+lo-11.json: 25 câu · Tab 5 · luyện nói · thẻ s2a → Tab 5 · luyện nói · thẻ s2a
+lo-12.json: 25 câu · Tab 5 · luyện nói · thẻ s2a → Tab 5 · luyện nói · thẻ s2a
+lo-13.json: 25 câu · Tab 5 · luyện nói · thẻ s2a → Tab 5 · luyện nói · thẻ s2a
+lo-14.json: 25 câu · Tab 5 · luyện nói · thẻ s2a → Tab 5 · luyện nói · thẻ s2c
+lo-15.json: 25 câu · Tab 5 · luyện nói · thẻ s2c → Tab 5 · luyện nói · thẻ s2e
+lo-16.json: 25 câu · Tab 5 · luyện nói · thẻ s2e → Tab 5 · luyện nói · thẻ s2g
+lo-17.json: 25 câu · Tab 5 · luyện nói · thẻ s2g → Tab 5 · luyện nói · thẻ s3b
+lo-18.json: 25 câu · Tab 5 · luyện nói · thẻ s3b → Tab 5 · luyện nói · thẻ s3c
+lo-19.json: 25 câu · Tab 5 · luyện nói · thẻ s3c → Tab 5 · luyện nói · thẻ s3e
+lo-20.json: 25 câu · Tab 5 · luyện nói · thẻ s3e → Tab 5 · luyện nói · thẻ s4b
+lo-21.json: 25 câu · Tab 5 · luyện nói · thẻ s4b → Tab 5 · luyện nói · thẻ s4d
+lo-22.json: 25 câu · Tab 5 · luyện nói · thẻ s4d → Tab 5 · luyện nói · thẻ s5b
+lo-23.json: 25 câu · Tab 5 · luyện nói · thẻ s5b → Tab 5 · luyện nói · thẻ s5d
+lo-24.json: 25 câu · Tab 5 · luyện nói · thẻ s5d → Tab 5 · luyện nói · thẻ s6a
+lo-25.json: 25 câu · Tab 5 · luyện nói · thẻ s6a → Tab 5 · luyện nói · thẻ s6c
+lo-26.json: 25 câu · Tab 5 · luyện nói · thẻ s6c → Tab 5 · luyện nói · thẻ s7a
+lo-27.json: 25 câu · Tab 5 · luyện nói · thẻ s7a → Tab 5 · luyện nói · thẻ s8a
+lo-28.json: 25 câu · Tab 5 · luyện nói · thẻ s8a → Tab 5 · luyện nói · thẻ s8b
+lo-29.json: 25 câu · Tab 5 · luyện nói · thẻ s8b → Tab 5 · luyện nói · thẻ s8d
+lo-30.json: 25 câu · Tab 5 · luyện nói · thẻ s8d → Tab 5 · luyện nói · thẻ s8f
+lo-31.json: 25 câu · Tab 5 · luyện nói · thẻ s8f → Tab 5 · luyện nói · thẻ s8g
+lo-32.json: 25 câu · Tab 5 · luyện nói · thẻ s8g → Tab 5 · luyện nói · thẻ s9a
+lo-33.json: 25 câu · Tab 5 · luyện nói · thẻ s9a → Tab 5 · luyện nói · thẻ s10a
+lo-34.json: 25 câu · Tab 5 · luyện nói · thẻ s10a (giọng Anh) → Tab 5 · câu dài Echo (mức 1)
+lo-35.json: 25 câu · Tab 5 · câu dài Echo (mức 1) → Tab 5 · câu dài Echo (mức 2)
+lo-36.json: 25 câu · Tab 5 · câu dài Echo (mức 2) → Tab 5 · câu dài Echo (mức 3)
+lo-37.json: 25 câu · Tab 5 · câu dài Echo (mức 3) → Tab 2 · họ mẫu pf04
+lo-38.json: 25 câu · Tab 2 · họ mẫu pf04 → Tab 2 · họ mẫu pf09
+lo-39.json: 25 câu · Tab 2 · họ mẫu pf09 → Tab 2 · họ mẫu pf14
+lo-40.json: 25 câu · Tab 2 · họ mẫu pf14 → Tab 3 · collocation col016 (take a break)
+lo-41.json: 25 câu · Tab 3 · collocation col017 (take a risk) → Tab 3 · collocation col041 (get rid of)
+lo-42.json: 25 câu · Tab 3 · collocation col042 (get used to) → Tab 3 · collocation col066 (give away)
+lo-43.json: 25 câu · Tab 3 · collocation col067 (give back) → Tab 3 · collocation col091 (put off)
+lo-44.json: 25 câu · Tab 3 · collocation col092 (put up with) → Tab 3 · collocation col116 (run smoothly)
+lo-45.json: 25 câu · Tab 3 · collocation col117 (run on) → Tab 3 · collocation col141 (look through)
+lo-46.json: 25 câu · Tab 3 · collocation col142 (look over) → Tab 3 · collocation col166 (do business with)
+lo-47.json: 25 câu · Tab 3 · collocation col167 (do damage to) → Tab 3 · collocation col191 (in addition)
+lo-48.json: 25 câu · Tab 3 · collocation col192 (having said that) → Tab 3 · hội thoại d02 lượt 6
+lo-49.json: 25 câu · Tab 3 · hội thoại d02 lượt 7 → Tab 3 · hội thoại d05 lượt 1
+lo-50.json: 25 câu · Tab 3 · hội thoại d05 lượt 2 → Tab 3 · hội thoại d07 lượt 6
+lo-51.json: 25 câu · Tab 3 · hội thoại d07 lượt 7 → Tab 3 · hội thoại d10 lượt 1
+lo-52.json: 25 câu · Tab 3 · hội thoại d10 lượt 2 → Tab 3 · hội thoại d12 lượt 6
+lo-53.json: 25 câu · Tab 3 · hội thoại d12 lượt 7 → Tab 3 · hội thoại d14 lượt 9
+lo-54.json: 25 câu · Tab 3 · hội thoại d14 lượt 10 → Tab 4 · thẻ IELTS ip12
+lo-55.json: 3 câu · Tab 4 · thẻ IELTS ip13 → Tab 4 · thẻ IELTS ip15

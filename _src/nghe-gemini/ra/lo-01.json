@@ -1,0 +1,355 @@
+[
+ {
+  "key": "jon/a12783b664a2.mp3",
+  "nghe": "aɪ WEN-tə ðə STOR tə BAɪ səm BRED",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn rõ 4 từ nội dung (went, store, buy, bread); went to gộp hai âm t thành WEN-tə; các từ chức năng to, the, some nén yếu; cuối câu hạ giọng tự nhiên."
+ },
+ {
+  "key": "jon/3d08aa9ce445.mp3",
+  "nghe": "Wʌ-ɾər-yu DOO-ɪŋ tə-MAA-ro",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "are",
+    "co_the": ["ɾər", "ɾə"]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "you đọc tròn môi ngắn là yu (không bẹt thành yə); tomorrow đọc nguyên âm mở Mỹ MAA; cuối câu hỏi wh- hạ giọng nhẹ."
+ },
+ {
+  "key": "jon/3308ad37dc11.mp3",
+  "nghe": "WER həv yu BI-NAWL DAY",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "all",
+    "co_the": ["NAWL", "NAAL"]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "been là động từ chính được nhấn rõ (BIN) và nối n sang all; have vẫn còn hơi h nhẹ (həv); you đọc yu ngắn; cuối câu hạ giọng nhẹ."
+ },
+ {
+  "key": "jon/57dcb6380a39.mp3",
+  "nghe": "KÆTS EEʔ MAɪS",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "Cats eat",
+    "co_the": ["KÆTS EEʔ", "KÆT-SEEʔ"]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Cả 3 từ đều được nhấn rõ nhịp; giữa Cats và eat tách nhịp khá gọn; âm t cuối eat bị chặn (ʔ) trước m."
+ },
+ {
+  "key": "jon/21deea4058cb.mp3",
+  "nghe": "ðə KÆTS wə-LEEʔ ðə MAɪS",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "will",
+    "co_the": ["wə-L", "wɪ-L"]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn 3 từ nội dung (cats, eat, mice); will đọc yếu còn w và nối l sang eat; t cuối eat bị chặn nhẹ (ʔ) trước the."
+ },
+ {
+  "key": "jon/cd1c377d40c1.mp3",
+  "nghe": "ðə KÆTS məs-tə-VEE-ʔən ðə MAɪS",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "must",
+    "co_the": ["məs", "mʌs"]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn 3 đỉnh (cats, eaten, mice); must have bị nén yếu, rụng h và nối liền sang eaten; âm t trong eaten đọc chặn họng (ʔ) trước âm mũi n."
+ },
+ {
+  "key": "jon/270c01a4d26e.mp3",
+  "nghe": "aɪ LʌV cha-kləʔ",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "chocolate (t cuối)",
+    "co_the": ["kləʔ", "klət"]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn cực mạnh và kéo dài vào LOVE; chocolate hạ giọng xuống thấp không nhấn, nuốt âm giữa thành 2 âm tiết, t cuối chặn nhẹ."
+ },
+ {
+  "key": "jon/566127f96875.mp3",
+  "nghe": "aɪ LʌV cha-kləʔ",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "chocolate",
+    "co_the": ["cha-kləʔ", "CHAA-kləʔ"]
+   }
+  ],
+  "audio_loi": "Câu yêu cầu nhấn tương phản vào CHOCOLATE nhưng giọng máy vẫn nhấn mạnh và cao nhất vào LOVE giống câu trước, chocolate lại hạ thấp giọng và hơi khàn ở cuối.",
+  "ghi_chu": "Thực tế nghe giống hệt nhịp nhấn của câu 'I LOVE chocolate.'."
+ },
+ {
+  "key": "jon/6824dc6d463c.mp3",
+  "nghe": "aɪ DI-dənʔ sey HEE sto-lɪʔ | aɪ sed SHEE sto-lɪʔ",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "didn't",
+    "co_the": ["DI-dənʔ", "DI-dən"]
+   },
+   {
+    "cho": "stole it (t cuối)",
+    "co_the": ["sto-lɪʔ", "sto-lɪt"]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn tương phản rất rõ vào HEE (giữ đầy đủ âm h, không rụng) và SHEE; cụm stole it ở cả hai vế đều hạ giọng không nhấn và nối l sang it; có ngắt nhịp rõ giữa hai vế."
+ },
+ {
+  "key": "jon/ef9e7d0deef5.mp3",
+  "nghe": "aɪ DOO laɪk yər nu HER-kʌt",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "like",
+    "co_the": ["laɪk", "LAɪK"]
+   },
+   {
+    "cho": "new",
+    "co_the": ["nu", "NOO"]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn rất mạnh vào trợ động từ DOO (không giảm yếu); your đọc yếu yər; nhấn tiếp ở HER-kʌt, âm t cuối bật nhẹ."
+ },
+ {
+  "key": "jon/5bb5b2316732.mp3",
+  "nghe": "aɪ NEE-də BʊK",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "need a",
+    "co_the": ["NEE-də", "NEE-ɾə"]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "a đọc yếu là ə và nối mượt với d cuối need; nhấn rõ need và book; cuối câu hạ giọng gọn."
+ },
+ {
+  "key": "jon/2a0d1cf17b34.mp3",
+  "nghe": "OH-pən ðə WIN-do",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn rõ OH-pən và WIN-do; the đọc yếu ðə; cuối câu hạ giọng tự nhiên."
+ },
+ {
+  "key": "jon/1630ca9fd467.mp3",
+  "nghe": "aɪ laɪk BRE-dən Bʌ-ɾər",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "like",
+    "co_the": ["laɪk", "LAɪK"]
+   },
+   {
+    "cho": "bread and",
+    "co_the": ["BRE-dən", "BRE-dn"]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "and rụng hẳn âm d cuối trước b, nén thành -ən nối từ bread (BRE-dən); butter có flap ɾ rất rõ; nhấn chính ở bread và butter."
+ },
+ {
+  "key": "jon/60f96a525cd4.mp3",
+  "nghe": "aɪ TRAɪD | bə-ɾaɪ FAYLD",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "but I",
+    "co_the": ["bə-ɾaɪ", "bʌ-ɾaɪ"]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Có ngắt nhịp rõ kèm tiếng thở dài nhẹ sau tried; but đọc yếu và flap t nối sang I (bə-ɾaɪ); cuối câu failed hạ giọng trầm."
+ },
+ {
+  "key": "jon/48e80c6ebec1.mp3",
+  "nghe": "TEE | ər KAA-fi",
+  "chac": "vua",
+  "khong_chac": [
+   {
+    "cho": "or",
+    "co_the": ["ər", "or"]
+   },
+   {
+    "cho": "coffee",
+    "co_the": ["KAA-fi", "KAW-fi"]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Ngữ điệu câu hỏi lựa chọn rõ: TEE lên giọng rồi ngắt nhẹ trước ər (không có bán âm y nối); coffee hạ giọng ở cuối."
+ },
+ {
+  "key": "jon/c8734f252e95.mp3",
+  "nghe": "aɪ donʔ WAA-kəz FÆS-təz YOO",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "don't",
+    "co_the": ["donʔ", "DOHNʔ", "don"]
+   },
+   {
+    "cho": "walk as",
+    "co_the": ["WAA-kəz", "WAW-kəz"]
+   },
+   {
+    "cho": "you",
+    "co_the": ["YOO", "yu"]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Cả hai từ as đều nén yếu thành əz và nối phụ âm trước vào (WAA-kəz, FÆS-təz); t của fast giữ rõ nối sang as; as you không đồng hóa thành zh; don't chặn t trước w."
+ },
+ {
+  "key": "jon/09e78219c429.mp3",
+  "nghe": "shi-yɪz TAW-lər ðən MEE",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "taller",
+    "co_the": ["TAW-lər", "TAA-lər"]
+   },
+   {
+    "cho": "me",
+    "co_the": ["MEE", "mi"]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "than đọc yếu rõ là ðən; she is đọc 2 âm tiết lướt nhẹ (shi-yɪz); nhấn chính vào taller, cuối câu me hạ giọng nhẹ."
+ },
+ {
+  "key": "jon/0bd45764c4b0.mp3",
+  "nghe": "aɪ θIŋK ðəʔ hi NOHZ",
+  "chac": "vua",
+  "khong_chac": [
+   {
+    "cho": "that he",
+    "co_the": ["ðəʔ hi", "ðə-ɾi"]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn think và knows; that đọc yếu ðəʔ; âm h của he rất nhẹ (khó tách chắc giữa giữ h nhẹ ðəʔ hi hay rụng h flap ðə-ɾi); cuối câu hạ nhẹ."
+ },
+ {
+  "key": "jon/1732eba61135.mp3",
+  "nghe": "Lʊ-kəʔ MEE",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "me",
+    "co_the": ["MEE", "mi"]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "at đọc yếu əʔ nối k từ look (Lʊ-kəʔ), âm t bị chặn họng rõ trước m; cuối câu hạ giọng dứt khoát."
+ },
+ {
+  "key": "jon/2b40cd37e871.mp3",
+  "nghe": "WAYʔ fər MEE",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "t cuối wait bị chặn họng (ʔ) trước f; for đọc yếu fər; nhấn wait và me."
+ },
+ {
+  "key": "jon/370d14818781.mp3",
+  "nghe": "hi KAYM frəm HOHM",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "He giữ rõ h đầu câu; from đọc yếu frəm; nhấn came và home, cuối câu hạ nhẹ."
+ },
+ {
+  "key": "jon/e3b0ee144c90.mp3",
+  "nghe": "wʊ-ju LAɪ-kə Kʌ-pə TEE",
+  "chac": "vua",
+  "khong_chac": [
+   {
+    "cho": "Would you",
+    "co_the": ["wʊ-ju", "wʊ-jə"]
+   },
+   {
+    "cho": "cup of",
+    "co_the": ["Kʌ-pə", "Kʌ-pəv"]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Would you đồng hóa d+y thành j rõ; like a nối k thành LAɪ-kə; of trước tea đọc rất yếu (v mất hoặc rất mờ); câu hỏi Yes/No lên giọng ở TEE."
+ },
+ {
+  "key": "jon/33cb6b5409bd.mp3",
+  "nghe": "aɪ WAAN-tə go HOHM",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "go",
+    "co_the": ["go", "GOH"]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Giọng đọc nói rõ WAAN-tə (gộp t+t thành một âm t rõ, không rút thành wanna); to đọc yếu tə; cuối câu home hạ thấp, kéo dài và hơi khàn/thở ra."
+ },
+ {
+  "key": "jon/3b6b3f6ffed4.mp3",
+  "nghe": "GIV mi səm WAA-ɾər",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "Give me",
+    "co_the": ["GIV mi", "GI-mi"]
+   },
+   {
+    "cho": "water",
+    "co_the": ["WAA-ɾər", "WAW-ɾər"]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Give me vẫn nghe rõ âm v của give (không rút hẳn thành gimme); some đọc yếu səm; water có flap ɾ rõ; cuối câu hạ nhẹ."
+ },
+ {
+  "key": "jon/869f1b9c0ee5.mp3",
+  "nghe": "maɪ FAA-ðər jəs hæ-zə Kʌ-pə KAA-fi",
+  "chac": "vua",
+  "khong_chac": [
+   {
+    "cho": "just",
+    "co_the": ["jəs", "jəst"]
+   },
+   {
+    "cho": "has a",
+    "co_the": ["hæ-zə", "hə-zə"]
+   },
+   {
+    "cho": "cup of",
+    "co_the": ["Kʌ-pə", "Kʌ-pəv"]
+   },
+   {
+    "cho": "coffee",
+    "co_the": ["KAA-fi", "KAW-fi"]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "just đọc yếu gần như mất t trước has; has (động từ chính) giữ h và nối z sang a; of trước coffee rất yếu gần như mất v; nhấn chính ở father, cup và coffee."
+ }
+]

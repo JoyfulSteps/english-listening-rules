@@ -1,0 +1,359 @@
+[
+ {
+  "key": "jon/d9cfd85a6a71.mp3",
+  "nghe": "ðe-rər TOO ME-sə-jɪz fər yu",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "There are",
+    "co_the": [
+     "ðe-rər",
+     "ðə-rər"
+    ]
+   },
+   {
+    "cho": "messages",
+    "co_the": [
+     "ME-sə-jɪz",
+     "ME-sɪ-jɪz"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn chính vào TOO và ME; 'there are' đọc nhanh, yếu và nối r sang 'are' (ðe-rər) chứ không nuốt thành 1 âm tiết; 'for' giảm thành fər, 'you' đọc yếu ngắn yu (không giảm thành yə); ngữ điệu hạ dần cuối câu."
+ },
+ {
+  "key": "jon/0a80a0f96c14.mp3",
+  "nghe": "ɪʔ wəl bi FAɪN tə-MAA-ro",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "will",
+    "co_the": [
+     "wəl",
+     "wɪl"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn vào FAɪN và MAA; 'It will' không rút gọn thành It'll mà vẫn còn rõ âm w (t chặn họng ɪʔ + wəl yếu); 'be' đọc yếu ngắn bi; 'to-' trong tomorrow giảm thành tə; ngữ điệu hạ cuối câu ở -ro."
+ },
+ {
+  "key": "jon/2ece3c1f177d.mp3",
+  "nghe": "wi shəl SEE wəʔ HÆ-pənz",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "what",
+    "co_the": [
+     "wəʔ",
+     "wʌʔ"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn vào SEE và HÆ; 'we' đọc yếu wi; 'shall' giảm rõ thành shəl; 'what' yếu và chặn t trước h (wəʔ); âm h ở 'happens' giữ rõ; ngữ điệu hạ thấp và nhỏ dần cuối câu."
+ },
+ {
+  "key": "jon/f2ccf0f75692.mp3",
+  "nghe": "dɪ shi KAWL yu BÆK",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "Did she",
+    "co_the": [
+     "dɪ shi",
+     "dɪd shi"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn vào KAWL và BÆK; d cuối 'Did' gần như bị nuốt/không bật trước sh; 'she' đọc yếu ngắn shi; 'you' giữ nguyên âm yu nhẹ (không thành yə); ngữ điệu lên giọng rõ ở cuối câu hỏi Yes/No trên BÆK."
+ },
+ {
+  "key": "jon/3b324de99a12.mp3",
+  "nghe": "wi kən LEEV we-NE-vər yər RE-di",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "ready",
+    "co_the": [
+     "RE-di",
+     "RE-ɾi"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn vào LEEV, NE và RE; 'we' yếu wi, 'can' giảm rõ thành kən, 'you're' giảm rõ thành yər nối mượt sau -vər; không ngắt nghỉ giữa câu; ngữ điệu hạ cuối câu ở RE-di."
+ },
+ {
+  "key": "jon/02d619e0475e.mp3",
+  "nghe": "GIV mi-yə SE-kən tə CHEK",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "Give me",
+    "co_the": [
+     "GIV mi-yə",
+     "GI-mi-yə"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn vào GIV, SE và CHEK; v trong 'Give' nhẹ nhưng vẫn nghe thấy (không nuốt hẳn thành gimme); 'me a' yếu và nối bằng âm lướt y (mi-yə); d cuối 'second' nuốt hoàn toàn trước 'to' (SE-kən tə); 'to' giảm thành tə; ngữ điệu hạ cuối câu với âm k bật rõ."
+ },
+ {
+  "key": "jon/af7e2d0add71.mp3",
+  "nghe": "maɪ FREN LIVZ NIR ðə STAY-shən",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "friend",
+    "co_the": [
+     "FREN",
+     "FREND"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn vào FREN, LIVZ, NIR và trọng âm chính STAY; 'My' tuy không nhấn nhưng vẫn giữ nguyên âm đôi maɪ (không giảm thành mə); d cuối 'friend' bị nuốt/không bật trước l của 'lives'; 'the' giảm thành ðə; ngữ điệu hạ cuối câu ở -shən."
+ },
+ {
+  "key": "jon/e34bb9df7f4a.mp3",
+  "nghe": "ðey PARK ðər KAA-rowt-SAɪD",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "parked",
+    "co_the": [
+     "PARK",
+     "PARKT"
+    ]
+   },
+   {
+    "cho": "outside",
+    "co_the": [
+     "KAA-rowt-SAɪD",
+     "KAA-rowʔ-SAɪD"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn vào PARK, KAA và trọng âm chính SAɪD; 'They' yếu ðey; t cuối 'parked' gần như bị nuốt trước ð; 'their' giảm nhẹ thành ðər; r cuối 'car' nối mượt sang 'outside' (KAA-rowt-SAɪD); ngữ điệu hạ cuối câu ở SAɪD."
+ },
+ {
+  "key": "jon/ce8d8d03162d.mp3",
+  "nghe": "HOO-wɪz WAY-ɾɪ-ŋəʔ ðə DOR",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "Who",
+    "co_the": [
+     "HOO-wɪz",
+     "hu-wɪz"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn vào HOO, WAY và DOR; 'Who' giữ nguyên âm đầy đủ và hơi nhấn đầu câu hỏi (không giảm yếu), nối âm lướt w sang 'is' (HOO-wɪz); t trong 'waiting' thành flap ɾ và ŋ nối sang 'at' giảm yếu chặn t (WAY-ɾɪ-ŋəʔ); 'the' là ðə; câu hỏi Wh hạ giọng cuối câu ở DOR."
+ },
+ {
+  "key": "jon/487603cd0817.mp3",
+  "nghe": "aɪ STAYD HOHM bɪ-kə-zɪʔ RAYND",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "because",
+    "co_the": [
+     "bɪ-kə-zɪʔ",
+     "bə-kə-zɪʔ"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn vào STAYD, HOHM và RAYND; h trong 'home' đọc rõ; 'because' giữ đủ 2 âm tiết nhưng đọc yếu (bɪ-kəz) và nối z sang 'it' (bɪ-kə-zɪʔ); t cuối 'it' chặn họng ʔ trước r; ngữ điệu hạ cuối câu ở RAYND."
+ },
+ {
+  "key": "jon/c51fab8a9a58.mp3",
+  "nghe": "LEʔ mi NO-wɪf-yər FREE",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "Let",
+    "co_the": [
+     "LEʔ",
+     "leʔ"
+    ]
+   },
+   {
+    "cho": "if",
+    "co_the": [
+     "NO-wɪf-yər",
+     "NO-wəf-yər"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn chính vào NO và FREE, nhấn nhẹ mở đầu ở LEʔ; t cuối 'Let' chặn họng ʔ trước m (không đọc thành lemme); 'know if' nối âm lướt w (NO-wɪf); 'you're' giảm thành yər nối liền sau f; ngữ điệu hạ cuối câu ở FREE."
+ },
+ {
+  "key": "jon/84695b691a08.mp3",
+  "nghe": "Wʌ-ɾər yu Lʊ-kɪŋ FOR",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "What",
+    "co_the": [
+     "Wʌ-ɾər",
+     "wʌ-ɾər"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn cao nhất vào Lʊ, có nhấn mở đầu ở Wʌ và giữ nguyên âm đầy đủ dạng mạnh ở cuối câu FOR (không giảm thành fər); 'What are' nối flap ɾ (Wʌ-ɾər), vẫn nghe r của 'are'; 'you' đọc yếu ngắn yu; câu hỏi Wh hạ giọng dần từ Lʊ xuống FOR."
+ },
+ {
+  "key": "jon/17ed3deddee8.mp3",
+  "nghe": "YES | aɪ KÆN",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Ngắt nhịp rõ sau YES; nhấn vào YES và KÆN; 'I' đọc yếu aɪ; 'can' cuối câu đọc dạng mạnh đầy đủ KÆN (không giảm kən); ngữ điệu hạ dứt khoát ở KÆN."
+ },
+ {
+  "key": "jon/efa1dff24602.mp3",
+  "nghe": "WE-rər yu FRʌM",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn vào WE và FRʌM; r cuối 'Where' nối mượt sang 'are' giảm yếu (WE-rər); 'you' đọc yếu yu; 'from' cuối câu đọc dạng mạnh đầy đủ FRʌM (không giảm frəm); câu hỏi Wh hạ giọng cuối câu ở FRʌM."
+ },
+ {
+  "key": "jon/84bd516c5bd2.mp3",
+  "nghe": "ɪts fər YOO | NAAʔ fər HER",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "Sai nhấn tương phản bắt buộc của câu: văn bản gốc in hoa 'FOR' để nhấn dạng mạnh, nhưng giọng đọc giảm 'for' thành yếu fər và nhấn tương phản vào 'YOO' và 'HER'.",
+  "ghi_chu": "Cả hai từ 'for' đều đọc yếu fər; nhấn tương phản rất mạnh vào YOO (lên nhẹ/giữ giọng trước dấu phẩy) và HER (hạ giọng cuối câu, giữ rõ âm h); ngắt nhịp rõ sau YOO; 'not' nhấn vừa và chặn t trước f (NAAʔ)."
+ },
+ {
+  "key": "jon/6ea1c435377d.mp3",
+  "nghe": "GI-vər ðə BʊK",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn vào GI và trọng âm chính BʊK; âm h đầu 'her' rụng hoàn toàn, v cuối 'Give' nối thẳng sang ər (GI-vər); 'the' yếu ðə; ngữ điệu hạ cuối câu ở BʊK với âm k bật rõ."
+ },
+ {
+  "key": "jon/c20fd76b8815.mp3",
+  "nghe": "hi TAYKS GʊD KE-rə-vɪz KAR",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn vào TAYKS, GʊD, KE và trọng âm cuối KAR; 'He' đầu câu đọc yếu nhưng vẫn giữ rõ h (hi); d cuối 'good' không bật trước k; cụm 'care of his' nối liền mượt, 'of' giảm əv, h trong 'his' rụng hoàn toàn tạo thành KE-rə-vɪz; ngữ điệu hạ cuối câu ở KAR."
+ },
+ {
+  "key": "jon/2e53ba91d2d4.mp3",
+  "nghe": "ɪt-sə PEE-səv KAYK",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "of",
+    "co_the": [
+     "PEE-səv",
+     "PEE-sə"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn vào PEE và KAYK; 'It's a' nối liền ɪt-sə; s cuối 'piece' nối sang 'of' giảm yếu (PEE-səv), âm v trong 'of' nhẹ nhưng vẫn nghe thấy trước k (chưa rụng hẳn thành PEE-sə); ngữ điệu hạ cuối câu ở KAYK, bật rõ k."
+ },
+ {
+  "key": "jon/6acfa468c04e.mp3",
+  "nghe": "maɪ Mʌ-ðər PÆK-sə LʌNCH fə-RAW-lə-vəs",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "of us",
+    "co_the": [
+     "fə-RAW-lə-vəs",
+     "fə-RAW-lə-vʌs"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn vào Mʌ, PÆK, LʌNCH và RAW; 'My' yếu nhưng giữ nguyên âm đôi maɪ; 'packs a' nối liền PÆK-sə; cụm 'for all of us' nối liên hoàn mượt fə-RAW-lə-vəs ('for' yếu fər nối r sang 'all', l nối sang 'of', v trong 'of' giữ rõ nối sang 'us' giảm yếu əs); ngữ điệu hạ dần cuối câu từ RAW xuống -lə-vəs."
+ },
+ {
+  "key": "jon/e5ba076cb939.mp3",
+  "nghe": "ɪts jʌs YOO-wən MEE",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "just",
+    "co_the": [
+     "jʌs",
+     "jəs"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn rõ vào YOO và MEE; 'It's just' đọc nhanh yếu hơn, t cuối 'just' bị nuốt hoàn toàn trước y (không đồng hóa thành ch); 'you and' nối âm lướt w sang 'and' giảm yếu bỏ d (YOO-wən); ngữ điệu hạ cuối câu ở MEE."
+ },
+ {
+  "key": "jon/86471e271596.mp3",
+  "nghe": "PÆS ðə SAWLʔ-ən PE-pər | PLEEZ",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "salt and",
+    "co_the": [
+     "SAWLʔ-ən",
+     "SAWL-tən"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn vào PÆS, SAWL, PE và PLEEZ; 'the' yếu ðə; 'salt and' chặn họng t thành ʔ rồi nối ngay sang 'and' giảm yếu bỏ d (SAWLʔ-ən); ngắt nhịp ngắn rõ trước 'please'; ngữ điệu lên nhẹ lịch sự ở cuối câu trên PLEEZ."
+ },
+ {
+  "key": "jon/22df948083e7.mp3",
+  "nghe": "ɪt-sɪn ðə BAAKS",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Chỉ nhấn mạnh vào BAAKS; 'It's in' đọc yếu nối liền ɪt-sɪn; 'the' giảm yếu ðə (âm ð vẫn nghe rõ sau n, không đồng hóa thành ɪn-nə); ngữ điệu hạ dứt khoát ở BAAKS."
+ },
+ {
+  "key": "jon/ff7c5ed09376.mp3",
+  "nghe": "aɪ SEE-yə-MAWL ðə TAɪM",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "him",
+    "co_the": [
+     "SEE-yə-MAWL",
+     "SEE-yɪ-MAWL"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn vào SEE, AWL và TAɪM; 'I' yếu aɪ; âm h đầu 'him' rụng hoàn toàn, 'see' nối âm lướt y sang 'him' giảm yếu rồi m nối thẳng sang 'all' (SEE-yə-MAWL); 'the' yếu ðə; ngữ điệu hạ cuối câu ở TAɪM."
+ },
+ {
+  "key": "jon/0ced3f35c3b7.mp3",
+  "nghe": "SʌM-wə-nɪ-zəʔ ðə DOR",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn vào SʌM và DOR; 'Someone is at' không rút gọn thành Someone's mà đọc đủ âm tiết yếu nối liền nhau (SʌM-wə-nɪ-zəʔ); 'at' giảm thành əʔ chặn t trước ð; 'the' yếu ðə; ngữ điệu hạ cuối câu ở DOR."
+ },
+ {
+  "key": "jon/a4cefcc3f20b.mp3",
+  "nghe": "GOH | ən GEʔ ðəm",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn vào GOH và GEʔ; có ngắt nhịp ngắn rõ sau GOH (không nối GO-wən); 'and' giảm yếu thành ən bỏ d trước g; 'get' chặn t trước ð (GEʔ); 'them' vẫn giữ rõ âm ð (ðəm, không rụng thành 'em/GE-ɾəm); ngữ điệu hạ cuối câu ở ðəm."
+ }
+]

@@ -89,7 +89,7 @@ def load(existing=frozenset()):
                 voice = "hope"
             else:
                 voice = "jon" if int(hashlib.sha1(say.encode("utf-8")).hexdigest()[:2], 16) % 2 == 0 else "hope"
-            items.append({"id": iid, "c": cid, "f": f or "", "w": it["w"], "t": t, "h": it["h"], "v": it["v"],
+            items.append({"id": iid, "c": cid, "f": f or "", "w": it["w"], "t": t, "h": it["h"], "h0": it.get("h0", ""), "v": it["v"],
                           "say": say, "voice": voice, "uk": bool(it.get("uk")), "alt": it.get("alt", []),
                           "me": (f or "").startswith("Lỗi thật"), "p": (f or "").startswith("Cặp đối")})
     return items

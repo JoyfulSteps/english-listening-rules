@@ -77,7 +77,8 @@
       "tip": "Sau 'takes good' gần như chắc chắn là 'care of'; nghe KE-rə-vɪz = care of his.",
       "yg": "take good care of",
       "pp": true,
-      "h": "YES | hi TAYKS GʊD KE-rə-vɪz KAR"
+      "h": "YES | hi TAYKS GʊD KE-rə-vɪz KAR",
+      "h0": "YES | hi TAYKS GʊD KE-rə-vɪz KAR"
     },
     {
       "id": "col002",
@@ -89,7 +90,8 @@
       "tip": "Sau 'should take' dự đoán 'advantage of'; 'of the' rút gọn thành ə-ðə rất nhanh.",
       "yg": "take advantage of",
       "pp": true,
-      "h": "yə shə-TAY-kəd-VÆ-nɪ-jəv ðə FREE WERK-shap"
+      "h": "yə shə-TAY-kəd-VÆ-nɪ-jəv ðə FREE WERK-shap",
+      "h0": "yə shə-TAY-kəd-VÆ-nɪ-jəv ðə FREE WERK-shap"
     },
     {
       "id": "col003",
@@ -101,7 +103,8 @@
       "tip": "'Did you' dính thành DI-jə; 'part in the' nối thành PAR-dɪn-ðə (âm t thành d nhẹ).",
       "yg": "take part in",
       "pp": true,
-      "h": "dɪ-jə TAYK PAR-ɾɪn ðə CHE-rə-ɾi RʌN"
+      "h": "dɪ-jə TAYK PAR-ɾɪn ðə CHE-rə-ɾi RʌN",
+      "h0": "dɪ-jə TAYK PAR-ɾɪn ðə CHE-rə-ɾi RʌN"
     },
     {
       "id": "col004",
@@ -113,7 +116,8 @@
       "tip": "Khi nghe tên sự kiện + 'will take', dự đoán ngay 'place' rồi chờ mốc thời gian/địa điểm.",
       "yg": "take place",
       "pp": false,
-      "h": "ðə TE KAAN-frəns wəl TAYK PLAYS NEKS FRAɪ-dey"
+      "h": "ðə TE KAAN-frəns wəl TAYK PLAYS NEKS FRAɪ-dey",
+      "h0": "ðə TE KAAN-frəns wəl TAYK PLAYS NEKS FRAɪ-dey"
     },
     {
       "id": "col005",
@@ -125,7 +129,8 @@
       "tip": "'going to' nói nhanh thành GƠ-nə; nối 'time off' nghe liền như tai-MOF.",
       "yg": "take time off",
       "pp": false,
-      "h": "aɪm Gʌ-nə TAYK TAɪ-MAAF NEKS MʌNθ"
+      "h": "aɪm Gʌ-nə TAYK TAɪ-MAAF NEKS MʌNθ",
+      "h0": "aɪm Gʌ-nə TAYK TAɪ-MAAF NEKS MʌNθ"
     },
     {
       "id": "col006",
@@ -137,7 +142,8 @@
       "tip": "'Could you' đồng hóa thành KU-jə; 'take a look at' chảy liền tei-kə-LU-kæt.",
       "yg": "take a look at",
       "pp": true,
-      "h": "kə-jə TAY-kə Lʊ-kəʔ maɪ KOHD"
+      "h": "kə-jə TAY-kə Lʊ-kəʔ maɪ KOHD",
+      "h0": "kə-jə TAY-kə Lʊ-kəʔ maɪ KOHD"
     },
     {
       "id": "col007",
@@ -149,7 +155,8 @@
       "tip": "Âm /s/ cuối 'notes' rất mảnh, bám từ 'take' + ngữ cảnh lớp học/họp để nghe chắc 'notes'.",
       "yg": "take notes",
       "pp": false,
-      "h": "aɪ-YAAL-weyz TRAɪ tə TAYK NAATS Dʊ-rɪŋ MEE-ɾɪŋz"
+      "h": "aɪ-YAAL-weyz TRAɪ tə TAYK NAATS Dʊ-rɪŋ MEE-ɾɪŋz",
+      "h0": "aɪ-YAAL-weyz TRAɪ tə TAYK NAATS Dʊ-rɪŋ MEE-ɾɪŋz"
     },
     {
       "id": "col008",
@@ -161,7 +168,8 @@
       "tip": "Sau 'take turns' thường đi thẳng V-ing; nối 'turns cooking' âm /z/ rất nhẹ.",
       "yg": "take turns",
       "pp": false,
-      "h": "wi YOO-zhə-li TAYK TERNZ Kʊ-kɪŋ DI-nə-rəʔ HOHM"
+      "h": "wi YOO-zhə-li TAYK TERNZ Kʊ-kɪŋ DI-nə-rəʔ HOHM",
+      "h0": "wi YOO-zhə-li TAYK TERNZ Kʊ-kɪŋ DI-nə-rəʔ HOHM"
     },
     {
       "id": "col009",
@@ -173,7 +181,8 @@
       "tip": "'for' rút thành fər; 'granted' giọng Mỹ hay nuốt /t/ thành GRÆ-nɪd.",
       "yg": "take for granted",
       "pp": true,
-      "h": "PEE-pə-LAA-fən TAYK ðər GʊD HELθ fər GRÆ-nɪd"
+      "h": "PEE-pə-LAA-fən TAYK ðər GʊD HELθ fər GRÆ-nɪd",
+      "h0": "PEE-pə-LAA-fən TAYK ðər GʊD HELθ fər GRÆ-nɪd"
     },
     {
       "id": "col010",
@@ -185,7 +194,8 @@
       "tip": "'into account' nối âm thành ɪn-tu-wə-KAUNT; gặp nhiều trong IELTS Part 3–4.",
       "yg": "take into account",
       "pp": true,
-      "h": "wi shə-TAYK ði-YEK-strə KAAS-tɪn-tə ə-KOWNT"
+      "h": "wi shə-TAYK ði-YEK-strə KAAS-tɪn-tə ə-KOWNT",
+      "h0": "wi shə-TAYK ði-YEK-strə KAAS-tɪn-tə ə-KOWNT"
     },
     {
       "id": "col011",
@@ -197,7 +207,8 @@
       "tip": "'going to' thành GƠ-nə; 'take off' nối phụ âm /k/ sang thành tei-KOF.",
       "yg": "take off",
       "pp": false,
-      "h": "ar FLAɪ-ɾɪz Gʌ-nə TAY-KAAF SOON"
+      "h": "ar FLAɪ-ɾɪz Gʌ-nə TAY-KAAF SOON",
+      "h0": "ar FLAɪ-ɾɪz Gʌ-nə TAY-KAAF SOON"
     },
     {
       "id": "col012",
@@ -209,7 +220,8 @@
       "tip": "'take over' nối âm liền mạch thành tei-KOU-vər, không tách rời hai từ.",
       "yg": "take over",
       "pp": false,
-      "h": "shiz Gʌ-nə TAY-KOH-vər ðə HOHL PRAA-jekt"
+      "h": "shiz Gʌ-nə TAY-KOH-vər ðə HOHL PRAA-jekt",
+      "h0": "shiz Gʌ-nə TAY-KOH-vər ðə HOHL PRAA-jekt"
     },
     {
       "id": "col013",
@@ -221,7 +233,8 @@
       "tip": "'about taking up' nối nhẹ, trọng âm rơi vào 'UP' để phân biệt với nghĩa khác của take.",
       "yg": "take up",
       "pp": false,
-      "h": "aɪm θIŋ-kɪŋ-ə-BOW TAY-kɪŋ-ʌP SWI-mɪŋ ðɪ-Sʌ-mər"
+      "h": "aɪm θIŋ-kɪŋ-ə-BOW TAY-kɪŋ-ʌP SWI-mɪŋ ðɪ-Sʌ-mər",
+      "h0": "aɪm θIŋ-kɪŋ-ə-BOW TAY-kɪŋ-ʌP SWI-mɪŋ ðɪ-Sʌ-mər"
     },
     {
       "id": "col014",
@@ -233,7 +246,8 @@
       "tip": "'take after' nối /k/ sang nguyên âm thành tei-KÆF-tər; cực hay gặp trong Speaking Part 1.",
       "yg": "take after",
       "pp": false,
-      "h": "EV-ri-wʌn SE-zaɪ REE-ə-li TAY-KÆF-tər maɪ DÆD"
+      "h": "EV-ri-wʌn SE-zaɪ REE-ə-li TAY-KÆF-tər maɪ DÆD",
+      "h0": "EV-ri-wʌn SE-zaɪ REE-ə-li TAY-KÆF-tər maɪ DÆD"
     },
     {
       "id": "col015",
@@ -245,7 +259,8 @@
       "tip": "'has to' đọc HÆS-tə; 'for' giảm thành fər dính ngay sau 'responsibility'.",
       "yg": "take responsibility for",
       "pp": false,
-      "h": "SʌM-wʌn HÆ-stə TAYK rɪ-span-sə-BI-lə-ɾi fər ðɪs BʌG"
+      "h": "SʌM-wʌn HÆ-stə TAYK rɪ-span-sə-BI-lə-ɾi fər ðɪs BʌG",
+      "h0": "SʌM-wʌn HÆ-stə TAYK rɪ-span-sə-BI-lə-ɾi fər ðɪs BʌG"
     },
     {
       "id": "col016",
@@ -257,7 +272,8 @@
       "tip": "'take a' nối thành tei-kə; 'and' rút thành ən ('break ən grab').",
       "yg": "take a break",
       "pp": false,
-      "h": "lets TAY-kə BRAY-kən GRÆB səm KAA-fi"
+      "h": "lets TAY-kə BRAY-kən GRÆB səm KAA-fi",
+      "h0": "lets TAY-kə BRAY-kən GRÆB səm KAA-fi"
     },
     {
       "id": "col017",
@@ -269,7 +285,8 @@
       "tip": "'have to' thành HÆF-tə; 'take a' lướt nhanh tei-kə, nhấn mạnh vào 'risk'.",
       "yg": "take a risk",
       "pp": false,
-      "h": "SʌM-taɪm-zhə JʌS HÆF-tə TAY-kə RISK"
+      "h": "SʌM-taɪm-zhə JʌS HÆF-tə TAY-kə RISK",
+      "h0": "SʌM-taɪm-zhə JʌS HÆF-tə TAY-kə RISK"
     },
     {
       "id": "col018",
@@ -281,7 +298,8 @@
       "tip": "'take it easy' nối liền thành tei-kɪ-DI-zi (t kẹp giữa nguyên âm thành d nhẹ).",
       "yg": "take it easy",
       "pp": false,
-      "h": "yəv WERK-TAAL WEEK | so TAY-kɪ-ɾEE-zi"
+      "h": "yəv WERK-TAAL WEEK | so TAY-kɪ-ɾEE-zi",
+      "h0": "yəv WERK-TAAL WEEK | so TAY-kɪ-ɾEE-zi"
     },
     {
       "id": "col019",
@@ -293,7 +311,8 @@
       "tip": "'for it' nén cực nhanh thành fə-rɪt, cả cụm cuối chảy như wərd-fə-rɪt.",
       "yg": "take my word for it",
       "pp": false,
-      "h": "yə-LʌV ðəʔ PLAYS | TAYK maɪ WERD fə-rɪt"
+      "h": "yə-LʌV ðəʔ PLAYS | TAYK maɪ WERD fə-rɪt",
+      "h0": "yə-LʌV ðəʔ PLAYS | TAYK maɪ WERD fə-rɪt"
     },
     {
       "id": "col020",
@@ -305,7 +324,8 @@
       "tip": "'might take' âm /t/ chặn hơi không bật; 'take a' nối nhanh thành tei-kə.",
       "yg": "take a while",
       "pp": false,
-      "h": "ðɪs BI-gʌp-DAYʔ MAɪ TAY-kə waɪl tə FI-nɪsh"
+      "h": "ðɪs BI-gʌp-DAYʔ MAɪ TAY-kə waɪl tə FI-nɪsh",
+      "h0": "ðɪs BI-gʌp-DAYʔ MAɪ TAY-kə waɪl tə FI-nɪsh"
     },
     {
       "id": "col021",
@@ -317,7 +337,8 @@
       "tip": "Sau 'need to make', 'a decision' là cụm siêu quen; 'make a' nối thành mei-kə.",
       "yg": "make a decision",
       "pp": true,
-      "h": "wi REE-ə-li NEE-tə MAY-kə dɪ-SI-zhən tə-NAɪT"
+      "h": "wi REE-ə-li NEE-tə MAY-kə dɪ-SI-zhən tə-NAɪT",
+      "h0": "wi REE-ə-li NEE-tə MAY-kə dɪ-SI-zhən tə-NAɪT"
     },
     {
       "id": "col022",
@@ -329,7 +350,8 @@
       "tip": "Nghe 'can't make' hay kéo theo 'up my mind'; 'make up' nối thành mei-KƏP.",
       "yg": "make up my mind",
       "pp": true,
-      "h": "aɪ STIL KÆNʔ MAY-KʌP maɪ MAɪN-JET"
+      "h": "aɪ STIL KÆNʔ MAY-KʌP maɪ MAɪN-JET",
+      "h0": "aɪ STIL KÆNʔ MAY-KʌP maɪ MAɪN-JET"
     },
     {
       "id": "col023",
@@ -341,7 +363,8 @@
       "tip": "'to make' giảm thành tə-meik; 'sure it' nối âm r nhẹ thành shu-rɪt.",
       "yg": "make sure",
       "pp": true,
-      "h": "PLEEZ Dʌ-bəl CHEK tə MAYK SHʊ-rɪʔ WERKS"
+      "h": "PLEEZ Dʌ-bəl CHEK tə MAYK SHʊ-rɪʔ WERKS",
+      "h0": "PLEEZ Dʌ-bəl CHEK tə MAYK SHʊ-rɪʔ WERKS"
     },
     {
       "id": "col024",
@@ -353,7 +376,8 @@
       "tip": "'a lot of' nén thành ə-LA-də; nghe 'makes ə-LA-də' đoán ngay 'sense'.",
       "yg": "make sense",
       "pp": true,
-      "h": "YE-ə | ðÆ-ɾek-splə-NAY-shən MAYK-sə LAA-ɾə SENS"
+      "h": "YE-ə | ðÆ-ɾek-splə-NAY-shən MAYK-sə LAA-ɾə SENS",
+      "h0": "YE-ə | ðÆ-ɾek-splə-NAY-shən MAYK-sə LAA-ɾə SENS"
     },
     {
       "id": "col025",
@@ -365,7 +389,8 @@
       "tip": "'starting to' hay nghe như STAR-dɪŋ-tə; 'progress' giọng Mỹ nhấn âm đầu PRA-grəs.",
       "yg": "make progress",
       "pp": false,
-      "h": "yər STAR-ɾɪŋ tə MAYK REE-əl PRAA-gres wɪð LI-snɪŋ"
+      "h": "yər STAR-ɾɪŋ tə MAYK REE-əl PRAA-gres wɪð LI-snɪŋ",
+      "h0": "yər STAR-ɾɪŋ tə MAYK REE-əl PRAA-gres wɪð LI-snɪŋ"
     },
     {
       "id": "col026",
@@ -377,7 +402,8 @@
       "tip": "'if you' dính nhẹ ɪf-yə; tiếng Anh dùng 'make a mistake', không dùng 'do'.",
       "yg": "make a mistake",
       "pp": false,
-      "h": "DOHNʔ WER-i-yəf-yə MAY-kə SMAAL mɪ-STAYK"
+      "h": "DOHNʔ WER-i-yəf-yə MAY-kə SMAAL mɪ-STAYK",
+      "h0": "DOHNʔ WER-i-yəf-yə MAY-kə SMAAL mɪ-STAYK"
     },
     {
       "id": "col027",
@@ -389,7 +415,8 @@
       "tip": "'can' dạng yếu đọc kən; 'difference' nói nhanh chỉ còn 2 âm tiết DI-frəns.",
       "yg": "make a difference",
       "pp": false,
-      "h": "TEN MI-nət-sə DAY kən MAY-kə DI-frəns"
+      "h": "TEN MI-nət-sə DAY kən MAY-kə DI-frəns",
+      "h0": "TEN MI-nət-sə DAY kən MAY-kə DI-frəns"
     },
     {
       "id": "col028",
@@ -401,7 +428,8 @@
       "tip": "'make an effort' nối liền mei-kə-NE-fərt; âm /t/ cuối 'effort' chặn hơi nhẹ.",
       "yg": "make an effort",
       "pp": false,
-      "h": "hiz REE-ə-li TRAɪ-ɪŋ tə MAY-kə-NE-fərʔ LAYT-li"
+      "h": "hiz REE-ə-li TRAɪ-ɪŋ tə MAY-kə-NE-fərʔ LAYT-li",
+      "h0": "hiz REE-ə-li TRAɪ-ɪŋ tə MAY-kə-NE-fərʔ LAYT-li"
     },
     {
       "id": "col029",
@@ -413,7 +441,8 @@
       "tip": "'hard to make' nối gọn; 'for the' giảm thành fər-ðə lướt cực nhanh trước 'gym'.",
       "yg": "make time for",
       "pp": true,
-      "h": "ɪts HAR-tə MAYK TAɪM fər ðə JIM"
+      "h": "ɪts HAR-tə MAYK TAɪM fər ðə JIM",
+      "h0": "ɪts HAR-tə MAYK TAɪM fər ðə JIM"
     },
     {
       "id": "col030",
@@ -425,7 +454,8 @@
       "tip": "'use' ở đây là danh từ nên đọc /s/ (yus), nối 'of the' thành yu-sə-ðə.",
       "yg": "make use of",
       "pp": false,
-      "h": "STOO-dənts shəd MAYK YOO-zəv ðə KÆM-pəs LAɪ-bre-ri"
+      "h": "STOO-dənts shəd MAYK YOO-zəv ðə KÆM-pəs LAɪ-bre-ri",
+      "h0": "STOO-dənts shəd MAYK YOO-zəv ðə KÆM-pəs LAɪ-bre-ri"
     },
     {
       "id": "col031",
@@ -437,7 +467,8 @@
       "tip": "'friends at' nối âm /z/ thành fren-zæt; âm /d/ trong 'friends' gần như mất hẳn.",
       "yg": "make friends",
       "pp": false,
-      "h": "ɪʔ WAA-zən-TEE-zi tə MAYK FREND-zəʔ FERST"
+      "h": "ɪʔ WAA-zən-TEE-zi tə MAYK FREND-zəʔ FERST",
+      "h0": "ɪʔ WAA-zən-TEE-zi tə MAYK FREND-zəʔ FERST"
     },
     {
       "id": "col032",
@@ -449,7 +480,8 @@
       "tip": "'I'd like to' lướt aid-laik-tə; cụm tủ siêu quen trong IELTS Listening Part 1.",
       "yg": "make a reservation",
       "pp": false,
-      "h": "aɪd LAɪK tə MAY-kə re-zər-VAY-shən fər TOO"
+      "h": "aɪd LAɪK tə MAY-kə re-zər-VAY-shən fər TOO",
+      "h0": "aɪd LAɪK tə MAY-kə re-zər-VAY-shən fər TOO"
     },
     {
       "id": "col033",
@@ -461,7 +493,8 @@
       "tip": "'to make a' nén thành tə-mei-kə; nhấn mạnh âm hai của 'comPLAINT'.",
       "yg": "make a complaint",
       "pp": false,
-      "h": "shi KAAL Kʌ-stə-mər SER-vɪs tə MAY-kə kəm-PLAYNT"
+      "h": "shi KAAL Kʌ-stə-mər SER-vɪs tə MAY-kə kəm-PLAYNT",
+      "h0": "shi KAAL Kʌ-stə-mər SER-vɪs tə MAY-kə kəm-PLAYNT"
     },
     {
       "id": "col034",
@@ -473,7 +506,8 @@
       "tip": "'make an' nối mei-kən; 'with him' nuốt âm /h/ nghe thành wɪ-ðɪm.",
       "yg": "make an appointment",
       "pp": false,
-      "h": "aɪ NEE-tə MAY-kə-nə-POYNT-mənt wɪ-ðɪm"
+      "h": "aɪ NEE-tə MAY-kə-nə-POYNT-mənt wɪ-ðɪm",
+      "h0": "aɪ NEE-tə MAY-kə-nə-POYNT-mənt wɪ-ðɪm"
     },
     {
       "id": "col035",
@@ -485,7 +519,8 @@
       "tip": "'make it on' nối liên hoàn thành mei-kɪ-don (t thành d nhẹ); nghe rất nhanh.",
       "yg": "make it on time",
       "pp": true,
-      "h": "aɪ HOHP wi kən MAY-kɪ-ɾan TAɪM"
+      "h": "aɪ HOHP wi kən MAY-kɪ-ɾan TAɪM",
+      "h0": "aɪ HOHP wi kən MAY-kɪ-ɾan TAɪM"
     },
     {
       "id": "col036",
@@ -497,7 +532,8 @@
       "tip": "'make a living' nối mei-kə-LI-vɪŋ; 'from' rút gọn thành frəm rất nhẹ.",
       "yg": "make a living",
       "pp": false,
-      "h": "hi MÆ-nə-jɪz tə MAY-kə LI-vɪŋ frəm fə-TAA-grə-fi"
+      "h": "hi MÆ-nə-jɪz tə MAY-kə LI-vɪŋ frəm fə-TAA-grə-fi",
+      "h0": "hi MÆ-nə-jɪz tə MAY-kə LI-vɪŋ frəm fə-TAA-grə-fi"
     },
     {
       "id": "col037",
@@ -509,7 +545,8 @@
       "tip": "'make ends' nối thành mei-KENZ (mất nhẹ /d/), cả cụm dính liền như một khối.",
       "yg": "make ends meet",
       "pp": false,
-      "h": "wɪð RENT so HAɪ | ɪts HAR-tə MAY-KENDZ MEET"
+      "h": "wɪð RENT so HAɪ | ɪts HAR-tə MAY-KENDZ MEET",
+      "h0": "wɪð RENT so HAɪ | ɪts HAR-tə MAY-KENDZ MEET"
     },
     {
       "id": "col038",
@@ -521,7 +558,8 @@
       "tip": "'makes a' nối thành meik-sə; cụm cực hay để phản hồi trong IELTS Part 3.",
       "yg": "make a good point",
       "pp": false,
-      "h": "ÆK-chə-li | aɪ θIŋK shi MAYK-sə GʊD POYNT"
+      "h": "ÆK-chə-li | aɪ θIŋK shi MAYK-sə GʊD POYNT",
+      "h0": "ÆK-chə-li | aɪ θIŋK shi MAYK-sə GʊD POYNT"
     },
     {
       "id": "col039",
@@ -533,7 +571,8 @@
       "tip": "'room' ở đây là không gian (không phải căn phòng); 'for it' nối thành fə-rɪt.",
       "yg": "make room for",
       "pp": false,
-      "h": "kən wi MOOV ðɪs DESK tə MAYK ROOM fə-rɪt"
+      "h": "kən wi MOOV ðɪs DESK tə MAYK ROOM fə-rɪt",
+      "h0": "kən wi MOOV ðɪs DESK tə MAYK ROOM fə-rɪt"
     },
     {
       "id": "col040",
@@ -545,7 +584,8 @@
       "tip": "'make out' nối thành mei-KAUT; 'what he' nuốt /h/ thành WƏ-di rất tự nhiên.",
       "yg": "make out what",
       "pp": false,
-      "h": "aɪ Kʊ-dənʔ KWAɪʔ MAY-KOWʔ Wʌ-ɾi SED"
+      "h": "aɪ Kʊ-dənʔ KWAɪʔ MAY-KOWʔ Wʌ-ɾi SED",
+      "h0": "aɪ Kʊ-dənʔ KWAɪʔ MAY-KOWʔ Wʌ-ɾi SED"
     },
     {
       "id": "col041",
@@ -557,7 +597,8 @@
       "tip": "Sau 'need to get' dự đoán 'rid of'; 'rid of' nối gọn thành RI-dəv.",
       "yg": "get rid of",
       "pp": true,
-      "h": "aɪ REE-ə-li NEE-tə GEʔ RI-dəv ðEEZ BAAK-sɪz"
+      "h": "aɪ REE-ə-li NEE-tə GEʔ RI-dəv ðEEZ BAAK-sɪz",
+      "h0": "aɪ REE-ə-li NEE-tə GEʔ RI-dəv ðEEZ BAAK-sɪz"
     },
     {
       "id": "col042",
@@ -569,7 +610,8 @@
       "tip": "'used to' mất /d/, đọc như YUS-tə; 'to the' lướt thành tə-ðə cực nhẹ.",
       "yg": "get used to",
       "pp": true,
-      "h": "ɪ-TʊK WEEKS tə GEʔ YOO-stə ðə NOYZ"
+      "h": "ɪ-TʊK WEEKS tə GEʔ YOO-stə ðə NOYZ",
+      "h0": "ɪ-TʊK WEEKS tə GEʔ YOO-stə ðə NOYZ"
     },
     {
       "id": "col043",
@@ -581,7 +623,8 @@
       "tip": "'get out of' giọng Mỹ nối liền thành ge-DAU-də (t thành d, of mất v).",
       "yg": "get out of here",
       "pp": false,
-      "h": "lets GE-ɾOW-ɾə HIR | bɪ-FOR TRÆ-fɪk GETS BÆD"
+      "h": "lets GE-ɾOW-ɾə HIR | bɪ-FOR TRÆ-fɪk GETS BÆD",
+      "h0": "lets GE-ɾOW-ɾə HIR | bɪ-FOR TRÆ-fɪk GETS BÆD"
     },
     {
       "id": "col044",
@@ -593,7 +636,8 @@
       "tip": "'Do you' rút thành də-yə; 'get along' nối thành ge-də-LOŊ, 'with your' thành wɪ-ðyər.",
       "yg": "get along with",
       "pp": true,
-      "h": "də yə GE-ɾə-LAAŋ wɪð-yər NOO TEEM-meyts"
+      "h": "də yə GE-ɾə-LAAŋ wɪð-yər NOO TEEM-meyts",
+      "h0": "də yə GE-ɾə-LAAŋ wɪð-yər NOO TEEM-meyts"
     },
     {
       "id": "col045",
@@ -605,7 +649,8 @@
       "tip": "'get over' có flap-T đọc thành ge-DOU-vər; đừng nhầm với 'go over'.",
       "yg": "get over",
       "pp": false,
-      "h": "ɪ-TʊK-mi-yə WEEK tə GE-ɾOH-vər ðəʔ FLOO"
+      "h": "ɪ-TʊK-mi-yə WEEK tə GE-ɾOH-vər ðəʔ FLOO",
+      "h0": "ɪ-TʊK-mi-yə WEEK tə GE-ɾOH-vər ðəʔ FLOO"
     },
     {
       "id": "col046",
@@ -617,7 +662,8 @@
       "tip": "Câu cửa miệng công sở; 'back to you' nói nhanh nghe như BÆK-tə-yə.",
       "yg": "get back to you",
       "pp": true,
-      "h": "aɪl CHEK wɪð maɪ MÆ-nə-jə-rən GEʔ BÆK tə yə"
+      "h": "aɪl CHEK wɪð maɪ MÆ-nə-jə-rən GEʔ BÆK tə yə",
+      "h0": "aɪl CHEK wɪð maɪ MÆ-nə-jə-rən GEʔ BÆK tə yə"
     },
     {
       "id": "col047",
@@ -629,7 +675,8 @@
       "tip": "'get in' nối thành ge-DɪN; nghe 'get in' + ngữ cảnh liên hệ là đoán ngay 'touch with'.",
       "yg": "get in touch with",
       "pp": false,
-      "h": "FEEL FREE tə GE-ɾɪn TʌCH wɪ-ðar TEEM"
+      "h": "FEEL FREE tə GE-ɾɪn TʌCH wɪ-ðar TEEM",
+      "h0": "FEEL FREE tə GE-ɾɪn TʌCH wɪ-ðar TEEM"
     },
     {
       "id": "col048",
@@ -641,7 +688,8 @@
       "tip": "Nghe 'Sorry I'm late, I got...' gần như 90% là 'stuck in traffic'; nối stə-KɪN.",
       "yg": "stuck in traffic",
       "pp": true,
-      "h": "SAW-ri-yaɪm LAYT | aɪ GAAʔ STʌ-kɪn TRÆ-fɪk"
+      "h": "SAW-ri-yaɪm LAYT | aɪ GAAʔ STʌ-kɪn TRÆ-fɪk",
+      "h0": "SAW-ri-yaɪm LAYT | aɪ GAAʔ STʌ-kɪn TRÆ-fɪk"
     },
     {
       "id": "col049",
@@ -653,7 +701,8 @@
       "tip": "'getting' đọc GE-dɪŋ (flap-T); 'for the' giảm gọn thành fər-ðə.",
       "yg": "get ready for",
       "pp": false,
-      "h": "wid BE-ɾər START GE-ɾɪŋ RE-di fər ðə DE-mo"
+      "h": "wid BE-ɾər START GE-ɾɪŋ RE-di fər ðə DE-mo",
+      "h0": "wid BE-ɾər START GE-ɾɪŋ RE-di fər ðə DE-mo"
     },
     {
       "id": "col050",
@@ -665,7 +714,8 @@
       "tip": "'hang of it' nối mượt thành HÆŊ-ə-vɪt; cụm cực tự nhiên khi nói về kỹ năng mới.",
       "yg": "get the hang of it",
       "pp": true,
-      "h": "WʌN-shə PRÆK-tɪs | yəl GEʔ ðə HÆŋ-ə-vɪt"
+      "h": "WʌN-shə PRÆK-tɪs | yəl GEʔ ðə HÆŋ-ə-vɪt",
+      "h0": "WʌN-shə PRÆK-tɪs | yəl GEʔ ðə HÆŋ-ə-vɪt"
     },
     {
       "id": "col051",
@@ -677,7 +727,8 @@
       "tip": "'Did you' thành DI-jə; 'get a' nối ge-də, 'chance to' thành chæns-tə.",
       "yg": "get a chance to",
       "pp": false,
-      "h": "dɪ-jə GE-ɾə CHÆNS tə REED maɪ-YEE-meyl"
+      "h": "dɪ-jə GE-ɾə CHÆNS tə REED maɪ-YEE-meyl",
+      "h0": "dɪ-jə GE-ɾə CHÆNS tə REED maɪ-YEE-meyl"
     },
     {
       "id": "col052",
@@ -689,7 +740,8 @@
       "tip": "'carried away' nối /d/ sang nguyên âm thành KE-ri-də-WEI rất trôi chảy.",
       "yg": "get carried away",
       "pp": false,
-      "h": "ɪt-SEE-zi tə GEʔ KE-ri-də-WAY WEN SHAA-pɪŋ-AAN-laɪn"
+      "h": "ɪt-SEE-zi tə GEʔ KE-ri-də-WAY WEN SHAA-pɪŋ-AAN-laɪn",
+      "h0": "ɪt-SEE-zi tə GEʔ KE-ri-də-WAY WEN SHAA-pɪŋ-AAN-laɪn"
     },
     {
       "id": "col053",
@@ -701,7 +753,8 @@
       "tip": "'get into' nối thành ge-DɪN-tə; 'a lot at' nén thành ə-LA-dæt.",
       "yg": "get into trouble",
       "pp": false,
-      "h": "hi YOO-stə GE-ɾɪn-tə TRʌ-bə-lə LAA-ɾəʔ SKOOL"
+      "h": "hi YOO-stə GE-ɾɪn-tə TRʌ-bə-lə LAA-ɾəʔ SKOOL",
+      "h0": "hi YOO-stə GE-ɾɪn-tə TRʌ-bə-lə LAA-ɾəʔ SKOOL"
     },
     {
       "id": "col054",
@@ -713,7 +766,8 @@
       "tip": "'gets on' nối /s/ sang thành get-SON; nhấn rõ vào từ 'nerves' cuối câu.",
       "yg": "gets on my nerves",
       "pp": false,
-      "h": "ðÆʔ KAAN-stənt KLI-kɪŋ SOWN REE-ə-li GET-san maɪ NERVZ"
+      "h": "ðÆʔ KAAN-stənt KLI-kɪŋ SOWN REE-ə-li GET-san maɪ NERVZ",
+      "h0": "ðÆʔ KAAN-stənt KLI-kɪŋ SOWN REE-ə-li GET-san maɪ NERVZ"
     },
     {
       "id": "col055",
@@ -725,7 +779,8 @@
       "tip": "'couldn't' đọc KU-dən' (âm /t/ chặn lại); trọng âm rơi mạnh vào 'THROUGH'.",
       "yg": "get through",
       "pp": false,
-      "h": "aɪ KAAL TWAɪS | bə-ɾaɪ Kʊ-dənʔ GEʔ θROO"
+      "h": "aɪ KAAL TWAɪS | bə-ɾaɪ Kʊ-dənʔ GEʔ θROO",
+      "h0": "aɪ KAAL TWAɪS | bə-ɾaɪ Kʊ-dənʔ GEʔ θROO"
     },
     {
       "id": "col056",
@@ -737,7 +792,8 @@
       "tip": "'get around' có flap-T thành ge-də-RAUND; cụm vàng cho IELTS Speaking về giao thông.",
       "yg": "get around",
       "pp": false,
-      "h": "ɪts REE-ə-li-YEE-zi tə GE-ɾə-ROWN HIR baɪ MOH-ɾər-baɪk"
+      "h": "ɪts REE-ə-li-YEE-zi tə GE-ɾə-ROWN HIR baɪ MOH-ɾər-baɪk",
+      "h0": "ɪts REE-ə-li-YEE-zi tə GE-ɾə-ROWN HIR baɪ MOH-ɾər-baɪk"
     },
     {
       "id": "col057",
@@ -749,7 +805,8 @@
       "tip": "'got away' nối thành ga-də-WEI; nghe rất nhanh nên dễ lọt âm 'got'.",
       "yg": "get away with",
       "pp": false,
-      "h": "aɪ KÆNʔ bɪ-LEE-vi GAA-ɾə-WAY wɪ-ðÆT"
+      "h": "aɪ KÆNʔ bɪ-LEE-vi GAA-ɾə-WAY wɪ-ðÆT",
+      "h0": "aɪ KÆNʔ bɪ-LEE-vi GAA-ɾə-WAY wɪ-ðÆT"
     },
     {
       "id": "col058",
@@ -761,7 +818,8 @@
       "tip": "'to' giảm thành tə; 'business' chỉ đọc 2 âm tiết BɪZ-nəs, không đọc 3 âm.",
       "yg": "get down to business",
       "pp": false,
-      "h": "awl-RAɪ-ɾEV-ri-wʌn | lets GEʔ DOWN tə BIZ-nəs NOW"
+      "h": "awl-RAɪ-ɾEV-ri-wʌn | lets GEʔ DOWN tə BIZ-nəs NOW",
+      "h0": "awl-RAɪ-ɾEV-ri-wʌn | lets GEʔ DOWN tə BIZ-nəs NOW"
     },
     {
       "id": "col059",
@@ -773,7 +831,8 @@
       "tip": "'hold of her' nuốt /h/ thành HOUL-də-vər; rất dễ nghe sót từ 'her'.",
       "yg": "get hold of",
       "pp": false,
-      "h": "aɪv bən TRAɪ-ɪŋ tə GEʔ HOHL-də-və-RAAL DAY"
+      "h": "aɪv bən TRAɪ-ɪŋ tə GEʔ HOHL-də-və-RAAL DAY",
+      "h0": "aɪv bən TRAɪ-ɪŋ tə GEʔ HOHL-də-və-RAAL DAY"
     },
     {
       "id": "col060",
@@ -785,7 +844,8 @@
       "tip": "'get together' gộp đôi âm /t/ thành một âm duy nhất: ge-tə-GE-ðər.",
       "yg": "get together",
       "pp": false,
-      "h": "wi shə-DE-fə-nət-li GE tə-GE-ðər fər LʌNCH SʌM-taɪm"
+      "h": "wi shə-DE-fə-nət-li GE tə-GE-ðər fər LʌNCH SʌM-taɪm",
+      "h0": "wi shə-DE-fə-nət-li GE tə-GE-ðər fər LʌNCH SʌM-taɪm"
     },
     {
       "id": "col061",
@@ -797,7 +857,8 @@
       "tip": "'give it a' nối nhanh thành gɪ-vɪ-də (flap-T); sau 'give it' đoán ngay 'a try'.",
       "yg": "give it a try",
       "pp": true,
-      "h": "yə NE-vər NO-wən-TIL-yə GI-vɪ-ɾə TRAɪ"
+      "h": "yə NE-vər NO-wən-TIL-yə GI-vɪ-ɾə TRAɪ",
+      "h0": "yə NE-vər NO-wən-TIL-yə GI-vɪ-ɾə TRAɪ"
     },
     {
       "id": "col062",
@@ -809,7 +870,8 @@
       "tip": "'Could you' thành KU-jə; 'give me' hay rút thành GI-mi trong giao tiếp nhanh.",
       "yg": "give me a hand",
       "pp": true,
-      "h": "kə-jə GI-mi-yə HÆN wɪ-ðɪs BAAKS"
+      "h": "kə-jə GI-mi-yə HÆN wɪ-ðɪs BAAKS",
+      "h0": "kə-jə GI-mi-yə HÆN wɪ-ðɪs BAAKS"
     },
     {
       "id": "col063",
@@ -821,7 +883,8 @@
       "tip": "'can' dạng yếu đọc kən; 'give you a' chảy liền thành Gɪ-vyu-wə.",
       "yg": "give you a ride",
       "pp": true,
-      "h": "aɪ kən GIV-yə ə RAɪ-tə ðə STAY-shən"
+      "h": "aɪ kən GIV-yə ə RAɪ-tə ðə STAY-shən",
+      "h0": "aɪ kən GIV-yə ə RAɪ-tə ðə STAY-shən"
     },
     {
       "id": "col064",
@@ -833,7 +896,8 @@
       "tip": "'give up' nối /v/ sang nguyên âm thành gɪ-VƏP; 'because' hay rút thành kəz.",
       "yg": "give up",
       "pp": false,
-      "h": "DOHNʔ GI-VʌP JʌS bɪ-kə-zɪʔ FEELZ TʌF"
+      "h": "DOHNʔ GI-VʌP JʌS bɪ-kə-zɪʔ FEELZ TʌF",
+      "h0": "DOHNʔ GI-VʌP JʌS bɪ-kə-zɪʔ FEELZ TʌF"
     },
     {
       "id": "col065",
@@ -845,7 +909,8 @@
       "tip": "'gave in and' nối thành gei-Vɪ-nən (mất âm /d/ ở 'and').",
       "yg": "give in",
       "pp": false,
-      "h": "hi FAɪ-nə-li GAY-vɪ-nən BAAʔ ðə NOO FOHN"
+      "h": "hi FAɪ-nə-li GAY-vɪ-nən BAAʔ ðə NOO FOHN",
+      "h0": "hi FAɪ-nə-li GAY-vɪ-nən BAAʔ ðə NOO FOHN"
     },
     {
       "id": "col066",
@@ -857,7 +922,8 @@
       "tip": "'give away' nối thành gɪ-və-WEI; 'our' dạng yếu hay nghe như ar.",
       "yg": "give away",
       "pp": false,
-      "h": "wi dɪ-SAɪ-dɪ-tə GI-və-WAY-ya-ROHL FER-nɪ-chər"
+      "h": "wi dɪ-SAɪ-dɪ-tə GI-və-WAY-ya-ROHL FER-nɪ-chər",
+      "h0": "wi dɪ-SAɪ-dɪ-tə GI-və-WAY-ya-ROHL FER-nɪ-chər"
     },
     {
       "id": "col067",
@@ -869,7 +935,8 @@
       "tip": "'forgot to' gộp hai âm /t/ thành fər-GA-tə; nhấn rõ ở 'BACK'.",
       "yg": "give back",
       "pp": false,
-      "h": "aɪ fər-GAA-tə GIV BÆK ðə Bʊ-kaɪ BAA-rod"
+      "h": "aɪ fər-GAA-tə GIV BÆK ðə Bʊ-kaɪ BAA-rod",
+      "h0": "aɪ fər-GAA-tə GIV BÆK ðə Bʊ-kaɪ BAA-rod"
     },
     {
       "id": "col068",
@@ -881,7 +948,8 @@
       "tip": "'have to' thành HÆF-tə; 'give a' nối thành Gɪ-və lướt vào 'presentation'.",
       "yg": "give a presentation",
       "pp": false,
-      "h": "aɪ HÆF-tə GI-və pre-zən-TAY-shən tə-MAW-ro MOR-nɪŋ"
+      "h": "aɪ HÆF-tə GI-və pre-zən-TAY-shən tə-MAW-ro MOR-nɪŋ",
+      "h0": "aɪ HÆF-tə GI-və pre-zən-TAY-shən tə-MAW-ro MOR-nɪŋ"
     },
     {
       "id": "col069",
@@ -893,7 +961,8 @@
       "tip": "'feedback on' nối nhẹ /k/ sang 'on' thành FID-bæ-kon; từ này không đếm được (không có 'a').",
       "yg": "give feedback",
       "pp": false,
-      "h": "ar LEE-DAAL-weyz GIVZ KLIR FEED-bæ-ka-nar KOHD"
+      "h": "ar LEE-DAAL-weyz GIVZ KLIR FEED-bæ-ka-nar KOHD",
+      "h0": "ar LEE-DAAL-weyz GIVZ KLIR FEED-bæ-ka-nar KOHD"
     },
     {
       "id": "col070",
@@ -905,7 +974,8 @@
       "tip": "'great advice' nối flap-T thành grei-dəd-VAIS; lưu ý 'advice' không đếm được.",
       "yg": "give advice",
       "pp": false,
-      "h": "maɪ-YOHL-dər BRʌ-ðə-RAAL-weyz GIVZ mi GRAY-ɾəd-VAɪS"
+      "h": "maɪ-YOHL-dər BRʌ-ðə-RAAL-weyz GIVZ mi GRAY-ɾəd-VAɪS",
+      "h0": "maɪ-YOHL-dər BRʌ-ðə-RAAL-weyz GIVZ mi GRAY-ɾəd-VAɪS"
     },
     {
       "id": "col071",
@@ -917,7 +987,8 @@
       "tip": "'give us' nối âm thành Gɪ-vəs; 'didn't' giọng Mỹ hay đọc DI-dən'.",
       "yg": "give permission",
       "pp": false,
-      "h": "ðə LÆND-lawr DI-dənʔ GI-vəs pər-MI-shən tə PAYNT"
+      "h": "ðə LÆND-lawr DI-dənʔ GI-vəs pər-MI-shən tə PAYNT",
+      "h0": "ðə LÆND-lawr DI-dənʔ GI-vəs pər-MI-shən tə PAYNT"
     },
     {
       "id": "col072",
@@ -929,7 +1000,8 @@
       "tip": "Sau 'should give' trong ngữ cảnh công việc/IELTS rất hay gặp 'priority to'; 'to the' thành tə-ðə.",
       "yg": "give priority to",
       "pp": true,
-      "h": "wi shəd GIV praɪ-AW-rə-ɾi tə ði-YER-jənt BʌGZ"
+      "h": "wi shəd GIV praɪ-AW-rə-ɾi tə ði-YER-jənt BʌGZ",
+      "h0": "wi shəd GIV praɪ-AW-rə-ɾi tə ði-YER-jənt BʌGZ"
     },
     {
       "id": "col073",
@@ -941,7 +1013,8 @@
       "tip": "Cụm học thuật điểm cao cho IELTS Part 3–4; 'has' dạng yếu đọc əz ('work əz given').",
       "yg": "give rise to",
       "pp": false,
-      "h": "rɪ-MOHʔ WERK həz GI-vən RAɪZ tə NOO HÆ-bɪts"
+      "h": "rɪ-MOHʔ WERK həz GI-vən RAɪZ tə NOO HÆ-bɪts",
+      "h0": "rɪ-MOHʔ WERK həz GI-vən RAɪZ tə NOO HÆ-bɪts"
     },
     {
       "id": "col074",
@@ -953,7 +1026,8 @@
       "tip": "'give me a' rút gọn cực nhanh thành GI-mi-yə; đừng chờ nghe đủ từng từ.",
       "yg": "give me a call",
       "pp": false,
-      "h": "JʌS GI-mi-yə KAAL | WEN yə GEʔ HOHM"
+      "h": "JʌS GI-mi-yə KAAL | WEN yə GEʔ HOHM",
+      "h0": "JʌS GI-mi-yə KAAL | WEN yə GEʔ HOHM"
     },
     {
       "id": "col075",
@@ -965,7 +1039,8 @@
       "tip": "'give off a' nối liên hoàn thành gɪ-VO-fə; hay gặp trong IELTS Part 4 về khoa học.",
       "yg": "give off",
       "pp": false,
-      "h": "ðEE-ZOHL HEE-ɾərz GI-VAA-fə STRAYNJ SMEL"
+      "h": "ðEE-ZOHL HEE-ɾərz GI-VAA-fə STRAYNJ SMEL",
+      "h0": "ðEE-ZOHL HEE-ɾərz GI-VAA-fə STRAYNJ SMEL"
     },
     {
       "id": "col076",
@@ -977,7 +1052,8 @@
       "tip": "'keep in' nối thành ki-PɪN; 'mind that' mất nhẹ /d/, nghe như main-ðət.",
       "yg": "keep in mind",
       "pp": true,
-      "h": "yə shəd KEE-pɪn MAɪN ðəʔ PRAɪ-sɪz CHAYNJ"
+      "h": "yə shəd KEE-pɪn MAɪN ðəʔ PRAɪ-sɪz CHAYNJ",
+      "h0": "yə shəd KEE-pɪn MAɪN ðəʔ PRAɪ-sɪz CHAYNJ"
     },
     {
       "id": "col077",
@@ -989,7 +1065,8 @@
       "tip": "'keep in touch' nối gọn ki-pɪn-TƏCH; trọng âm dồn vào 'TOUCH'.",
       "yg": "keep in touch",
       "pp": false,
-      "h": "lets DE-fə-nət-li KEE-pɪn Tʌ-CHÆF-tər-yə MOOV"
+      "h": "lets DE-fə-nət-li KEE-pɪn Tʌ-CHÆF-tər-yə MOOV",
+      "h0": "lets DE-fə-nət-li KEE-pɪn Tʌ-CHÆF-tər-yə MOOV"
     },
     {
       "id": "col078",
@@ -1001,7 +1078,8 @@
       "tip": "'keep an eye on' chảy thành một chuỗi ki-pə-NAI-yon; cực hay gặp khi ngồi quán cà phê.",
       "yg": "keep an eye on",
       "pp": true,
-      "h": "kə-jə KEE-pə-NAɪ-yan maɪ LÆP-tap"
+      "h": "kə-jə KEE-pə-NAɪ-yan maɪ LÆP-tap",
+      "h0": "kə-jə KEE-pə-NAɪ-yan maɪ LÆP-tap"
     },
     {
       "id": "col079",
@@ -1013,7 +1091,8 @@
       "tip": "Sau 'to keep', 'track of' cực kỳ dễ đoán; 'track of' nối nhanh thành TRÆ-kəv.",
       "yg": "keep track of",
       "pp": true,
-      "h": "aɪ YOO-zə-NÆP tə KEEP TRÆ-kəv maɪ SPEN-dɪŋ"
+      "h": "aɪ YOO-zə-NÆP tə KEEP TRÆ-kəv maɪ SPEN-dɪŋ",
+      "h0": "aɪ YOO-zə-NÆP tə KEEP TRÆ-kəv maɪ SPEN-dɪŋ"
     },
     {
       "id": "col080",
@@ -1025,7 +1104,8 @@
       "tip": "'keep up' nối thành ki-PƏP; 'with all' dính thành wɪ-ðol rất mượt.",
       "yg": "keep up with",
       "pp": true,
-      "h": "ɪts TʌF tə KEE-PʌP wɪ-ðAAL ði-yʌp-DAYTS"
+      "h": "ɪts TʌF tə KEE-PʌP wɪ-ðAAL ði-yʌp-DAYTS",
+      "h0": "ɪts TʌF tə KEE-PʌP wɪ-ðAAL ði-yʌp-DAYTS"
     },
     {
       "id": "col081",
@@ -1037,7 +1117,8 @@
       "tip": "'just keep' nuốt âm /t/ ở 'just' thành jəs-kip; câu động viên rất tự nhiên.",
       "yg": "keep going",
       "pp": false,
-      "h": "yə-RAAL-mos DʌN | so JʌS KEEP GOH-ɪŋ"
+      "h": "yə-RAAL-mos DʌN | so JʌS KEEP GOH-ɪŋ",
+      "h0": "yə-RAAL-mos DʌN | so JʌS KEEP GOH-ɪŋ"
     },
     {
       "id": "col082",
@@ -1049,7 +1130,8 @@
       "tip": "'finds a' nối fain-zə; 'keep a' nối ki-pə trước 'promise'.",
       "yg": "keep a promise",
       "pp": false,
-      "h": "hi-YAAL-weyz FAɪND-zə WAY tə KEE-pə PRAA-mɪs"
+      "h": "hi-YAAL-weyz FAɪND-zə WAY tə KEE-pə PRAA-mɪs",
+      "h0": "hi-YAAL-weyz FAɪND-zə WAY tə KEE-pə PRAA-mɪs"
     },
     {
       "id": "col083",
@@ -1061,7 +1143,8 @@
       "tip": "'how to' đọc HAU-də (flap-T); 'keep a' nối ki-pə cực nhẹ.",
       "yg": "keep a secret",
       "pp": false,
-      "h": "TRʌS mi | aɪ NOH HOW tə KEE-pə SEE-krət"
+      "h": "TRʌS mi | aɪ NOH HOW tə KEE-pə SEE-krət",
+      "h0": "TRʌS mi | aɪ NOH HOW tə KEE-pə SEE-krət"
     },
     {
       "id": "col084",
@@ -1073,7 +1156,8 @@
       "tip": "'Try to' nghe như TRAI-də; chữ 'l' trong 'calm' bị câm (đọc kam).",
       "yg": "keep calm",
       "pp": false,
-      "h": "TRAɪ tə KEEP KAAM WEN SER-vərz GOH DOWN"
+      "h": "TRAɪ tə KEEP KAAM WEN SER-vərz GOH DOWN",
+      "h0": "TRAɪ tə KEEP KAAM WEN SER-vərz GOH DOWN"
     },
     {
       "id": "col085",
@@ -1085,7 +1169,8 @@
       "tip": "'keep out of' nối thành ki-PAU-dəv; 'out of' biến âm rất mạnh.",
       "yg": "keep out of",
       "pp": false,
-      "h": "aɪ prɪ-FER tə KEE-POW-ɾə-VAA-fɪs PAA-lə-tɪks"
+      "h": "aɪ prɪ-FER tə KEE-POW-ɾə-VAA-fɪs PAA-lə-tɪks",
+      "h0": "aɪ prɪ-FER tə KEE-POW-ɾə-VAA-fɪs PAA-lə-tɪks"
     },
     {
       "id": "col086",
@@ -1097,7 +1182,8 @@
       "tip": "'keep on' nối thành ki-PON; trọng âm rơi rõ vào 'practicing' và 'easier'.",
       "yg": "keep on trying",
       "pp": false,
-      "h": "əf-yə KEE-pan PRÆK-tɪ-sɪŋ | ɪʔ GETS Mʌ-CHEE-zi-ər"
+      "h": "əf-yə KEE-pan PRÆK-tɪ-sɪŋ | ɪʔ GETS Mʌ-CHEE-zi-ər",
+      "h0": "əf-yə KEE-pan PRÆK-tɪ-sɪŋ | ɪʔ GETS Mʌ-CHEE-zi-ər"
     },
     {
       "id": "col087",
@@ -1109,7 +1195,8 @@
       "tip": "'to a' nối thành tu-wə; 'schedule' giọng Mỹ đọc SKE-jul.",
       "yg": "keep to a schedule",
       "pp": false,
-      "h": "ɪʔ HELPS tə KEEP tu-wə STRIK SKE-jul"
+      "h": "ɪʔ HELPS tə KEEP tu-wə STRIK SKE-jul",
+      "h0": "ɪʔ HELPS tə KEEP tu-wə STRIK SKE-jul"
     },
     {
       "id": "col088",
@@ -1121,7 +1208,8 @@
       "tip": "'had to' nối thành HÆ-tə; chú ý 'quiet' (KWAI-ət, 2 âm) khác với 'quite' (1 âm).",
       "yg": "keep quiet",
       "pp": false,
-      "h": "wi hə-tə KEEP KWAɪ-əʔ Dʊ-rɪŋ ði-yɪg-ZÆM"
+      "h": "wi hə-tə KEEP KWAɪ-əʔ Dʊ-rɪŋ ði-yɪg-ZÆM",
+      "h0": "wi hə-tə KEEP KWAɪ-əʔ Dʊ-rɪŋ ði-yɪg-ZÆM"
     },
     {
       "id": "col089",
@@ -1133,7 +1221,8 @@
       "tip": "'just to' gộp /t/ thành jəs-tə; 'keep in' nối ki-PɪN.",
       "yg": "keep in shape",
       "pp": false,
-      "h": "aɪ JAA-GEV-ri MOR-nɪŋ JʌS tə KEE-pɪn SHAYP"
+      "h": "aɪ JAA-GEV-ri MOR-nɪŋ JʌS tə KEE-pɪn SHAYP",
+      "h0": "aɪ JAA-GEV-ri MOR-nɪŋ JʌS tə KEE-pɪn SHAYP"
     },
     {
       "id": "col090",
@@ -1145,7 +1234,8 @@
       "tip": "'keep you' nối thành ki-pyə; 'waiting' đọc WEI-dɪŋ (flap-T).",
       "yg": "keep you waiting",
       "pp": false,
-      "h": "aɪm so SAW-ri tə KEEP yə WAY-ɾɪŋ so LAAŋ"
+      "h": "aɪm so SAW-ri tə KEEP yə WAY-ɾɪŋ so LAAŋ",
+      "h0": "aɪm so SAW-ri tə KEEP yə WAY-ɾɪŋ so LAAŋ"
     },
     {
       "id": "col091",
@@ -1157,7 +1247,8 @@
       "tip": "'put off' có flap-T nghe thành pu-DOF; rất hay xuất hiện khi đổi lịch trong IELTS.",
       "yg": "put off",
       "pp": true,
-      "h": "wi hə-tə Pʊ-ɾAAF ðə LAAN-chən-TIL MʌN-dey"
+      "h": "wi hə-tə Pʊ-ɾAAF ðə LAAN-chən-TIL MʌN-dey",
+      "h0": "wi hə-tə Pʊ-ɾAAF ðə LAAN-chən-TIL MʌN-dey"
     },
     {
       "id": "col092",
@@ -1169,7 +1260,8 @@
       "tip": "Sau 'can't put' cực kỳ dễ đoán 'up with'; 'put up' nối thành pu-DƏP.",
       "yg": "put up with",
       "pp": true,
-      "h": "aɪ KÆNʔ Pʊ-ɾʌP wɪ-ðɪs HEE-ɾe-ni-MOR"
+      "h": "aɪ KÆNʔ Pʊ-ɾʌP wɪ-ðɪs HEE-ɾe-ni-MOR",
+      "h0": "aɪ KÆNʔ Pʊ-ɾʌP wɪ-ðɪs HEE-ɾe-ni-MOR"
     },
     {
       "id": "col093",
@@ -1181,7 +1273,8 @@
       "tip": "'put on a' nối liền thành pu-DO-nə; tai Việt hay nghe nhầm thành một từ lạ.",
       "yg": "put on a jacket",
       "pp": false,
-      "h": "yə shəd Pʊ-ɾa-nə JÆ-kɪʔ bɪ-FOR GOH-ɪŋ-OWT"
+      "h": "yə shəd Pʊ-ɾa-nə JÆ-kɪʔ bɪ-FOR GOH-ɪŋ-OWT",
+      "h0": "yə shəd Pʊ-ɾa-nə JÆ-kɪʔ bɪ-FOR GOH-ɪŋ-OWT"
     },
     {
       "id": "col094",
@@ -1193,7 +1286,8 @@
       "tip": "'Could you' thành KU-jə; 'put away' nối flap-T thành pu-də-WEI.",
       "yg": "put away",
       "pp": false,
-      "h": "kə-jə Pʊ-ɾə-WAY-yər DI-shɪ-ZÆF-tə-REE-tɪŋ"
+      "h": "kə-jə Pʊ-ɾə-WAY-yər DI-shɪ-ZÆF-tə-REE-tɪŋ",
+      "h0": "kə-jə Pʊ-ɾə-WAY-yər DI-shɪ-ZÆF-tə-REE-tɪŋ"
     },
     {
       "id": "col095",
@@ -1205,7 +1299,8 @@
       "tip": "'put out' nối thành pu-DAUT; 'took an hour' nối tu-kə-NAU-ər.",
       "yg": "put out the fire",
       "pp": false,
-      "h": "FAɪR-faɪ-ɾərz Tʊ-kə-NOWR tə Pʊ-ɾOWʔ ðə FAɪR"
+      "h": "FAɪR-faɪ-ɾərz Tʊ-kə-NOWR tə Pʊ-ɾOWʔ ðə FAɪR",
+      "h0": "FAɪR-faɪ-ɾərz Tʊ-kə-NOWR tə Pʊ-ɾOWʔ ðə FAɪR"
     },
     {
       "id": "col096",
@@ -1217,7 +1312,8 @@
       "tip": "'forward a' nối r thành FOR-wər-də; cụm rất hay cho IELTS Speaking & Writing.",
       "yg": "put forward",
       "pp": false,
-      "h": "shi Pʊʔ FOR-wər-də REE-ə-li SMART sə-LOO-shən YE-stər-dey"
+      "h": "shi Pʊʔ FOR-wər-də REE-ə-li SMART sə-LOO-shən YE-stər-dey",
+      "h0": "shi Pʊʔ FOR-wər-də REE-ə-li SMART sə-LOO-shən YE-stər-dey"
     },
     {
       "id": "col097",
@@ -1229,7 +1325,8 @@
       "tip": "'put together' gộp âm /t/ thành pu-tə-GE-ðər; dùng cả cho lắp đồ lẫn soạn báo cáo.",
       "yg": "put together",
       "pp": false,
-      "h": "ɪ-TʊK TOO-WOW-ərz tə Pʊ tə-GE-ðər ðəʔ SHELF"
+      "h": "ɪ-TʊK TOO-WOW-ərz tə Pʊ tə-GE-ðər ðəʔ SHELF",
+      "h0": "ɪ-TʊK TOO-WOW-ərz tə Pʊ tə-GE-ðər ðəʔ SHELF"
     },
     {
       "id": "col098",
@@ -1241,7 +1338,8 @@
       "tip": "'pressure on' nối r thành PRE-shə-ron; 'on the' lướt rất nhanh trước 'whole team'.",
       "yg": "put pressure on",
       "pp": false,
-      "h": "TAɪʔ DED-laɪnz REE-ə-li Pʊʔ PRE-shə-ran ðə HOHL TEEM"
+      "h": "TAɪʔ DED-laɪnz REE-ə-li Pʊʔ PRE-shə-ran ðə HOHL TEEM",
+      "h0": "TAɪʔ DED-laɪnz REE-ə-li Pʊʔ PRE-shə-ran ðə HOHL TEEM"
     },
     {
       "id": "col099",
@@ -1253,7 +1351,8 @@
       "tip": "'a lot of' rút thành ə-LA-də; nghe 'put ə-LA-də...' đoán ngay 'effort into'.",
       "yg": "put effort into",
       "pp": true,
-      "h": "shi Pʊ-ɾə LAA-ɾə-VE-fər-ɾɪn-tə ðɪ-SÆP"
+      "h": "shi Pʊ-ɾə LAA-ɾə-VE-fər-ɾɪn-tə ðɪ-SÆP",
+      "h0": "shi Pʊ-ɾə LAA-ɾə-VE-fər-ɾɪn-tə ðɪ-SÆP"
     },
     {
       "id": "col100",
@@ -1265,7 +1364,8 @@
       "tip": "'put you' đồng hóa thành PU-chə; cực hay gặp trong hội thoại điện thoại IELTS Part 1.",
       "yg": "put you through",
       "pp": false,
-      "h": "HOHL-DAAN | aɪl Pʊ-chə θROO tə sə-PORT"
+      "h": "HOHL-DAAN | aɪl Pʊ-chə θROO tə sə-PORT",
+      "h0": "HOHL-DAAN | aɪl Pʊ-chə θROO tə sə-PORT"
     },
     {
       "id": "col101",
@@ -1277,7 +1377,8 @@
       "tip": "Nghe 'put [ý tưởng/kiến thức]...' thường chốt bằng 'into practice'; 'into' đọc ɪn-tə.",
       "yg": "put into practice",
       "pp": true,
-      "h": "ɪts TAɪM tə Pʊʔ ðOH-zaɪ-DEE-ə-zɪn-tə PRÆK-tɪs"
+      "h": "ɪts TAɪM tə Pʊʔ ðOH-zaɪ-DEE-ə-zɪn-tə PRÆK-tɪs",
+      "h0": "ɪts TAɪM tə Pʊʔ ðOH-zaɪ-DEE-ə-zɪn-tə PRÆK-tɪs"
     },
     {
       "id": "col102",
@@ -1289,7 +1390,8 @@
       "tip": "'put a' nối thành pu-də (flap-T); 'stop to' lướt nhanh stop-tə.",
       "yg": "put a stop to",
       "pp": false,
-      "h": "ðə SI-ɾi NEEDZ tə Pʊ-ɾə STAAP tə ðIS"
+      "h": "ðə SI-ɾi NEEDZ tə Pʊ-ɾə STAAP tə ðIS",
+      "h0": "ðə SI-ɾi NEEDZ tə Pʊ-ɾə STAAP tə ðIS"
     },
     {
       "id": "col103",
@@ -1301,7 +1403,8 @@
       "tip": "'put aside' nối flap-T thành pu-də-SAID; 'some' dạng yếu đọc səm.",
       "yg": "put aside",
       "pp": false,
-      "h": "aɪ TRAɪ tə Pʊ-ɾə-SAɪD səm SAY-vɪŋ-ZEV-ri MʌNθ"
+      "h": "aɪ TRAɪ tə Pʊ-ɾə-SAɪD səm SAY-vɪŋ-ZEV-ri MʌNθ",
+      "h0": "aɪ TRAɪ tə Pʊ-ɾə-SAɪD səm SAY-vɪŋ-ZEV-ri MʌNθ"
     },
     {
       "id": "col104",
@@ -1313,7 +1416,8 @@
       "tip": "'put down' âm /t/ chặn hơi không bật; 'over there' nối r thành ou-vər-ðer.",
       "yg": "put down",
       "pp": false,
-      "h": "yə kən JʌS Pʊʔ DOWN yər BÆG-ZOH-vər ðER"
+      "h": "yə kən JʌS Pʊʔ DOWN yər BÆG-ZOH-vər ðER",
+      "h0": "yə kən JʌS Pʊʔ DOWN yər BÆG-ZOH-vər ðER"
     },
     {
       "id": "col105",
@@ -1325,7 +1429,8 @@
       "tip": "'Let me' rút thành LE-mi; 'put it another' đọc liền chuỗi flap-T pu-dɪ-də-NƏ-ðər.",
       "yg": "put it another way",
       "pp": false,
-      "h": "LE-mi Pʊ-ɾɪ-ɾə-Nʌ-ðər WAY so-wɪts KLIR"
+      "h": "LE-mi Pʊ-ɾɪ-ɾə-Nʌ-ðər WAY so-wɪts KLIR",
+      "h0": "LE-mi Pʊ-ɾɪ-ɾə-Nʌ-ðər WAY so-wɪts KLIR"
     },
     {
       "id": "col106",
@@ -1337,7 +1442,8 @@
       "tip": "'going to' thành GƠ-nə; 'run out of' chảy liền thành rə-NAU-də.",
       "yg": "run out of",
       "pp": true,
-      "h": "wɪr Gʌ-nə Rʌ-NOW-ɾə TAɪM PRI-ɾi SOON"
+      "h": "wɪr Gʌ-nə Rʌ-NOW-ɾə TAɪM PRI-ɾi SOON",
+      "h0": "wɪr Gʌ-nə Rʌ-NOW-ɾə TAɪM PRI-ɾi SOON"
     },
     {
       "id": "col107",
@@ -1349,7 +1455,8 @@
       "tip": "'ran into an' nối thành ræ-NɪN-tu-wən; ngữ cảnh gặp ai bất ngờ hay dùng 'run into'.",
       "yg": "ran into",
       "pp": true,
-      "h": "YE-stər-dey-yaɪ RÆ-nɪn-tə ə-NOHL KAA-lɪj FREND"
+      "h": "YE-stər-dey-yaɪ RÆ-nɪn-tə ə-NOHL KAA-lɪj FREND",
+      "h0": "YE-stər-dey-yaɪ RÆ-nɪn-tə ə-NOHL KAA-lɪj FREND"
     },
     {
       "id": "col108",
@@ -1361,7 +1468,8 @@
       "tip": "'have been' rút nhẹ thành əv-bɪn; 'running a' nối RƏ-nɪŋ-ə.",
       "yg": "run a business",
       "pp": false,
-      "h": "maɪ PE-rənts həv bən Rʌ-nɪŋ-ə SMAAL BIZ-nəs"
+      "h": "maɪ PE-rənts həv bən Rʌ-nɪŋ-ə SMAAL BIZ-nəs",
+      "h0": "maɪ PE-rənts həv bən Rʌ-nɪŋ-ə SMAAL BIZ-nəs"
     },
     {
       "id": "col109",
@@ -1373,7 +1481,8 @@
       "tip": "'going to' thành GƠ-nə; sau 'you're GƠ-nə' trong ngữ cảnh hẹn hò rất hay là 'run late'.",
       "yg": "running late",
       "pp": true,
-      "h": "TEKS mi-yəf-yər Gʌ-nə RʌN LAYT"
+      "h": "TEKS mi-yəf-yər Gʌ-nə RʌN LAYT",
+      "h0": "TEKS mi-yəf-yər Gʌ-nə RʌN LAYT"
     },
     {
       "id": "col110",
@@ -1385,7 +1494,8 @@
       "tip": "'have to' thành HÆF-tə; 'run a' nối RƏ-nə, 'errands' nhấn âm đầu E-rəndz.",
       "yg": "run errands",
       "pp": false,
-      "h": "aɪ HÆF-tə Rʌ-nə FYOO-WE-rəndz down-TOWN"
+      "h": "aɪ HÆF-tə Rʌ-nə FYOO-WE-rəndz down-TOWN",
+      "h0": "aɪ HÆF-tə Rʌ-nə FYOO-WE-rəndz down-TOWN"
     },
     {
       "id": "col111",
@@ -1397,7 +1507,8 @@
       "tip": "Trước buổi họp nghe 'quickly run...' đoán ngay 'through'; nối rən-THRU mượt liền.",
       "yg": "run through",
       "pp": true,
-      "h": "lets KWI-kli RʌN θROO ðə SLAɪDZ WʌN TAɪM"
+      "h": "lets KWI-kli RʌN θROO ðə SLAɪDZ WʌN TAɪM",
+      "h0": "lets KWI-kli RʌN θROO ðə SLAɪDZ WʌN TAɪM"
     },
     {
       "id": "col112",
@@ -1409,7 +1520,8 @@
       "tip": "'run a' nối RƏ-nə; tương đương 'take a risk' nhưng thiên về hậu quả không mong muốn.",
       "yg": "run the risk",
       "pp": false,
-      "h": "əf wi SKIP TESTS | wi Rʌ-nə BIG RISK"
+      "h": "əf wi SKIP TESTS | wi Rʌ-nə BIG RISK",
+      "h0": "əf wi SKIP TESTS | wi Rʌ-nə BIG RISK"
     },
     {
       "id": "col113",
@@ -1421,7 +1533,8 @@
       "tip": "'short of' nối thành SHOR-dəv (flap-T); nhẹ hơn 'run out of' (chưa cạn hẳn).",
       "yg": "run short of",
       "pp": false,
-      "h": "wɪr STAR-ɾɪŋ tə RʌN SHOR-ɾəv STAW-rɪj SPAYS"
+      "h": "wɪr STAR-ɾɪŋ tə RʌN SHOR-ɾəv STAW-rɪj SPAYS",
+      "h0": "wɪr STAR-ɾɪŋ tə RʌN SHOR-ɾəv STAW-rɪj SPAYS"
     },
     {
       "id": "col114",
@@ -1433,7 +1546,8 @@
       "tip": "'ran over' nối âm /n/ thành ræ-NOU-vər; 'twenty' giọng Mỹ hay đọc TWE-ni.",
       "yg": "ran over",
       "pp": false,
-      "h": "ar MEE-ɾɪŋ RÆ-NOH-vər baɪ TWE-ni MI-nəts tə-DAY"
+      "h": "ar MEE-ɾɪŋ RÆ-NOH-vər baɪ TWE-ni MI-nəts tə-DAY",
+      "h0": "ar MEE-ɾɪŋ RÆ-NOH-vər baɪ TWE-ni MI-nəts tə-DAY"
     },
     {
       "id": "col115",
@@ -1445,7 +1559,8 @@
       "tip": "'ran across an' nối liên hoàn ræ-nə-KRO-sən; đồng nghĩa 'come across'.",
       "yg": "ran across",
       "pp": false,
-      "h": "aɪ RÆ-nə-KRAA-sə-NAW-səm PAAD-kæs LÆS NAɪT"
+      "h": "aɪ RÆ-nə-KRAA-sə-NAW-səm PAAD-kæs LÆS NAɪT",
+      "h0": "aɪ RÆ-nə-KRAA-sə-NAW-səm PAAD-kæs LÆS NAɪT"
     },
     {
       "id": "col116",
@@ -1457,7 +1572,8 @@
       "tip": "'Everything' thường chỉ đọc 3 âm EV-ri-thɪŋ; nhấn rõ 'SMOOTH-ly'.",
       "yg": "run smoothly",
       "pp": false,
-      "h": "EV-ri-θɪŋ shəd RʌN SMOOð-li-YÆF-tər ðɪ-SER-vər PÆCH"
+      "h": "EV-ri-θɪŋ shəd RʌN SMOOð-li-YÆF-tər ðɪ-SER-vər PÆCH",
+      "h0": "EV-ri-θɪŋ shəd RʌN SMOOð-li-YÆF-tər ðɪ-SER-vər PÆCH"
     },
     {
       "id": "col117",
@@ -1469,7 +1585,8 @@
       "tip": "'runs on' nối /z/ sang thành RƏN-zon; cụm hay xuất hiện trong IELTS Part 4.",
       "yg": "runs on",
       "pp": false,
-      "h": "ðɪs HOHL BIL-dɪŋ RʌN-zan SOH-lər POW-ər NOW"
+      "h": "ðɪs HOHL BIL-dɪŋ RʌN-zan SOH-lər POW-ər NOW",
+      "h0": "ðɪs HOHL BIL-dɪŋ RʌN-zan SOH-lər POW-ər NOW"
     },
     {
       "id": "col118",
@@ -1481,7 +1598,8 @@
       "tip": "'turned out' nối /d/ sang thành TƏRN-daut; 'better than' đọc BE-dər-ðən.",
       "yg": "turned out",
       "pp": true,
-      "h": "ðə HOHL TRIP TERN-DOWʔ BE-ɾər ðə-nɪk-SPEK-tɪd"
+      "h": "ðə HOHL TRIP TERN-DOWʔ BE-ɾər ðə-nɪk-SPEK-tɪd",
+      "h0": "ðə HOHL TRIP TERN-DOWʔ BE-ɾər ðə-nɪk-SPEK-tɪd"
     },
     {
       "id": "col119",
@@ -1493,7 +1611,8 @@
       "tip": "'turn up until' nối liền TƏR-nə-pən-tɪl; 'didn't' đọc gọn DI-dən'.",
       "yg": "turn up",
       "pp": false,
-      "h": "hi DI-dən TER-Nʌ-pən-TIL HÆF PÆS NAɪN"
+      "h": "hi DI-dən TER-Nʌ-pən-TIL HÆF PÆS NAɪN",
+      "h0": "hi DI-dən TER-Nʌ-pən-TIL HÆF PÆS NAɪN"
     },
     {
       "id": "col120",
@@ -1505,7 +1624,8 @@
       "tip": "Nghe 'decided to turn...' + 'offer' đoán ngay 'down'; trọng âm mạnh ở 'DOWN'.",
       "yg": "turn down",
       "pp": true,
-      "h": "shi dɪ-SAɪ-dɪ-tə TERN DOWN ðəʔ JAA-BAA-fər"
+      "h": "shi dɪ-SAɪ-dɪ-tə TERN DOWN ðəʔ JAA-BAA-fər",
+      "h0": "shi dɪ-SAɪ-dɪ-tə TERN DOWN ðəʔ JAA-BAA-fər"
     },
     {
       "id": "col121",
@@ -1517,7 +1637,8 @@
       "tip": "'turned into a' nối cực mượt TƏRN-dɪn-tu-wə; kể chuyện rất tự nhiên.",
       "yg": "turned into",
       "pp": false,
-      "h": "ə KWIK LʌNCH TERN-dɪn-tə ə θREE-YOWR KÆ-CHʌP"
+      "h": "ə KWIK LʌNCH TERN-dɪn-tə ə θREE-YOWR KÆ-CHʌP",
+      "h0": "ə KWIK LʌNCH TERN-dɪn-tə ə θREE-YOWR KÆ-CHʌP"
     },
     {
       "id": "col122",
@@ -1529,7 +1650,8 @@
       "tip": "'Can you' rút thành kən-yə; 'turn off' nối TƏR-nof rõ ràng.",
       "yg": "turn off the lights",
       "pp": false,
-      "h": "kən yə TER-NAAF ðə LAɪTS bɪ-FOR LEE-vɪŋ"
+      "h": "kən yə TER-NAAF ðə LAɪTS bɪ-FOR LEE-vɪŋ",
+      "h0": "kən yə TER-NAAF ðə LAɪTS bɪ-FOR LEE-vɪŋ"
     },
     {
       "id": "col123",
@@ -1541,7 +1663,8 @@
       "tip": "'turn around' nối âm /n/ thành tər-nə-RAUND; 'because of' hay rút kə-zəv.",
       "yg": "turn around",
       "pp": false,
-      "h": "wi hə-tə TER-nə-ROWN bɪ-kə-zəv FLʌ-dɪŋ"
+      "h": "wi hə-tə TER-nə-ROWN bɪ-kə-zəv FLʌ-dɪŋ",
+      "h0": "wi hə-tə TER-nə-ROWN bɪ-kə-zəv FLʌ-dɪŋ"
     },
     {
       "id": "col124",
@@ -1553,7 +1676,8 @@
       "tip": "'Could you' thành KU-jə; 'turn over' nối mượt thành TƏR-nou-vər.",
       "yg": "turn over",
       "pp": false,
-      "h": "kə-jə TER-NOH-vər ðə PAYJ fər-mi"
+      "h": "kə-jə TER-NOH-vər ðə PAYJ fər-mi",
+      "h0": "kə-jə TER-NOH-vər ðə PAYJ fər-mi"
     },
     {
       "id": "col125",
@@ -1565,7 +1689,8 @@
       "tip": "'turn to' đọc nhẹ TƏRN-tə; nhấn rõ vào 'mentor' cuối câu.",
       "yg": "turn to someone",
       "pp": false,
-      "h": "we-NE-və-raɪm STʌK | aɪ TERN tə maɪ MEN-tawr"
+      "h": "we-NE-və-raɪm STʌK | aɪ TERN tə maɪ MEN-tawr",
+      "h0": "we-NE-və-raɪm STʌK | aɪ TERN tə maɪ MEN-tawr"
     },
     {
       "id": "col126",
@@ -1577,7 +1702,8 @@
       "tip": "Nghe 'took a turn' là dự đoán gần như chắc chắn 'for the worse' (fər-ðə-WƏRS).",
       "yg": "turn for the worse",
       "pp": true,
-      "h": "ə-ROWN NOON | ðə WE-ðər Tʊ-kə TERN fər ðə WERS"
+      "h": "ə-ROWN NOON | ðə WE-ðər Tʊ-kə TERN fər ðə WERS",
+      "h0": "ə-ROWN NOON | ðə WE-ðər Tʊ-kə TERN fər ðə WERS"
     },
     {
       "id": "col127",
@@ -1589,7 +1715,8 @@
       "tip": "Từ nối đắt giá cho IELTS Part 4; 'drive up' nối thành drai-VƏP.",
       "yg": "in turn",
       "pp": false,
-      "h": "HAɪ-ər dɪ-MÆN wə-lɪn TERN DRAɪ-Vʌ PRAɪ-sɪz"
+      "h": "HAɪ-ər dɪ-MÆN wə-lɪn TERN DRAɪ-Vʌ PRAɪ-sɪz",
+      "h0": "HAɪ-ər dɪ-MÆN wə-lɪn TERN DRAɪ-Vʌ PRAɪ-sɪz"
     },
     {
       "id": "col128",
@@ -1601,7 +1728,8 @@
       "tip": "'turn a' nối TƏR-nə; 'blind eye' nối /d/ sang thành blain-DAI.",
       "yg": "turn a blind eye",
       "pp": false,
-      "h": "MÆ-nəj-mənt SHʊ-dən TER-nə BLAɪN-DAɪ tə BER-nowt"
+      "h": "MÆ-nəj-mənt SHʊ-dən TER-nə BLAɪN-DAɪ tə BER-nowt",
+      "h0": "MÆ-nəj-mənt SHʊ-dən TER-nə BLAɪN-DAɪ tə BER-nowt"
     },
     {
       "id": "col129",
@@ -1613,7 +1741,8 @@
       "tip": "'turned back' gần như nuốt âm /d/ thành tərn-BÆK khi nói nhanh.",
       "yg": "turn back",
       "pp": false,
-      "h": "ɪʔ GAA TOO DARK | so-wi TERN BÆK"
+      "h": "ɪʔ GAA TOO DARK | so-wi TERN BÆK",
+      "h0": "ɪʔ GAA TOO DARK | so-wi TERN BÆK"
     },
     {
       "id": "col130",
@@ -1625,7 +1754,8 @@
       "tip": "Sau 'looking' + thái độ hào hứng đoán ngay 'forward to' + V-ing; 'to' đọc tə.",
       "yg": "looking forward to",
       "pp": true,
-      "h": "aɪm REE-ə-li Lʊ-kɪŋ FOR-wər-tə SEE-ɪŋ yə ə-GEN"
+      "h": "aɪm REE-ə-li Lʊ-kɪŋ FOR-wər-tə SEE-ɪŋ yə ə-GEN",
+      "h0": "aɪm REE-ə-li Lʊ-kɪŋ FOR-wər-tə SEE-ɪŋ yə ə-GEN"
     },
     {
       "id": "col131",
@@ -1637,7 +1767,8 @@
       "tip": "'look after' nối /k/ sang thành lu-KÆF-tər; rất hay gặp trong IELTS Part 1–2.",
       "yg": "look after",
       "pp": false,
-      "h": "maɪ SI-stə-rə-GREE-tə Lʊ-KÆF-tər maɪ KÆT"
+      "h": "maɪ SI-stə-rə-GREE-tə Lʊ-KÆF-tər maɪ KÆT",
+      "h0": "maɪ SI-stə-rə-GREE-tə Lʊ-KÆF-tər maɪ KÆT"
     },
     {
       "id": "col132",
@@ -1649,7 +1780,8 @@
       "tip": "'for a' nén cực nhanh thành fə-rə; 'looking for a' nghe như LU-kɪŋ-fə-rə.",
       "yg": "looking for a",
       "pp": false,
-      "h": "aɪm STIL Lʊ-kɪŋ fə-rə KWAɪ-ə-tə-rə-PART-mənt down-TOWN"
+      "h": "aɪm STIL Lʊ-kɪŋ fə-rə KWAɪ-ə-tə-rə-PART-mənt down-TOWN",
+      "h0": "aɪm STIL Lʊ-kɪŋ fə-rə KWAɪ-ə-tə-rə-PART-mənt down-TOWN"
     },
     {
       "id": "col133",
@@ -1661,7 +1793,8 @@
       "tip": "'going to' thành GƠ-nə; 'look into' nối liền thành lu-KɪN-tə.",
       "yg": "look into it",
       "pp": true,
-      "h": "wɪr Gʌ-nə Lʊ-kɪn-tə ðəʔ LAA-gɪ-NI-shu"
+      "h": "wɪr Gʌ-nə Lʊ-kɪn-tə ðəʔ LAA-gɪ-NI-shu",
+      "h0": "wɪr Gʌ-nə Lʊ-kɪn-tə ðəʔ LAA-gɪ-NI-shu"
     },
     {
       "id": "col134",
@@ -1673,7 +1806,8 @@
       "tip": "'look up' nối /k/ thành lu-KƏP; 'can just' đọc nhanh kən-jəs.",
       "yg": "look up",
       "pp": false,
-      "h": "yə kən JʌS Lʊ-KʌP ðə WER-DAAN-laɪn"
+      "h": "yə kən JʌS Lʊ-KʌP ðə WER-DAAN-laɪn",
+      "h0": "yə kən JʌS Lʊ-KʌP ðə WER-DAAN-laɪn"
     },
     {
       "id": "col135",
@@ -1685,7 +1819,8 @@
       "tip": "'looked up to' nối thành luk-TƏP-tə; âm /t/ của 'looked' gắn sang 'up'.",
       "yg": "look up to",
       "pp": false,
-      "h": "aɪ-VAAL-weyz LʊK-TʌP tə maɪ HAɪ SKOOL KOHCH"
+      "h": "aɪ-VAAL-weyz LʊK-TʌP tə maɪ HAɪ SKOOL KOHCH",
+      "h0": "aɪ-VAAL-weyz LʊK-TʌP tə maɪ HAɪ SKOOL KOHCH"
     },
     {
       "id": "col136",
@@ -1697,7 +1832,8 @@
       "tip": "'down on' nối âm /n/ thành DAU-non; trái nghĩa với 'look up to'.",
       "yg": "look down on",
       "pp": false,
-      "h": "NOH-ba-di shəd LʊK DOW-nan PEE-pəl DOO-ɪŋ MÆ-nyu-əl WERK"
+      "h": "NOH-ba-di shəd LʊK DOW-nan PEE-pəl DOO-ɪŋ MÆ-nyu-əl WERK",
+      "h0": "NOH-ba-di shəd LʊK DOW-nan PEE-pəl DOO-ɪŋ MÆ-nyu-əl WERK"
     },
     {
       "id": "col137",
@@ -1709,7 +1845,8 @@
       "tip": "'look out' nối thành lu-KAUT; 'for' giảm thành fər rất gọn.",
       "yg": "look out for",
       "pp": true,
-      "h": "MAYK SHʊR yə Lʊ-KOWʔ fər BAɪKS HIR"
+      "h": "MAYK SHʊR yə Lʊ-KOWʔ fər BAɪKS HIR",
+      "h0": "MAYK SHʊR yə Lʊ-KOWʔ fər BAɪKS HIR"
     },
     {
       "id": "col138",
@@ -1721,7 +1858,8 @@
       "tip": "'look around' nối /k/ sang thành lu-kə-RAUND; câu mở lời quen ở cửa hàng.",
       "yg": "look around",
       "pp": false,
-      "h": "FEEL FREE tə Lʊ-kə-ROWN ðə SHAAP FERST"
+      "h": "FEEL FREE tə Lʊ-kə-ROWN ðə SHAAP FERST",
+      "h0": "FEEL FREE tə Lʊ-kə-ROWN ðə SHAAP FERST"
     },
     {
       "id": "col139",
@@ -1733,7 +1871,8 @@
       "tip": "'back on' nối thành BÆ-kon; rất hợp dùng khi kể kỷ niệm Speaking Part 2.",
       "yg": "look back on",
       "pp": false,
-      "h": "aɪ-YAAL-weyz SMAɪL WE-naɪ LʊK BÆ-kan KAA-lɪj"
+      "h": "aɪ-YAAL-weyz SMAɪL WE-naɪ LʊK BÆ-kan KAA-lɪj",
+      "h0": "aɪ-YAAL-weyz SMAɪL WE-naɪ LʊK BÆ-kan KAA-lɪj"
     },
     {
       "id": "col140",
@@ -1745,7 +1884,8 @@
       "tip": "'looks like it's' nối thành LUK-slai-kɪts; 'going to' rút thành GƠ-nə.",
       "yg": "looks like",
       "pp": false,
-      "h": "ɪʔ LʊKS LAɪ-kɪts Gʌ-nə RAYN SOON"
+      "h": "ɪʔ LʊKS LAɪ-kɪts Gʌ-nə RAYN SOON",
+      "h0": "ɪʔ LʊKS LAɪ-kɪts Gʌ-nə RAYN SOON"
     },
     {
       "id": "col141",
@@ -1757,7 +1897,8 @@
       "tip": "'need to' đọc NI-də hoặc NI-tə; nhấn rõ vào 'THROUGH'.",
       "yg": "look through",
       "pp": false,
-      "h": "aɪ NEE-tə LʊK θROO ðEEZ LAAGZ KWI-kli"
+      "h": "aɪ NEE-tə LʊK θROO ðEEZ LAAGZ KWI-kli",
+      "h0": "aɪ NEE-tə LʊK θROO ðEEZ LAAGZ KWI-kli"
     },
     {
       "id": "col142",
@@ -1769,7 +1910,8 @@
       "tip": "'Would you' đồng hóa thành WU-jə; 'looking over' nối mượt LU-kɪŋ-ou-vər.",
       "yg": "look over",
       "pp": false,
-      "h": "wə-jə MAɪN Lʊ-kɪŋ-OH-vər maɪ RE-zə-mey LAY-ɾər"
+      "h": "wə-jə MAɪN Lʊ-kɪŋ-OH-vər maɪ RE-zə-mey LAY-ɾər",
+      "h0": "wə-jə MAɪN Lʊ-kɪŋ-OH-vər maɪ RE-zə-mey LAY-ɾər"
     },
     {
       "id": "col143",
@@ -1781,7 +1923,8 @@
       "tip": "'Let me' rút thành LE-mi; 'have a' nối HÆ-və, 'look at' thành LU-kæt.",
       "yg": "have a quick look",
       "pp": false,
-      "h": "LE-mi hə-və KWIK Lʊ-kəʔ ðÆT"
+      "h": "LE-mi hə-və KWIK Lʊ-kəʔ ðÆT",
+      "h0": "LE-mi hə-və KWIK Lʊ-kəʔ ðÆT"
     },
     {
       "id": "col144",
@@ -1793,7 +1936,8 @@
       "tip": "Sau 'try to look' trong lời an ủi đoán ngay 'on the bright side'; 'bright' âm /t/ chặn hơi.",
       "yg": "look on the bright side",
       "pp": true,
-      "h": "əʔ LEES TRAɪ tə Lʊ-kan ðə BRAɪʔ SAɪD"
+      "h": "əʔ LEES TRAɪ tə Lʊ-kan ðə BRAɪʔ SAɪD",
+      "h0": "əʔ LEES TRAɪ tə Lʊ-kan ðə BRAɪʔ SAɪD"
     },
     {
       "id": "col145",
@@ -1805,7 +1949,8 @@
       "tip": "'have a' nối thành HÆ-və; sau 'have a hard time' đi thẳng V-ing (không cần 'in').",
       "yg": "have a hard time",
       "pp": true,
-      "h": "aɪ-YAAL-weyz hə-və HAR TAɪM WAY-kɪŋ-ʌ-PER-li"
+      "h": "aɪ-YAAL-weyz hə-və HAR TAɪM WAY-kɪŋ-ʌ-PER-li",
+      "h0": "aɪ-YAAL-weyz hə-və HAR TAɪM WAY-kɪŋ-ʌ-PER-li"
     },
     {
       "id": "col146",
@@ -1817,7 +1962,8 @@
       "tip": "'a lot in' nén thành ə-LA-dɪn (flap-T); nghe 'have ə-LA-dɪn' chốt ngay 'common'.",
       "yg": "a lot in common",
       "pp": true,
-      "h": "ɪ-TERN-ZOWʔ wi hə-və LAA-ɾɪn KAA-mən"
+      "h": "ɪ-TERN-ZOWʔ wi hə-və LAA-ɾɪn KAA-mən",
+      "h0": "ɪ-TERN-ZOWʔ wi hə-və LAA-ɾɪn KAA-mən"
     },
     {
       "id": "col147",
@@ -1829,7 +1975,8 @@
       "tip": "Nghe 'Honestly, I have...' hay đi với 'no idea'; nhấn mạnh ở 'NO i-DEA'.",
       "yg": "have no idea",
       "pp": true,
-      "h": "AA-nɪst-li | aɪ həv NO-waɪ-DEE-ə WER maɪ KEE-ZAR"
+      "h": "AA-nɪst-li | aɪ həv NO-waɪ-DEE-ə WER maɪ KEE-ZAR",
+      "h0": "AA-nɪst-li | aɪ həv NO-waɪ-DEE-ə WER maɪ KEE-ZAR"
     },
     {
       "id": "col148",
@@ -1841,7 +1988,8 @@
       "tip": "'mention it' nối MEN-shə-nɪt; 'have a' nối nhanh thành HÆ-və.",
       "yg": "you have a point",
       "pp": false,
-      "h": "NOW ðə-chə MEN-shə-nɪt | yə hə-və POYNT"
+      "h": "NOW ðə-chə MEN-shə-nɪt | yə hə-və POYNT",
+      "h0": "NOW ðə-chə MEN-shə-nɪt | yə hə-və POYNT"
     },
     {
       "id": "col149",
@@ -1853,7 +2001,8 @@
       "tip": "'Can I' nối thành kə-NAI; 'have a' thành HÆ-və, 'with you' nhẹ wɪ-thyə.",
       "yg": "have a word with",
       "pp": false,
-      "h": "kə-naɪ hə-və WERD wɪð-yə owt-SAɪD"
+      "h": "kə-naɪ hə-və WERD wɪð-yə owt-SAɪD",
+      "h0": "kə-naɪ hə-və WERD wɪð-yə owt-SAɪD"
     },
     {
       "id": "col150",
@@ -1865,7 +2014,8 @@
       "tip": "'can have an' lướt rất nhanh kən-hæ-vən; 'impact on' nối nhẹ thành ɪM-pæk-ton.",
       "yg": "have an impact on",
       "pp": true,
-      "h": "PʊR SLEEP kən hə-və-NIM-pæk-tan-yər FOH-kəs"
+      "h": "PʊR SLEEP kən hə-və-NIM-pæk-tan-yər FOH-kəs",
+      "h0": "PʊR SLEEP kən hə-və-NIM-pæk-tan-yər FOH-kəs"
     },
     {
       "id": "col151",
@@ -1877,7 +2027,8 @@
       "tip": "'has access' nối /z/ sang thành hæ-ZÆK-ses; 'to' dạng yếu đọc tə.",
       "yg": "have access to",
       "pp": false,
-      "h": "NAA-ɾEV-ri-wʌn hə-ZÆK-ses tə FÆS-TI-nər-neʔ ðER"
+      "h": "NAA-ɾEV-ri-wʌn hə-ZÆK-ses tə FÆS-TI-nər-neʔ ðER",
+      "h0": "NAA-ɾEV-ri-wʌn hə-ZÆK-ses tə FÆS-TI-nər-neʔ ðER"
     },
     {
       "id": "col152",
@@ -1889,7 +2040,8 @@
       "tip": "Sau 'starting to have' rất hay dự đoán 'second thoughts'; 'thoughts about' nối thot-sə-BAUT.",
       "yg": "having second thoughts",
       "pp": true,
-      "h": "aɪm STAR-ɾɪŋ tə həv SE-kən θAAT-sə-BOWʔ MOO-vɪŋ"
+      "h": "aɪm STAR-ɾɪŋ tə həv SE-kən θAAT-sə-BOWʔ MOO-vɪŋ",
+      "h0": "aɪm STAR-ɾɪŋ tə həv SE-kən θAAT-sə-BOWʔ MOO-vɪŋ"
     },
     {
       "id": "col153",
@@ -1901,7 +2053,8 @@
       "tip": "'had a' nối flap-T thành HÆ-də; 'at the' nén nhanh thành ət-ðə.",
       "yg": "have a good time",
       "pp": false,
-      "h": "wi REE-ə-li hə-də Gʊ TAɪ-məʔ ðə BEECH"
+      "h": "wi REE-ə-li hə-də Gʊ TAɪ-məʔ ðə BEECH",
+      "h0": "wi REE-ə-li hə-də Gʊ TAɪ-məʔ ðə BEECH"
     },
     {
       "id": "col154",
@@ -1913,7 +2066,8 @@
       "tip": "'we can have a' lướt nhanh wi-kən-hæ-və; nhấn nhẹ ở 'desk' và 'chat'.",
       "yg": "have a chat",
       "pp": false,
-      "h": "STAAP baɪ maɪ DESK | so-wi kən hə-və CHÆT"
+      "h": "STAAP baɪ maɪ DESK | so-wi kən hə-və CHÆT",
+      "h0": "STAAP baɪ maɪ DESK | so-wi kən hə-və CHÆT"
     },
     {
       "id": "col155",
@@ -1925,7 +2079,8 @@
       "tip": "'Come over' nối kə-MOU-vər; 'have a look at' chảy liền hæ-və-LU-kæt.",
       "yg": "have a look",
       "pp": false,
-      "h": "Kʌ-MOH-vər HI-rən hə-və Lʊ-kəʔ ðIS"
+      "h": "Kʌ-MOH-vər HI-rən hə-və Lʊ-kəʔ ðIS",
+      "h0": "Kʌ-MOH-vər HI-rən hə-və Lʊ-kəʔ ðIS"
     },
     {
       "id": "col156",
@@ -1937,7 +2092,8 @@
       "tip": "'Did you' thành DI-jə; sau 'have trouble' luôn là V-ing (finding), không dùng 'to'.",
       "yg": "have trouble finding",
       "pp": false,
-      "h": "dɪ-jə həv TRʌ-bəl FAɪN-dɪŋ ðə NOO-WAA-fɪs"
+      "h": "dɪ-jə həv TRʌ-bəl FAɪN-dɪŋ ðə NOO-WAA-fɪs",
+      "h0": "dɪ-jə həv TRʌ-bəl FAɪN-dɪŋ ðə NOO-WAA-fɪs"
     },
     {
       "id": "col157",
@@ -1949,7 +2105,8 @@
       "tip": "'nothing to do with' chảy rất nhanh như NƏ-thɪŋ-tə-DU-wɪth; cụm cực hay khi debug.",
       "yg": "nothing to do with",
       "pp": false,
-      "h": "ðɪ-SE-rər həz Nʌ-θɪŋ tə də wɪ-ðar DAY-ɾə-beys"
+      "h": "ðɪ-SE-rər həz Nʌ-θɪŋ tə də wɪ-ðar DAY-ɾə-beys",
+      "h0": "ðɪ-SE-rər həz Nʌ-θɪŋ tə də wɪ-ðar DAY-ɾə-beys"
     },
     {
       "id": "col158",
@@ -1961,7 +2118,8 @@
       "tip": "'have a' nối HÆ-və; 'tendency to' lướt tə; cụm điểm cao IELTS Speaking Part 3.",
       "yg": "have a tendency to",
       "pp": false,
-      "h": "PEE-pəl hə-və TEN-dən-si tu-wʌn-dər-E-stə-mey TRÆ-vəl TAɪM"
+      "h": "PEE-pəl hə-və TEN-dən-si tu-wʌn-dər-E-stə-mey TRÆ-vəl TAɪM",
+      "h0": "PEE-pəl hə-və TEN-dən-si tu-wʌn-dər-E-stə-mey TRÆ-vəl TAɪM"
     },
     {
       "id": "col159",
@@ -1973,7 +2131,8 @@
       "tip": "'come in and' nối kə-Mɪ-nən; 'have a' dính nhanh thành HÆ-və.",
       "yg": "have a seat",
       "pp": false,
-      "h": "PLEEZ Kʌ-mɪ-nən hə-və SEEʔ RAɪʔ HIR"
+      "h": "PLEEZ Kʌ-mɪ-nən hə-və SEEʔ RAɪʔ HIR",
+      "h0": "PLEEZ Kʌ-mɪ-nən hə-və SEEʔ RAɪʔ HIR"
     },
     {
       "id": "col160",
@@ -1985,7 +2144,8 @@
       "tip": "'I have a' hay rút thành ai-hæ-və; 'feeling' nhấn rõ âm đầu.",
       "yg": "have a feeling",
       "pp": false,
-      "h": "aɪ hə-və FEE-lɪŋ ðɪs TRÆ-fɪk WOHNʔ KLIR SOON"
+      "h": "aɪ hə-və FEE-lɪŋ ðɪs TRÆ-fɪk WOHNʔ KLIR SOON",
+      "h0": "aɪ hə-və FEE-lɪŋ ðɪs TRÆ-fɪk WOHNʔ KLIR SOON"
     },
     {
       "id": "col161",
@@ -1997,7 +2157,8 @@
       "tip": "'could you' đồng hóa thành KU-jə; sau 'do me a...' đoán ngay 'favor'.",
       "yg": "do me a favor",
       "pp": true,
-      "h": "HAY | kə-jə də mi-yə HYOOJ FAY-vər"
+      "h": "HAY | kə-jə də mi-yə HYOOJ FAY-vər",
+      "h0": "HAY | kə-jə də mi-yə HYOOJ FAY-vər"
     },
     {
       "id": "col162",
@@ -2009,7 +2170,8 @@
       "tip": "'just do your' nối nhanh thành jəs-DU-yər; cụm ngắn gọn và cực tự nhiên.",
       "yg": "do your best",
       "pp": true,
-      "h": "DOHNʔ STRES TOO MʌCH | JʌS də yər BEST"
+      "h": "DOHNʔ STRES TOO MʌCH | JʌS də yər BEST",
+      "h0": "DOHNʔ STRES TOO MʌCH | JʌS də yər BEST"
     },
     {
       "id": "col163",
@@ -2021,7 +2183,8 @@
       "tip": "'some' dạng yếu đọc səm; nhớ dùng 'do research' (không dùng 'make' hay 'a research').",
       "yg": "do some research",
       "pp": false,
-      "h": "aɪ-YAAL-weyz də səm REE-sərch bɪ-FOR BAɪ-ɪŋ TEK"
+      "h": "aɪ-YAAL-weyz də səm REE-sərch bɪ-FOR BAɪ-ɪŋ TEK",
+      "h0": "aɪ-YAAL-weyz də səm REE-sərch bɪ-FOR BAɪ-ɪŋ TEK"
     },
     {
       "id": "col164",
@@ -2033,7 +2196,8 @@
       "tip": "'I'll do the' lướt rất nhanh thành ail-du-ðə; trọng âm rơi vào 'DISH-es'.",
       "yg": "do the dishes",
       "pp": false,
-      "h": "əf-yə KʊK DI-nər | aɪl də ðə DI-shɪz"
+      "h": "əf-yə KʊK DI-nər | aɪl də ðə DI-shɪz",
+      "h0": "əf-yə KʊK DI-nər | aɪl də ðə DI-shɪz"
     },
     {
       "id": "col165",
@@ -2045,7 +2209,8 @@
       "tip": "'usually' hay rút còn 3 âm YU-zhə-li; 'do the' đọc gọn du-ðə.",
       "yg": "do the laundry",
       "pp": false,
-      "h": "aɪ YOO-zhə-li də ðə LAAN-dri-yan SʌN-dey MOR-nɪŋz"
+      "h": "aɪ YOO-zhə-li də ðə LAAN-dri-yan SʌN-dey MOR-nɪŋz",
+      "h0": "aɪ YOO-zhə-li də ðə LAAN-dri-yan SʌN-dey MOR-nɪŋz"
     },
     {
       "id": "col166",
@@ -2057,7 +2222,8 @@
       "tip": "'with them' hay nuốt âm đầu 'them' thành wɪ-ðəm; 'business' chỉ 2 âm BɪZ-nəs.",
       "yg": "do business with",
       "pp": false,
-      "h": "ar KʌM-pə-ni həz DʌN BIZ-nəs wɪ-ðəm fər YIRZ"
+      "h": "ar KʌM-pə-ni həz DʌN BIZ-nəs wɪ-ðəm fər YIRZ",
+      "h0": "ar KʌM-pə-ni həz DʌN BIZ-nəs wɪ-ðəm fər YIRZ"
     },
     {
       "id": "col167",
@@ -2069,7 +2235,8 @@
       "tip": "Dùng 'do damage' (không dùng 'make'); 'to' dạng yếu lướt nhanh thành tə.",
       "yg": "do damage to",
       "pp": false,
-      "h": "ðə HE-vi STORM dɪd SI-ri-əs DÆ-mɪj tə KRAAPS"
+      "h": "ðə HE-vi STORM dɪd SI-ri-əs DÆ-mɪj tə KRAAPS",
+      "h0": "ðə HE-vi STORM dɪd SI-ri-əs DÆ-mɪj tə KRAAPS"
     },
     {
       "id": "col168",
@@ -2081,7 +2248,8 @@
       "tip": "'do away' nối âm /w/ nhẹ thành du-wə-WEI; cụm hay trong IELTS Part 3–4.",
       "yg": "do away with",
       "pp": true,
-      "h": "ðə KʌM-pə-ni PLÆNZ tə du-wə-WAY wɪð PAY-pər FORMZ"
+      "h": "ðə KʌM-pə-ni PLÆNZ tə du-wə-WAY wɪð PAY-pər FORMZ",
+      "h0": "ðə KʌM-pə-ni PLÆNZ tə du-wə-WAY wɪð PAY-pər FORMZ"
     },
     {
       "id": "col169",
@@ -2093,7 +2261,8 @@
       "tip": "'can't do' chặn âm /t/ ở 'can't'; 'do without' nối nhẹ du-wɪ-ðaut.",
       "yg": "do without",
       "pp": false,
-      "h": "aɪ-YAA-nɪst-li KÆNʔ də wɪ-ðOWʔ maɪ MOR-nɪŋ KAA-fi"
+      "h": "aɪ-YAA-nɪst-li KÆNʔ də wɪ-ðOWʔ maɪ MOR-nɪŋ KAA-fi",
+      "h0": "aɪ-YAA-nɪst-li KÆNʔ də wɪ-ðOWʔ maɪ MOR-nɪŋ KAA-fi"
     },
     {
       "id": "col170",
@@ -2105,7 +2274,8 @@
       "tip": "'worked hard and' nối gọn wərkt-har-dən; 'well in' nối /l/ thành WE-lɪn.",
       "yg": "do well in",
       "pp": false,
-      "h": "shi WERK HAR-dən dɪd REE-ə-li WE-lɪn MÆθ"
+      "h": "shi WERK HAR-dən dɪd REE-ə-li WE-lɪn MÆθ",
+      "h0": "shi WERK HAR-dən dɪd REE-ə-li WE-lɪn MÆθ"
     },
     {
       "id": "col171",
@@ -2117,7 +2287,8 @@
       "tip": "'did a' nối flap-T thành DI-də; sau 'really did a...' đoán ngay 'good job'.",
       "yg": "did a good job",
       "pp": true,
-      "h": "yə GAɪZ REE-ə-li dɪ-də GʊD JAAB tə-DAY"
+      "h": "yə GAɪZ REE-ə-li dɪ-də GʊD JAAB tə-DAY",
+      "h0": "yə GAɪZ REE-ə-li dɪ-də GʊD JAAB tə-DAY"
     },
     {
       "id": "col172",
@@ -2129,7 +2300,8 @@
       "tip": "'do-it-yourself' nối thành du-wɪ-chər-SELF (t+y đồng hóa thành ch).",
       "yg": "do it yourself",
       "pp": false,
-      "h": "hi LʌVZ WAA-chɪŋ DOO-wɪ-chʊr-SELF HOHM rɪ-PER VI-di-o-ZAAN-laɪn"
+      "h": "hi LʌVZ WAA-chɪŋ DOO-wɪ-chʊr-SELF HOHM rɪ-PER VI-di-o-ZAAN-laɪn",
+      "h0": "hi LʌVZ WAA-chɪŋ DOO-wɪ-chʊr-SELF HOHM rɪ-PER VI-di-o-ZAAN-laɪn"
     },
     {
       "id": "col173",
@@ -2141,7 +2313,8 @@
       "tip": "Bẫy kinh điển IELTS Part 1: nghe 'actually, no' là gạch ngay số 'nine' trước đó!",
       "yg": "actually no",
       "pp": true,
-      "h": "ðə TʊR START-səʔ NAɪN | ÆK-chə-li | NOH | NAɪN θER-ɾi"
+      "h": "ðə TʊR START-səʔ NAɪN | ÆK-chə-li | NOH | NAɪN θER-ɾi",
+      "h0": "ðə TʊR START-səʔ NAɪN | ÆK-chə-li | NOH | NAɪN θER-ɾi"
     },
     {
       "id": "col174",
@@ -2153,7 +2326,8 @@
       "tip": "Đừng vội chuyển câu sau khi nghe 'Tuesday'; 'sorry, I meant' báo hiệu đáp án thật ngay sau đó.",
       "yg": "sorry I meant",
       "pp": true,
-      "h": "wɪr BʊK fər TOOZ-dey | SAW-ri | aɪ MENT θERZ-dey MOR-nɪŋ"
+      "h": "wɪr BʊK fər TOOZ-dey | SAW-ri | aɪ MENT θERZ-dey MOR-nɪŋ",
+      "h0": "wɪr BʊK fər TOOZ-dey | SAW-ri | aɪ MENT θERZ-dey MOR-nɪŋ"
     },
     {
       "id": "col175",
@@ -2165,7 +2339,8 @@
       "tip": "'wait a second' đọc nhanh thành WEI-də-SE-kən' (flap-T + nuốt /d/); báo hiệu sắp đổi số.",
       "yg": "wait a second",
       "pp": false,
-      "h": "ɪʔ KAAS FOR-ɾi | WAY-ɾə SE-kənd | FIF-ti DAA-lərz TOH-ɾəl"
+      "h": "ɪʔ KAAS FOR-ɾi | WAY-ɾə SE-kənd | FIF-ti DAA-lərz TOH-ɾəl",
+      "h0": "ɪʔ KAAS FOR-ɾi | WAY-ɾə SE-kənd | FIF-ti DAA-lərz TOH-ɾəl"
     },
     {
       "id": "col176",
@@ -2177,7 +2352,8 @@
       "tip": "'hold on' nối thành HOUL-don; nghe thấy là biết thông tin 'room twelve' rất dễ bị sửa.",
       "yg": "hold on",
       "pp": false,
-      "h": "ðÆTS ROOM TWELV | HOHL-DAAN | LE-mi CHE-kə-GEN"
+      "h": "ðÆTS ROOM TWELV | HOHL-DAAN | LE-mi CHE-kə-GEN",
+      "h0": "ðÆTS ROOM TWELV | HOHL-DAAN | LE-mi CHE-kə-GEN"
     },
     {
       "id": "col177",
@@ -2189,7 +2365,8 @@
       "tip": "Trong đặt bàn/đặt vé IELTS Part 1, 'make that + số' luôn thay thế hoàn toàn con số cũ.",
       "yg": "make that",
       "pp": true,
-      "h": "lets BʊK θREE TI-kɪts | OH | MAYK ðəʔ FAW-rɪn-STED"
+      "h": "lets BʊK θREE TI-kɪts | OH | MAYK ðəʔ FAW-rɪn-STED",
+      "h0": "lets BʊK θREE TI-kɪts | OH | MAYK ðəʔ FAW-rɪn-STED"
     },
     {
       "id": "col178",
@@ -2201,7 +2378,8 @@
       "tip": "'second' nuốt nhẹ /d/ thành SE-kən; gặp cụm này là phương án đầu ('bus') bị loại.",
       "yg": "on second thought",
       "pp": true,
-      "h": "lets TAYK ðə BʌS | ə-ran SE-kən θAAT | WAAK"
+      "h": "lets TAYK ðə BʌS | ə-ran SE-kən θAAT | WAAK",
+      "h0": "lets TAYK ðə BʌS | ə-ran SE-kən θAAT | WAAK"
     },
     {
       "id": "col179",
@@ -2213,7 +2391,8 @@
       "tip": "'let me' rút thành LE-mi; cụm sửa trực tiếp rất rõ ràng ở Part 1 và Part 2.",
       "yg": "let me correct",
       "pp": false,
-      "h": "ðə FEE-yɪz SIK-sti | LE-mi kə-REK ðÆT | SE-vən-ɾi"
+      "h": "ðə FEE-yɪz SIK-sti | LE-mi kə-REK ðÆT | SE-vən-ɾi",
+      "h0": "ðə FEE-yɪz SIK-sti | LE-mi kə-REK ðÆT | SE-vən-ɾi"
     },
     {
       "id": "col180",
@@ -2225,7 +2404,8 @@
       "tip": "Cụm bổ sung điều kiện quan trọng trong Part 2; hay đi ngay trước chi tiết gây nhiễu đáp án.",
       "yg": "I should mention",
       "pp": false,
-      "h": "PAR-kɪŋ-ɪz FREE | ðO-waɪ shəd MEN-shə-nɪts LI-mɪ-ɾɪd"
+      "h": "PAR-kɪŋ-ɪz FREE | ðO-waɪ shəd MEN-shə-nɪts LI-mɪ-ɾɪd",
+      "h0": "PAR-kɪŋ-ɪz FREE | ðO-waɪ shəd MEN-shə-nɪts LI-mɪ-ɾɪd"
     },
     {
       "id": "col181",
@@ -2237,7 +2417,8 @@
       "tip": "'rather than' đọc nhanh RÆ-ðər-ðən; nhớ quy tắc: đáp án đúng nằm TRƯỚC 'rather than'.",
       "yg": "rather than",
       "pp": true,
-      "h": "PLEEZ səb-MIʔ ðə FOR-MAAN-laɪn RÆ-ðər ðən baɪ MAYL"
+      "h": "PLEEZ səb-MIʔ ðə FOR-MAAN-laɪn RÆ-ðər ðən baɪ MAYL",
+      "h0": "PLEEZ səb-MIʔ ðə FOR-MAAN-laɪn RÆ-ðər ðən baɪ MAYL"
     },
     {
       "id": "col182",
@@ -2249,7 +2430,8 @@
       "tip": "'instead of' nối thành ɪn-STE-dəv; đừng bị hút theo từ cuối 'upstairs' — nó là bẫy loại!",
       "yg": "instead of",
       "pp": false,
-      "h": "wɪr MEE-ɾɪŋ-ɪn ðə MAYN HAA-lɪn-STE-də-vʌp-STERZ"
+      "h": "wɪr MEE-ɾɪŋ-ɪn ðə MAYN HAA-lɪn-STE-də-vʌp-STERZ",
+      "h0": "wɪr MEE-ɾɪŋ-ɪn ðə MAYN HAA-lɪn-STE-də-vʌp-STERZ"
     },
     {
       "id": "col183",
@@ -2261,7 +2443,8 @@
       "tip": "Nghe nhấn mạnh âm phủ định 'not' trước 'Monday' rồi đợi vế 'but' để chốt đáp án thật.",
       "yg": "not on Monday",
       "pp": false,
-      "h": "ðə KLÆ-sɪz NAA-ɾan MʌN-dey | bə-ɾan WENZ-dey"
+      "h": "ðə KLÆ-sɪz NAA-ɾan MʌN-dey | bə-ɾan WENZ-dey",
+      "h0": "ðə KLÆ-sɪz NAA-ɾan MʌN-dey | bə-ɾan WENZ-dey"
     },
     {
       "id": "col184",
@@ -2273,7 +2456,8 @@
       "tip": "'forgot to' gộp hai âm /t/ thành fər-GA-tə; báo hiệu thông tin chốt bổ sung cuối đoạn.",
       "yg": "forgot to say",
       "pp": false,
-      "h": "OH | aɪ fər-GAA-tə SAY ðə POOL KLOH-zɪ-ZER-li"
+      "h": "OH | aɪ fər-GAA-tə SAY ðə POOL KLOH-zɪ-ZER-li",
+      "h0": "OH | aɪ fər-GAA-tə SAY ðə POOL KLOH-zɪ-ZER-li"
     },
     {
       "id": "col185",
@@ -2285,7 +2469,8 @@
       "tip": "'to be exact' nối thành tə-bi-yɪg-ZÆKT; con số đứng ngay trước nó thường là đáp án chuẩn.",
       "yg": "to be exact",
       "pp": false,
-      "h": "wi WAY-ɾɪ-DAAL-mos-tə-NOWR | FIF-ti-FAɪV MI-nəts tə bi-yɪg-ZÆKT"
+      "h": "wi WAY-ɾɪ-DAAL-mos-tə-NOWR | FIF-ti-FAɪV MI-nəts tə bi-yɪg-ZÆKT",
+      "h0": "wi WAY-ɾɪ-DAAL-mos-tə-NOWR | FIF-ti-FAɪV MI-nəts tə bi-yɪg-ZÆKT"
     },
     {
       "id": "col186",
@@ -2297,7 +2482,8 @@
       "tip": "Cụm cực ngắn gọn nhưng hủy hoàn toàn thông tin vừa nói; tập trung nghe kỹ vế sau.",
       "yg": "my mistake",
       "pp": false,
-      "h": "WAY-ɾə MI-nɪt | maɪ mɪ-STAYK | ðə BÆŋ KLOH-zɪ-zəʔ FOR"
+      "h": "WAY-ɾə MI-nɪt | maɪ mɪ-STAYK | ðə BÆŋ KLOH-zɪ-zəʔ FOR",
+      "h0": "WAY-ɾə MI-nɪt | maɪ mɪ-STAYK | ðə BÆŋ KLOH-zɪ-zəʔ FOR"
     },
     {
       "id": "col187",
@@ -2309,7 +2495,8 @@
       "tip": "'the other' nối thành ði-YƏ-ðər; báo hiệu lập luận đảo chiều sang góc nhìn đối lập.",
       "yg": "on the other hand",
       "pp": true,
-      "h": "ɪts CHEEP | bə-ɾan ði-Yʌ-ðər HÆND | ɪts FAR"
+      "h": "ɪts CHEEP | bə-ɾan ði-Yʌ-ðər HÆND | ɪts FAR",
+      "h0": "ɪts CHEEP | bə-ɾan ði-Yʌ-ðər HÆND | ɪts FAR"
     },
     {
       "id": "col188",
@@ -2321,7 +2508,8 @@
       "tip": "'as a result' nối cực mượt thành æ-zə-rɪ-ZƏLT; trong Part 4 hay đứng ngay trước đáp án hệ quả.",
       "yg": "as a result",
       "pp": true,
-      "h": "dɪ-MÆN ROHZ FÆST | ə-nə-zə rɪ-ZʌLT | PRAɪ-sɪz JʌMPT"
+      "h": "dɪ-MÆN ROHZ FÆST | ə-nə-zə rɪ-ZʌLT | PRAɪ-sɪz JʌMPT",
+      "h0": "dɪ-MÆN ROHZ FÆST | ə-nə-zə rɪ-ZʌLT | PRAɪ-sɪz JʌMPT"
     },
     {
       "id": "col189",
@@ -2333,7 +2521,8 @@
       "tip": "'terms of' nối /z/ sang thành TƏRM-zəv; cực hay dùng để khoanh vùng tiêu chí trong Part 3–4.",
       "yg": "in terms of",
       "pp": true,
-      "h": "ðɪs LÆP-ta-pɪz GRAY-ɾɪn TERM-zəv BÆ-ɾər-i LAɪF"
+      "h": "ðɪs LÆP-ta-pɪz GRAY-ɾɪn TERM-zəv BÆ-ɾər-i LAɪF",
+      "h0": "ðɪs LÆP-ta-pɪz GRAY-ɾɪn TERM-zəv BÆ-ɾər-i LAɪF"
     },
     {
       "id": "col190",
@@ -2345,7 +2534,8 @@
       "tip": "'for instance' nối r thành fə-RɪN-stəns; báo hiệu sắp đưa ví dụ minh họa cụ thể.",
       "yg": "for instance",
       "pp": false,
-      "h": "səm HÆ-bɪts HEL-pə LAAT | fə-RIN-stəns | REE-dɪŋ DAY-li"
+      "h": "səm HÆ-bɪts HEL-pə LAAT | fə-RIN-stəns | REE-dɪŋ DAY-li",
+      "h0": "səm HÆ-bɪts HEL-pə LAAT | fə-RIN-stəns | REE-dɪŋ DAY-li"
     },
     {
       "id": "col191",
@@ -2357,7 +2547,8 @@
       "tip": "'in addition' nối thành ɪ-nə-DI-shən; trong Part 4 báo hiệu sang gạch đầu dòng kế tiếp.",
       "yg": "in addition",
       "pp": false,
-      "h": "ðə KOR-sɪz FLEK-sə-bəl | ə-nɪ-nə-DI-shən | KWAɪ-ɾə-FOR-də-bəl"
+      "h": "ðə KOR-sɪz FLEK-sə-bəl | ə-nɪ-nə-DI-shən | KWAɪ-ɾə-FOR-də-bəl",
+      "h0": "ðə KOR-sɪz FLEK-sə-bəl | ə-nɪ-nə-DI-shən | KWAɪ-ɾə-FOR-də-bəl"
     },
     {
       "id": "col192",
@@ -2369,7 +2560,8 @@
       "tip": "Cụm chuyển ý siêu tự nhiên của dân bản xứ; 'said that' nuốt /d/ thành se-ðæt.",
       "yg": "having said that",
       "pp": true,
-      "h": "ði-YÆP WERKS WEL | HÆ-vɪŋ SED ðÆT | ɪts PRAɪ-si"
+      "h": "ði-YÆP WERKS WEL | HÆ-vɪŋ SED ðÆT | ɪts PRAɪ-si",
+      "h0": "ði-YÆP WERKS WEL | HÆ-vɪŋ SED ðÆT | ɪts PRAɪ-si"
     },
     {
       "id": "col193",
@@ -2381,7 +2573,8 @@
       "tip": "Khi làm bảng so sánh Part 4, nghe 'in contrast' là chuyển ngay mắt sang cột bên kia.",
       "yg": "in contrast",
       "pp": false,
-      "h": "WI-nə-rɪz DRAɪ HIR | Sʌ-mər | ɪn KAAN-træst | BRIŋZ HE-vi RAYN"
+      "h": "WI-nə-rɪz DRAɪ HIR | Sʌ-mər | ɪn KAAN-træst | BRIŋZ HE-vi RAYN",
+      "h0": "WI-nə-rɪz DRAɪ HIR | Sʌ-mər | ɪn KAAN-træst | BRIŋZ HE-vi RAYN"
     },
     {
       "id": "col194",
@@ -2393,7 +2586,8 @@
       "tip": "'as a matter of fact' đọc nhanh như æ-zə-MÆ-də-rəv-FÆKT (flap-T); nhấn mạnh sự thật bất ngờ.",
       "yg": "as a matter of fact",
       "pp": false,
-      "h": "aɪ NO-wɪm WEL | ə-zə MÆ-ɾə-rəv FÆKT | wɪr NAY-bərz"
+      "h": "aɪ NO-wɪm WEL | ə-zə MÆ-ɾə-rəv FÆKT | wɪr NAY-bərz",
+      "h0": "aɪ NO-wɪm WEL | ə-zə MÆ-ɾə-rəv FÆKT | wɪr NAY-bərz"
     },
     {
       "id": "col195",
@@ -2405,7 +2599,8 @@
       "tip": "'by the way' lướt gọn bai-ðə-WEI; báo hiệu rẽ nhanh sang một chủ đề nhỏ khác.",
       "yg": "by the way",
       "pp": false,
-      "h": "aɪ-LEE-meyl-yə LAY-ɾər | baɪ ðə WAY | dɪ-di KAAL"
+      "h": "aɪ-LEE-meyl-yə LAY-ɾər | baɪ ðə WAY | dɪ-di KAAL",
+      "h0": "aɪ-LEE-meyl-yə LAY-ɾər | baɪ ðə WAY | dɪ-di KAAL"
     },
     {
       "id": "col196",
@@ -2417,7 +2612,8 @@
       "tip": "'at the' nén gọn thành æt-ðə; giúp trình bày hai mặt song song cực mượt ở Part 3.",
       "yg": "at the same time",
       "pp": true,
-      "h": "ðə JAA-bɪz TʌF | YE-ɾəʔ ðə SAYM TAɪM | FʌN"
+      "h": "ðə JAA-bɪz TʌF | YE-ɾəʔ ðə SAYM TAɪM | FʌN",
+      "h0": "ðə JAA-bɪz TʌF | YE-ɾəʔ ðə SAYM TAɪM | FʌN"
     },
     {
       "id": "col197",
@@ -2429,7 +2625,8 @@
       "tip": "'though it' nối nhẹ ðou-wɪt; báo hiệu vế đối lập nhưng hành động chính vẫn diễn ra.",
       "yg": "even though",
       "pp": false,
-      "h": "wi WENT HAɪ-kɪŋ-EE-vən ðO-wɪʔ LʊK LAɪK RAYN"
+      "h": "wi WENT HAɪ-kɪŋ-EE-vən ðO-wɪʔ LʊK LAɪK RAYN",
+      "h0": "wi WENT HAɪ-kɪŋ-EE-vən ðO-wɪʔ LʊK LAɪK RAYN"
     },
     {
       "id": "col198",
@@ -2441,7 +2638,8 @@
       "tip": "Trong Part 4, 'in particular' khoanh tròn chính xác chi tiết quan trọng nhất cần điền.",
       "yg": "in particular",
       "pp": false,
-      "h": "aɪ LʌV STREEʔ FOOD | ɪn pər-TI-kyə-lər | HAAʔ NOO-dəl SOOPS"
+      "h": "aɪ LʌV STREEʔ FOOD | ɪn pər-TI-kyə-lər | HAAʔ NOO-dəl SOOPS",
+      "h0": "aɪ LʌV STREEʔ FOOD | ɪn pər-TI-kyə-lər | HAAʔ NOO-dəl SOOPS"
     },
     {
       "id": "col199",
@@ -2453,7 +2651,8 @@
       "tip": "'to sum up' nối thành tə-SƏ-MƏP; tín hiệu vàng báo bài giảng Part 4 sắp chốt ý cuối.",
       "yg": "to sum up",
       "pp": false,
-      "h": "awl-RAɪ-ɾEV-ri-wʌn | tə Sʌ-MʌP | SMAAL HÆ-bɪts BEEʔ KRÆ-mɪŋ"
+      "h": "awl-RAɪ-ɾEV-ri-wʌn | tə Sʌ-MʌP | SMAAL HÆ-bɪts BEEʔ KRÆ-mɪŋ",
+      "h0": "awl-RAɪ-ɾEV-ri-wʌn | tə Sʌ-MʌP | SMAAL HÆ-bɪts BEEʔ KRÆ-mɪŋ"
     },
     {
       "id": "col200",
@@ -2465,7 +2664,8 @@
       "tip": "'generally' giọng Mỹ thường chỉ đọc 3 âm JEN-rə-li; cụm mở ý cực tự nhiên ở Part 3.",
       "yg": "generally speaking",
       "pp": false,
-      "h": "PEE-pəl HI-RAR | JEN-rə-li SPEE-kɪŋ | VE-ri WOR-mən HELP-fəl"
+      "h": "PEE-pəl HI-RAR | JEN-rə-li SPEE-kɪŋ | VE-ri WOR-mən HELP-fəl",
+      "h0": "PEE-pəl HI-RAR | JEN-rə-li SPEE-kɪŋ | VE-ri WOR-mən HELP-fəl"
     }
   ]
 }

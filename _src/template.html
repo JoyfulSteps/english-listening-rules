@@ -127,6 +127,11 @@ h3{font-size:18px;line-height:1.25;margin:0;font-weight:700}
 .h{font-size:14.5px;margin-top:2px}
 .h b{font-family:var(--mono);font-weight:700;color:var(--gd,var(--g,var(--acc)));letter-spacing:.01em}
 .hv{font-size:13px;color:var(--mut);margin-top:1px}
+.h0{font-size:13px;color:var(--mut);margin-top:1px}
+.h0>summary{cursor:pointer;list-style:none;display:inline-block;padding:5px 0;user-select:none;text-decoration:underline dotted;text-underline-offset:3px}
+.h0>summary::-webkit-details-marker{display:none}
+.h0>summary::before{content:"▸ "}.h0[open]>summary::before{content:"▾ "}
+.h0 b{font-family:var(--mono);font-weight:600;color:var(--ink)}
 .w{font-size:19px;font-weight:500;line-height:1.35}
 .w mark{background:color-mix(in srgb,var(--gd,var(--g,var(--acc))) 20%,transparent);color:inherit;border-bottom:2.5px solid var(--gd,var(--g,var(--acc)));padding:0 2px;border-radius:2px}
 .w s{opacity:.42;text-decoration-thickness:2px}
@@ -578,6 +583,7 @@ footer{color:var(--mut);font-size:13.5px;border-top:1px solid var(--line)}
             <div id="pDots"></div>
             <div class="h">Nói như: <b id="pH"></b></div>
             <div class="hv" id="pHv"></div>
+            <div id="pH0"></div>
             <div>Nghĩa: <span id="pV"></span></div>
           </div>
           <div class="prow" id="pPlays"></div>
@@ -784,6 +790,8 @@ const linkWords = s => s.replace(/([A-Za-z][A-Za-z'-]*)/g, m => `<a class="wlink
 const dots = w => '<div class="dots" aria-hidden="true">' + w.replace(/[↘↗|]/g, "").trim().split(/\s+/).map(t => t.includes("*") ? '<i class="big"></i>' : "<i></i>").join("") + "</div>";
 const playBtn = (v, say, label, cls) => src(v, say) ? `<button class="play ${cls || ""}" data-v="${v}" data-say="${esc(say)}">${tri}<span>${label}</span></button>` : "";
 const pathBtn = (ref, label, cls = "") => ref ? `<button class="play ${cls}" data-path="${esc(ref)}">${tri}<span>${esc(label)}</span></button>` : "";
+// Dòng phiên âm trước 13/12/2026 (máy đoán từ chữ). Chỉ có ở câu mà dòng mới khác; ẩn, bấm mới hiện.
+const oldH = x => x && x.h0 ? `<details class="h0"><summary>Xem bản cũ</summary><div>Bản cũ (máy đoán từ chữ): <b>${esc(x.h0)}</b></div></details>` : "";
 const ygLink = q => `<a href="https://youglish.com/pronounce/${encodeURIComponent(q)}/english/us" target="_blank" rel="noopener">YouGlish: ${esc(q)} ↗</a>`;
 
 /* Ghi âm cạnh mỗi câu. Bản ghi chỉ nằm trong bộ nhớ, gắn với nút của câu đó: không lưu, chỉ rời máy khi bấm Gửi. */
@@ -1054,10 +1062,10 @@ $("#start").addEventListener("click", e => { const b = e.target.closest("[data-j
 
 const SETS = [];
 const exRow = (c, e, i) => `<div class="ex"><div class="btns">${playBtn("jon", e.say, e.uk ? "Mỹ (Jon)" : "Tự nhiên")}${e.uk ? playBtn("archer", e.say, "Anh (Archer)") : ""}${e.slow ? playBtn("jon", slowText(e.slow), "Từng từ", "slow") : ""}${micBtn(e.say, src("jon", e.say))}</div>
-  <div><div class="w">${mark(e.w)}</div>${e.w.includes("*") ? dots(e.w) : ""}<div class="h">Nghe như: <b>${esc(e.h)}</b></div>${e.hv ? `<div class="hv">Việt cũ: ${esc(e.hv)}</div>` : ""}<div class="say">Câu: ${esc(e.say)}</div></div>
+  <div><div class="w">${mark(e.w)}</div>${e.w.includes("*") ? dots(e.w) : ""}<div class="h">Nghe như: <b>${esc(e.h)}</b></div>${oldH(e)}${e.hv ? `<div class="hv">Việt cũ: ${esc(e.hv)}</div>` : ""}<div class="say">Câu: ${esc(e.say)}</div></div>
   <button class="flag" data-k="${c.id}|${i}" aria-pressed="${!!S.flag[c.id + "|" + i]}" title="Audio chưa giống người thật">⚑</button></div>`;
 const tableHtml = (c, base) => `<div class="scroll"><table class="wf"><thead><tr><th>Từ (${c.table.length})</th><th>Mạnh</th><th>Yếu (Hybrid)</th><th>Câu ví dụ &amp; KE-rə-vɪz</th><th></th></tr></thead><tbody>` +
-  c.table.map((r, j) => `<tr class="${r.mine ? "me" : ""}"><td class="wd">${esc(r.word)}</td><td class="stcol">${esc(r.strong)}</td><td class="wk">${esc(r.weak)}</td><td class="ex2">${esc(r.say)}${r.h ? `<div class="h"><b>${esc(r.h)}</b></div>` : ""}</td><td class="ac"><div class="act">${playBtn("jon", r.say, "Nghe", "sm")}${micBtn(r.say, src("jon", r.say))}<button class="flag" data-k="${c.id}|${base + j}" aria-pressed="${!!S.flag[c.id + "|" + (base + j)]}" style="width:32px;height:32px;font-size:14px">⚑</button></div></td></tr>`).join("") + '</tbody></table></div><p class="say">● = từ bạn đã nghe sai trong sổ lỗi chép chính tả.</p>';
+  c.table.map((r, j) => `<tr class="${r.mine ? "me" : ""}"><td class="wd">${esc(r.word)}</td><td class="stcol">${esc(r.strong)}</td><td class="wk">${esc(r.weak)}</td><td class="ex2">${esc(r.say)}${r.h ? `<div class="h"><b>${esc(r.h)}</b></div>${oldH(r)}` : ""}</td><td class="ac"><div class="act">${playBtn("jon", r.say, "Nghe", "sm")}${micBtn(r.say, src("jon", r.say))}<button class="flag" data-k="${c.id}|${base + j}" aria-pressed="${!!S.flag[c.id + "|" + (base + j)]}" style="width:32px;height:32px;font-size:14px">⚑</button></div></td></tr>`).join("") + '</tbody></table></div><p class="say">● = từ bạn đã nghe sai trong sổ lỗi chép chính tả.</p>';
 
 $("#groups").innerHTML = DATA.stages.map(st => `<section class="band grp" id="g-${st.id}" style="--g:${st.color}"><div class="wrap"><div class="ghead"><h2>${st.n} · ${esc(st.name)}</h2><p>${esc(st.desc)}</p></div><div class="cards">` +
   DATA.cards.filter(c => c.stage === st.id).map(c => {
@@ -1120,7 +1128,7 @@ function renderPatterns() {
       const sid = `${f.id}-${k + 1}`;
       const inSrs = !!S.srs[sid];
       return `<div class="ex"><div class="btns">${pathBtn(it.a, it.vo === "hope" ? "Hope" : "Jon", "sm")}${micBtn(it.say, it.a)}</div>
-        <div><div class="w">${mark(it.w)}</div><div class="h"><b>${esc(it.h)}</b></div><div class="say vi-blur">${esc(it.v)}</div></div>
+        <div><div class="w">${mark(it.w)}</div><div class="h"><b>${esc(it.h)}</b></div>${oldH(it)}<div class="say vi-blur">${esc(it.v)}</div></div>
         <button class="srsbtn${inSrs ? " in" : ""}" data-srs-pf="${sid}">${inSrs ? "✓ SRS" : "+ SRS"}</button></div>`;
     }).join("")}</div>
     <div class="links">${(f.yg || []).map(ygLink).join("")}</div>
@@ -1173,7 +1181,7 @@ function renderCollocations() {
       <div class="prow" style="justify-content:space-between"><span class="ph">${esc(x.phrase)}</span><span class="badge">${esc(x.grp)}${x.pp ? " · 🎯" : ""}</span></div>
       <div class="vi vi-blur">${esc(x.v)}</div>
       <div class="w" style="font-size:16.5px">${linkWords(x.say)}</div>
-      <div class="h"><b>${esc(x.h)}</b></div>
+      <div class="h"><b>${esc(x.h)}</b></div>${oldH(x)}
       ${x.tip ? `<div class="say">${esc(x.tip)}</div>` : ""}
       <div class="prow" style="margin-top:4px">
         ${pathBtn(x.a, x.vo, "sm")}${micBtn(x.say, x.a)}
@@ -1226,7 +1234,7 @@ function renderDlgPane() {
     <div style="display:grid;gap:9px" id="dlgTurns">${d.turns.map((tr, idx) => `
       <div class="turn ${tr.sp}" id="dturn-${idx}">
         <div class="turn-h"><b>${esc(d.speakers[tr.sp].name)} (${esc(tr.vo)})</b><span class="prow">${pathBtn(tr.a, "Nghe lượt " + (idx + 1), "sm")}${micBtn(tr.say, tr.a)}</span></div>
-        <div class="turn-txt"><div class="w" style="font-size:17px">${linkWords(tr.say)}</div><div class="h"><b>${esc(tr.h)}</b></div></div>
+        <div class="turn-txt"><div class="w" style="font-size:17px">${linkWords(tr.say)}</div><div class="h"><b>${esc(tr.h)}</b></div>${oldH(tr)}</div>
         <div class="say vi-blur">${esc(tr.v)}</div>
       </div>`).join("")}</div>`;
   $("#dlgPlayAll").addEventListener("click", () => {
@@ -1310,7 +1318,7 @@ function initPausePredict() {
     const hl = it.say.replace(new RegExp(it.target.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "i"), m => `[${m}]`);
     $("#ppRes").innerHTML = `${verd}${diffHtml}
       <div class="w" style="margin-top:6px">${mark(hl)}</div>
-      <div class="h"><b>${esc(it.h)}</b></div>
+      <div class="h"><b>${esc(it.h)}</b></div>${oldH(it)}
       <div class="say">Nghĩa: ${esc(it.v)}</div>
       ${it.tip ? `<p class="tip" style="margin-top:6px"><b>Quy tắc dự đoán:</b> ${esc(it.tip)}</p>` : ""}
       <div class="prow" style="margin-top:8px">${pathBtn(it.a, "Nghe lại cả câu", "sm")}${micBtn(it.say, it.a)}${ygLink(it.yg || it.phrase)}</div>`;
@@ -1428,7 +1436,7 @@ function initIeltsPredict() {
     $("#ipRes").innerHTML = `<p class="verdict ${ok ? "good" : "bad"}">${ok ? `✓ Chính xác! Đáp án: ${esc(c.answer)}` : `✗ Đáp án đúng: ${esc(c.answer)}`}</p>
       <p class="tip" style="margin-top:6px"><b>Bẫy / Paraphrase:</b> ${esc(c.trap_explain)}</p>
       <div class="w" style="font-size:16px;margin-top:8px">${esc(c.script)}</div>
-      <div class="h"><b>${esc(c.h)}</b></div>
+      <div class="h"><b>${esc(c.h)}</b></div>${oldH(c)}
       <div class="prow" style="margin-top:8px">${micBtn(c.title, c.a)}</div>`;
   };
   $("#ipCheck").addEventListener("click", checkIP);
@@ -1573,7 +1581,7 @@ const pRender = () => {
   $("#pRule").textContent = c ? `${ST[c.stage].n} · ${c.short}` : it.c === "_pf" ? "15 Họ mẫu" : "Collocations";
   $("#pForm").textContent = pState(it);
   $("#pW").innerHTML = mark(it.w); $("#pDots").innerHTML = it.w.includes("*") ? dots(it.w) : "";
-  $("#pH").textContent = it.h || ""; $("#pHv").textContent = it.hv ? `Việt cũ: ${it.hv}` : "";
+  $("#pH").textContent = it.h || ""; $("#pHv").textContent = it.hv ? `Việt cũ: ${it.hv}` : ""; $("#pH0").innerHTML = oldH(it);
   $("#pV").textContent = it.v;
   $("#pPlays").innerHTML = pathBtn(it.a, it.u ? `Mỹ (${it.vo})` : `Nghe mẫu (${it.vo})`) + pathBtn(it.u, "Anh (archer)") + (PS.blind ? '<button class="btn" id="pShow">Hiện chữ</button>' : "");
   const f = $("#pFlag"); f.dataset.k = "p|" + it.id; f.setAttribute("aria-pressed", String(!!S.flag["p|" + it.id]));
@@ -1657,7 +1665,7 @@ const eReveal = (r, pct) => {
   const head = pct === null ? "" : `<p class="verdict ${g}">Đúng ${it.n - Math.min(it.n, r.miss)}/${it.n} từ (${pct}%) · nghe ${eHeard} lần.</p>`;
   const words = r ? `<div class="cmp">${r.t.map(([w, k]) => `<span class="${k ? "ok" : "miss"}">${esc(w)}</span>`).join("")}</div>` : "";
   $("#eRes").innerHTML = head + `<div class="chunks">${eChunks(it).map(c => `<span>${esc(c)}</span>`).join("")}</div>` +
-    (it.h ? `<div class="h"><b>${esc(it.h)}</b></div>` : "") + `<p class="say">Nghĩa: ${esc(it.v)}</p>` + words + `<div class="prow">${pathBtn(it.a, "Nghe lại, nhìn chữ", "sm")}</div>`;
+    (it.h ? `<div class="h"><b>${esc(it.h)}</b></div>${oldH(it)}` : "") + `<p class="say">Nghĩa: ${esc(it.v)}</p>` + words + `<div class="prow">${pathBtn(it.a, "Nghe lại, nhìn chữ", "sm")}</div>`;
 };
 const eCheck = () => {
   const it = EQ[ei], said = $("#eIn").value.trim(); if (!it || !said) return;
@@ -1730,7 +1738,7 @@ function renderSrsDeck() {
   $("#srsBody").innerHTML = `<div style="display:grid;gap:10px">
     <div class="pmeta"><span class="badge">Hộp ${cur.box}/4 (nhắc sau ${SRS_DAYS[cur.box]} ngày)</span><b>${esc(cur.title)}</b></div>
     <div class="prow">${pathBtn(cur.a, "▶ Nghe (nhớ lại trước khi xem chữ)")}${micBtn(cur.say, cur.a)}<button class="btn" id="srsShow">Hiện chữ &amp; KE-rə-vɪz</button></div>
-    <div id="srsAns" class="hide"><div class="w">${esc(cur.say)}</div><div class="h"><b>${esc(cur.h)}</b></div><div class="say">${esc(cur.v)}</div></div>
+    <div id="srsAns" class="hide"><div class="w">${esc(cur.say)}</div><div class="h"><b>${esc(cur.h)}</b></div>${oldH(cur)}<div class="say">${esc(cur.v)}</div></div>
     <div class="prow"><button class="btn bad" id="srsFailBtn">✗ Quên (về Hộp 1)</button><button class="btn good" id="srsPassBtn">✓ Nhớ tốt (lên Hộp ${Math.min(4, cur.box + 1)})</button><button class="btn" id="srsDelBtn">Xoá khỏi SRS</button></div>
   </div>`;
   $("#srsShow").addEventListener("click", () => $("#srsAns").classList.remove("hide"));
