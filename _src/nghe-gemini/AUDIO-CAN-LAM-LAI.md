@@ -28,3 +28,13 @@ python -I _src/build.py
 ```
 
 Gói audio nào đổi nội dung sẽ có địa chỉ mới (`?v=…`), điện thoại tự tải lại đúng gói đó (đã sửa `build.py` và `sw.js` ngày 13/12).
+
+## 13/12/2026, key mới (vẫn gói miễn phí, 10.000 credit)
+
+Giọng Jon vẫn bị chặn (402), nên làm lại bằng **Chris** (giọng có sẵn của ElevenLabs, gói miễn phí dùng được), file vẫn giữ tên cũ.
+Đã có 12 bản thử ở `audio/_thu/` (2 bản cho mỗi câu, cả cặp "I LOVE chocolate / I love CHOCOLATE" để cùng giọng).
+Giọng Chris hay rè cuối câu nên đo cao độ không đọc ra được; chờ Gemini nghe mù (`PROMPT-THU.md`, lô `thu-01`) rồi mới chọn.
+
+Câu "I was there, I promise." trước đây đưa cho giọng máy không có chữ hoa, nên máy không nhấn "was". Khi chọn được bản thử:
+thêm `"say": "I WAS there, I promise."` vào câu đó trong `_src/practice/p1_s1_s2.json` (thẻ s2b), rồi
+`python -I _src/lam_lai_audio.py chon audio/_thu/jon-8d574066fa20-N.mp3` (file mới, tên theo câu có chữ hoa).

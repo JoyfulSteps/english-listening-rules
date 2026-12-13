@@ -37,6 +37,8 @@ VOICES = {
     "lucy": "lcMyyd2HUfFzxdCaC4Ta",
     "tom": "DYkrAHD8iwork3YSUBbs",
     "emma": "56bWURjYFHyYyVf490Dp",
+    # ElevenLabs premade voice: usable on the free plan (library voices above need a paid plan, HTTP 402)
+    "chris": "iP95p4xoKVk53GoZ742B",
 }
 APP_SLUG = {
     "jon": "el-jon",

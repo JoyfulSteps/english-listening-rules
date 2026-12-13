@@ -1,0 +1,281 @@
+[
+ {
+  "key": "jon/0ca554198880.mp3",
+  "nghe": "NE-və-rə-GEN",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn rõ NE và GEN; âm /r/ cuối never nối liền sang again (və-rə); kết câu hạ giọng dứt khoát kèm tiếng thở dài nhẹ tự nhiên thể hiện cảm xúc."
+ },
+ {
+  "key": "hope/19035b0fb8f1.mp3",
+  "nghe": "yə-ROR-ɾə-rɪz RE-di",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "OR-ɾə",
+    "co_the": [
+     "OR-ɾə",
+     "OR-də"
+    ]
+   },
+   {
+    "cho": "RE-di",
+    "co_the": [
+     "RE-di",
+     "RE-ɾi"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Your giảm âm yər và nối /r/ sang order (yə-ROR); /r/ cuối order nối liền sang is (-rɪz); /d/ trong order đọc rất mềm/lướt nhẹ (ɾ); ngữ điệu cuối câu tươi vui, hạ nhẹ."
+ },
+ {
+  "key": "jon/20c8fd61de2c.mp3",
+  "nghe": "ðe-rəʔ HOHM",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "ðe-rəʔ",
+    "co_the": [
+     "ðe-rəʔ",
+     "ðə-rəʔ"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "They're đọc yếu, nối /r/ sang at giảm âm (ðe-rəʔ); âm /t/ của at chặn hơi (ʔ) trước /h/; âm /h/ của home phát âm rõ; nhấn chính ở HOHM, cuối câu hạ giọng."
+ },
+ {
+  "key": "hope/2ce172f136ac.mp3",
+  "nghe": "MOR-ən MOR",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn cả hai chữ MOR; and giảm âm mạnh thành ən và nuốt hoàn toàn /d/ trước /m/, nối mượt từ /r/ của more (MOR-ən); chữ MOR cuối hạ giọng dứt khoát."
+ },
+ {
+  "key": "jon/b3b9121eb1db.mp3",
+  "nghe": "wɪ-ROW-ɾə CHI-kən",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "wɪ-ROW",
+    "co_the": [
+     "wɪ-ROW",
+     "wə-ROW"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "We're đọc yếu, nối /r/ sang out (wɪ-ROW); out of rút gọn rõ thành OW-ɾə (/t/ thành flap ɾ, rụng hẳn /v/ của of); nhấn ROW và CHI, cuối câu hạ giọng."
+ },
+ {
+  "key": "jon/955fe269afb7.mp3",
+  "nghe": "aɪm GE-ɾɪŋ BE-ɾər",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "I'm đọc lướt yếu (aɪm); cả hai âm /t/ trong getting và better đều là flap ɾ rõ; đuôi -ing đọc đầy đủ -ɪŋ; nhấn GE và BE, cuối câu hạ giọng tự nhiên."
+ },
+ {
+  "key": "hope/5ea4c748b35f.mp3",
+  "nghe": "aɪ LI-vɪn ðə SI-ɾi",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "live nối phụ âm /v/ sang in (LI-vɪn); the giảm âm ðə; âm /t/ trong city là flap ɾ rõ (SI-ɾi); nhấn LI và SI, cuối câu hạ giọng."
+ },
+ {
+  "key": "hope/9c56e9c7a04e.mp3",
+  "nghe": "PRI-ɾi GʊD",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn cả PRI và GʊD; âm /t/ trong pretty là flap ɾ rõ (PRI-ɾi); âm /d/ cuối good bật nhẹ; ngữ điệu thân thiện, hạ nhẹ ở cuối."
+ },
+ {
+  "key": "hope/2029e245fe67.mp3",
+  "nghe": "aɪl SEE-yə LAY-ɾər",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "SEE-yə",
+    "co_the": [
+     "SEE-yə",
+     "SEE-yu"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "I'll đọc yếu (aɪl); you giảm âm nhẹ và nối liền với see (SEE-yə); âm /t/ trong later là flap ɾ rõ (LAY-ɾər); nhấn SEE và LAY, ngữ điệu chào tạm biệt hạ nhẹ thân thiện."
+ },
+ {
+  "key": "jon/aa40e9efcd25.mp3",
+  "nghe": "kən-yu PÆS ðə Bʌ-ɾər",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "kən-yu",
+    "co_the": [
+     "kən-yu",
+     "kən-yə"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Can giảm âm thành kən, nối mượt với you yếu (kən-yu); the giảm âm ðə; âm /t/ trong butter là flap ɾ rõ (Bʌ-ɾər); nhấn PÆS và Bʌ, câu hỏi Yes/No lên giọng rõ ở cuối."
+ },
+ {
+  "key": "jon/1e599b603db2.mp3",
+  "nghe": "ðə kəm-PYOO-ɾə-rɪz SLOH",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "The đọc yếu ðə; computer nhấn PYOO, /t/ là flap ɾ và /r/ cuối nối liền sang is (kəm-PYOO-ɾə-rɪz); nhấn mạnh và kéo dài SLOH, cuối câu hạ giọng trầm."
+ },
+ {
+  "key": "hope/668ce24528f0.mp3",
+  "nghe": "maɪ DAA-ɾə-rɪz TEN",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "DAA-ɾə-rɪz",
+    "co_the": [
+     "DAA-ɾə-rɪz",
+     "DAW-ɾə-rɪz"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "My đọc yếu (maɪ); daughter có nguyên âm mở kiểu Mỹ (gần AA/AW), /t/ là flap ɾ và nối /r/ sang is (DAA-ɾə-rɪz); nhấn DAA và TEN, cuối câu hạ giọng rõ."
+ },
+ {
+  "key": "jon/c09fb443d241.mp3",
+  "nghe": "maɪ BÆ-ɾə-ri-yɪz LOH",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "battery đọc đủ 3 âm tiết (BÆ-ɾə-ri) với /t/ là flap ɾ; nối nguyên âm - nguyên âm sang is bằng âm lướt y (ri-yɪz); nhấn BÆ và LOH, cuối câu hạ giọng thấp."
+ },
+ {
+  "key": "hope/952897272832.mp3",
+  "nghe": "Wʌ-ɾɪ-zɪt",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "zɪt",
+    "co_the": [
+     "zɪt",
+     "zɪʔ"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn chính ở Wʌ; /t/ cuối what thành flap ɾ nối sang is, rồi /z/ của is nối sang it (Wʌ-ɾɪ-zɪt); /t/ cuối bật rất nhẹ; câu hỏi Wh- hạ giọng ở cuối."
+ },
+ {
+  "key": "jon/60eab9407b54.mp3",
+  "nghe": "Pʊ-ɾɪ-ɾAAN",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Hai âm flap ɾ liên tiếp nối trọn cả câu thành một khối (Pʊ-ɾɪ-ɾAAN); nhấn Pʊ và nhấn chính ở AAN, cuối câu hạ giọng dứt khoát."
+ },
+ {
+  "key": "hope/1b9d1e9b1284.mp3",
+  "nghe": "WAY-ɾə MI-nɪt",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Wait nối sang a bằng flap ɾ rõ (WAY-ɾə); âm /t/ cuối minute bật nhẹ rõ ràng (MI-nɪt); nhấn WAY và MI, cuối câu hạ giọng."
+ },
+ {
+  "key": "hope/f20ca8ec3c07.mp3",
+  "nghe": "aɪ GAA-ɾə NOO JAAB",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "got nối sang a bằng flap ɾ rõ (GAA-ɾə); new đọc kiểu Mỹ không có /y/ (NOO); nhấn GAA, NOO và nổi bật nhất ở JAAB, ngữ điệu hào hứng tươi vui."
+ },
+ {
+  "key": "jon/b6ac40a69835.mp3",
+  "nghe": "HEE-ɾɪ-ɾʌP",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Âm /h/ đầu rõ; hai âm flap ɾ liên tiếp nối liền cả câu (HEE-ɾɪ-ɾʌP); nhấn HEE và nhấn chính ở ɾʌP, cuối câu hạ giọng dứt khoát."
+ },
+ {
+  "key": "jon/65ed7f1cf1c7.mp3",
+  "nghe": "NAA-ɾə-GEN",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Âm /t/ cuối not chuyển thành flap ɾ nối liền sang again (NAA-ɾə-GEN); nhấn mạnh cả NAA và GEN với ngữ điệu cảm thán hạ mạnh kèm hơi thở ngao ngán ở cuối."
+ },
+ {
+  "key": "jon/523f3bfba146.mp3",
+  "nghe": "NOH-bə-ɾi NOHZ",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "bə",
+    "co_the": [
+     "bə",
+     "ba"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Âm /d/ trong nobody đọc thành flap ɾ rõ (NOH-bə-ɾi), âm tiết giữa giảm yếu bə; nhấn NOH và NOHZ, cuối câu hạ giọng trầm."
+ },
+ {
+  "key": "jon/eacca8857589.mp3",
+  "nghe": "aɪ NEE-ɾə BRAYK",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Âm /d/ cuối need chuyển thành flap ɾ nối liền sang a (NEE-ɾə); nhấn NEE và BRAYK, âm /k/ cuối bật nhẹ; ngữ điệu hơi mệt mỏi, hạ giọng ở cuối."
+ },
+ {
+  "key": "jon/39e5ba4a2996.mp3",
+  "nghe": "aɪl rɪ-TER-nɪʔ",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "rɪ-TER",
+    "co_the": [
+     "rɪ-TER",
+     "rə-TER"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "I'll đọc yếu (aɪl); /t/ đứng đầu âm tiết nhấn TER nên bật hơi rõ, không bị flap; /n/ cuối return nối sang it (-nɪʔ), /t/ cuối chặn hơi/không bật rõ; nhấn chính ở TER, cuối câu hạ giọng."
+ },
+ {
+  "key": "jon/541eed9a71cd.mp3",
+  "nghe": "ɪt-sə ho-TEL",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "It's nối /s/ sang a thành ɪt-sə; hotel giữ rõ âm /h/, âm tiết đầu đọc yếu ho, âm /t/ đứng đầu âm tiết nhấn TEL nên bật hơi rõ không bị flap; nhấn chính ở TEL, cuối câu hạ giọng."
+ },
+ {
+  "key": "jon/493b9b78f1f0.mp3",
+  "nghe": "ɪts TWE-ni DAA-lərz",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "It's đọc yếu (ɪts); âm /t/ sau /n/ trong twenty bị nuốt hoàn toàn (TWE-ni); nhấn TWE và DAA, cuối câu hạ giọng rõ."
+ },
+ {
+  "key": "hope/d6938ca6fcec.mp3",
+  "nghe": "aɪ hæ-və-NI-nər-vyu",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "have giữ rõ /h/ nhưng không nhấn, nối /v/ sang an và /n/ sang interview (hæ-və-NI-nər-vyu); âm /t/ sau /n/ trong interview bị nuốt hoàn toàn (-nər-); nhấn chính ở NI, cuối câu hạ giọng."
+ }
+]

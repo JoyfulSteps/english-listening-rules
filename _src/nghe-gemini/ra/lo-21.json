@@ -1,0 +1,250 @@
+[
+ {
+  "key": "hope/510a73ee7f5f.mp3",
+  "nghe": "maɪ-Yʌŋ-kəl LIVZ HIR",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn mạnh nhất ở UN- (uncle), xuống dần ở LIVZ và HIR; nối nguyên âm /y/ mượt giữa my và uncle; giữ rõ /h/ và /r/ cuối ở here; ngữ điệu hạ cuối câu."
+ },
+ {
+  "key": "hope/aa819e99241f.mp3",
+  "nghe": "HOO-wɪ-zɪt",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn mạnh HOO (giữ rõ /h/); nối âm /w/ rất rõ sang is và nối /z/ sang it; /t/ cuối bật nhẹ rõ; ngữ điệu hạ kiểu câu hỏi Wh-."
+ },
+ {
+  "key": "jon/0643acb8daa4.mp3",
+  "nghe": "SOH | aɪ LEFT",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Jon ngắt hơi rõ sau SOH (như có dấu phẩy) nên không nối /w/ sang I; aɪ đọc yếu và mở đầu lại sau nhịp nghỉ; nhấn LEFT hạ giọng cuối câu, /t/ cuối bật rõ."
+ },
+ {
+  "key": "jon/9988412f96c6.mp3",
+  "nghe": "GO-wə-WAY",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn cả GO và mạnh nhất ở WAY; nối /w/ rất mượt giữa go và away; ngữ điệu cảm thán cao mạnh rồi hạ dứt khoát ở WAY."
+ },
+ {
+  "key": "jon/a5fde5b01382.mp3",
+  "nghe": "how-WOHL-dər yu",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "How",
+    "co_the": [
+     "how",
+     "HOW"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn mạnh nhất ở OLD; how đọc nhẹ hơn đầu câu (giữ rõ /h/) và nối /w/ mượt sang old; /d/ cuối old nối sang are giảm thành ər; you đọc yếu yu (không thành yə); ngữ điệu hạ cuối câu hỏi Wh-."
+ },
+ {
+  "key": "jon/4c10861b50bb.mp3",
+  "nghe": "TOO-WEGZ | PLEEZ",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn TOO và mạnh hơn ở EGGS, nối /w/ mượt giữa two và eggs; ngắt nhịp ngắn sau eggs theo dấu phẩy; please giữ rõ PLEEZ với ngữ điệu hơi đi lên lịch sự ở cuối."
+ },
+ {
+  "key": "hope/a6e7a676460c.mp3",
+  "nghe": "NOW-waɪ NOH",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn NOW và NOH, I đọc yếu và lướt nhanh; nối /w/ mượt từ now sang I; ngữ điệu hạ tự nhiên ở NOH."
+ },
+ {
+  "key": "jon/13017f587605.mp3",
+  "nghe": "wi hæ-FI-zɪ-kə-le-jə-KAY-shən tə-DAY",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "have physical",
+    "co_the": [
+     "hæ-FI-",
+     "hæv-FI-"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn ở FI-, KAY- và DAY; we và have đọc yếu (giữ /h/ ở have), /v/ cuối have đồng hóa/mất thanh gộp mượt vào /f/ đầu physical; nối /l/ cuối physical sang education; to- đọc tə với /t/ bật rõ; ngữ điệu hạ cuối câu."
+ },
+ {
+  "key": "hope/732c5fd827cc.mp3",
+  "nghe": "ə BLÆ-KÆT",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "A giảm thành ə; nhấn cả BLÆ và KÆT; hai âm /k/ giữa black và cat gộp thành một lần giữ hơi kéo dài rồi bật một lần vào KÆT (không bật đôi); /t/ cuối cat bật nhẹ rõ; ngữ điệu hạ cuối cụm."
+ },
+ {
+  "key": "hope/2fc5d77331cc.mp3",
+  "nghe": "hæ-və Gʊ-DAY",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Have đọc nhẹ đầu câu (giữ rõ /h/) và nối /v/ sang a thành hæ-və; nhấn Gʊ và DAY; hai âm /d/ giữa good và day gộp liền thành một âm giữ rồi bật vào DAY; ngữ điệu vui vẻ, hạ nhẹ cuối câu."
+ },
+ {
+  "key": "jon/d0c7ddcdfb2e.mp3",
+  "nghe": "aɪ LAɪK ðɪ-SAWŋ",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn LAɪK và SAWŋ (nguyên âm /ɔː/ tròn môi); I và this đọc yếu; hai âm /s/ giữa this và song gộp thành một âm /s/ kéo dài mượt; ngữ điệu hạ cuối câu."
+ },
+ {
+  "key": "jon/7faba1e0d36a.mp3",
+  "nghe": "STAA-Pʊ-shɪŋ",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn mạnh cả STAA và đặc biệt Pʊ; hai âm /p/ giữa stop và pushing gộp thành một lần mím môi giữ hơi rồi bật mạnh vào Pʊ; ngữ điệu mệnh lệnh/cảm thán hạ gắt ở -shɪŋ."
+ },
+ {
+  "key": "hope/5369847450f5.mp3",
+  "nghe": "GOH WI-ðəm",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn GOH và nhấn cao nhất ở WITH (vì đại từ them sau nó đọc yếu); âm cuối with hữu thanh hóa và gộp mượt với /ð/ đầu them thành một âm /ð/ kéo dài; them giảm thành ðəm và hạ giọng cuối câu."
+ },
+ {
+  "key": "hope/a923ac2f5119.mp3",
+  "nghe": "aɪ NEED sə-Mʌ-ni",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn NEED và Mʌ-; I đọc yếu, some giảm thành sə-; /d/ cuối need giữ nhẹ trước /s/; hai âm /m/ giữa some và money gộp thành một âm /m/ kéo dài mượt; ngữ điệu hạ kèm hơi thở/thở dài nhẹ ở cuối."
+ },
+ {
+  "key": "jon/7afc5868476e.mp3",
+  "nghe": "hə-RE-DRES",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Her đọc yếu (giữ rõ /h/ đầu câu), nhấn RE- và DRES; hai âm /r/ giữa her và red gộp liền một luồng /r/; hai âm /d/ giữa red và dress gộp thành một lần giữ hơi rồi bật vào DRES; ngữ điệu hạ cuối cụm."
+ },
+ {
+  "key": "jon/7b7b3e538c45.mp3",
+  "nghe": "ðə GÆ-STAY-shən",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "station",
+    "co_the": [
+     "STAY-shən",
+     "stey-shən"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "The giảm thành ðə; trọng âm chính của danh từ ghép rơi cao nhất vào GÆ-, STAY- hạ cao độ hơn nhưng giữ nguyên nguyên âm /eɪ/; hai âm /s/ giữa gas và station gộp thành một âm /s/ kéo dài mượt; ngữ điệu hạ ở -shən."
+ },
+ {
+  "key": "hope/ef44ff16364e.mp3",
+  "nghe": "wi WAAN-tə HELP",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn WAAN- và HELP; we đọc yếu; giọng đọc không nuốt thành wanna mà gộp hai âm /t/ của want và to thành một âm /t/ bật rõ vào tə; giữ rõ /h/ và /p/ cuối ở help; ngữ điệu hạ nhẹ cuối câu."
+ },
+ {
+  "key": "hope/01223ebe1782.mp3",
+  "nghe": "wʌ-TAɪ-mɪ-zɪt",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "What time",
+    "co_the": [
+     "wʌ-TAɪ",
+     "wʌʔ-TAɪ"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn cao nhất ở TAɪ-; what đọc nhẹ, hai âm /t/ giữa what và time gộp giữ hơi rồi bật một lần vào TAɪ-; nối liên tiếp /m/ sang is và /z/ sang it; /t/ cuối it bật nhẹ rõ; ngữ điệu hạ cuối câu hỏi Wh-."
+ },
+ {
+  "key": "jon/060cf54e92a4.mp3",
+  "nghe": "aɪ FEE-Lʌ-ki tə-DAY",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn FEE-, cao nhất ở Lʌ- và hạ dần ở DAY; I đọc yếu; hai âm /l/ giữa feel và lucky gộp liền thành một luồng /l/ mượt; to- đọc tə với /t/ bật rõ (không flap); ngữ điệu hạ cuối câu."
+ },
+ {
+  "key": "jon/b741f27e4e40.mp3",
+  "nghe": "ɪts TOO HARD fə-rʌs",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "for us",
+    "co_the": [
+     "fə-rʌs",
+     "fə-rəs"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn TOO và mạnh nhất ở HARD; it's đọc nhẹ; /d/ cuối hard giữ nhẹ (không bật) trước /f/; for giảm thành fə- và nối /r/ mượt sang us đọc yếu hạ thấp giọng ở cuối câu."
+ },
+ {
+  "key": "hope/ae21281d2927.mp3",
+  "nghe": "fə-rɪg-ZÆM-pəl",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "For giảm thành fə- và nối /r/ rất mượt sang ex- (rɪg-); nhấn mạnh ở ZÆM- rồi hạ giọng ở -pəl."
+ },
+ {
+  "key": "hope/840f0629a1e5.mp3",
+  "nghe": "ÆF-tə-RAWL",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn cả ÆF- và mạnh/dài hơn ở RAWL; /t/ sau /f/ bật rõ; âm /r/ cuối after nối mượt sang đầu all; ngữ điệu hạ rõ ở RAWL."
+ },
+ {
+  "key": "hope/7f603d9235b2.mp3",
+  "nghe": "yə-rə STAR",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "You're giảm thành yə- và nối /r/ mượt sang a (yə-rə); nhấn mạnh rõ STAR với giọng khen ngợi sôi nổi rồi hạ cuối câu."
+ },
+ {
+  "key": "hope/0228118b0df9.mp3",
+  "nghe": "ðə DAW-rɪ-ZOH-pən",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "The giảm thành ðə; nhấn DAW- (door) và ZOH- (open); nối âm liên tiếp /r/ từ door sang is và /z/ từ is sang open rất mượt; ngữ điệu hạ tự nhiên ở -pən."
+ },
+ {
+  "key": "jon/f3e77e315630.mp3",
+  "nghe": "WE-rɪ-zɪt",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "is",
+    "co_the": [
+     "rɪ",
+     "RI"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn chính ở WE- (Where, âm đầu /w/ thường), cao độ giữ khá cao lướt qua is rồi hạ dứt khoát ở it; nối mượt /r/ sang is và /z/ sang it; /t/ cuối bật nhẹ rõ."
+ }
+]
