@@ -1,0 +1,249 @@
+[
+ {
+  "key": "hope/59cf2ca382ac.mp3",
+  "nghe": "NAɪ-sən WORM",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn NAɪ và WORM; 'and' giảm mạnh thành ən, nối s+ən thành NAɪ-sən và nuốt hẳn d trước w; cuối câu hạ giọng êm, hơi thả nhẹ trên âm m."
+ },
+ {
+  "key": "hope/034ba95e8968.mp3",
+  "nghe": "RAɪS æn BEENZ",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn RAɪS và BEENZ; giữa RAɪS và 'and' có tách nhẹ (không nối liền s-æ), 'and' giữ nguyên âm æ khá rõ thành æn (không giảm về ən) và rụng d trước b; cuối câu hạ giọng trên BEENZ."
+ },
+ {
+  "key": "jon/cebd948c63af.mp3",
+  "nghe": "TRAɪ-yən rɪ-LÆKS",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "yən",
+    "co_the": [
+     "yən",
+     "yæn"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn TRAɪ và LÆKS; nối nguyên âm 'try and' qua bán âm y thành TRAɪ-yən, 'and' giảm yếu và rụng d trước r; giọng chậm, ấm, cuối câu hạ nhẹ và hơi thở ra sau ks."
+ },
+ {
+  "key": "hope/04748345c8c5.mp3",
+  "nghe": "WAY-ʔən SEE",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn WAY và SEE; t cuối 'wait' chặn họng glottal ʔ rồi thả vào ən thành WAY-ʔən (không flap ɾ), rụng d của 'and' trước s; cuối câu hạ giọng gọn trên SEE."
+ },
+ {
+  "key": "jon/cd79caf65a3c.mp3",
+  "nghe": "MAA-mən DÆ-ɾər HIR",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn MAA, DÆ và HIR; 'Mom and' nối m+ən thành MAA-mən (rụng d trước D); d cuối 'Dad' biến thành flap ɾ nối với 'are' yếu thành DÆ-ɾər; r cuối HIR rõ, cuối câu hạ giọng tự nhiên."
+ },
+ {
+  "key": "hope/c16eebe2f39d.mp3",
+  "nghe": "ðə RAYN MAYKS ðə FLOW-ərz GROH",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn RAYN, MAYKS, FLOW và GROH; cả hai 'the' đều đọc nhẹ ðə (ð thứ hai lướt rất nhanh sau s nhưng vẫn nghe được); 'flowers' đọc rõ 2 âm tiết FLOW-ərz; cuối câu hạ giọng đều trên GROH."
+ },
+ {
+  "key": "jon/07811bb43277.mp3",
+  "nghe": "wi θIŋ-kəv ðer SÆK-rə-faɪs",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "θIŋ-kəv",
+    "co_the": [
+     "θIŋ-kəv",
+     "θIŋ-kə"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn θIŋ và SÆK; k của 'think' nối sang 'of' yếu thành θIŋ-kəv (âm v rất nhẹ chạm vào ð); 'their' yếu ðer giữ rõ ð; cuối câu hạ giọng trầm, trang trọng trên SÆK-rə-faɪs."
+ },
+ {
+  "key": "jon/8a8ae7aef986.mp3",
+  "nghe": "TERN LEF-təʔ ðə NEKS KOR-nər",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn TERN, LEF, NEKS và KOR; t cuối 'left' nối vào 'at' yếu thành LEF-təʔ với t cuối 'at' chặn nhẹ ʔ trước ðə; t trong 'next' nuốt hẳn trước k của 'corner' thành NEKS KOR-nər; cuối câu hạ giọng dứt khoát."
+ },
+ {
+  "key": "hope/8e60137c44db.mp3",
+  "nghe": "ɪt-san ðə FLOR",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn chính rơi vào FLOR; 'It's on' nối s+a thành ɪt-san ('on' yếu nhưng vẫn giữ chất nguyên âm /ɑ/ là a, không giảm về ə); 'the' giữ ð mềm nhẹ sau n (ðə); cuối câu hạ giọng trên FLOR."
+ },
+ {
+  "key": "hope/a3a555dbd72b.mp3",
+  "nghe": "aɪ-mɪn ðə KI-chən",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn chính ở KI; 'I'm in' đọc nhanh, yếu và nối m+ɪ thành aɪ-mɪn; 'the' giữ ð nhẹ sau n thành ðə; cuối câu hạ giọng nhẹ trên chən."
+ },
+ {
+  "key": "jon/7c03ef05f52d.mp3",
+  "nghe": "AWL ðə BEST",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn AWL và BEST; 'the' giữ rõ âm ð nhẹ sau l (không bị rụng); t cuối BEST bật nhẹ rõ ràng; cuối câu hạ giọng ấm áp."
+ },
+ {
+  "key": "hope/bc5d9aaae807.mp3",
+  "nghe": "TEL ðəm ðə TROOθ",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn TEL và TROOθ; 'them' đọc rõ phụ âm ð với nguyên âm yếu thành ðəm (KHÔNG rụng ð thành TE-ləm); 'the' đọc ðə rõ; âm θ cuối TROOθ rõ nét, cuối câu hạ giọng."
+ },
+ {
+  "key": "jon/da49edfe7131.mp3",
+  "nghe": "aɪl KAWL ðəm LAY-ɾər",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn KAWL và LAY; 'I'll' đọc nhanh gọn aɪl; 'them' giữ rõ ð với schwa thành ðəm (không nuốt ð); t trong 'later' flap rõ thành LAY-ɾər; cuối câu hạ giọng tự nhiên."
+ },
+ {
+  "key": "hope/35d774c1e9f8.mp3",
+  "nghe": "WʌTS ðə MÆ-ɾər",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn WʌTS và đỉnh nhấn chính ở MÆ; 'the' có ð nhẹ nhanh sau s (ðə); tt trong 'matter' flap rõ thành MÆ-ɾər; câu hỏi WH nên ngữ điệu hạ xuống ở cuối (MÆ cao rồi rơi xuống ɾər)."
+ },
+ {
+  "key": "hope/ae9b932731e8.mp3",
+  "nghe": "dɪ-ju SEE ðə NOOZ",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn SEE và NOOZ; 'Did you' đồng hóa d+y thành j với nguyên âm u ngắn rõ (dɪ-ju, không giảm hẳn về jə); 'the' đọc rõ ðə; 'news' phát âm giọng Mỹ NOOZ (không có y) và lên giọng rõ ở cuối câu hỏi Yes/No."
+ },
+ {
+  "key": "jon/6faae93d96b9.mp3",
+  "nghe": "REED ðə KWES-chə-nə-GEN",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn REED, KWES và GEN; d cuối 'Read' khép nhẹ chuyển sang ðə (không rụng); n cuối 'question' nối sang 'again' thành KWES-chə-nə-GEN; cuối câu hạ giọng rõ trên GEN."
+ },
+ {
+  "key": "jon/ada1650a48b1.mp3",
+  "nghe": "θÆŋK ðəm fər mi",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn chính mạnh ở θÆŋK; k cuối 'Thank' nghe rõ trước ð; 'them' giữ rõ ð thành ðəm (không rụng ð); 'for' giảm yếu fər; 'me' hạ giọng thấp và nhẹ ở cuối câu (mi, không nhấn tương phản)."
+ },
+ {
+  "key": "hope/9bc7fbcb0ca3.mp3",
+  "nghe": "ɪz ðɪs YORZ",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn chính mạnh ở YORZ; 'Is this' đọc nhanh yếu ɪz ðɪs, giữ rõ s cuối 'this' và y đầu 'yours' (KHÔNG đồng hóa s+y thành sh); cuối câu lên giọng rõ kiểu câu hỏi Yes/No trên YORZ."
+ },
+ {
+  "key": "jon/8dc082c0a410.mp3",
+  "nghe": "yu KÆNʔ leʔ ðə DI-shɪz PAɪ-LʌP",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "PAɪ-LʌP",
+    "co_the": [
+     "PAɪ-LʌP",
+     "PAɪ-lʌp"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn mạnh KÆNʔ, DI và cụm PAɪ-LʌP; 'you' đọc nhanh yu; 'can't' có nguyên âm Æ đầy và chặn họng ʔ trước 'let'; 'let' lướt nhanh với t chặn ʔ (leʔ) trước ðə; l của 'pile' nối sang 'up' thành PAɪ-LʌP, cuối câu hạ giọng chắc và bật nhẹ âm p."
+ },
+ {
+  "key": "hope/6c69c8aa7ec8.mp3",
+  "nghe": "aɪ kən DRAɪV",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn chính duy nhất ở DRAɪV; 'I' và 'can' đọc nhanh, yếu, 'can' giảm hẳn về schwa kən (tương phản rõ với 'can't'); cuối câu hạ giọng dứt khoát và rõ âm v."
+ },
+ {
+  "key": "hope/dba5b17369ce.mp3",
+  "nghe": "aɪ KÆNʔ DRAɪV",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn rõ cả KÆNʔ và DRAɪV; 'can't' giữ nguyên âm Æ đầy, to, cao độ rõ kèm chặn họng ʔ trước d (không bật t); cuối câu hạ giọng tự nhiên trên DRAɪV."
+ },
+ {
+  "key": "jon/e54182d06d25.mp3",
+  "nghe": "shi kən KʌM tə-DAY",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "kən",
+    "co_the": [
+     "kən",
+     "kəŋ"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn KʌM và DAY; 'She' yếu shi; 'can' giảm hẳn thành kən lướt rất nhanh trước KʌM (mũi n hơi kéo nhẹ về ŋ trước k); 'today' yếu ở tə và hạ giọng ấm trên DAY."
+ },
+ {
+  "key": "hope/35252bc8ca6c.mp3",
+  "nghe": "shi KÆNʔ KʌM tə-DAY",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn rõ KÆNʔ, KʌM và DAY; 'can't' mở nguyên âm Æ đầy, nhấn rõ kèm chặn họng ʔ trước k của 'come' (không bật t); cuối câu hạ giọng nhẹ và hơi trầm khàn nhẹ ở cuối DAY."
+ },
+ {
+  "key": "jon/f63242ba361f.mp3",
+  "nghe": "yu kən PARK hɪr",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "kən",
+    "co_the": [
+     "kən",
+     "kəm"
+    ]
+   },
+   {
+    "cho": "hɪr",
+    "co_the": [
+     "hɪr",
+     "HIR"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn chính ở PARK; 'You' yếu yu; 'can' giảm mạnh thành kən rất nhanh (n hơi khép môi nhẹ về m trước p); âm h và r trong 'here' đều rõ nhưng hạ cao độ thấp sau PARK nên yếu hơn (hɪr)."
+ },
+ {
+  "key": "jon/cc42e98bc243.mp3",
+  "nghe": "yu KÆNʔ PARK hɪr",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn mạnh KÆNʔ và cao độ đỉnh ở PARK; 'You' yếu yu; 'can't' đầy nguyên âm Æ và chặn họng ʔ gọn trước p (không bật t); 'here' rơi thấp hẳn về cuối câu (hɪr) nhưng vẫn rõ h và r."
+ }
+]

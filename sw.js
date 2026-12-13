@@ -9,8 +9,11 @@ self.addEventListener("install", e => {
 });
 
 self.addEventListener("activate", e => {
+  const keep = new Set(PACK_FILES.map(f => new URL(f, self.registration.scope).href));
   e.waitUntil(
     caches.keys().then(ks => Promise.all(ks.filter(k => k.startsWith("soundlab-app-") && k !== APP_CACHE).map(k => caches.delete(k))))
+      .then(() => caches.open(AUDIO_CACHE))
+      .then(c => c.keys().then(rs => Promise.all(rs.filter(r => !keep.has(r.url)).map(r => c.delete(r)))))  // old copies of changed packs
       .then(() => self.clients.claim())
   );
 });

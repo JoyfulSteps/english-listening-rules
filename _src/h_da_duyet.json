@@ -1,23 +1,453 @@
 {
+ "hope/00fa5216d187.mp3": {
+  "h": "kə-naɪ HELP yu",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 12",
+  "ghi_chu": "Nhấn chính ở HELP (âm h và p cuối nghe rõ); can giảm yếu thành kən và nối n sang I thành kə-naɪ; you đọc yếu yu nhưng không nuốt thành yə; câu hỏi Yes/No lên giọng lịch sự ở cuối."
+ },
+ "hope/01fcb76878b0.mp3": {
+  "h": "aɪ Kʊ-ɾəv HELP-chu",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 19",
+  "ghi_chu": "Could've đọc flap ɾ và vẫn giữ v nhẹ trước h (Kʊ-ɾəv); helped giữ h rõ, t+y đồng hóa thành ch nhưng you vẫn giữ nguyên âm u yếu (HELP-chu), không giảm thành ə; nhấn Kʊ và trọng âm chính HELP, cuối câu hạ giọng."
+ },
+ "hope/034ba95e8968.mp3": {
+  "h": "RAɪS æn BEENZ",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 16",
+  "ghi_chu": "Nhấn RAɪS và BEENZ; giữa RAɪS và 'and' có tách nhẹ (không nối liền s-æ), 'and' giữ nguyên âm æ khá rõ thành æn (không giảm về ən) và rụng d trước b; cuối câu hạ giọng trên BEENZ."
+ },
+ "hope/04748345c8c5.mp3": {
+  "h": "WAY-ʔən SEE",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 16",
+  "ghi_chu": "Nhấn WAY và SEE; t cuối 'wait' chặn họng glottal ʔ rồi thả vào ən thành WAY-ʔən (không flap ɾ), rụng d của 'and' trước s; cuối câu hạ giọng gọn trên SEE."
+ },
+ "hope/06b39bd7599f.mp3": {
+  "h": "ðæts RAɪT",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 17",
+  "ghi_chu": "That's đọc nhẹ gọn ðæts; nhấn chính RAɪT, t cuối bật nhẹ gọn và rõ; hạ giọng dứt khoát."
+ },
+ "hope/0988d8ad1299.mp3": {
+  "h": "ðeyd GOH",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 18",
+  "ghi_chu": "They'd đọc yếu ðeyd với âm /d/ khép nhẹ trước /g/; nhấn mạnh và kéo dài ở go (GOH) với ngữ điệu hạ rõ cuối câu."
+ },
+ "hope/0bd144b6b49f.mp3": {
+  "h": "shi wɪl hæ-və WAAND",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 17",
+  "ghi_chu": "She will đọc tách nhẹ (shi wɪl); have giữ âm h và nguyên âm æ, nối v sang a thành hæ-və (nhẹ hơn hẳn trọng âm chính); nhấn mạnh WAAND với d cuối rõ, hạ giọng."
+ },
+ "hope/0d69dba0c483.mp3": {
+  "h": "shiz TAY-kɪ-ŋɪt",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 18",
+  "ghi_chu": "She's đọc yếu shiz; nhấn cao ở TAY của taking; âm /ŋ/ cuối taking nối liền sang it (TAY-kɪ-ŋɪt); âm /t/ cuối it bật nhẹ rất rõ, hạ giọng cuối câu."
+ },
+ "hope/11901405db59.mp3": {
+  "h": "ɪts KOHL-dowʔ-SAɪD",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 17",
+  "ghi_chu": "It's nhẹ ɪts; nhấn mạnh KOHL, nối âm d sang out (KOHL-dowʔ) với t chặn họng ʔ trước S; out chùng nhịp giữa KOHL và nhấn chính SAɪD (d cuối rõ), kèm hơi thở nhẹ lạnh ở cuối câu."
+ },
+ "hope/19c4a5e84d6a.mp3": {
+  "h": "HOO-wər yu WAY-ɾɪŋ for",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 14",
+  "ghi_chu": "'Who are' nối bán âm 'w' thành 'HOO-wər'; 'you' giữ âm 'u' nhẹ (yu); 'waiting' có flap 'ɾ' rõ (WAY-ɾɪŋ) và mang trọng âm chính; 'for' cuối câu giữ nguyên âm đầy đủ /ɔr/ (không giảm 'fər') nhưng hạ giọng thấp hơn 'WAY'."
+ },
+ "hope/1a77c30b0a02.mp3": {
+  "h": "ɪʔ TAYK-sə-NOW-ər",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 10",
+  "ghi_chu": "t trong It chặn hơi nhẹ trước t của takes (ɪʔ); an giảm thành ən (âm yếu) và nối chuỗi liên tiếp s+ə+n+OW thành TAYK-sə-NOW-ər; hour đọc 2 âm tiết kiểu Mỹ OW-ər, hạ giọng hơi khàn cuối câu."
+ },
+ "hope/1cccfc372d1b.mp3": {
+  "h": "aɪv bɪn BI-zi",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 12",
+  "ghi_chu": "Nhấn chính ở âm tiết đầu BI của busy; I've đọc nhanh không nhấn nhưng vẫn nghe rõ v (aɪv); been đọc dạng yếu Mỹ ngắn bɪn (không phải biːn); ngữ điệu hạ nhẹ cuối câu trên -zi."
+ },
  "hope/1dab9581019f.mp3": {
   "h": "wʌ-TAɪM dəz ðə MOO-vi START",
   "nguon": "Gemini nghe mù 13/12/2026, lô 09",
   "ghi_chu": "What time gộp t+t (wʌ-TAɪM), nhấn mạnh TAɪM; does the giảm nhanh yếu dəz ðə; nhấn MOO và START; t cuối start bật nhẹ rõ, hạ giọng cuối câu hỏi Wh."
+ },
+ "hope/1f2f2b829592.mp3": {
+  "h": "Wʌʔ shə-ɾaɪ DOO",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 12",
+  "ghi_chu": "Nhấn Wʌʔ và nhấn mạnh ở DOO; t cuối what chặn họng trước sh (Wʌʔ); should giảm yếu thành shə và âm d nối sang I đánh nhanh kiểu flap (shə-ɾaɪ); ngữ điệu câu hỏi Wh- hạ giọng lo lắng, hơi nhẹ cuối DOO."
+ },
+ "hope/20ea5bbd56af.mp3": {
+  "h": "aɪ DOHNʔ LAɪK ðəm",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 14",
+  "ghi_chu": "Nhấn 'DOHNʔ' ('t' chặn họng trước 'l') và 'LAɪK'; 'them' vẫn giữ rõ 'ð' và giảm nguyên âm thành 'ðəm' (không rụng 'ð' thành 'LAɪ-kəm'); hạ giọng hơi khàn nhẹ cuối câu."
+ },
+ "hope/21a0d1f86177.mp3": {
+  "h": "aɪ HÆ-vən SEE-nɪt",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 18",
+  "ghi_chu": "I đọc yếu aɪ; haven't giữ /h/ rõ, nhấn ở HÆ và nuốt /t/ cuối trước /s/ của seen (HÆ-vən); /n/ cuối seen nối mượt sang it (SEE-nɪt); âm /t/ cuối it bật nhẹ rất rõ, nhấn chính ở SEE rồi hạ giọng cuối câu."
+ },
+ "hope/227787170c17.mp3": {
+  "h": "wi MʌST GOH",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 12",
+  "ghi_chu": "Đáng chú ý: must được nhấn rất mạnh (MʌST, cao độ nổi bật, nguyên âm /ʌ/ đầy đủ và bật rõ t trước go, không giảm thành məs); we đọc lướt yếu wi; GOH nhấn mạnh hạ giọng dứt khoát mang sắc thái khẩn trương."
+ },
+ "hope/2a8aced22bdc.mp3": {
+  "h": "ɪʔ WOHNʔ TAYK LAWŋ",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 19",
+  "ghi_chu": "Nhấn vào WOHNʔ, TAYK và trọng âm chính ở LAWŋ; t trong it và won't đều chặn họng (ʔ), không bật t trước w và t; cuối câu hạ giọng tự nhiên."
+ },
+ "hope/2ab42de1f6c0.mp3": {
+  "h": "də-yu wa-nə DÆNS",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 19",
+  "ghi_chu": "Do you giảm nhanh də-yu (không đồng hóa thành jə), you vẫn giữ u yếu; wanna đọc yếu wa-nə; trọng âm chính ở DÆNS, cuối câu lên giọng rõ kiểu câu hỏi Yes/No."
+ },
+ "hope/2b95cc862190.mp3": {
+  "h": "hi LAWST hɪz JAAB",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 14",
+  "ghi_chu": "'He' đọc nhẹ rõ 'h' (hi); nhấn 'LAWST' và trọng âm chính 'JAAB'; 'his' vẫn giữ âm 'h' nhẹ rõ (hɪz) sau 't' bật/chặn nhẹ của 'lost'; hạ giọng cuối câu."
+ },
+ "hope/2cc4e0bce6af.mp3": {
+  "h": "Wʌ-ɾər-yu DOO-wɪŋ",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 20",
+  "ghi_chu": "What are nối bằng flap ɾ với âm r yếu của are (Wʌ-ɾər); you đọc nhanh yu; trọng âm chính ở DOO, chuyển mượt bằng âm lướt w sang ɪŋ (giữ rõ ŋ); ngữ điệu câu hỏi Wh hạ cuối câu."
+ },
+ "hope/2d6bb9be8be2.mp3": {
+  "h": "aɪ kən HIR yu",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 17",
+  "ghi_chu": "Nhấn chính vào HIR; can giảm yếu rõ thành kən; âm h trong hear bật rõ; you đọc nhẹ yu, hạ giọng cuối câu tự nhiên."
+ },
+ "hope/303b524ad45d.mp3": {
+  "h": "aɪ Wʊ-ɾəv TOHL-ju",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 19",
+  "ghi_chu": "Would've flap ɾ và giữ v rõ trước t (Wʊ-ɾəv); told you đồng hóa d+y thành j và giữ u yếu (TOHL-ju), không giảm thành ə; nhấn Wʊ và trọng âm chính TOHL, cuối câu hạ giọng."
+ },
+ "hope/324068c1fef6.mp3": {
+  "h": "shi həz LAWST hər KEEZ",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 13",
+  "ghi_chu": "Nhấn LAWST và KEEZ; she yếu shi, has đọc yếu həz giữ rõ h, her đọc yếu hər vẫn nghe nhẹ hơi h ngay sau âm t bật của lost; ngữ điệu hạ cuối câu ở KEEZ."
+ },
+ "hope/3aa074ea7f88.mp3": {
+  "h": "wiv gaʔ TAɪM",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 17",
+  "ghi_chu": "We've nhẹ wiv; got đọc ngắn hơn trọng âm chính với t chặn/giữ ʔ gộp liền sang T của TAɪM (gaʔ TAɪM); nhấn chính TAɪM, ngữ điệu hạ nhẹ trấn an."
+ },
+ "hope/3de675cdcb36.mp3": {
+  "h": "KÆT-sən DAWGZ",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 10",
+  "ghi_chu": "s cuối cats nối sang and, d cuối and nuốt/gộp vào d của dogs (không bật tách d); and đọc yếu ən (hơi rõ hơn một chút so với fish and chips); nhấn KÆT và DAWGZ, hạ giọng cuối câu."
+ },
+ "hope/4934975f7ed7.mp3": {
+  "h": "WAY-kʌ-PER-li",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 20",
+  "ghi_chu": "Nối liên hoàn k→up và p→early rất mượt không ngắt (WAY-kʌ-PER-li); WAY nhấn đầu, kʌ hạ thấp lướt nhanh, PER nhấn chính rõ âm r Mỹ rồi hạ nhẹ sang li."
+ },
+ "hope/49f226c2ebfa.mp3": {
+  "h": "aɪ-yæm FAɪN",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 20",
+  "ghi_chu": "I nối sang am bằng âm lướt y rất mượt (aɪ-yæm), am vẫn giữ rõ nguyên âm æ (không rút thành əm); nhấn chính ở FAɪN với ngữ điệu hạ rõ cuối câu."
+ },
+ "hope/4b39b66e2a0c.mp3": {
+  "h": "aɪ sed TOOZ-dey | naʔ θERZ-dey",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 10",
+  "ghi_chu": "Nhấn tương phản rất mạnh, cao và kéo dài ở TOOZ (TUESDAY); d trong said không bật rõ trước t; ngắt rõ sau dấu phẩy; not giảm không nhấn và chặn họng t thành naʔ; θERZ có nhấn phụ tương phản rồi hạ giọng xuống -dey cuối câu."
+ },
+ "hope/53a8a3f90734.mp3": {
+  "h": "aɪ jəs GAAʔ HOHM",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 11",
+  "ghi_chu": "just đọc yếu schwa và nuốt hẳn t cuối trước g (jəs); nhấn GAAʔ (t chặn họng ʔ trước h) và HOHM; giữ rõ âm h đầu từ home, hạ giọng trần thuật cuối câu."
+ },
+ "hope/5baa85821e4b.mp3": {
+  "h": "dəz HEE NOH",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 15",
+  "ghi_chu": "Nhấn rõ ở HEE (cao độ nhô lên rõ) và NOH; 'Does' lướt yếu (dəz); /h/ trong 'he' giữ rất rõ, không rụng thành Dʌ-zi; ngữ điệu câu hỏi Yes/No lên giọng cao rõ ở NOH."
+ },
+ "hope/60bd6896bc2d.mp3": {
+  "h": "θIŋ-kə-BOW-ɾɪʔ",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 20",
+  "ghi_chu": "k cuối Think nối sang about (-kə-); t cuối about biến thành flap ɾ nối sang it (-ɾɪʔ); nhấn ở θIŋ và nhấn chính hạ giọng ở BOW; t cuối it chặn hơi ʔ nhẹ không bật."
+ },
+ "hope/6389187fe41e.mp3": {
+  "h": "kən-yu HIR mi",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 17",
+  "ghi_chu": "Can you đọc yếu nhanh và dính nhịp (kən-yu); nhấn chính HIR, âm h rõ; ngữ điệu câu hỏi Yes/No lên giọng cao rõ ở cuối (mi)."
+ },
+ "hope/64422d2604b5.mp3": {
+  "h": "shi hæs-tə WERK tə-DAY",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 20",
+  "ghi_chu": "has to đọc nối và vô thanh hóa s (hæs-tə), nhẹ hơn so với trọng âm chính ở WERK và DAY; she đọc yếu shi; today giảm âm tiết đầu thành tə; ngữ điệu hạ cuối câu."
+ },
+ "hope/65cf7614af3b.mp3": {
+  "h": "wʊ-ju LAɪK səm TEE",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 12",
+  "ghi_chu": "Nhấn LAɪK (giữ rõ k) và TEE; would you đồng hóa d+y thành j (wʊ-ju); some giảm yếu rõ thành səm; câu hỏi Yes/No lên giọng ấm áp, lịch sự ở cuối TEE."
  },
  "hope/6caa76f67f8b.mp3": {
   "h": "ðə DAWGZ wəl CHAYS ðə KÆTS",
   "nguon": "Gemini nghe mù 13/12/2026, lô 09",
   "ghi_chu": "Giọng nữ Mỹ: giữ đúng 3 nhịp nhấn DAWGZ, CHAYS, KÆTS; the đọc yếu ðə, will giảm yếu wəl (vẫn nghe âm w nhẹ, không nuốt thành -zəl); hạ giọng cuối câu."
  },
+ "hope/6d0bbf705c34.mp3": {
+  "h": "HEE dɪ-ɾɪʔ | NAAʔ MEE",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 15",
+  "ghi_chu": "Nhấn tương phản rất đúng và nổi bật ở HEE và MEE (kèm NAAʔ rõ nhịp); 'He' đầu câu giữ rõ /h/; 'did it' đọc lướt yếu, /d/ flap thành ɾ và /t/ cuối chặn họng ʔ trước chỗ ngắt nhịp |; /t/ của 'not' chặn họng ʔ trước /m/; ngữ điệu hạ dứt khoát ở MEE."
+ },
+ "hope/6d17d2088487.mp3": {
+  "h": "ðæ-ɾəl bi TEN DAA-lərz",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 13",
+  "ghi_chu": "Nhấn TEN và DAA- của dollars; That'll đọc nhanh không nhấn với âm t thành flap ɾ (ðæ-ɾəl), be yếu bi; ngữ điệu hạ dứt khoát ở cuối DAA-lərz."
+ },
+ "hope/6f23c4796967.mp3": {
+  "h": "aɪ WAA-nɪ-tə GOH | bəʔ aɪ wəz TAɪ-ərd",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 10",
+  "ghi_chu": "wanted rơi t sau n kiểu Mỹ và gộp d vào tə thành WAA-nɪ-tə; ngắt hơi rõ kèm tiếng thở dài tự nhiên sau GOH; but giảm thành bəʔ chặn họng t (không flap nối sang I thành bə-ɾaɪ); was đọc yếu wəz; TAɪ-ərd kéo dài và hạ giọng mệt mỏi cuối câu."
+ },
+ "hope/71a2291ab0a2.mp3": {
+  "h": "yu məs bi TAɪ-ərd",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 12",
+  "ghi_chu": "Nhấn chính ở TAɪ của tired (tách 2 âm tiết TAɪ-ərd, d cuối nhẹ); you (yu), must (məs), be (bi) đều đọc yếu nhanh, t cuối must nuốt hoàn toàn trước b (məs bi); ngữ điệu hạ trầm đầy cảm thông, hơi khàn nhẹ cuối câu."
+ },
+ "hope/779a3df58490.mp3": {
+  "h": "YES | ɪʔ WʌZ",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 12",
+  "ghi_chu": "Ngắt nhịp rõ sau YES; it đọc yếu và chặn t trước w (ɪʔ); was đứng cuối câu đọc dạng mạnh đầy đủ WʌZ, nhấn rõ âm z cuối; ngữ điệu khẳng định hạ giọng cuối câu."
+ },
+ "hope/794bc38c21f4.mp3": {
+  "h": "JAAN KAWLZ ME-ri",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 10",
+  "ghi_chu": "Nhấn đều 3 từ nội dung John, calls, Mary; calls rõ /z/ cuối; Mary đọc kiểu Mỹ /mɛri/ và hạ giọng cuối câu."
+ },
+ "hope/7ab83d547307.mp3": {
+  "h": "TER-NAWF ði-Yʌ-vən",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 10",
+  "ghi_chu": "Turn off nối n sang off thành TER-NAWF (cả hai đều có trọng âm cụm động từ); the đứng trước nguyên âm đọc rõ ði và nối lướt y sang oven thành ði-Yʌ-vən; hạ giọng cuối câu."
+ },
+ "hope/7ae56c08fafe.mp3": {
+  "h": "ÆSK hɪm tə WAYT",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 15",
+  "ghi_chu": "Nhấn ÆSK và WAYT; /h/ trong 'him' vẫn được đọc rõ hơi sau cụm /sk/ (không rụng thành ÆS-kɪm); 'to' giảm thành tə; /t/ cuối 'wait' bật gọn, rõ; ngữ điệu hạ cuối câu."
+ },
+ "hope/7b2570661a8e.mp3": {
+  "h": "Wʌʔ-dɪ-ɾi SAY",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 13",
+  "ghi_chu": "Nhấn Wʌʔ và SAY; t cuối what chặn nhẹ trước d, he rụng hẳn âm h khiến d cuối did biến thành flap ɾ nối thẳng sang i (dɪ-ɾi); ngữ điệu cuối câu lên giọng tò mò ở SAY."
+ },
+ "hope/7bbf570a968b.mp3": {
+  "h": "ɪts KAɪ-nə HAAT",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 15",
+  "ghi_chu": "Nhấn KAɪ và HAAT; 'It's' đọc yếu (ɪts); 'kind of' rút gọn tự nhiên kiểu hội thoại thành KAɪ-nə (nuốt /d/ sau /n/ và rụng hẳn hoặc gần như mất hẳn /v/); /t/ cuối 'hot' bật rõ, gọn; ngữ điệu hạ cuối câu."
+ },
+ "hope/80f69922f979.mp3": {
+  "h": "SEE yə tə-MAR-o",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 14",
+  "ghi_chu": "Nhấn 'SEE' và trọng âm chính 'MAR'; 'you' đọc rất nhanh và yếu nghiêng về 'yə'; 'tomorrow' đọc giọng Mỹ mở 'tə-MAR-o'; hạ giọng tự nhiên cuối câu."
+ },
  "hope/835f14c3bd9a.mp3": {
   "h": "ðə DAWGZ həv bɪn CHAY-sɪŋ ðə KÆTS",
   "nguon": "Gemini nghe mù 13/12/2026, lô 09",
   "ghi_chu": "Giọng nữ Mỹ: giữ 3 nhịp nhấn DAWGZ, CHAY, KÆTS; have giảm nguyên âm thành həv nhưng vẫn nghe rõ hơi h nhẹ (không rụng h); been đọc ngắn yếu kiểu Mỹ bɪn; hạ giọng cuối câu."
  },
+ "hope/83af610882b4.mp3": {
+  "h": "aɪ WAY-ɾɪd fə-rə-NOW-ər",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 11",
+  "ghi_chu": "Nhấn WAY và nhấn biểu cảm rất mạnh ở NOW-ər; waited có flap ɾ rõ; for an nối liên hoàn sang hour (h câm) thành fə-rə-NOW-ər; cuối câu hạ dài hơi có chút hơi thở nhẹ."
+ },
+ "hope/87f9697d16f3.mp3": {
+  "h": "Wʌ-ɾər-yu Lʊ-kɪ-ŋæt",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 11",
+  "ghi_chu": "What are nối flap ɾ có r nhẹ (Wʌ-ɾər), you đọc nhanh yu; nhấn chính ở Lʊ; âm ŋ cuối looking nối thẳng sang at dạng mạnh nguyên âm /æ/ rõ và bật t nhẹ cuối câu, ngữ điệu câu hỏi WH hạ giọng."
+ },
+ "hope/8b489ecdf976.mp3": {
+  "h": "TE-lə-sə STOR-i",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 14",
+  "ghi_chu": "Nhấn 'TE' và trọng âm chính 'STOR'; nối phụ âm–nguyên âm liên tiếp 'Tell us a' thành 'TE-lə-sə' với cả 'us' và 'a' giảm về schwa; hạ giọng cuối câu."
+ },
+ "hope/8b50d824ea88.mp3": {
+  "h": "ɪʔ wə-zə LAWŋ DAY",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 12",
+  "ghi_chu": "Nhấn mạnh và kéo dài LAWŋ, sau đó nhấn trầm hơn ở DAY; It chặn t (ɪʔ); was và a đều giảm yếu nối liền thành wə-zə; cuối câu hạ giọng mệt mỏi và có tiếng thở dài nhẹ sau DAY."
+ },
+ "hope/8cb12e5204c4.mp3": {
+  "h": "yul-Lʌ-vɪt",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 13",
+  "ghi_chu": "Nhấn mạnh Lʌ- của love; You'll đọc yếu yul nối liền l sang L của love, v cuối love nối sang it thành Lʌ-vɪt với âm t cuối bật nhẹ rõ; ngữ điệu hạ từ Lʌ xuống -vɪt."
+ },
+ "hope/8ea61156393a.mp3": {
+  "h": "aɪ hæ-ɾə GRAYʔ TAɪM",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 20",
+  "ghi_chu": "h của had phát âm rõ, không rụng; d cuối had biến thành flap ɾ nối sang a (hæ-ɾə); GRAY nhấn rất mạnh cao giọng, t cuối chặn hơi/giữ ʔ trước T bật hơi của TAɪM; ngữ điệu hạ ấm cuối câu."
+ },
+ "hope/9bc7fbcb0ca3.mp3": {
+  "h": "ɪz ðɪs YORZ",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 16",
+  "ghi_chu": "Nhấn chính mạnh ở YORZ; 'Is this' đọc nhanh yếu ɪz ðɪs, giữ rõ s cuối 'this' và y đầu 'yours' (KHÔNG đồng hóa s+y thành sh); cuối câu lên giọng rõ kiểu câu hỏi Yes/No trên YORZ."
+ },
+ "hope/a32132320f90.mp3": {
+  "h": "aɪ ga-ɾə LE-ɾər frə-maɪ BÆŋK",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 11",
+  "ghi_chu": "got a đọc nhẹ nối flap ɾ (ga-ɾə); nhấn chính ở LE và BÆŋK; letter có flap ɾ rõ; from đọc yếu và gộp m với my thành frə-maɪ; cuối câu bật rõ âm k trong BÆŋK và hạ giọng."
+ },
+ "hope/a697258c1c6a.mp3": {
+  "h": "də-yu wanʔ TEE or KAW-fi",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 10",
+  "ghi_chu": "Do you đọc nhanh gọn də-yu (không đồng hóa thành jə); t trong want chặn/gộp trước t của tea (wanʔ TEE); or đọc không nhấn nhưng vẫn còn màu âm o (or) thay vì giảm hoàn toàn thành ər; ngữ điệu câu hỏi lựa chọn chuẩn: lên giọng ở TEE, hạ giọng ở KAW-fi."
+ },
+ "hope/ab2ab9c10ec0.mp3": {
+  "h": "TOO-wor θREE DAYZ",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 10",
+  "ghi_chu": "Two nối lướt âm w sang or thành TOO-wor (or không nhấn nhưng vẫn giữ nhẹ sắc thái âm o); nhấn rõ TOO, θREE, DAYZ, hạ giọng cuối câu."
+ },
+ "hope/aba67a63fa6d.mp3": {
+  "h": "aɪ wɪl DRAɪ ðəm",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 17",
+  "ghi_chu": "Đọc tách đầy đủ I will (aɪ wɪl) nhẹ, không rút gọn; nhấn chính DRAɪ; them vẫn giữ ð rõ (ðəm), hạ giọng cuối câu."
+ },
+ "hope/ac094b823927.mp3": {
+  "h": "aɪm gʌ-nə STʌ-ɾi tə-NAɪT",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 19",
+  "ghi_chu": "I'm giữ rõ aɪm; gonna đọc yếu gʌ-nə; study nhấn STʌ với d thành flap ɾ (STʌ-ɾi); tonight giảm to thành tə, trọng âm chính NAɪT và có bật t cuối nhẹ rõ; cuối câu hạ giọng."
+ },
+ "hope/ac8a0fe2be89.mp3": {
+  "h": "ər-yu gʌ-nə EEʔ ðæʔ",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 19",
+  "ghi_chu": "Are you giảm và nối mượt ər-yu; gonna yếu gʌ-nə; eat mang trọng âm chính với t chặn họng ʔ trước ð (EEʔ); that giữ nguyên âm æ, chặn t cuối ʔ và lên giọng cao rõ kiểu câu hỏi Yes/No."
+ },
+ "hope/ada7ccc83f14.mp3": {
+  "h": "wi hə-dawl-RE-di EE-ʔən",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 13",
+  "ghi_chu": "Nhấn RE- của already và EE- của eaten; we yếu wi, had giảm yếu həd (giữ rõ h) nối d mượt sang already; eaten đọc kiểu Mỹ có âm chặn họng ʔ rõ rệt ở t (EE-ʔən), hạ giọng cuối câu."
+ },
+ "hope/ae9b932731e8.mp3": {
+  "h": "dɪ-ju SEE ðə NOOZ",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 16",
+  "ghi_chu": "Nhấn SEE và NOOZ; 'Did you' đồng hóa d+y thành j với nguyên âm u ngắn rõ (dɪ-ju, không giảm hẳn về jə); 'the' đọc rõ ðə; 'news' phát âm giọng Mỹ NOOZ (không có y) và lên giọng rõ ở cuối câu hỏi Yes/No."
+ },
+ "hope/affd4a58dad3.mp3": {
+  "h": "aɪd KAWLD hər",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 18",
+  "ghi_chu": "I'd đọc yếu aɪd (/d/ khép nhẹ trước /k/); called nhấn mạnh và nghe rõ âm /d/ cuối (KAWLD); her giữ rõ âm hơi /h/ (hər) không rụng /h/; hạ giọng cuối câu."
+ },
+ "hope/b096f597e084.mp3": {
+  "h": "WER wər YOO",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 12",
+  "ghi_chu": "Nhấn WER và nhấn rất mạnh, cao ở YOO (dạng đầy đủ /juː/, không giảm); were ở giữa giảm yếu và lướt rất nhanh thành wər; ngữ điệu câu hỏi Wh- lên cao rồi hạ mạnh ở YOO đầy biểu cảm."
+ },
+ "hope/b55f2c4d2b55.mp3": {
+  "h": "aɪm PROW-ɾəv yu",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 11",
+  "ghi_chu": "Nhấn chính mạnh ở PROW; d cuối proud nối sang of yếu như flap nhẹ ɾ, giữ rõ âm v trước you (PROW-ɾəv); you hạ giọng mềm, không nhấn (yu)."
+ },
+ "hope/b6ad71b58a32.mp3": {
+  "h": "Wʌ-ɾɪz ðɪs YOOZ for",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 14",
+  "ghi_chu": "'What is' có flap 'ɾ' rõ (Wʌ-ɾɪz); 'this' đọc nhẹ 'ðɪs'; trọng âm chính 'YOOZ' đọc hữu thanh 'z' (không phải 's') và gần như nuốt/không bật 'd' trước 'f'; 'for' cuối câu giữ nguyên âm đầy đủ /ɔr/ (không giảm 'fər') nhưng hạ giọng thấp hơn 'YOOZ'."
+ },
+ "hope/b7756a6ae0b5.mp3": {
+  "h": "shi Dʌ-zənʔ EEʔ MEET",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 18",
+  "ghi_chu": "She đọc yếu shi; doesn't nhấn ở Dʌ và chặn họng nhẹ /ʔ/ cuối trước eat (không bật /t/); eat chặn họng /ʔ/ trước /m/ của meat (EEʔ); meat nhấn cuối và bật nhẹ âm /t/ rất rõ (MEET), hạ giọng cuối câu."
+ },
+ "hope/b87332655b55.mp3": {
+  "h": "ðI-sɪz fər YOO",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 11",
+  "ghi_chu": "Nhấn rõ ðI và YOO; this is nối âm s mượt (ðI-sɪz); for đọc yếu nhanh fər; you đọc tròn rõ /uː/ và hạ giọng ấm áp cuối câu."
+ },
+ "hope/bc5d9aaae807.mp3": {
+  "h": "TEL ðəm ðə TROOθ",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 16",
+  "ghi_chu": "Nhấn TEL và TROOθ; 'them' đọc rõ phụ âm ð với nguyên âm yếu thành ðəm (KHÔNG rụng ð thành TE-ləm); 'the' đọc ðə rõ; âm θ cuối TROOθ rõ nét, cuối câu hạ giọng."
+ },
+ "hope/c11008f39998.mp3": {
+  "h": "aɪ WAAN-tə GOH",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 19",
+  "ghi_chu": "Đọc rõ want to thành WAAN-tə (bật t rõ vào ə), KHÔNG đọc wanna; nhấn mạnh WAAN và GOH, cuối câu lên cao rồi hạ giọng giàu biểu cảm."
+ },
+ "hope/c17e0f1e5011.mp3": {
+  "h": "aɪm KAɪ-nə TAɪ-ərd",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 19",
+  "ghi_chu": "Kinda nhấn nhẹ KAɪ và nuốt âm d thành KAɪ-nə; tired trọng âm chính TAɪ-ərd có d cuối nhẹ; cuối câu hạ giọng cùng hơi thở dài nhẹ như đang mệt."
+ },
  "hope/c3eb3fefaf20.mp3": {
   "h": "aɪ donʔ θIŋ-kɪt-sə Gʊ-ɾaɪ-DEE-ə",
   "nguon": "Gemini nghe mù 13/12/2026, lô 09",
   "ghi_chu": "Giọng nữ Mỹ tự nhiên: don't đọc thấp hơn think, t chặn họng ʔ trước th (donʔ); think it's a nối liền θIŋ-kɪt-sə; good idea nối d thành flap ɾ rất rõ (Gʊ-ɾaɪ-DEE-ə); nhấn θIŋ, Gʊ, DEE, hạ giọng êm cuối câu."
+ },
+ "hope/c4b801468886.mp3": {
+  "h": "aɪ WʊD | ɪ-faɪ KʊD",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 12",
+  "ghi_chu": "Có ngắt nhịp rõ kèm tiếng thở dài nhẹ sau WʊD (không nối d sang if); cả would (WʊD) và could (KʊD) đều đọc dạng mạnh nhấn rõ; f cuối if nối sang I thành ɪ-faɪ; cuối câu hạ giọng tiếc nuối nhẹ."
+ },
+ "hope/c62350f07fbd.mp3": {
+  "h": "aɪ NOH ðəʔ yər BI-zi",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 11",
+  "ghi_chu": "Nhấn chính NOH và BI; that đọc yếu ðəʔ (âm t chặn họng/không bật trước y, chưa đồng hóa mạnh thành ch); you're yếu rõ thành yər; hạ giọng nhẹ ở cuối câu."
+ },
+ "hope/c9f3bac969b1.mp3": {
+  "h": "ɪʔ KʊD RAYN LAY-ɾər",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 12",
+  "ghi_chu": "Đáng chú ý: could được đọc dạng mạnh và nhấn cao nhất câu (KʊD, nguyên âm /ʊ/ rõ, không giảm yếu), tiếp theo nhấn RAYN và LAY-; It chặn t (ɪʔ); t trong later đọc flap ɾ rất rõ (LAY-ɾər); hạ giọng cuối câu."
+ },
+ "hope/cb1d1bae0888.mp3": {
+  "h": "DOHN WER-i",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 18",
+  "ghi_chu": "Don't nhấn rõ nguyên âm OH và nuốt âm /t/ cuối rất mượt trước /w/ của worry (DOHN); worry đọc WER-i; cả hai từ đều mang trọng âm, ngữ điệu ấm áp trấn an và hạ nhẹ ở -i."
+ },
+ "hope/cd06e0bb377e.mp3": {
+  "h": "ðey-YARN HIR YET",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 18",
+  "ghi_chu": "They đọc yếu và trượt âm /y/ nối liền sang aren't 1 âm tiết (ðey-YARN); /t/ cuối aren't bị nuốt/chặn nhẹ trước /h/; here giữ rõ /h/ (HIR); nhấn vào aren't, here và yet; âm /t/ cuối yet bật nhẹ rất rõ, hạ giọng cuối câu."
+ },
+ "hope/ce22ab96e80e.mp3": {
+  "h": "ðər Kʌ-mɪŋ tə-MAA-ro",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 17",
+  "ghi_chu": "They're đọc nhanh yếu ðər; nhấn Kʌ (đuôi -ing giữ ŋ) và nhấn chính MAA trong tə-MAA-ro (nguyên âm mở AA, t đầu bật rõ, đuôi yếu ro); hạ giọng cuối câu."
+ },
+ "hope/d0dff5afa53a.mp3": {
+  "h": "ʌP æn DOWN",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 15",
+  "ghi_chu": "Nhấn ʌP và DOWN; 'Up' bật /p/ gọn và hơi tách nhẹ trước 'and'; 'and' giữ rõ nguyên âm æ (æn, không giảm thành ən) và /d/ gộp liền vào /d/ đầu 'down'; ngữ điệu hạ cuối câu."
+ },
+ "hope/d24dcb9a15e5.mp3": {
+  "h": "Wʌ-ɾər yu TAW-kɪ-ŋə-BOWʔ",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 14",
+  "ghi_chu": "'What are' có flap 'ɾ' rõ (Wʌ-ɾər); 'you' đọc 'yu' nhẹ; nhấn chính 'TAW'; 'ŋ' của 'talking' nối mượt sang 'ə-' của 'about' (TAW-kɪ-ŋə-BOWʔ); 't' cuối 'about' chặn họng 'ʔ'; hạ giọng cuối câu hỏi Wh-."
+ },
+ "hope/d40dfe793273.mp3": {
+  "h": "JAAN wəl KAWL ME-ri",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 10",
+  "ghi_chu": "will giảm mạnh thành wəl (vẫn nghe nhẹ âm /w/, không rút thành 'll) chen nhanh giữa JAAN và KAWL; hạ giọng tự nhiên cuối câu."
+ },
+ "hope/d8bff09bd262.mp3": {
+  "h": "wi DI-ʔn hæv TAɪM",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 18",
+  "ghi_chu": "We đọc yếu wi; didn't đọc kiểu Mỹ điển hình với chặn họng /ʔ/ + âm mũi /n/ (DI-ʔn), mất hẳn /d/ giữa và /t/ cuối; have giữ rõ âm /h/ và nguyên âm æ nhưng đọc lướt yếu (hæv); nhấn mạnh ở DI và TAɪM, hạ giọng ấm cuối câu."
+ },
+ "hope/d9c5b171b409.mp3": {
+  "h": "JAAN shʊ-ɾəv KAWLD ME-ri",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 10",
+  "ghi_chu": "should have rơi h và nối flap d thành shʊ-ɾəv (vẫn nghe nhẹ /v/ cuối); d trong called không bật rõ trước m (rất mờ); nhấn vào JAAN, KAWLD, ME-ri, hạ giọng và có tiếng thở nhẹ cuối câu."
+ },
+ "hope/da26647575c9.mp3": {
+  "h": "yu SHʊ-ʔn WER-i",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 18",
+  "ghi_chu": "You đọc yếu yu (còn sắc thái tròn môi, không về yə); shouldn't đọc kiểu Mỹ bằng chặn họng /ʔ/ + âm mũi /n/ (SHʊ-ʔn), mất /d/ giữa và /t/ cuối trước /w/; worry dùng nguyên âm rhotic ER (WER-i); nhấn ở SHʊ và WER, giọng trấn an hạ nhẹ cuối câu."
+ },
+ "hope/dc41c8f77a35.mp3": {
+  "h": "JAA-nɪz go-ɪŋ tə KAWL ME-ri",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 10",
+  "ghi_chu": "John is nối phụ âm–nguyên âm thành JAA-nɪz; going to không rút thành gonna mà đọc nhanh không nhấn go-ɪŋ tə (to giảm thành tə); nhấn chính vào JAAN, KAWL, ME-ri, hạ giọng cuối câu."
+ },
+ "hope/e17b88929f98.mp3": {
+  "h": "WAɪ-yər-yu LAYT",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 20",
+  "ghi_chu": "Why nối sang are yếu (ər) bằng âm lướt y và nối tiếp sang you (WAɪ-yər-yu); nhấn đầu ở WAɪ và nhấn chính ở LAYT; T cuối LAYT bật rõ; ngữ điệu câu hỏi Wh hạ cuối câu."
+ },
+ "hope/e8505a8c8ae9.mp3": {
+  "h": "GI-mi-yə MI-nɪʔ",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 19",
+  "ghi_chu": "Gimme nuốt hẳn v và thêm âm trượt y nối sang a (GI-mi-yə); minute mang trọng âm chính MI, t cuối chặn họng/không bật ʔ (MI-nɪʔ); cuối câu hạ giọng gọn."
+ },
+ "hope/fff4ad9c4242.mp3": {
+  "h": "hi-ZEE-ɾɪŋ",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 18",
+  "ghi_chu": "He's giữ /h/ nhẹ đầu câu, /z/ nối thẳng sang eating (hi-ZEE-ɾɪŋ); /t/ trong eating là flap /ɾ/ rất rõ; đuôi -ing đọc chuẩn âm mũi /ŋ/; nhấn mạnh ở ZEE và hạ giọng xuống ɾɪŋ."
+ },
+ "hope/fff706bf5dd2.mp3": {
+  "h": "ɪts BE-ɾər ðən Nʌ-θɪŋ",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 11",
+  "ghi_chu": "Nhấn chính BE và Nʌ; t trong better đọc flap ɾ rõ; than yếu thành ðən với âm /n/ trượt liền sang N của nothing; kết thúc bằng âm ŋ rõ, hạ giọng cuối câu."
  },
  "jon/013c878f7129.mp3": {
   "h": "ðə CHRAY-nɪz LAYT",
@@ -34,6 +464,11 @@
   "nguon": "Gemini nghe mù 13/12/2026, lô 03",
   "ghi_chu": "Nhấn vào GIV, SE và CHEK; v trong 'Give' nhẹ nhưng vẫn nghe thấy (không nuốt hẳn thành gimme); 'me a' yếu và nối bằng âm lướt y (mi-yə); d cuối 'second' nuốt hoàn toàn trước 'to' (SE-kən tə); 'to' giảm thành tə; ngữ điệu hạ cuối câu với âm k bật rõ."
  },
+ "jon/03dfde5fee4b.mp3": {
+  "h": "SʌM PEE-pəl LAɪ-kɪʔ | SʌM DOHNʔ",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 11",
+  "ghi_chu": "Cả hai từ some đều nhấn tương phản bằng dạng mạnh SʌM; like it nối k (LAɪ-kɪʔ, t chặn họng ʔ, giọng lơ lửng) rồi ngắt nhịp rõ ở dấu phẩy; don't nhấn mạnh tương phản, t cuối chặn họng ʔ và hạ giọng dứt khoát."
+ },
  "jon/05821d8fa24a.mp3": {
   "h": "hiz WERKT HARD AWL DAY",
   "nguon": "Gemini nghe mù 13/12/2026, lô 04",
@@ -43,6 +478,21 @@
   "h": "aɪ NEE-tə FAɪN-DOWʔ wʌʔ HÆ-pənd",
   "nguon": "Gemini nghe mù 13/12/2026, lô 05",
   "ghi_chu": "Đọc liền không ngắt; nhấn ở NEE, FAɪN, DOWʔ và mạnh nhất ở HÆ; 'need to' gộp /d+t/ thành một âm /t/ sạch với 'to' giảm thành tə (NEE-tə); 'find out' giữ và nối /d/ sang 'out' (FAɪN-DOWʔ); /t/ cuối 'out' và 'what' đều chặn họng ʔ; giữ rõ /h/ đầu 'happened' và bật nhẹ rõ /d/ cuối; ngữ điệu hạ trầm ở cuối câu."
+ },
+ "jon/0767c4e4210e.mp3": {
+  "h": "ɪts NAAʔ FRʌM hɪm | ɪts TOO hɪm",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 14",
+  "ghi_chu": "Nhấn tương phản rất rõ cặp 'FRʌM' – 'TOO' (đều dùng nguyên âm mạnh đầy đủ); 'not' có 't' chặn họng 'ʔ'; cả hai chữ 'him' đều giữ rõ âm 'h' nhẹ (hɪm, không rụng 'h'); ngắt nhịp rõ ở dấu phẩy và hạ giọng cuối câu."
+ },
+ "jon/07811bb43277.mp3": {
+  "h": "wi θIŋ-kəv ðer SÆK-rə-faɪs",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 16",
+  "ghi_chu": "Nhấn θIŋ và SÆK; k của 'think' nối sang 'of' yếu thành θIŋ-kəv (âm v rất nhẹ chạm vào ð); 'their' yếu ðer giữ rõ ð; cuối câu hạ giọng trầm, trang trọng trên SÆK-rə-faɪs."
+ },
+ "jon/07ff96028561.mp3": {
+  "h": "aɪ-ɾə-NOH",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 19",
+  "ghi_chu": "Đọc 3 âm tiết tự nhiên kiểu dunno: aɪ nối nhanh qua flap ɾ vào ə rồi nhấn mạnh NOH; cuối câu hạ giọng trầm, hơi khàn tự nhiên."
  },
  "jon/08bbfe2b11b9.mp3": {
   "h": "jʌs-tə LI-ɾəl BIʔ",
@@ -69,6 +519,11 @@
   "nguon": "Gemini nghe mù 13/12/2026, lô 03",
   "ghi_chu": "Nhấn vào FAɪN và MAA; 'It will' không rút gọn thành It'll mà vẫn còn rõ âm w (t chặn họng ɪʔ + wəl yếu); 'be' đọc yếu ngắn bi; 'to-' trong tomorrow giảm thành tə; ngữ điệu hạ cuối câu ở -ro."
  },
+ "jon/0b2f13bb52bb.mp3": {
+  "h": "ə Kʌ-pəv KAW-fi",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 15",
+  "ghi_chu": "Nhấn Kʌ và KAW; 'A' giảm còn ə; /p/ nối sang 'of' nhưng âm /v/ trong 'of' vẫn giữ rất rõ trước /k/ (Kʌ-pəv, không rụng thành Kʌ-pə); ngữ điệu hạ cuối câu."
+ },
  "jon/0ced3f35c3b7.mp3": {
   "h": "SʌM-wə-nɪ-zəʔ ðə DOR",
   "nguon": "Gemini nghe mù 13/12/2026, lô 03",
@@ -78,6 +533,26 @@
   "h": "wi ge-ɾOW-ɾəv SKOO-ləʔ θREE",
   "nguon": "Gemini nghe mù 13/12/2026, lô 05",
   "ghi_chu": "Đọc liền mạch một hơi; nhấn ở OW, SKOO và mạnh nhất ở θREE; hai âm /t/ liên tiếp trong 'get out of' đều flap rõ (ge-ɾOW-ɾəv), 'of' giảm thành əv nhưng vẫn nghe rõ /v/ nhẹ trước 'school' (không thành 'outta'); nối /l/ của 'school' sang 'at' giảm âm với /t/ chặn họng (-ləʔ); ngữ điệu hạ ở θREE."
+ },
+ "jon/1068605a56c5.mp3": {
+  "h": "naʔ ðIS wik | NEKS wik",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 10",
+  "ghi_chu": "not chặn họng t thành naʔ; nhấn tương phản mạnh vào ðIS và NEKS, cả hai từ week đều hạ thấp không nhấn; ngắt rõ tại dấu phẩy; t cuối trong next bị nuốt hoàn toàn trước w (NEKS wik); hạ giọng cuối câu."
+ },
+ "jon/1094204cec1f.mp3": {
+  "h": "aɪ KAWLD hər | ən shi KAYM",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 10",
+  "ghi_chu": "her vẫn giữ âm h nhẹ (hər), không rụng h nối thành KAWL-dər; có ngắt nhịp rõ sau her; and giảm thành ən (mất d); nhấn ở KAWLD và KAYM, hạ giọng cuối câu."
+ },
+ "jon/1125874f488d.mp3": {
+  "h": "ɪts bɪn KOHL-DAWL WEEK",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 18",
+  "ghi_chu": "It's been đọc nhanh yếu ɪts bɪn (been giọng Mỹ đọc bɪn); /d/ cuối cold nối thẳng sang all (KOHL-DAWL); nhấn rất mạnh ở cold, all cũng khá nổi, week hạ giọng trầm sâu cuối câu với âm /k/ bật nhẹ."
+ },
+ "jon/135071ac4432.mp3": {
+  "h": "aɪm frəm vi-eʔ-NAAM",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 11",
+  "ghi_chu": "from đọc yếu nhẹ frəm; Vietnam đọc 3 âm tiết với t chặn họng ʔ trước n và nhấn chính mạnh vào NAAM (/ɑː/), hạ giọng trần thuật cuối câu."
  },
  "jon/159a4969900b.mp3": {
   "h": "wi PLAY-DAWL DAY",
@@ -99,6 +574,16 @@
   "nguon": "Gemini nghe mù 13/12/2026, lô 09",
   "ghi_chu": "Are giảm mạnh thành ər nối liền với yu (nhẹ); nhấn RE; d trong ready đọc thành flap ɾ rõ; lên giọng rõ ở cuối câu hỏi Yes/No."
  },
+ "jon/19f60ca3fcb9.mp3": {
+  "h": "aɪ wanʔ ðə RED wʌn",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 10",
+  "ghi_chu": "t trong want chặn họng/nuốt nhẹ trước ð; the đọc yếu ðə; nhấn tương phản mạnh nhất vào RED, one hạ thấp không nhấn và xuống giọng cuối câu."
+ },
+ "jon/1a6056dd7d6f.mp3": {
+  "h": "NOH | aɪ KÆNʔ | bəʔ SHEE kæn",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 14",
+  "ghi_chu": "Ngắt nhịp rõ ở hai dấu phẩy; nhấn mạnh 'NOH', 'KÆNʔ' ('t' chặn họng) và nhấn tương phản cao nhất vào 'SHEE'; 'but' đọc yếu chặn 'bəʔ'; 'can' cuối câu giữ nguyên âm mạnh đầy đủ /æ/ (kæn, không giảm 'kən') và hạ giọng cuối câu."
+ },
  "jon/1b0d96f42921.mp3": {
   "h": "bɪ-kə-zɪʔ wəz RAY-nɪŋ | wi dɪ-SAɪ-ɾɪ-tə STAY HOHM",
   "nguon": "Gemini nghe mù 13/12/2026, lô 09",
@@ -114,15 +599,45 @@
   "nguon": "Gemini nghe mù 13/12/2026, lô 04",
   "ghi_chu": "You'd yếu gọn, d gần như giữ không bật trước b; better flap thành BE-ɾər; not nhấn mạnh và chặn họng ʔ trước d (NAAʔ); nhấn hạt nhân cao ở DRAɪV rồi hạ thấp nhanh sang phần đuôi không nhấn ðen."
  },
+ "jon/1d5f5b736e74.mp3": {
+  "h": "ðey WAAN-tə STAY",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 19",
+  "ghi_chu": "Đọc rõ want to thành WAAN-tə (gộp t+t thành một âm t bật nhẹ vào ə), KHÔNG rút thành wanna; nhấn WAAN và trọng âm chính STAY, cuối câu hạ giọng."
+ },
+ "jon/1dc8227d540b.mp3": {
+  "h": "du yu NOH hər",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 14",
+  "ghi_chu": "'Do you' đọc nhanh nhẹ (du yu, 'you' giữ âm 'u'); nhấn chính 'NOH'; 'her' giữ rõ âm 'h' (hər, không rụng 'h' nối 'w'); lên giọng câu hỏi Yes/No ở cuối."
+ },
+ "jon/1e6865ec309e.mp3": {
+  "h": "shid LAɪK tə SEE-yu",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 18",
+  "ghi_chu": "She'd đọc yếu shid (/d/ khép nhẹ trước /l/); to giảm thành tə; nhấn vào like và nhấn chính ở see; you đọc yếu yu (còn tròn môi, không về yə) nối mượt sau see và hạ giọng cuối câu."
+ },
  "jon/1edc9e886c20.mp3": {
   "h": "NAA-ɾə-ɾAWL",
   "nguon": "Gemini nghe mù 13/12/2026, lô 05",
   "ghi_chu": "Nhấn vừa ở NAA và nhấn chính ở AWL; cả hai âm /t/ ở 'not' và 'at' đều biến thành flap ɾ nối liền cả cụm thành một khối mượt (NAA-ɾə-ɾAWL); 'at' giảm thành ə; ngữ điệu hạ ấm áp, thân thiện ở cuối AWL."
  },
+ "jon/1ee3fb10e34d.mp3": {
+  "h": "ðeyd GAWN",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 18",
+  "ghi_chu": "They'd đọc yếu ðeyd (/d/ khép nhẹ trước /g/); gone nhấn chính với nguyên âm sau hơi tròn môi kiểu Mỹ (GAWN, khá gần GAAN), hạ giọng trầm hơi khàn cuối câu."
+ },
+ "jon/1f610aa208a6.mp3": {
+  "h": "shi MʌS-tə-fər-GAAʔ-n",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 19",
+  "ghi_chu": "Must've giữ âm t mềm (MʌS-tə), âm v đồng hóa/gộp vào f của forgotten; forgotten chặn họng ʔ trước n âm tiết (GAAʔ-n); nhấn MʌS và trọng âm chính GAA, cuối câu hạ giọng hơi khàn nhẹ."
+ },
  "jon/207b4f6f8c8a.mp3": {
   "h": "HOW LAWŋ-əv-yu LIVD hɪr",
   "nguon": "Gemini nghe mù 13/12/2026, lô 09",
   "ghi_chu": "Nhấn HOW, LAWŋ (đỉnh cao độ) và LIVD; have giảm mạnh, gần như rụng h và nối từ ŋ sang (LAWŋ-əv-yu); d trong lived vẫn nghe nhẹ trước h; here giữ h nhưng hạ thấp và không nhấn (hɪr) theo ngữ điệu hạ giọng câu hỏi Wh."
+ },
+ "jon/20e9d40114a4.mp3": {
+  "h": "shi DʌZ laɪ-kaw-fi",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 10",
+  "ghi_chu": "Nhấn tương phản rất mạnh vào DʌZ; cụm like coffee hạ thấp không nhấn (gộp k+k mượt thành laɪ-kaw-fi), xuống giọng thấp ở cuối câu."
  },
  "jon/21256a21d7f3.mp3": {
   "h": "aɪ NEE-tə BAɪ səm MILK",
@@ -134,10 +649,20 @@
   "nguon": "Gemini nghe mù 13/12/2026, lô 07",
   "ghi_chu": "have giữ rõ h và æ yếu (hæv), v chuyển mượt sang f của five; relatives có flap t rõ thành ɾ (RE-lə-ɾɪvz) và đuôi vz rõ; nhấn ở FAɪV và RE-, hạ giọng cuối câu."
  },
+ "jon/22d4955496b1.mp3": {
+  "h": "aɪ həd NE-vər SEE-nɪʔ",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 13",
+  "ghi_chu": "Nhấn NE-vər và SEE-; I yếu aɪ, had giảm yếu həd nhưng vẫn giữ rõ âm h (không rút thành I'd), d cuối had chặn nhẹ trước n; n cuối seen nối sang it thành SEE-nɪʔ (t cuối chặn nhẹ, chỉ hơi thả rất khẽ), hạ giọng cuối câu."
+ },
  "jon/256c80dccd70.mp3": {
   "h": "WEL | aɪ θIŋK so",
   "nguon": "Gemini nghe mù 13/12/2026, lô 09",
   "ghi_chu": "WEL kéo dài kiểu ngập ngừng, sau đó ngắt hơi rõ kèm tiếng thở nhẹ. Vế sau aɪ nhẹ, nhấn chính θIŋK, so đọc hạ nhẹ và hơi dè dặt ở cuối."
+ },
+ "jon/25f9cee2eb12.mp3": {
+  "h": "KLEE-nʌp yər ROOM",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 20",
+  "ghi_chu": "n cuối Clean nối sang up (KLEE-nʌp), nʌp nhẹ hơn KLEE và p khép nhẹ trước y; your giảm yếu yər; ROOM nhấn chính nguyên âm OO dài, ngữ điệu hạ cuối câu."
  },
  "jon/26b929add50b.mp3": {
   "h": "dɪ-ju SEE-yɪt",
@@ -159,10 +684,20 @@
   "nguon": "Gemini nghe mù 13/12/2026, lô 01",
   "ghi_chu": "t cuối wait bị chặn họng (ʔ) trước f; for đọc yếu fər; nhấn wait và me."
  },
+ "jon/2e2a1f975483.mp3": {
+  "h": "ðə KLOHZ go-wɪn-tə ðə WAA-shɪŋ mə-SHEEN",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 20",
+  "ghi_chu": "Đọc liền 1 hơi không ngắt; clothes nuốt hoàn toàn ð thành KLOHZ; go đọc lướt yếu (o) nối âm lướt w sang into (go-wɪn-tə), giữ t rõ và giảm to thành tə; WAA mở kiểu Mỹ, giữ ŋ ở shɪŋ; nhấn ở KLOHZ, WAA và SHEEN, hạ giọng cuối câu."
+ },
  "jon/2ece3c1f177d.mp3": {
   "h": "wi shəl SEE wəʔ HÆ-pənz",
   "nguon": "Gemini nghe mù 13/12/2026, lô 03",
   "ghi_chu": "Nhấn vào SEE và HÆ; 'we' đọc yếu wi; 'shall' giảm rõ thành shəl; 'what' yếu và chặn t trước h (wəʔ); âm h ở 'happens' giữ rõ; ngữ điệu hạ thấp và nhỏ dần cuối câu."
+ },
+ "jon/31730cfffcf3.mp3": {
+  "h": "ɪts gʌ-nə RAYN",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 19",
+  "ghi_chu": "It's gọn ɪts; gonna đọc yếu gʌ-nə; trọng âm chính mạnh ở RAYN, cuối câu hạ giọng trầm hơi khàn nhẹ."
  },
  "jon/32a78e91614e.mp3": {
   "h": "ɪts KOHLD tə-DAY | I-zə-nɪt",
@@ -184,6 +719,11 @@
   "nguon": "Gemini nghe mù 13/12/2026, lô 01",
   "ghi_chu": "been là động từ chính được nhấn rõ (BIN) và nối n sang all; have vẫn còn hơi h nhẹ (həv); you đọc yu ngắn; cuối câu hạ giọng nhẹ."
  },
+ "jon/3369173b8f4d.mp3": {
+  "h": "HOO dɪ-ju GOH wɪθ",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 14",
+  "ghi_chu": "Nhấn 'HOO' và trọng âm chính 'GOH'; 'did you' đồng hóa 'd + y → j' thành 'dɪ-ju' ('you' vẫn giữ âm 'u'); 'with' cuối câu đọc vô thanh 'θ' (wɪθ), hạ giọng thấp hơn 'GOH'."
+ },
  "jon/33cb6b5409bd.mp3": {
   "h": "aɪ WAAN-tə go HOHM",
   "nguon": "Gemini nghe mù 13/12/2026, lô 01",
@@ -198,6 +738,11 @@
   "h": "aɪ FOWN-dɪ-ɾan ði-yI-nər-net",
   "nguon": "Gemini nghe mù 13/12/2026, lô 06",
   "ghi_chu": "found it on nối liền với /d/ nối và flap ɾ (FOWN-dɪ-ɾan); the trước nguyên âm đọc ði nối y nhẹ sang internet; /t/ sau /n/ trong internet rụng hẳn (I-nər-net); /t/ cuối bật rất nhẹ; ngữ điệu hạ cuối câu."
+ },
+ "jon/38a0483b1360.mp3": {
+  "h": "WER də-shi KʌM frʌm",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 14",
+  "ghi_chu": "Nhấn 'WER' và trọng âm chính 'KʌM'; 'does she' đọc yếu và âm 'z' đồng hóa hòa vào 'sh' (də-shi); 'from' cuối câu giữ nguyên âm đầy đủ /ʌ/ (frʌm, không giảm 'frəm') nhưng hạ giọng thấp hơn 'KʌM'."
  },
  "jon/3b16b6a93c83.mp3": {
   "h": "wi KLAɪM ðə MOWN-ʔn",
@@ -234,15 +779,45 @@
   "nguon": "Gemini nghe mù 13/12/2026, lô 08",
   "ghi_chu": "Nhấn like, write, po- (poems); to giảm thành tə; t cuối write chặn hơi ʔ trước p của poems; poems đọc hai âm tiết nối w (PO-wəmz); ngữ điệu hạ cuối câu ở poems."
  },
+ "jon/4114807738ea.mp3": {
+  "h": "hə-ZE-ni-wən SEEN maɪ KEEZ",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 20",
+  "ghi_chu": "Has giữ h đầu câu, giảm yếu həz và nối z sang anyone (hə-ZE-ni-wən); nhấn ở ZE, SEEN và nhấn chính ở KEEZ; my đọc yếu maɪ; ngữ điệu lên giọng rõ cuối câu hỏi Yes/No."
+ },
+ "jon/4605bfdf9990.mp3": {
+  "h": "WER-də-yu WERK",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 13",
+  "ghi_chu": "Nhấn WER và WERK; do đọc yếu thành də (không đồng hóa thành j), you đọc nhanh yu; âm k cuối bật nhẹ, ngữ điệu hạ cuối câu hỏi wh-."
+ },
+ "jon/49422235ca48.mp3": {
+  "h": "NAɪS tə MEE-chu",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 14",
+  "ghi_chu": "Nhấn 'NAɪS' và trọng âm chính 'MEE'; 'to' giảm 'tə'; đồng hóa rõ 't + y → ch' ở 'meet you' thành 'MEE-chu' ('you' vẫn giữ âm 'u' yếu, không thành 'chə'); hạ giọng cuối câu."
+ },
+ "jon/49e556284d84.mp3": {
+  "h": "WAA-shər HÆNZ",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 14",
+  "ghi_chu": "Nhấn 'WAA-' và trọng âm chính 'HÆNZ'; 'Wash your' nối mượt và hòa 'y' sau 'sh' thành 'WAA-shər' ('your' giảm 'ər'); 'hands' nuốt hoàn toàn 'd' giữa 'n–z' thành 'HÆNZ'; hạ giọng cuối câu."
+ },
  "jon/4a0377cfcf18.mp3": {
   "h": "RAYZ yər LEF HÆND",
   "nguon": "Gemini nghe mù 13/12/2026, lô 06",
   "ghi_chu": "your đọc yếu thành yər (không đồng hóa rõ thành zh với Raise); /t/ cuối left nuốt hoàn toàn trước /h/ rõ của hand (LEF HÆND); /d/ cuối hand nghe rõ; ngữ điệu hạ cuối câu."
  },
+ "jon/4f742306eac8.mp3": {
+  "h": "yu SHʊ-ɾə-VÆSK mi",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 19",
+  "ghi_chu": "You đọc yếu yu; d trong should've thành flap ɾ, giữ âm v nối thẳng sang asked (VÆSK); asked me giữ âm k nhẹ nhưng nuốt hẳn t trước m; nhấn SHʊ và trọng âm chính VÆSK, cuối câu hạ giọng ở mi."
+ },
  "jon/4fd10e628ed6.mp3": {
   "h": "kən-yu PÆS mi ðə SAWLT",
   "nguon": "Gemini nghe mù 13/12/2026, lô 09",
   "ghi_chu": "Can you đọc nhanh yếu kən-yu, me và the nhẹ (mi ðə); nhấn PÆS và SAWLT; t cuối salt bật nhẹ rõ kèm lên giọng ở cuối câu hỏi Yes/No."
+ },
+ "jon/51a8a570ad97.mp3": {
+  "h": "ɪts MAɪ fon | naʔ YORZ",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 10",
+  "ghi_chu": "Nhấn tương phản rất rõ vào MAɪ, phone bị hạ thấp không nhấn (fon); ngắt rõ tại dấu phẩy; not chặn họng t (naʔ) không đồng hóa sang ch; YORZ nhấn tương phản thứ hai và hạ giọng dứt khoát cuối câu."
  },
  "jon/526e426af41f.mp3": {
   "h": "aɪ LʌV fə-TAA-grə-fi | TAY-kə FOH-ɾə-græf",
@@ -269,6 +844,11 @@
   "nguon": "Gemini nghe mù 13/12/2026, lô 06",
   "ghi_chu": "button đọc /t/ chặn họng glottal ʔ rồi ra âm mũi n (Bʌ-ʔn), không bật /t/; the đọc yếu ðə; nhấn PRES và Bʌ; ngữ điệu hạ cuối câu."
  },
+ "jon/55e836e0ba3a.mp3": {
+  "h": "aɪ WIL | aɪ PRAA-məs",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 13",
+  "ghi_chu": "Nhấn mạnh WIL ở vế đầu rồi ngắt nhịp ngắn; vế sau nhấn PRAA- của promise, hai từ I đều đọc yếu aɪ; hạ giọng mềm ở cuối câu."
+ },
  "jon/56fb9050aaf3.mp3": {
   "h": "wʊ-ju LAɪK sʌm",
   "nguon": "Gemini nghe mù 13/12/2026, lô 02",
@@ -279,15 +859,50 @@
   "nguon": "Gemini nghe mù 13/12/2026, lô 05",
   "ghi_chu": "Nhấn chính duy nhất ở WAA; 'can' giảm mạnh thành kən và nối /n/ sang 'I' (kə-naɪ); 'have' yếu nhưng vẫn giữ /h/ nhẹ và nguyên âm æ; 'some' giảm thành səm; /t/ trong 'water' đọc flap ɾ rõ (WAA-ɾər); ngữ điệu câu hỏi Yes/No đi lên rõ ở cuối -ɾər."
  },
+ "jon/57b1c1605428.mp3": {
+  "h": "shi hæ-zawl-RE-ɾi LEFT",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 15",
+  "ghi_chu": "Nhấn RE và LEFT; 'She' đọc yếu (shi); 'has' vẫn giữ rõ /h/ (không rụng), nối /z/ sang 'already' (hæ-zawl-RE-ɾi); /d/ trong 'already' đọc flap ɾ; /t/ cuối 'left' bật nhẹ nhưng nghe rõ; ngữ điệu hạ cuối câu."
+ },
  "jon/57dcb6380a39.mp3": {
   "h": "KÆTS EEʔ MAɪS",
   "nguon": "Gemini nghe mù 13/12/2026, lô 01",
   "ghi_chu": "Cả 3 từ đều được nhấn rõ nhịp; giữa Cats và eat tách nhịp khá gọn; âm t cuối eat bị chặn (ʔ) trước m."
  },
+ "jon/58b2b8ab2470.mp3": {
+  "h": "KAWL hər tə-NAɪʔ",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 15",
+  "ghi_chu": "Nhấn KAWL và NAɪʔ; 'her' đọc yếu nhưng vẫn nghe thoáng /h/ nhẹ sau âm /l/ tối chứ không nối hẳn thành KAW-lər; 'to-' giảm còn tə; /t/ cuối 'tonight' chặn họng/không bật (ʔ); ngữ điệu hạ cuối câu."
+ },
  "jon/5b86a582233a.mp3": {
   "h": "SHEE-yɪz maɪ SIS-tər",
   "nguon": "Gemini nghe mù 13/12/2026, lô 05",
   "ghi_chu": "Nhấn vừa ở SHEE và nhấn chính ở SIS; nối nguyên âm–nguyên âm 'she is' bằng âm lướt /y/ mượt mà (SHEE-yɪz); 'my' yếu maɪ; /t/ sau /s/ trong 'sister' giữ rõ không flap; ngữ điệu hạ ở SIS-tər."
+ },
+ "jon/5b8c8ae7599a.mp3": {
+  "h": "shɪl bi FAɪN",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 17",
+  "ghi_chu": "She'll và be đọc nhẹ nhanh (shɪl bi); nhấn chính FAɪN kéo dài ấm áp, hạ giọng mềm ở cuối câu."
+ },
+ "jon/5b9de77d4ed2.mp3": {
+  "h": "aɪ DOHNʔ wa-nə GOH",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 19",
+  "ghi_chu": "Don't nhấn rõ, t chặn họng ʔ trước w (DOHNʔ); wanna đọc yếu wa-nə; trọng âm chính GOH, cuối câu hạ giọng trầm hơi khàn nhẹ."
+ },
+ "jon/5d30313e475f.mp3": {
+  "h": "aɪl bi ðer SOON",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 13",
+  "ghi_chu": "Nhấn mạnh nhất vào SOON; I'll đọc rút gọn nhẹ aɪl (giữ nguyên âm đôi aɪ + l tối), be yếu bi, there giữ nguyên âm /ɛr/ nhẹ ðer thấp hơn SOON; hạ giọng cuối câu."
+ },
+ "jon/60f8f30cda94.mp3": {
+  "h": "aɪ LAɪK ðÆʔ wʌn",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 11",
+  "ghi_chu": "Nhấn mạnh tương phản/chỉ định vào ðÆʔ (nguyên âm mạnh /æ/, cao độ nổi bật nhất câu) và nhấn phụ ở LAɪK; t cuối that chặn họng ʔ trước w; one hạ thấp nhẹ giọng ở cuối câu."
+ },
+ "jon/610f1b46ceb9.mp3": {
+  "h": "kʊ-ju OH-pən ðə WIN-do",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 12",
+  "ghi_chu": "Nhấn OH- và WIN-; could you đồng hóa d+y thành j rất rõ (kʊ-ju) và chuyển mượt sang OH-pən; the đọc yếu ðə; câu hỏi Yes/No lên giọng rõ ở âm tiết cuối -do."
  },
  "jon/615f18afab19.mp3": {
   "h": "TAY-kə-nəm-BRE-lə | ɪn KAY-sɪʔ RAYNZ",
@@ -314,6 +929,11 @@
   "nguon": "Gemini nghe mù 13/12/2026, lô 08",
   "ghi_chu": "Let me không rút thành lemme, t trong let chặn hơi ʔ trước m (LEʔ mi); phân biệt rõ trọng âm động từ present nhấn âm 2 (prɪ-ZENʔ, t cuối chặn hơi trước the) và danh từ present nhấn âm 1 (PRE-zənt, t cuối bật nhẹ); ngữ điệu hạ cuối câu."
  },
+ "jon/66525a2c4e9f.mp3": {
+  "h": "Wʌ-ɾɪ-zɪʔ MAY-ɾʌv",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 11",
+  "ghi_chu": "What is it nối liền có flap ɾ và chặn t cuối ʔ (Wʌ-ɾɪ-zɪʔ); nhấn chính ở MAY; d của made nối mượt dạng flap ɾ sang of dạng mạnh nguyên âm /ʌ/ và v rõ (MAY-ɾʌv), hạ giọng cuối câu WH."
+ },
  "jon/67552aeebd69.mp3": {
   "h": "ən ðEN | wi WENʔ HOHM",
   "nguon": "Gemini nghe mù 13/12/2026, lô 06",
@@ -329,6 +949,11 @@
   "nguon": "Gemini nghe mù 13/12/2026, lô 02",
   "ghi_chu": "Nhấn mở đầu ở Wʌ và nhấn chính ở θIŋK; t của what gộp với d của do thành một âm flap ɾ kèm schwa (Wʌ-ɾə-yu), you vẫn giữ âm yu (không thành yə); k cuối think bật nhẹ; ngữ điệu hạ cuối câu hỏi Wh."
  },
+ "jon/698c6a713660.mp3": {
+  "h": "aɪ SHʊ-dn-əv SED ðæʔ",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 19",
+  "ghi_chu": "Shouldn't have nuốt hoàn toàn t và rụng h, n âm tiết nối thẳng vào əv (SHʊ-dn-əv); said mang trọng âm chính với d rất nhẹ/không bật trước ð; that hạ tông, không nhấn mạnh, t cuối chặn họng ʔ (ðæʔ); giọng trầm xuống mang sắc thái hối tiếc."
+ },
  "jon/6aa9aa6ccf4b.mp3": {
   "h": "tə-DAY | wi hæd Kʊ-kiz wɪ-ðar LʌNCH",
   "nguon": "Gemini nghe mù 13/12/2026, lô 02",
@@ -338,6 +963,21 @@
   "h": "maɪ Mʌ-ðər PÆK-sə LʌNCH fə-RAW-lə-vəs",
   "nguon": "Gemini nghe mù 13/12/2026, lô 03",
   "ghi_chu": "Nhấn vào Mʌ, PÆK, LʌNCH và RAW; 'My' yếu nhưng giữ nguyên âm đôi maɪ; 'packs a' nối liền PÆK-sə; cụm 'for all of us' nối liên hoàn mượt fə-RAW-lə-vəs ('for' yếu fər nối r sang 'all', l nối sang 'of', v trong 'of' giữ rõ nối sang 'us' giảm yếu əs); ngữ điệu hạ dần cuối câu từ RAW xuống -lə-vəs."
+ },
+ "jon/6b4650bba2a4.mp3": {
+  "h": "kʌ-MIN",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 20",
+  "ghi_chu": "m cuối come nối sang in (kʌ-MIN); cụm động từ nhấn chính rõ ở MIN (cao và dài hơn), kʌ ngắn hơn dẫn vào; ngữ điệu hạ ấm cuối câu."
+ },
+ "jon/6c386b4fb8f2.mp3": {
+  "h": "YES | yu SHʊD",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 12",
+  "ghi_chu": "Ngắt nhịp rõ sau YES; you đọc ngắn yếu yu; should đứng cuối câu đọc dạng mạnh nhấn rõ SHʊD (nguyên âm /ʊ/ đầy đủ, d cuối nghe nhẹ); ngữ điệu khẳng định hạ giọng dứt khoát."
+ },
+ "jon/6dd25332fe3c.mp3": {
+  "h": "Sʌ-məv maɪ FRENZ",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 15",
+  "ghi_chu": "Nhấn Sʌ và FRENZ; /m/ cuối 'some' nối sang 'of' và âm /v/ vẫn giữ rõ trước 'my' (Sʌ-məv maɪ); /d/ trong cụm -ndz của 'friends' nuốt tự nhiên thành FRENZ; ngữ điệu hạ cuối câu."
  },
  "jon/70aa3e391876.mp3": {
   "h": "aɪ kən DOO-wɪt",
@@ -364,6 +1004,11 @@
   "nguon": "Gemini nghe mù 13/12/2026, lô 08",
   "ghi_chu": "t của it chặn hơi ʔ trước k; nhấn costs, eigh- (eighty), dol- (dollars); cụm cuối sts trong costs vẫn nghe rõ t nhẹ và tách gọn trước eighty không nối sang; t trong eighty flap rõ thành ɾ (AY-ɾi); ngữ điệu hạ cuối câu ở dollars."
  },
+ "jon/7570dd373843.mp3": {
+  "h": "yu HÆF-tə TRAɪ-yɪʔ",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 20",
+  "ghi_chu": "Nhấn mạnh tương phản vào HÆF (v vô thanh hóa thành f, to giảm thành tə); you đọc rõ yếu yu; try nối nguyên âm-nguyên âm bằng bán âm y sang it; t cuối chặn hơi ʔ không bật; ngữ điệu hạ cuối câu."
+ },
  "jon/76edab56f22b.mp3": {
   "h": "aɪv bɪn ðER",
   "nguon": "Gemini nghe mù 13/12/2026, lô 02",
@@ -373,6 +1018,21 @@
   "h": "ðə BʊK | wɪ-chaɪ BAAʔ YES-tər-dey | ɪ-zan ðə TAY-bəl",
   "nguon": "Gemini nghe mù 13/12/2026, lô 09",
   "ghi_chu": "Ngắt hơi rõ thành 3 cụm theo hai dấu phẩy; mệnh đề chêm wɪ-chaɪ BAAʔ YES-tər-dey đọc cao độ trầm hơn chút rồi hơi nhích nhẹ cuối -dey. which I nối ch sang I (wɪ-chaɪ), t trong bought chặn họng ʔ trước y; is on nối ɪ-zan yếu; nhấn chính TAY-bəl, hạ giọng cuối."
+ },
+ "jon/7976d8a88b9e.mp3": {
+  "h": "hid LEFT bɪ-FOR-aɪ-yə-RAɪVD",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 18",
+  "ghi_chu": "He'd giữ /h/ nhẹ đầu câu (hid); left nhấn mạnh và bật nhẹ âm /t/ khá rõ (LEFT); /r/ cuối before nối mượt sang I rồi trượt /y/ sang arrived (bɪ-FOR-aɪ-yə-RAɪVD); âm cuối -vd của arrived nghe rõ nhẹ, hạ giọng cuối câu."
+ },
+ "jon/7ba40275a378.mp3": {
+  "h": "maɪ MAAM wəl KAWL yu",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 13",
+  "ghi_chu": "Nhấn MAAM và KAWL; my yếu maɪ, will giảm yếu thành wəl (vẫn nghe rõ nhẹ âm w, không rụng thành əl), you yếu yu; hạ giọng cuối câu."
+ },
+ "jon/7c03ef05f52d.mp3": {
+  "h": "AWL ðə BEST",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 16",
+  "ghi_chu": "Nhấn AWL và BEST; 'the' giữ rõ âm ð nhẹ sau l (không bị rụng); t cuối BEST bật nhẹ rõ ràng; cuối câu hạ giọng ấm áp."
  },
  "jon/7c4079cf8ffb.mp3": {
   "h": "aɪl KAWL yu LAY-ɾər",
@@ -384,10 +1044,25 @@
   "nguon": "Gemini nghe mù 13/12/2026, lô 08",
   "ghi_chu": "Nhấn walk, two, blocks; k cuối walk nối sang about (WAW-kə-bowʔ); about đọc yếu và t cuối chặn hơi/gộp vào t của two; ngữ điệu hạ cuối câu ở blocks."
  },
+ "jon/7f793ea0f40e.mp3": {
+  "h": "aɪv LAWS maɪ FOHN",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 17",
+  "ghi_chu": "I've và my đọc nhẹ (aɪv, maɪ); nhấn LAWS (t nuốt hẳn trước m) và nhấn hạt nhân FOHN; hạ giọng trầm cuối câu."
+ },
+ "jon/7ff8b6c3f71a.mp3": {
+  "h": "HOW-ɾə-yu NOH",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 13",
+  "ghi_chu": "Nhấn HOW và NOH; d của do sau nguyên âm đôi lướt thành flap ɾ (ɾə), you đọc yếu yu; cuối câu hạ giọng kèm chút khàn nhẹ ở NOH."
+ },
  "jon/80c689a5fa9a.mp3": {
   "h": "DOHN-chu LAɪ-kɪt",
   "nguon": "Gemini nghe mù 13/12/2026, lô 07",
   "ghi_chu": "don't you đồng hóa t+y rất rõ thành ch (DOHN-chu); like it nối CV thành LAɪ-kɪt với âm t cuối bật rất nhẹ; câu hỏi Yes/No lên giọng rõ ở cuối."
+ },
+ "jon/81032d4cd42e.mp3": {
+  "h": "kən-yu GIV-mi-yə RAɪD",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 20",
+  "ghi_chu": "Can giảm yếu kən nối mượt sang yu; GIV nhấn rõ và vẫn nghe nhẹ âm v trước m (không nuốt thành gimme); me a nối bằng âm lướt y (mi-yə); RAɪD nhấn chính lên giọng câu hỏi Yes/No, bật nhẹ d cuối."
  },
  "jon/8220618af1c3.mp3": {
   "h": "æz-yu NOH | ɪts LAYT",
@@ -424,10 +1099,30 @@
   "nguon": "Gemini nghe mù 13/12/2026, lô 08",
   "ghi_chu": "She is đọc tách không rút gọn và nối bằng âm trượt y (shi-yɪz); nhấn ge- (getting), hair, done; tt trong getting flap rõ thành ɾ; her vẫn giữ âm h nhẹ (hər) không rụng hẳn; ngữ điệu hạ cuối câu ở done."
  },
+ "jon/8974c27a47af.mp3": {
+  "h": "aɪ Wʌ-zən RE-ɾi",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 18",
+  "ghi_chu": "I đọc yếu aɪ; wasn't nhấn Wʌ và nuốt hoàn toàn /t/ cuối trước /r/ của ready (Wʌ-zən); /d/ trong ready đọc thành flap /ɾ/ nhanh (RE-ɾi); nhấn ở Wʌ và RE, hạ giọng trầm xuống ɾi."
+ },
+ "jon/8ab5d95aa3ec.mp3": {
+  "h": "aɪ DOHNʔ WAAN-tu",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 11",
+  "ghi_chu": "Nhấn DOHNʔ (t chặn họng ʔ trước w) và nhấn chính WAAN; want to gộp hai âm t giữ rõ t và nguyên âm mạnh /uː/ cuối câu (WAAN-tu, không rút thành wanna), hạ giọng nhẹ có chút hơi thở cuối câu."
+ },
  "jon/8c84da04e9a9.mp3": {
   "h": "shi PʊT-SAAN hər VAYL",
   "nguon": "Gemini nghe mù 13/12/2026, lô 07",
   "ghi_chu": "puts on nối CV rõ s sang AAN có nhấn kiểu cụm động từ (PʊT-SAAN); her vẫn nghe rõ hơi h nhẹ (hər), không rụng h; veil rõ âm v và dark l, hạ giọng cuối câu."
+ },
+ "jon/8d61b9d69906.mp3": {
+  "h": "aɪ-dawl-RE-ɾi EE-ʔn",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 18",
+  "ghi_chu": "/d/ của I'd nối mượt sang already (aɪ-dawl-RE-ɾi); /d/ trong already biến thành flap /ɾ/; eaten đọc chuẩn Mỹ với âm chặn họng /ʔ/ + âm mũi /n/ (EE-ʔn, không bật /t/); nhấn ở -ready và eaten, hạ giọng trầm cuối câu."
+ },
+ "jon/8dc082c0a410.mp3": {
+  "h": "yu KÆNʔ leʔ ðə DI-shɪz PAɪ-LʌP",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 16",
+  "ghi_chu": "Nhấn mạnh KÆNʔ, DI và cụm PAɪ-LʌP; 'you' đọc nhanh yu; 'can't' có nguyên âm Æ đầy và chặn họng ʔ trước 'let'; 'let' lướt nhanh với t chặn ʔ (leʔ) trước ðə; l của 'pile' nối sang 'up' thành PAɪ-LʌP, cuối câu hạ giọng chắc và bật nhẹ âm p."
  },
  "jon/8dc854e79271.mp3": {
   "h": "yu MʌST TRAɪ-yɪt",
@@ -439,10 +1134,30 @@
   "nguon": "Gemini nghe mù 13/12/2026, lô 07",
   "ghi_chu": "how's your giữ rõ màu z nối sang yər yếu (HOWZ-yər), không đồng hóa mạnh thành zh; nhấn ở HOWZ và MAAM, câu hỏi Wh- hạ giọng cuối câu."
  },
+ "jon/9010f9e73096.mp3": {
+  "h": "ɪts SMAWL | bəʔ NAɪS",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 10",
+  "ghi_chu": "Có ngắt nhịp ngắn sau SMAWL (dù câu viết không có dấu phẩy) với ngữ điệu hơi mở ở SMAWL; but giảm yếu thành bəʔ (chặn họng t trước n); nhấn chính SMAWL và NAɪS, hạ giọng cuối câu."
+ },
+ "jon/90ab975b36f9.mp3": {
+  "h": "wə-RAWL-mos ðER",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 17",
+  "ghi_chu": "We're rút gọn wər nối r liền sang almost thành wə-RAWL-mos; t trong almost nuốt hẳn trước ð; nhấn AWL và mạnh nhất ở ðER, hạ giọng kèm hơi thở nhẹ nhõm cuối câu."
+ },
  "jon/926b786e23b6.mp3": {
   "h": "kʊ-ju HELP mi",
   "nguon": "Gemini nghe mù 13/12/2026, lô 02",
   "ghi_chu": "Nhấn chính ở HELP; could you đồng hóa d+y thành j (kʊ-ju, you vẫn giữ âm u chứ không thành jə); p trong help khép môi chuyển thẳng sang m của me; ngữ điệu lên rõ ở mi cuối câu hỏi Yes/No."
+ },
+ "jon/95d47b2f0bab.mp3": {
+  "h": "LAY-ɾi-zən JEN-ʔəl-mən",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 15",
+  "ghi_chu": "Nhấn LAY và JEN; /d/ trong 'ladies' đọc flap ɾ; /z/ nối sang 'and' giảm mạnh thành ən và nuốt hẳn /d/ trước /j/ (LAY-ɾi-zən); /t/ trong 'gentlemen' chặn họng ʔ sau /n/ (JEN-ʔəl-mən); ngữ điệu hạ cuối câu."
+ },
+ "jon/9661bbbf34ae.mp3": {
+  "h": "ði-yEN-dəv ðə MOO-vi",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 15",
+  "ghi_chu": "Nhấn EN và MOO; 'The' trước nguyên âm đọc ði nối âm chuyển /y/ sang EN (ði-yEN); /d/ nối sang 'of' và âm /v/ vẫn giữ rõ trước ðə (EN-dəv); 'the' thứ hai đọc yếu ðə; ngữ điệu hạ cuối câu."
  },
  "jon/98d7b735ced6.mp3": {
   "h": "shi-yɪz TWE-ni yɪr-ZOHLD",
@@ -453,6 +1168,11 @@
   "h": "aɪd GO-wɪ-faɪ KʊD",
   "nguon": "Gemini nghe mù 13/12/2026, lô 04",
   "ghi_chu": "I'd yếu, d không bật trước g; nhấn GO và KʊD; nối mượt go if I thành GO-wɪ-faɪ (thêm glide w và nối f sang I); d cuối could bật nhẹ, ngữ điệu hạ hơi tiếc nuối."
+ },
+ "jon/9a088e642975.mp3": {
+  "h": "wɪ-ROW-ɾəv TAɪM",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 15",
+  "ghi_chu": "Nhấn ROW và TAɪM; 'We're' lướt yếu nối /r/ sang 'out' (wɪ-ROW); /t/ trong 'out of' flap thành ɾ nhưng âm /v/ trong 'of' vẫn nghe rõ trước /t/ (ROW-ɾəv, không rụng thành 'outta'); ngữ điệu hạ trầm ở TAɪM kèm một tiếng thở dài nhẹ ở cuối file."
  },
  "jon/9bb6b13574c7.mp3": {
   "h": "aɪ WAAN-tə rɪ-KOR-də NOO RE-kərd",
@@ -509,10 +1229,20 @@
   "nguon": "Gemini nghe mù 13/12/2026, lô 07",
   "ghi_chu": "would you đọc yếu và đồng hóa d+y rõ thành j (wʊ-ju); like a nối CV mượt (LAɪ-kə); nhấn ở LAɪ và nhấn chính lên giọng hỏi ở RAɪD (d cuối rõ)."
  },
+ "jon/aa278385f52f.mp3": {
+  "h": "dɪ-ju SEE hɪz NOO KAR",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 15",
+  "ghi_chu": "Nhấn SEE, NOO và nổi nhất ở KAR; 'Did you' đồng hóa /d+y/ thành j (dɪ-ju, đọc nhanh); 'his' đọc yếu nhưng vẫn thoáng có /h/ rất nhẹ sau SEE; ngữ điệu câu hỏi Yes/No lên giọng rõ ở KAR."
+ },
  "jon/aab0eadbb4f0.mp3": {
   "h": "LEʔ-mi SEE",
   "nguon": "Gemini nghe mù 13/12/2026, lô 05",
   "ghi_chu": "Nhấn ở LEʔ và kéo dài mạnh ở SEE; /t/ cuối 'let' chặn họng ʔ rõ trước /m/ (không đọc trơn kiểu 'lemme'); 'me' đọc yếu mi; ngữ điệu cuối câu hạ nhẹ kéo dài, hơi trầm ngâm."
+ },
+ "jon/abc22623a418.mp3": {
+  "h": "WʌTS yər NAYM",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 14",
+  "ghi_chu": "Nhấn vừa 'WʌTS' và trọng âm chính 'NAYM'; 'ts' không đồng hóa thành 'sh' với 'your'; 'your' giảm yếu thành 'yər'; hạ giọng câu hỏi Wh- ở cuối."
  },
  "jon/ac0f68e1d48c.mp3": {
   "h": "I-zən shi Kʌ-mɪŋ",
@@ -524,15 +1254,75 @@
   "nguon": "Gemini nghe mù 13/12/2026, lô 06",
   "ghi_chu": "/t/ cuối Not chặn họng ʔ rõ trước now (NAAʔ NOW); nhấn chính mạnh vào NOW rồi ngắt nhịp thật (|); please đọc thấp, nhẹ và nhỏ dần sau dấu phẩy."
  },
+ "jon/ad802f846f56.mp3": {
+  "h": "ÆSK ðəm tə WAYT",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 14",
+  "ghi_chu": "Nhấn 'ÆSK' và 'WAYT'; giữ rõ 'k' và 'ð' ở 'Ask them' ('ðəm' giảm nguyên âm nhưng không rụng 'ð'); 'to' giảm 'tə'; 't' cuối 'wait' bật rất nhẹ; hạ giọng cuối câu."
+ },
+ "jon/ada1650a48b1.mp3": {
+  "h": "θÆŋK ðəm fər mi",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 16",
+  "ghi_chu": "Nhấn chính mạnh ở θÆŋK; k cuối 'Thank' nghe rõ trước ð; 'them' giữ rõ ð thành ðəm (không rụng ð); 'for' giảm yếu fər; 'me' hạ giọng thấp và nhẹ ở cuối câu (mi, không nhấn tương phản)."
+ },
  "jon/b065b7ba9e9b.mp3": {
   "h": "ðə NOO ɪm-ploy-YEE ɪ-zə-nen-jə-NIR",
   "nguon": "Gemini nghe mù 13/12/2026, lô 08",
   "ghi_chu": "Nhấn new, âm cuối -ee trong employee (ɪm-ploy-YEE) và âm cuối -neer trong engineer (en-jə-NIR); chuỗi is-an-engineer nối liền mượt (ɪ-zə-nen-jə-NIR); có độ tách nhẹ tự nhiên sau employee trước is; ngữ điệu hạ cuối câu ở engineer."
  },
+ "jon/b1985ae16fb4.mp3": {
+  "h": "WER dɪ-ɾi GOH",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 15",
+  "ghi_chu": "Nhấn WER và GOH; /h/ trong 'he' rụng hẳn, /d/ cuối 'did' biến thành âm flap ɾ nối liền sang i (dɪ-ɾi); ngữ điệu câu hỏi Wh hạ giọng ở GOH."
+ },
+ "jon/b1d222c00000.mp3": {
+  "h": "aɪ SAW hɪm YES-tər-dey",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 14",
+  "ghi_chu": "Nhấn 'SAW' và 'YES'; 'him' vẫn giữ âm 'h' nhẹ rõ (hɪm, không rụng 'h'); 'yesterday' giữ âm cuối yếu '-dey' và hạ giọng cuối câu."
+ },
+ "jon/b1f81b2d7bc5.mp3": {
+  "h": "hi MʌS-təv bɪn TAɪ-ərd",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 19",
+  "ghi_chu": "He giữ âm h đầu câu; must've giữ t mềm và còn v nhẹ trước b; been đọc yếu bɪn; tired 2 âm tiết TAɪ-ərd có d cuối nhẹ; nhấn MʌS và trọng âm chính TAɪ, cuối câu hạ giọng hơi khàn."
+ },
+ "jon/b2fe0a915b04.mp3": {
+  "h": "də-yu wan-TOHST | ər SIR-i-əl",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 20",
+  "ghi_chu": "Do you rút nhanh də-yu; want yếu (nguyên âm a) gộp t cuối vào t của TOHST; TOHST nhấn lên giọng (lựa chọn 1), bật t rõ rồi ngắt nhịp ngắn | trước ər; or yếu thành ər; SIR-i-əl nhấn SIR và hạ giọng cuối câu (lựa chọn 2)."
+ },
+ "jon/b3465f5dcc7c.mp3": {
+  "h": "aɪ-məʔ ðə Bʌ-stap",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 11",
+  "ghi_chu": "Nối m của I'm sang at yếu (aɪ-məʔ, t chặn họng trước ð); trọng âm danh từ ghép rơi rõ vào Bʌ, hai âm s của bus stop gộp thành một (Bʌ-stap), stop hạ thấp giọng nhưng vẫn rõ nguyên âm /ɑː/ và bật nhẹ p cuối."
+ },
+ "jon/b5fc34b011b8.mp3": {
+  "h": "aɪd KAW-lər",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 18",
+  "ghi_chu": "I'd đọc nhanh yếu aɪd (/d/ khép nhẹ trước /k/); /h/ của her rụng hoàn toàn và /l/ cuối call nối thẳng sang ər (KAW-lər); nhấn mạnh ở call và hạ giọng xuống lər."
+ },
  "jon/b792a80d492f.mp3": {
   "h": "aɪl TEL ðə-mə-BOW-ɾɪʔ",
   "nguon": "Gemini nghe mù 13/12/2026, lô 04",
   "ghi_chu": "Nhấn TEL và BOW; them vẫn còn âm ð nhẹ (không rụng thành 'em), nối m sang about thành ðə-mə-BOW; t của about flap sang it (BOW-ɾɪʔ), t cuối it chặn họng/không bật; ngữ điệu hạ."
+ },
+ "jon/baa18c222758.mp3": {
+  "h": "ɪʔ Wʊ-ɾəv bɪn FʌN",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 19",
+  "ghi_chu": "It chặn t (ɪʔ); would've flap ɾ và còn v rất nhẹ trước b; been đọc yếu bɪn; trọng âm chính mạnh ở FʌN, cuối câu hạ giọng rõ."
+ },
+ "jon/bacdff2116e4.mp3": {
+  "h": "hi-ZEE-ʔn",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 18",
+  "ghi_chu": "He's giữ /h/ nhẹ, /z/ nối mượt sang eaten (hi-ZEE-ʔn); /t/ trong eaten là chặn họng /ʔ/ chuyển thẳng sang âm mũi /n/ (không bật /t/, không flap); nhấn ở ZEE rồi hạ giọng trầm ở ʔn."
+ },
+ "jon/bb2310631997.mp3": {
+  "h": "ə BAA-ɾə-ləv WAW-ɾər",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 15",
+  "ghi_chu": "Nhấn BAA và WAW; 'A' đọc yếu ə; cả /t/ trong 'bottle' lẫn 'water' đều flap thành ɾ kiểu Mỹ; /l/ cuối 'bottle' nối sang 'of' và âm /v/ vẫn giữ rõ trước /w/ (BAA-ɾə-ləv); ngữ điệu hạ cuối câu."
+ },
+ "jon/bc288d01e625.mp3": {
+  "h": "ðI-sɪz OW-ər HOWS",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 14",
+  "ghi_chu": "'This is' nối 's' thành 'ðI-sɪz'; đáng chú ý 'our' được đọc đầy đủ và nổi rõ thành 'OW-ər' (không giảm yếu thành 'ar'/'ər'); nhấn 'HOWS' và hạ giọng cuối câu."
  },
  "jon/bc6d4f44dd14.mp3": {
   "h": "aɪ NEE-ɾɪd HELP",
@@ -543,6 +1333,11 @@
   "h": "shi hæ-zə WAɪʔ DRES",
   "nguon": "Gemini nghe mù 13/12/2026, lô 06",
   "ghi_chu": "She đọc yếu shi; has giữ âm /h/ nhẹ, nối /z/ sang a (hæ-zə); /t/ cuối white chặn họng không bật ʔ trước dress (WAɪʔ DRES); nhấn chính WAɪʔ và DRES, hạ giọng cuối câu."
+ },
+ "jon/beba7144ab7b.mp3": {
+  "h": "yu Kʊ-dn-əv NOHN",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 19",
+  "ghi_chu": "You đọc yếu yu; couldn't have nuốt t và rụng h, giữ v rõ trước known (Kʊ-dn-əv); nhấn Kʊ và trọng âm chính NOHN, cuối câu hạ giọng êm."
  },
  "jon/bfe7e15de0dd.mp3": {
   "h": "aɪ HOHP yu FEEL BE-ɾər SOON",
@@ -584,15 +1379,30 @@
   "nguon": "Gemini nghe mù 13/12/2026, lô 06",
   "ghi_chu": "have đọc nhanh nhẹ nhưng vẫn giữ /h/ (hæv); spaghetti có /p/ sau /s/ không bật hơi và /tt/ thành flap ɾ rõ (spə-GE-ɾi); nhấn chính SʌM và GE; ngữ điệu hạ cuối câu."
  },
+ "jon/c832a0fa7681.mp3": {
+  "h": "ər yu RE-ɾi | YES | aɪ-YÆM",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 14",
+  "ghi_chu": "'Are you' đọc nhanh nhẹ; 'ready' có flap 'ɾ' rõ (RE-ɾi) và lên giọng câu hỏi Yes/No; ngắt hơi rõ sau dấu chấm hỏi và nhẹ sau 'YES'; 'I am' nối bán âm 'y' và nhấn mạnh rõ vào 'YÆM' (aɪ-YÆM), hạ giọng dứt khoát cuối câu."
+ },
  "jon/c8734f252e95.mp3": {
   "h": "aɪ donʔ WAA-kəz FÆS-təz YOO",
   "nguon": "Gemini nghe mù 13/12/2026, lô 01",
   "ghi_chu": "Cả hai từ as đều nén yếu thành əz và nối phụ âm trước vào (WAA-kəz, FÆS-təz); t của fast giữ rõ nối sang as; as you không đồng hóa thành zh; don't chặn t trước w."
  },
+ "jon/c8da1b4795ac.mp3": {
+  "h": "ɪ-ɾI-zən FAR",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 18",
+  "ghi_chu": "It nối sang isn't bằng flap /ɾ/ rất mượt (ɪ-ɾI-zən); nhấn ở âm đầu isn't; /t/ cuối isn't bị nuốt hoàn toàn trước /f/ của far; nhấn chính và hạ giọng trầm ở FAR."
+ },
  "jon/c9021bb0dcae.mp3": {
   "h": "WE-rər yu GO-wɪŋ",
   "nguon": "Gemini nghe mù 13/12/2026, lô 05",
   "ghi_chu": "Nhấn ở WE và GO; 'where are' nối /r/ sang 'are' dạng yếu ər tạo thành WE-rər rõ 2 âm r; 'you' đọc ngắn yu; 'going' có âm lướt /w/ và giữ rõ đuôi ŋ (không rơi thành -ɪn); ngữ điệu câu hỏi Wh hạ ở cuối GO-wɪŋ."
+ },
+ "jon/c9d83f746c63.mp3": {
+  "h": "WER dɪ-jə GE-ɾɪʔ frʌm",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 11",
+  "ghi_chu": "Nhấn WER và nhấn chính ở GE; did you đồng hóa d+y thành j rất tự nhiên (dɪ-jə); get it nối flap ɾ với t cuối chặn họng ʔ (GE-ɾɪʔ); from cuối câu đọc dạng mạnh nguyên âm /ʌ/ rõ (frʌm), hạ giọng câu hỏi WH."
  },
  "jon/cb18f9877174.mp3": {
   "h": "Wʌ-ɾər-yu TAY-kɪŋ fər yər θROHT",
@@ -604,6 +1414,11 @@
   "nguon": "Gemini nghe mù 13/12/2026, lô 06",
   "ghi_chu": "learning about nối /ŋ/ mượt sang ə (LER-nɪ-ŋə-bowʔ), about đọc lướt và /t/ cuối chặn họng ʔ trước the; /t/ cuối past bật rõ ràng (PÆST); nhấn chính LAɪK, LER và PÆST, hạ giọng cuối câu."
  },
+ "jon/cc42e98bc243.mp3": {
+  "h": "yu KÆNʔ PARK hɪr",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 16",
+  "ghi_chu": "Nhấn mạnh KÆNʔ và cao độ đỉnh ở PARK; 'You' yếu yu; 'can't' đầy nguyên âm Æ và chặn họng ʔ gọn trước p (không bật t); 'here' rơi thấp hẳn về cuối câu (hɪr) nhưng vẫn rõ h và r."
+ },
  "jon/cc77044a6798.mp3": {
   "h": "jʌs DOO-wɪt",
   "nguon": "Gemini nghe mù 13/12/2026, lô 05",
@@ -614,10 +1429,25 @@
   "nguon": "Gemini nghe mù 13/12/2026, lô 01",
   "ghi_chu": "Nhấn 3 đỉnh (cats, eaten, mice); must have bị nén yếu, rụng h và nối liền sang eaten; âm t trong eaten đọc chặn họng (ʔ) trước âm mũi n."
  },
+ "jon/cd5e694f6797.mp3": {
+  "h": "wi AR lɪ-sə-nɪŋ",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 10",
+  "ghi_chu": "Nhấn tương phản rất mạnh, cao và rõ vào AR; listening đọc đủ 3 âm tiết lɪ-sə-nɪŋ (t câm), hạ giọng dứt khoát theo kiểu câu cảm thán sau đỉnh nhấn AR."
+ },
+ "jon/cd79caf65a3c.mp3": {
+  "h": "MAA-mən DÆ-ɾər HIR",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 16",
+  "ghi_chu": "Nhấn MAA, DÆ và HIR; 'Mom and' nối m+ən thành MAA-mən (rụng d trước D); d cuối 'Dad' biến thành flap ɾ nối với 'are' yếu thành DÆ-ɾər; r cuối HIR rõ, cuối câu hạ giọng tự nhiên."
+ },
  "jon/cdd0a396595a.mp3": {
   "h": "ɪts NAAʔ FAR-ə-WAY",
   "nguon": "Gemini nghe mù 13/12/2026, lô 05",
   "ghi_chu": "Nhấn ở NAAʔ, FAR và mạnh nhất ở WAY; /t/ cuối 'not' chặn họng ʔ trước /f/; /r/ Mỹ cuối 'far' nối liền trực tiếp sang nguyên âm yếu ə của 'away' (FAR-ə-WAY); ngữ điệu hạ dứt khoát ở WAY."
+ },
+ "jon/ce419cc67af7.mp3": {
+  "h": "du-yu WAANʔ səm KAYK",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 11",
+  "ghi_chu": "Do you đọc nhanh nhẹ (du-yu); nhấn WAAN và KAYK; t cuối want chặn họng/gần nuốt trước s; some đọc yếu rõ səm; cake lên giọng hỏi Yes/No rõ và bật k cuối."
  },
  "jon/ce8d8d03162d.mp3": {
   "h": "HOO-wɪz WAY-ɾɪ-ŋəʔ ðə DOR",
@@ -639,6 +1469,11 @@
   "nguon": "Gemini nghe mù 13/12/2026, lô 09",
   "ghi_chu": "If it nối liền và chặn t cuối it (ɪ-fɪʔ); nhấn RAYNZ, MAA với giọng hơi lên nhẹ cuối tə-MAA-ro báo hiệu chưa hết câu rồi ngắt hơi. Vế sau we'll đọc yếu wəl, nhấn KÆN và PIK, hạ giọng cuối câu."
  },
+ "jon/d31b4e2d7bcb.mp3": {
+  "h": "həv yu bɪn tə jə-PÆN",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 12",
+  "ghi_chu": "Nhấn chính ở PÆN; đầu câu giữ âm h của have nhưng đọc lướt yếu (həv); các từ chức năng you (yu), been (bɪn), to (tə) đều yếu và nhanh; câu hỏi Yes/No lên giọng rõ ở cuối PÆN."
+ },
  "jon/d4d7a8df0a1d.mp3": {
   "h": "TE-lə-maɪ sed HAɪ",
   "nguon": "Gemini nghe mù 13/12/2026, lô 02",
@@ -653,6 +1488,16 @@
   "h": "ðe-rər TOO ME-sə-jɪz fər yu",
   "nguon": "Gemini nghe mù 13/12/2026, lô 03",
   "ghi_chu": "Nhấn chính vào TOO và ME; 'there are' đọc nhanh, yếu và nối r sang 'are' (ðe-rər) chứ không nuốt thành 1 âm tiết; 'for' giảm thành fər, 'you' đọc yếu ngắn yu (không giảm thành yə); ngữ điệu hạ dần cuối câu."
+ },
+ "jon/da49edfe7131.mp3": {
+  "h": "aɪl KAWL ðəm LAY-ɾər",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 16",
+  "ghi_chu": "Nhấn KAWL và LAY; 'I'll' đọc nhanh gọn aɪl; 'them' giữ rõ ð với schwa thành ðəm (không nuốt ð); t trong 'later' flap rõ thành LAY-ɾər; cuối câu hạ giọng tự nhiên."
+ },
+ "jon/db5a9a6dfc69.mp3": {
+  "h": "al FEEL BE-ɾər SOON",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 17",
+  "ghi_chu": "I'll rút gọn mạnh thành al nhẹ; nhấn FEEL, BE-ɾər (t flap ɾ rất rõ) và SOON; hạ giọng kèm tiếng thở nhẹ thoải mái ở cuối câu."
  },
  "jon/dcd34c842ddc.mp3": {
   "h": "ðɪ-SHI-pɪz HYOOJ",
@@ -679,6 +1524,11 @@
   "nguon": "Gemini nghe mù 13/12/2026, lô 02",
   "ghi_chu": "Nhấn chính ở ÆSK; you đọc yếu yu, should giảm yếu shəd và nối phụ âm d sang ask thành shə-DÆSK; k cuối ask bật nhẹ rõ; ngữ điệu hạ cuối câu."
  },
+ "jon/ed3d34ec387b.mp3": {
+  "h": "aɪ WER-kɪ-nə-NAA-fəs",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 20",
+  "ghi_chu": "Nối phụ âm-nguyên âm liên tiếp cả chuỗi work-in-an-office (WER-kɪ-nə-NAA-fəs); nhấn ở WER và nhấn chính ở NAA (nguyên âm mở kiểu Mỹ AA); ngữ điệu trần thuật hạ nhẹ cuối câu."
+ },
  "jon/eecb2f58381a.mp3": {
   "h": "ðə GERLZ SKIP | or WAW-kə-ROWND",
   "nguon": "Gemini nghe mù 13/12/2026, lô 08",
@@ -699,10 +1549,20 @@
   "nguon": "Gemini nghe mù 13/12/2026, lô 03",
   "ghi_chu": "Nhấn vào WE và FRʌM; r cuối 'Where' nối mượt sang 'are' giảm yếu (WE-rər); 'you' đọc yếu yu; 'from' cuối câu đọc dạng mạnh đầy đủ FRʌM (không giảm frəm); câu hỏi Wh hạ giọng cuối câu ở FRʌM."
  },
+ "jon/efa77680debc.mp3": {
+  "h": "aɪl MEE-chu-wəʔ NOON",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 11",
+  "ghi_chu": "Nhấn MEE và NOON; meet you đồng hóa t+y thành ch rõ với you tròn môi nhẹ u, nối lướt âm -w- sang at yếu (əʔ, t chặn họng trước n); noon hạ giọng trần thuật."
+ },
  "jon/f0eaee331466.mp3": {
   "h": "aɪ RE-ɾə Bʊ-kə-bowʔ FOOD",
   "nguon": "Gemini nghe mù 13/12/2026, lô 08",
   "ghi_chu": "read được đọc ở thì quá khứ /rɛd/ (không phải /riːd/) và nối flap sang a (RE-ɾə); nhấn read, book, food; k cuối book nối sang about (Bʊ-kə-bowʔ); about đọc yếu và t cuối chặn hơi ʔ trước food; ngữ điệu hạ cuối câu ở food."
+ },
+ "jon/f1792733eb0f.mp3": {
+  "h": "ɪz hi-yəʔ HOHM",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 13",
+  "ghi_chu": "Nhấn chính vào HOHM; Is yếu ɪz, he vẫn giữ rõ âm h đầu từ (hi, không rụng h thành ɪ-zi), nối lướt y sang at giảm yếu thành yəʔ với t chặn họng ʔ trước h của home; ngữ điệu lên rõ ở cuối câu hỏi yes/no."
  },
  "jon/f2ccf0f75692.mp3": {
   "h": "dɪ shi KAWL yu BÆK",
@@ -714,10 +1574,25 @@
   "nguon": "Gemini nghe mù 13/12/2026, lô 04",
   "ghi_chu": "I'm và gonna đọc yếu nhanh (aɪm gə-nə); nhấn KAWL và NAɪT; you gọn kiểu yu; t đầu tonight bật nhẹ không flap, t cuối NAɪT bật nhẹ rõ; ngữ điệu hạ thân thiện."
  },
+ "jon/f3cacbf58fe2.mp3": {
+  "h": "ər yu-wo-KAY",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 14",
+  "ghi_chu": "'Are you' đọc nhanh nhẹ ('you' giữ âm 'u' thành 'yu'); nối nguyên âm thêm bán âm 'w' ở 'you okay' (yu-wo-KAY); nhấn chính 'KAY' và lên giọng rõ cuối câu hỏi."
+ },
+ "jon/f4adb5806451.mp3": {
+  "h": "aɪ KÆNʔ HIR yu",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 17",
+  "ghi_chu": "Nhấn mạnh tương phản vào KÆNʔ (nguyên âm æ đầy đủ, t chặn họng ʔ trước h không bật hơi) và nhấn HIR; âm h rõ; you đọc yu, hạ giọng trầm cuối câu."
+ },
  "jon/f5565c25d7d4.mp3": {
   "h": "Wʌ-ɾə-yu WAANT",
   "nguon": "Gemini nghe mù 13/12/2026, lô 05",
   "ghi_chu": "Nhấn ở Wʌ và WAANT; 'what do' gộp /t+d/ thành flap ɾ với 'do' giảm thành ə; 'you' đọc nhanh gọn yu; /t/ cuối 'want' bật nhẹ rõ; ngữ điệu câu hỏi Wh hạ ở WAANT."
+ },
+ "jon/f63242ba361f.mp3": {
+  "h": "yu kən PARK hɪr",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 16",
+  "ghi_chu": "Nhấn chính ở PARK; 'You' yếu yu; 'can' giảm mạnh thành kən rất nhanh (n hơi khép môi nhẹ về m trước p); âm h và r trong 'here' đều rõ nhưng hạ cao độ thấp sau PARK nên yếu hơn (hɪr)."
  },
  "jon/f703fe45cb9e.mp3": {
   "h": "hi hæ-zə GREEN KAR",
@@ -728,6 +1603,26 @@
   "h": "ðey pʊ-ɾə STAR | an TAA-pəv ðə TREE",
   "nguon": "Gemini nghe mù 13/12/2026, lô 08",
   "ghi_chu": "Nhấn chính vào star, top, tree; put a nối với flap ɾ và đọc lướt nhẹ trước star; có ngắt nhịp nhẹ sau star trước cụm on top of the tree; p cuối top nối sang of (TAA-pəv, còn nghe nhẹ âm v); ngữ điệu hạ cuối câu ở tree."
+ },
+ "jon/fba6a846f8bd.mp3": {
+  "h": "yu kən SIʔ HIR",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 12",
+  "ghi_chu": "Nhấn SIʔ và HIR; you (yu) và can (kən) giảm yếu nhanh; t cuối sit bị chặn không bật hơi trước h (SIʔ), còn h đầu here giữ rõ (HIR); ngữ điệu hạ tự nhiên cuối câu."
+ },
+ "jon/fbfdd382057a.mp3": {
+  "h": "Wʌ-ɾə-yu MEEN",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 20",
+  "ghi_chu": "What do nối và rút gọn bằng flap ɾ + schwa (Wʌ-ɾə), Wʌ có nhịp nhấn nhẹ đầu câu; you đọc nhanh yu (hơi trung hòa); nhấn chính mạnh ở MEEN, ngữ điệu câu hỏi Wh hạ cuối câu."
+ },
+ "jon/fd9974741bc7.mp3": {
+  "h": "al TEKS-chu",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 17",
+  "ghi_chu": "I'll đọc rút gọn nhẹ al; nhấn chính TEKS; đồng hóa t + y thành ch rất rõ (TEKS-chu), you giữ âm u nhẹ và hạ giọng cuối câu."
+ },
+ "jon/fe05fa6862af.mp3": {
+  "h": "aɪ LʌV hər SMAɪL",
+  "nguon": "Gemini nghe mù 13/12/2026, lô 15",
+  "ghi_chu": "Nhấn giàu cảm xúc nhất ở LʌV và nhấn tiếp ở SMAɪL; 'I' lướt yếu (aɪ); 'her' vẫn nghe rõ thoáng /h/ nhẹ sau LʌV (không nối thành Lʌ-vər); ngữ điệu hạ ấm cuối câu."
  },
  "jon/ff7c5ed09376.mp3": {
   "h": "aɪ SEE-yə-MAWL ðə TAɪM",

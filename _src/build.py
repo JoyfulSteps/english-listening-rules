@@ -127,8 +127,11 @@ self.addEventListener("install", e => {{
 }});
 
 self.addEventListener("activate", e => {{
+  const keep = new Set(PACK_FILES.map(f => new URL(f, self.registration.scope).href));
   e.waitUntil(
     caches.keys().then(ks => Promise.all(ks.filter(k => k.startsWith("soundlab-app-") && k !== APP_CACHE).map(k => caches.delete(k))))
+      .then(() => caches.open(AUDIO_CACHE))
+      .then(c => c.keys().then(rs => Promise.all(rs.filter(r => !keep.has(r.url)).map(r => c.delete(r)))))  // old copies of changed packs
       .then(() => self.clients.claim())
   );
 }});
@@ -200,17 +203,28 @@ def main() -> None:
 
     ref_of: dict[str, str] = {}
 
+    # Phones keep packs in a cache that never expires. A pack whose bytes differ from pack_v0.json (13/12/2026)
+    # is asked for as "name?v=<hash>", so the phone fetches the new copy; unchanged packs keep their old address.
+    pack_v0 = json.loads((HERE / "pack_v0.json").read_text(encoding="utf-8")) if (HERE / "pack_v0.json").exists() else {}
+    pack_url: dict[str, str] = {}
+
     def make_pack(name: str, paths: list[str]) -> int:
-        off, out = 0, bytearray()
+        parts, seen, out = [], set(), bytearray()
         for p in paths:
-            if p in ref_of or not (ROOT / p).exists():
+            if p in ref_of or p in seen or not (ROOT / p).exists():
                 continue
+            seen.add(p)
             b = (ROOT / p).read_bytes()
-            ref_of[p] = f"{name}|{off}|{len(b)}"
+            parts.append((p, len(out), len(b)))
             out += b
-            off += len(b)
-        if out:
-            (PACKS / name).write_bytes(bytes(out))
+        if not out:
+            return 0
+        h = hashlib.sha1(bytes(out)).hexdigest()[:8]
+        url = name if pack_v0.get(name) == h else f"{name}?v={h}"
+        pack_url[name] = url
+        for p, off, n in parts:
+            ref_of[p] = f"{url}|{off}|{n}"
+        (PACKS / name).write_bytes(bytes(out))
         return len(out)
 
     def card_keys(c: dict) -> list[tuple[str, str]]:
@@ -462,7 +476,10 @@ def main() -> None:
 
     packs = sorted(p.name for p in PACKS.iterdir())
     build_hash = hashlib.sha1((html + str(len(packs))).encode("utf-8")).hexdigest()[:8]
-    write_pwa_assets(build_hash, packs)
+    write_pwa_assets(build_hash, [pack_url.get(n, n) for n in packs])
+    changed = [u for u in pack_url.values() if "?v=" in u]
+    if changed:
+        print("packs with new bytes (phones fetch them again):", ", ".join(changed))
 
     miss_pf = sum(1 for f in pf_out for x in f["items"] if not x["a"])
     miss_col = sum(1 for x in col_out if not x["a"])

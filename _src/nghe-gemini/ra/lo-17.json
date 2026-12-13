@@ -1,0 +1,282 @@
+[
+ {
+  "key": "hope/2d6bb9be8be2.mp3",
+  "nghe": "aɪ kən HIR yu",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn chính vào HIR; can giảm yếu rõ thành kən; âm h trong hear bật rõ; you đọc nhẹ yu, hạ giọng cuối câu tự nhiên."
+ },
+ {
+  "key": "jon/f4adb5806451.mp3",
+  "nghe": "aɪ KÆNʔ HIR yu",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn mạnh tương phản vào KÆNʔ (nguyên âm æ đầy đủ, t chặn họng ʔ trước h không bật hơi) và nhấn HIR; âm h rõ; you đọc yu, hạ giọng trầm cuối câu."
+ },
+ {
+  "key": "jon/79fc24537939.mp3",
+  "nghe": "wi kən SEE ðə SEE",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "We và can đọc nhẹ lướt (wi kən), the yếu (ðə); nhấn hai từ SEE, hạt nhân rơi vào SEE cuối với ngữ điệu hạ rõ."
+ },
+ {
+  "key": "hope/b8424e37b9ea.mp3",
+  "nghe": "wi KÆNʔ SEE ðə SEE",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Nhấn mạnh tương phản KÆNʔ (t chặn họng ʔ trước s, không bật hơi) cùng SEE và SEE cuối; the yếu ðə; hạ giọng dứt khoát cuối câu."
+ },
+ {
+  "key": "hope/6389187fe41e.mp3",
+  "nghe": "kən-yu HIR mi",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Can you đọc yếu nhanh và dính nhịp (kən-yu); nhấn chính HIR, âm h rõ; ngữ điệu câu hỏi Yes/No lên giọng cao rõ ở cuối (mi)."
+ },
+ {
+  "key": "jon/db5a9a6dfc69.mp3",
+  "nghe": "al FEEL BE-ɾər SOON",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "al",
+    "co_the": [
+     "al",
+     "aɪl"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "I'll rút gọn mạnh thành al nhẹ; nhấn FEEL, BE-ɾər (t flap ɾ rất rõ) và SOON; hạ giọng kèm tiếng thở nhẹ thoải mái ở cuối câu."
+ },
+ {
+  "key": "hope/aba67a63fa6d.mp3",
+  "nghe": "aɪ wɪl DRAɪ ðəm",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Đọc tách đầy đủ I will (aɪ wɪl) nhẹ, không rút gọn; nhấn chính DRAɪ; them vẫn giữ ð rõ (ðəm), hạ giọng cuối câu."
+ },
+ {
+  "key": "hope/0bd144b6b49f.mp3",
+  "nghe": "shi wɪl hæ-və WAAND",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "hæ-və",
+    "co_the": [
+     "hæ-və",
+     "HÆ-və"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "She will đọc tách nhẹ (shi wɪl); have giữ âm h và nguyên âm æ, nối v sang a thành hæ-və (nhẹ hơn hẳn trọng âm chính); nhấn mạnh WAAND với d cuối rõ, hạ giọng."
+ },
+ {
+  "key": "hope/40402bc90279.mp3",
+  "nghe": "aɪm Hʌŋ-gri",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "I'm đọc nhẹ gọn aɪm; nhấn chính Hʌŋ (h rõ, g trong gri rõ); hạ giọng cuối câu kèm tiếng thở dài mệt nhẹ tự nhiên sau gri."
+ },
+ {
+  "key": "jon/4f92ba03fb10.mp3",
+  "nghe": "yər LAYT",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "You're giảm yếu rõ thành yər; nhấn mạnh LAYT, âm t cuối bật nhẹ nhưng rõ, ngữ điệu hạ dứt khoát."
+ },
+ {
+  "key": "jon/a3db502e08f3.mp3",
+  "nghe": "hiz maɪ TEE-chər",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "He's giữ h đầu câu và z rõ (hiz), my nhẹ (maɪ); nhấn chính TEE trong TEE-chər, hạ giọng đều cuối câu."
+ },
+ {
+  "key": "hope/519b2473df81.mp3",
+  "nghe": "ɪts RAY-nɪŋ",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "It's đọc nhẹ ɪts; nhấn chính RAY, đuôi -ing đọc chuẩn ŋ (nɪŋ); ngữ điệu hạ nhẹ tự nhiên cuối câu."
+ },
+ {
+  "key": "jon/90ab975b36f9.mp3",
+  "nghe": "wə-RAWL-mos ðER",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "wə-RAWL",
+    "co_the": [
+     "wə-RAWL",
+     "wɪ-RAWL"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "We're rút gọn wər nối r liền sang almost thành wə-RAWL-mos; t trong almost nuốt hẳn trước ð; nhấn AWL và mạnh nhất ở ðER, hạ giọng kèm hơi thở nhẹ nhõm cuối câu."
+ },
+ {
+  "key": "hope/ce22ab96e80e.mp3",
+  "nghe": "ðər Kʌ-mɪŋ tə-MAA-ro",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "ðər",
+    "co_the": [
+     "ðər",
+     "ðer"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "They're đọc nhanh yếu ðər; nhấn Kʌ (đuôi -ing giữ ŋ) và nhấn chính MAA trong tə-MAA-ro (nguyên âm mở AA, t đầu bật rõ, đuôi yếu ro); hạ giọng cuối câu."
+ },
+ {
+  "key": "hope/c8af71cf8915.mp3",
+  "nghe": "ðər-zə PRAA-bləm",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "ðər-zə",
+    "co_the": [
+     "ðər-zə",
+     "ðer-zə"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "There's đọc nhanh yếu nối z sang a thành ðər-zə; nhấn chính PRAA trong PRAA-bləm (nguyên âm mở AA); ngữ điệu trầm, hạ rõ cuối câu."
+ },
+ {
+  "key": "hope/06b39bd7599f.mp3",
+  "nghe": "ðæts RAɪT",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "That's đọc nhẹ gọn ðæts; nhấn chính RAɪT, t cuối bật nhẹ gọn và rõ; hạ giọng dứt khoát."
+ },
+ {
+  "key": "jon/7f793ea0f40e.mp3",
+  "nghe": "aɪv LAWS maɪ FOHN",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "I've và my đọc nhẹ (aɪv, maɪ); nhấn LAWS (t nuốt hẳn trước m) và nhấn hạt nhân FOHN; hạ giọng trầm cuối câu."
+ },
+ {
+  "key": "hope/3aa074ea7f88.mp3",
+  "nghe": "wiv gaʔ TAɪM",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "gaʔ",
+    "co_the": [
+     "gaʔ",
+     "GAAʔ"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "We've nhẹ wiv; got đọc ngắn hơn trọng âm chính với t chặn/giữ ʔ gộp liền sang T của TAɪM (gaʔ TAɪM); nhấn chính TAɪM, ngữ điệu hạ nhẹ trấn an."
+ },
+ {
+  "key": "jon/fd9974741bc7.mp3",
+  "nghe": "al TEKS-chu",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "al",
+    "co_the": [
+     "al",
+     "aɪl"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "I'll đọc rút gọn nhẹ al; nhấn chính TEKS; đồng hóa t + y thành ch rất rõ (TEKS-chu), you giữ âm u nhẹ và hạ giọng cuối câu."
+ },
+ {
+  "key": "jon/5b8c8ae7599a.mp3",
+  "nghe": "shɪl bi FAɪN",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "shɪl",
+    "co_the": [
+     "shɪl",
+     "shil"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "She'll và be đọc nhẹ nhanh (shɪl bi); nhấn chính FAɪN kéo dài ấm áp, hạ giọng mềm ở cuối câu."
+ },
+ {
+  "key": "hope/da6c1bc37911.mp3",
+  "nghe": "ðel HEL-pəs",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "They'll đọc nhẹ nhanh ðel; nhấn chính HEL (âm h rõ), nối âm p sang us thành HEL-pəs; hạ giọng đều cuối câu."
+ },
+ {
+  "key": "hope/1a5121440ea1.mp3",
+  "nghe": "aɪd LAɪ-kə KAA-fi",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "KAA-fi",
+    "co_the": [
+     "KAA-fi",
+     "KAW-fi"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "I'd nhẹ aɪd (d chạm nhẹ vào l); nhấn LAɪ nối k sang a thành LAɪ-kə; nhấn chính KAA trong KAA-fi (nguyên âm mở AA giọng Mỹ), hạ giọng lịch sự cuối câu."
+ },
+ {
+  "key": "hope/c53c428dee95.mp3",
+  "nghe": "let-SEET",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "Let's đọc nhẹ nối s sang eat thành let-SEET; nhấn mạnh tươi sáng vào SEET, âm t cuối bật nhẹ sạch và hạ giọng gọn."
+ },
+ {
+  "key": "jon/d23c4593d3bb.mp3",
+  "nghe": "shiz Kʊ-kɪŋ DI-nər",
+  "chac": "cao",
+  "khong_chac": [],
+  "audio_loi": "",
+  "ghi_chu": "She's đọc nhẹ gọn shiz; nhấn Kʊ-kɪŋ (nguyên âm ʊ, đuôi ŋ rõ) và nhấn chính DI-nər; ngữ điệu hạ tự nhiên cuối câu."
+ },
+ {
+  "key": "hope/11901405db59.mp3",
+  "nghe": "ɪts KOHL-dowʔ-SAɪD",
+  "chac": "cao",
+  "khong_chac": [
+   {
+    "cho": "dowʔ",
+    "co_the": [
+     "dowʔ",
+     "DOWʔ"
+    ]
+   }
+  ],
+  "audio_loi": "",
+  "ghi_chu": "It's nhẹ ɪts; nhấn mạnh KOHL, nối âm d sang out (KOHL-dowʔ) với t chặn họng ʔ trước S; out chùng nhịp giữa KOHL và nhấn chính SAɪD (d cuối rõ), kèm hơi thở nhẹ lạnh ở cuối câu."
+ }
+]
