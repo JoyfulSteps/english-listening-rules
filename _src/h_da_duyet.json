@@ -2889,6 +2889,11 @@
   "nguon": "Gemini nghe mù 13/12/2026, lô 13",
   "ghi_chu": "Nhấn mạnh WIL ở vế đầu rồi ngắt nhịp ngắn; vế sau nhấn PRAA- của promise, hai từ I đều đọc yếu aɪ; hạ giọng mềm ở cuối câu."
  },
+ "jon/56860b07e0f1.mp3": {
+  "h": "dɪ-ɾi KAWL",
+  "nguon": "Claude chọn bản thử giọng Chris theo Gemini nghe mù (thu-01), 13/12/2026",
+  "ghi_chu": "Giọng Chris (giọng có sẵn của ElevenLabs) thay Jon vì gói miễn phí không dùng được Jon. Không nghe h, did he dính liền."
+ },
  "jon/56ccc1a6a566.mp3": {
   "h": "LI-sən tə MEE",
   "nguon": "Gemini nghe mù 13/12/2026, lô 25",

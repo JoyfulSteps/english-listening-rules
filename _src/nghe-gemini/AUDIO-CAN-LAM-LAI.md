@@ -39,3 +39,17 @@ Giọng Chris hay rè cuối câu nên đo cao độ không đọc ra được; 
 Câu "I was there, I promise." trước đây đưa cho giọng máy không có chữ hoa, nên máy không nhấn "was". Khi chọn được bản thử:
 thêm `"say": "I WAS there, I promise."` vào câu đó trong `_src/practice/p1_s1_s2.json` (thẻ s2b), rồi
 `python -I _src/lam_lai_audio.py chon audio/_thu/jon-8d574066fa20-N.mp3` (file mới, tên theo câu có chữ hoa).
+
+## Kết quả bản thử giọng Chris (Gemini nghe mù, thu-01, 13/12/2026)
+
+| Câu | Kết quả | Quyết định |
+|---|---|---|
+| Did he call? | Bản 1: `dɪ-ɾi KAWL`, không nghe h, dính liền | **Đã thay** (bản Jon cũ ở `audio/_cu/jon-56860b07e0f1.mp3`) |
+| I love CHOCOLATE. | Cả 2 bản vẫn nhấn LOVE | Giữ Jon, chưa đạt |
+| It's FOR you, not for her. | Cả 2 bản đọc "for" yếu, nhấn YOU | Giữ Jon, chưa đạt |
+| I WAS there, I promise. | Cả 2 bản đọc "was" yếu dù chữ viết hoa | Giữ Jon, chưa đạt |
+| It's his car. | Cả 2 bản đọc HIZ mạnh | Giữ Jon, chưa đạt |
+
+ElevenLabs (cả Jon lẫn Chris) không làm theo chữ viết hoa để nhấn tương phản. Hướng còn lại cho các câu này:
+đổi cách viết câu đưa cho máy đọc (ví dụ ngắt "I love... CHOCOLATE."), đổi câu ví dụ khác, hoặc dùng giọng người thật (YouGlish).
+"I'm thirteen years old." và "It's a green house." chưa thử.
