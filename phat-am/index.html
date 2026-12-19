@@ -1,0 +1,1132 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ôn phát âm và trọng âm</title>
+<!-- theme:start -->
+<meta name="theme-color" content="#ffffff" data-light="#ffffff" data-dark="#16181a">
+<script>
+// Light / dark choice, saved on this device. "auto" follows the phone or computer.
+// Buttons: data-theme-set="auto|light|dark" picks one; data-theme-cycle steps through the three.
+(function () {
+  var KEY = "phatam.theme", TITLE = "Giao diện", NAME = {"auto": "Tự động", "light": "Sáng", "dark": "Tối"}, NEXT = { auto: "light", light: "dark", dark: "auto" };
+  var root = document.documentElement, mq = matchMedia("(prefers-color-scheme: dark)");
+  var ICON = {
+    auto: '<circle cx="12" cy="12" r="8.5"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/>',
+    light: '<circle cx="12" cy="12" r="4"/><path d="M12 2.5V5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3 7 7M17 17l1.7 1.7M18.7 5.3 17 7M7 17l-1.7 1.7"/>',
+    dark: '<path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/>'
+  };
+  function get() {
+    try { var v = localStorage.getItem(KEY); return v === "light" || v === "dark" ? v : "auto"; } catch (e) { return "auto"; }
+  }
+  function apply() {
+    var t = get(), now = t === "auto" ? (mq.matches ? "dark" : "light") : t;
+    var meta = document.querySelector('meta[name="theme-color"]');
+    root.setAttribute("data-theme", now);
+    root.style.colorScheme = now;
+    if (meta) meta.content = meta.getAttribute("data-" + now);
+    document.querySelectorAll("[data-theme-set]").forEach(function (b) {
+      b.setAttribute("aria-pressed", String(b.getAttribute("data-theme-set") === t));
+    });
+    document.querySelectorAll("[data-theme-cycle]").forEach(function (b) {
+      var label = TITLE + ": " + NAME[t], text = { name: NAME[t], full: label }[b.getAttribute("data-theme-cycle")];
+      b.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true" style="width:1.2em;height:1.2em;vertical-align:-.25em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round">' + ICON[t] + "</svg>" + (text ? " <span>" + text + "</span>" : "");
+      b.title = label;
+      b.setAttribute("aria-label", label);
+    });
+    dispatchEvent(new Event("themechange"));
+  }
+  function set(t) {
+    try { localStorage.setItem(KEY, t); } catch (e) { /* private mode: lasts until the page closes */ }
+    apply();
+  }
+  window.Theme = { get: get, set: set, refresh: apply, label: function () { return TITLE + ": " + NAME[get()]; } };
+  document.addEventListener("click", function (ev) {
+    var b = ev.target.closest && ev.target.closest("[data-theme-set],[data-theme-cycle]");
+    if (!b) return;
+    set(b.getAttribute("data-theme-set") || NEXT[get()]);
+    dispatchEvent(new Event("themepick"));
+  });
+  mq.addEventListener("change", apply);
+  addEventListener("storage", function (ev) { if (ev.key === KEY) apply(); });
+  document.addEventListener("DOMContentLoaded", apply);
+  apply();
+})();
+</script>
+<!-- theme:end -->
+
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<style>
+:root{--bg:#fff;--fg:#15171a;--soft:#5a6068;--line:#dfe2e6;--tint:#f5f5f2;--key:#f6c915;--mark:#fff0ad;--link:#0b5cad;--top:104px}
+:root[data-theme=dark]{--bg:#16181a;--fg:#ececec;--soft:#a9adb2;--line:#363a3e;--tint:#212427;--key:#f6c915;--mark:#57480c;--link:#7db8f5}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:var(--top);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 "Segoe UI",Roboto,"Noto Sans",system-ui,sans-serif;overflow-x:clip}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top)}
+.row{display:flex;gap:8px;align-items:center;max-width:1000px;margin:0 auto;padding:8px 14px 0}
+input{flex:1;height:42px;border:1px solid var(--line);border-radius:9px;background:var(--bg);color:var(--fg);font:inherit;padding:0 12px}
+button{width:44px;height:42px;border:1px solid var(--line);border-radius:9px;background:var(--bg);color:var(--fg);font:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--link);outline-offset:1px}
+nav{display:flex;gap:4px;overflow-x:auto;max-width:1000px;margin:0 auto;padding:6px 10px 0;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav a{flex:none;padding:9px 10px 8px;color:var(--soft);text-decoration:none;font-size:15px;border-bottom:3px solid transparent}
+nav a[aria-current]{color:var(--fg);font-weight:700;border-color:var(--key)}
+main{max-width:1000px;margin:0 auto;padding:4px 14px calc(60px + env(safe-area-inset-bottom))}
+h1{font-size:30px;line-height:1.15;margin:20px 0 0;letter-spacing:-.01em}
+h2{font-size:24px;line-height:1.2;margin:34px 0 8px}
+h3{font-size:18.5px;line-height:1.3;margin:26px 0 8px}
+p{margin:8px 0;max-width:70ch}
+ul,ol{padding-left:22px;margin:8px 0;max-width:70ch}li{margin:5px 0}
+a{color:var(--link)}
+table{width:100%;border-collapse:collapse;margin:12px 0}
+th,td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--line)}
+th{font-size:14px;color:var(--soft);font-weight:600}
+.stack td:first-child{width:24%}
+.nb{white-space:nowrap}
+[hidden]{display:none!important}
+#none{padding:30px 0;color:var(--soft)}
+mark{background:var(--mark);color:inherit;border-radius:3px}
+@media(max-width:700px){
+ .stack thead{display:none}.stack,.stack tbody{display:block}
+ .stack tr{display:block;padding:12px 14px;margin:0 0 10px;background:var(--tint);border-radius:10px}
+ .stack td{display:block;width:auto!important;border:0;padding:0}
+ .stack td+td{margin-top:8px}
+ .stack td:first-child{font-size:17px}
+ .stack td+td::before{content:attr(data-l);display:block;font-size:13.5px;color:var(--soft)}
+}
+@media print{header{display:none}}
+</style>
+</head>
+<body>
+<header>
+ <div class="row"><input id="q" type="search" placeholder="Tìm âm, từ, quy tắc" aria-label="Tìm" autocapitalize="off" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="search"><button type="button" data-theme-cycle="icon"></button></div>
+ <nav aria-label="Các phần"><a href="#dung">Ôn gì trước</a><a href="#am">44 âm</a><a href="#noi">Nối âm</a><a href="#ed-s">-ed / -s</a><a href="#nham">Dễ nhầm</a><a href="#trong-am">Trọng âm</a><a href="#loai-tu">Loại từ</a><a href="#anh-my">Anh – Mỹ</a><a href="#sua">Khác Gemini</a></nav>
+</header>
+<main>
+<h1>Ôn phát âm và trọng âm</h1>
+<section id="dung">
+<h2>Nên ôn gì trước</h2>
+<p>Ôn nối âm, đuôi <span class="nb">-ed</span>/<span class="nb">-s</span> và trọng âm trước, vì ba phần này giúp cả Nghe lẫn Nói. Bảng 44 âm chỉ để tra khi máy nhận nhầm một âm, không cần học thuộc.</p>
+<p>Cách đọc ký hiệu trong tài liệu:</p>
+<ul>
+<li><strong>CHỮ HOA</strong> là âm tiết được nhấn: deVELop.</li>
+<li><strong><span class="nb">/ə/</span></strong> là âm “ơ” rất ngắn và nhẹ. Hầu hết từ yếu khi nói nhanh đều về âm này.</li>
+<li><strong><span class="nb">/ɾ/</span></strong> là âm vỗ lưỡi, nghe như “đ” nhẹ trong <em>water</em> giọng Mỹ.</li>
+<li><strong><span class="nb">/ʔ/</span></strong> là chặn hơi ở họng, như giữa từ <em>button</em>.</li>
+<li><strong>Gờ nướu trên</strong> là phần thịt cứng gồ lên ngay sau răng cửa trên.</li>
+</ul>
+</section>
+<section id="am">
+<h2>Bảng 44 âm</h2>
+<p>Bộ âm gồm 12 nguyên âm đơn, 8 nguyên âm đôi và nguyên âm ghép R, 24 phụ âm. Mọi nguyên âm đều dài hơn trước phụ âm rung (<em>hard, bad</em>) và ngắn hơn trước phụ âm không rung (<em>heart, bat</em>).</p>
+<h3>12 nguyên âm đơn</h3>
+<table class="stack">
+<thead>
+<tr>
+<th>Âm</th>
+<th>Miệng và lưỡi</th>
+<th>Khi nói nhanh</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-l="Âm"><strong>1. <span class="nb">/iː/</span></strong> see, eat, we</td>
+<td data-l="Miệng và lưỡi">Thân lưỡi đẩy cao lên trước, hai bên lưỡi chạm nhẹ răng hàm trên. Khóe miệng kéo ngang như cười nhẹ.</td>
+<td data-l="Khi nói nhanh">Từ yếu (we, he, she, be) thả lỏng thành <span class="nb">/i/</span> ngắn. Trước <span class="nb">/l/</span> (feel, we’ll) thêm âm đệm <span class="nb">/ə/</span>: fiːəɫ.</td>
+</tr>
+<tr>
+<td data-l="Âm"><strong>2. <span class="nb">/ɪ/</span></strong> sit, six, big</td>
+<td data-l="Miệng và lưỡi">Môi và má thả lỏng. Lưỡi thấp và lùi hơn <span class="nb">/iː/</span>. Nghe giữa “i” và “ê”, ngắn.</td>
+<td data-l="Khi nói nhanh">Hay thay cho nguyên âm ở âm tiết yếu: wanted, office <span class="nb">/ˈɔːfɪs/</span>. Trước ng (sing, king) lưỡi cao gần <span class="nb">/iː/</span>.</td>
+</tr>
+<tr>
+<td data-l="Âm"><strong>3. <span class="nb">/ɛ/</span></strong> bed, get, ten</td>
+<td data-l="Miệng và lưỡi">Miệng mở vừa, khoảng 1 lóng tay, môi thả lỏng. Đầu lưỡi chạm nhẹ sau răng cửa dưới.</td>
+<td data-l="Khi nói nhanh">Không nhấn thì về <span class="nb">/ə/</span>: them → <span class="nb">/ðəm/</span>. Trước m, n (pen, ten), nhiều vùng ở Mỹ đọc ngả sang <span class="nb">/ɪ/</span>.</td>
+</tr>
+<tr>
+<td data-l="Âm"><strong>4. <span class="nb">/æ/</span></strong> cat, half, at</td>
+<td data-l="Miệng và lưỡi">Hàm hạ sâu hơn <span class="nb">/ɛ/</span>, khóe miệng kéo nhẹ sang ngang, lưỡi ép phẳng và thấp.</td>
+<td data-l="Khi nói nhanh">Từ yếu về <span class="nb">/ə/</span>: at → <span class="nb">/ət/</span>, and → <span class="nb">/ən/</span>, can → <span class="nb">/kən/</span>. Trước m, n (man, can’t) lưỡi nâng nhẹ, hơi có giọng mũi.</td>
+</tr>
+<tr>
+<td data-l="Âm"><strong>5. <span class="nb">/ɑː/</span></strong> hot, father, box</td>
+<td data-l="Miệng và lưỡi">Hàm hạ sâu nhất, miệng mở dọc như khi bác sĩ bảo há miệng nói “a”. Lưỡi thấp và lùi, môi không tròn.</td>
+<td data-l="Khi nói nhanh">Giọng Mỹ dùng âm này cho hot, stop, not. Ở từ yếu (not, on), hàm mở hẹp lại.</td>
+</tr>
+<tr>
+<td data-l="Âm"><strong>6. <span class="nb">/ɔː/</span></strong> thought, law, all</td>
+<td data-l="Miệng và lưỡi">Hàm mở vừa, môi tròn đẩy nhẹ ra trước, gốc lưỡi lùi sâu.</td>
+<td data-l="Khi nói nhanh">Nhiều vùng ở Mỹ gộp vào <span class="nb">/ɑː/</span> (cot = caught). Trước <span class="nb">/r/</span> (more) môi tròn rõ hơn. for không nhấn → <span class="nb">/fər/</span>.</td>
+</tr>
+<tr>
+<td data-l="Âm"><strong>7. <span class="nb">/ʊ/</span></strong> book, good, could</td>
+<td data-l="Miệng và lưỡi">Môi chụm nhẹ, không chu chặt. Gốc lưỡi nâng vừa. Nghe giữa “u” và “ư”, ngắn.</td>
+<td data-l="Khi nói nhanh">could, should, would lướt nhanh về <span class="nb">/ə/</span>: would you → <span class="nb">/wədʒə/</span>.</td>
+</tr>
+<tr>
+<td data-l="Âm"><strong>8. <span class="nb">/uː/</span></strong> too, food, you</td>
+<td data-l="Miệng và lưỡi">Môi chu tròn chặt, đẩy ra trước. Gốc lưỡi nâng cao tối đa về vòm mềm.</td>
+<td data-l="Khi nói nhanh">to, you, do về <span class="nb">/ə/</span>: to the → <span class="nb">/təðə/</span>, do you → <span class="nb">/dəjə/</span>. Trước <span class="nb">/l/</span> (school) thêm âm trượt nhẹ: skuːəɫ.</td>
+</tr>
+<tr>
+<td data-l="Âm"><strong>9. <span class="nb">/ʌ/</span></strong> cup, up, must</td>
+<td data-l="Miệng và lưỡi">Miệng mở nhỏ, môi và hàm thả lỏng, lưỡi nằm phẳng giữa miệng.</td>
+<td data-l="Khi nói nhanh">Giống <span class="nb">/ə/</span> nhưng có nhấn nên to và rõ hơn. Mất trọng âm (must, but, us) thì về <span class="nb">/ə/</span>.</td>
+</tr>
+<tr>
+<td data-l="Âm"><strong>10. <span class="nb">/ə/</span></strong> about, sofa, the</td>
+<td data-l="Miệng và lưỡi">Môi, hàm, lưỡi thả lỏng hoàn toàn. Tiếng “ơ” cực ngắn, thấp, nhỏ.</td>
+<td data-l="Khi nói nhanh">Trong button, bottle, rhythm, âm <span class="nb">/ə/</span> có thể mất hẳn: ˈbʌʔn̩, ˈbɑːɾl̩.</td>
+</tr>
+<tr>
+<td data-l="Âm"><strong>11. <span class="nb">/ɜːr/</span></strong> bird, work, early</td>
+<td data-l="Miệng và lưỡi">Môi chu nhẹ, giữa lưỡi gù lên gần vòm miệng, hai rìa lưỡi chạm răng hàm trên. Đầu lưỡi không chạm vòm miệng.</td>
+<td data-l="Khi nói nhanh">Luôn ở âm tiết nhấn nên đọc dài và rõ, giữ nguyên âm R.</td>
+</tr>
+<tr>
+<td data-l="Âm"><strong>12. <span class="nb">/ər/</span></strong> better, water, her</td>
+<td data-l="Miệng và lưỡi">Lưỡi như <span class="nb">/ɜːr/</span> nhưng hàm thả lỏng, đọc thật ngắn và thấp giọng.</td>
+<td data-l="Khi nói nhanh">Dạng yếu của for <span class="nb">/fər/</span>, or <span class="nb">/ər/</span>, are <span class="nb">/ər/</span>, her <span class="nb">/ər/</span>, your <span class="nb">/jər/</span>.</td>
+</tr>
+</tbody>
+</table>
+<h3>8 nguyên âm đôi và nguyên âm ghép R</h3>
+<p>Lưỡi luôn trượt từ vị trí đầu sang vị trí cuối trong cùng một nhịp hơi.</p>
+<table class="stack">
+<thead>
+<tr>
+<th>Âm</th>
+<th>Đường đi của lưỡi và môi</th>
+<th>Khi nói nhanh</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-l="Âm"><strong>13. <span class="nb">/eɪ/</span></strong> day, make, they</td>
+<td data-l="Đường đi của lưỡi và môi">Bắt đầu ở <span class="nb">/ɛ/</span>, nâng lưỡi lên <span class="nb">/ɪ/</span>, khóe miệng kéo nhẹ sang ngang.</td>
+<td data-l="Khi nói nhanh">Quên nâng lưỡi sẽ thành “ê” tiếng Việt. Mạo từ a → <span class="nb">/ə/</span>. Trước <span class="nb">/l/</span> (they’ll) lưỡi lùi về L trầm: ðeɪɫ.</td>
+</tr>
+<tr>
+<td data-l="Âm"><strong>14. <span class="nb">/aɪ/</span></strong> my, time, I’ll</td>
+<td data-l="Đường đi của lưỡi và môi">Hàm mở rộng ở <span class="nb">/ɑ/</span>, rồi khép lại và nâng lưỡi lên <span class="nb">/ɪ/</span>.</td>
+<td data-l="Khi nói nhanh">I và my hay mất phần đuôi <span class="nb">/ɪ/</span>: I’ll go → /ɑːɫ ɡoʊ/, I don’t know → <span class="nb">/ɑːɾəˈnoʊ/</span>.</td>
+</tr>
+<tr>
+<td data-l="Âm"><strong>15. <span class="nb">/ɔɪ/</span></strong> boy, voice, oil</td>
+<td data-l="Đường đi của lưỡi và môi">Môi chu tròn sâu ở <span class="nb">/ɔ/</span>, rồi mở ngang và nâng lưỡi lên <span class="nb">/ɪ/</span>.</td>
+<td data-l="Khi nói nhanh">Ít khi rút gọn. Trước nguyên âm tự sinh <span class="nb">/j/</span>: enjoy it → ɪnˈdʒɔɪ-jɪt.</td>
+</tr>
+<tr>
+<td data-l="Âm"><strong>16. <span class="nb">/oʊ/</span></strong> go, know, home</td>
+<td data-l="Đường đi của lưỡi và môi">Miệng tròn vừa ở <span class="nb">/o/</span>, rồi môi chu chặt dần về <span class="nb">/ʊ/</span>.</td>
+<td data-l="Khi nói nhanh">Khác “ô” đứng yên của tiếng Việt. Không nhấn thì về <span class="nb">/ə/</span>: going to → <span class="nb">/ˈɡənə/</span>, don’t know → <span class="nb">/dəˈnoʊ/</span>.</td>
+</tr>
+<tr>
+<td data-l="Âm"><strong>17. <span class="nb">/aʊ/</span></strong> now, out, hour</td>
+<td data-l="Đường đi của lưỡi và môi">Hàm hạ sâu ở <span class="nb">/æ/</span>–<span class="nb">/ɑ/</span>, rồi khép hàm, môi tròn dần về <span class="nb">/ʊ/</span>.</td>
+<td data-l="Khi nói nhanh">Trước nguyên âm tự sinh <span class="nb">/w/</span>: now and then → naʊ-wən. out of → <span class="nb">/ˈaʊɾə/</span>.</td>
+</tr>
+<tr>
+<td data-l="Âm"><strong>18. <span class="nb">/ɪr/</span></strong> near, here, ear</td>
+<td data-l="Đường đi của lưỡi và môi">Từ <span class="nb">/ɪ/</span> kéo ngay thân lưỡi gù lên và lùi về vị trí R.</td>
+<td data-l="Khi nói nhanh">Âm <span class="nb">/r/</span> nối sang nguyên âm sau: here is → hɪ-rɪz, nhanh hơn nữa → <span class="nb">/hɪrz/</span>.</td>
+</tr>
+<tr>
+<td data-l="Âm"><strong>19. <span class="nb">/ɛr/</span></strong> care, there, wear</td>
+<td data-l="Đường đi của lưỡi và môi">Từ <span class="nb">/ɛ/</span> kéo ngay thân lưỡi gù lên và lùi về vị trí R.</td>
+<td data-l="Khi nói nhanh">there is, there are → <span class="nb">/ðərz/</span>, <span class="nb">/ðərər/</span>.</td>
+</tr>
+<tr>
+<td data-l="Âm"><strong>20. <span class="nb">/ʊr/</span></strong> tour, sure, poor</td>
+<td data-l="Đường đi của lưỡi và môi">Môi chụm nhẹ ở <span class="nb">/ʊ/</span>, gốc lưỡi lùi vào tư thế R.</td>
+<td data-l="Khi nói nhanh">Nhiều người Mỹ đọc sure thành <span class="nb">/ʃɔr/</span> hoặc <span class="nb">/ʃɜːr/</span>. your không nhấn → <span class="nb">/jər/</span>.</td>
+</tr>
+</tbody>
+</table>
+<p>Hai âm còn lại với R là <span class="nb">/ɑr/</span> (car, hard) và <span class="nb">/ɔr/</span> (more, door): đọc <span class="nb">/ɑː/</span> hoặc <span class="nb">/ɔː/</span> rồi gù lưỡi vào vị trí R ở cuối.</p>
+<h3>24 phụ âm</h3>
+<p>Có 8 cặp giống hệt nhau về khẩu hình, chỉ khác độ rung ở cổ họng: p–b, t–d, k–g, f–v, θ–ð, s–z, ʃ–ʒ, tʃ–dʒ. Học vị trí miệng của một âm là có luôn âm kia.</p>
+<p><strong>Âm bật.</strong> Khi đứng cuối từ hoặc trước phụ âm khác, sáu âm này thường chỉ chặn hơi mà không bật ra: <em>at six</em> → ət̚-sɪks, <em>stop talking</em> → stɑːp̚-ˈtɔːkɪŋ.</p>
+<table class="stack">
+<thead>
+<tr>
+<th>Âm</th>
+<th>Miệng và lưỡi</th>
+<th>Khi nói nhanh</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-l="Âm"><strong>21. <span class="nb">/p/</span></strong> pen, stop, cup (không rung)</td>
+<td data-l="Miệng và lưỡi">Mím chặt hai môi chặn hết hơi, rồi bật mạnh luồng gió ra ngoài khi đứng đầu âm tiết nhấn.</td>
+<td data-l="Khi nói nhanh">Sau <span class="nb">/s/</span> (speak, sport) không bật gió mạnh, nghe gần <span class="nb">/b/</span> nhưng họng không rung. Cuối từ trước phụ âm (stop talking): chặn môi rồi chuyển thẳng sang âm sau.</td>
+</tr>
+<tr>
+<td data-l="Âm"><strong>22. <span class="nb">/b/</span></strong> bed, job, back (rung)</td>
+<td data-l="Miệng và lưỡi">Mím môi như <span class="nb">/p/</span> nhưng rung họng, mở môi nhẹ, không có gió mạnh.</td>
+<td data-l="Khi nói nhanh">Cuối từ (job, lab): kéo dài nguyên âm trước, mím môi giữ rung trầm rồi thả êm, không thêm “ờ”. Câm trong <span class="nb">-mb</span> (climb) và <span class="nb">-bt</span> (debt).</td>
+</tr>
+<tr>
+<td data-l="Âm"><strong>23. <span class="nb">/t/</span></strong> time, water, cat (không rung)</td>
+<td data-l="Miệng và lưỡi">Đầu lưỡi áp chặt gờ nướu trên chặn hơi, rồi bật dứt khoát kèm gió khi đứng đầu âm tiết nhấn.</td>
+<td data-l="Khi nói nhanh"><strong>Vỗ lưỡi <span class="nb">/ɾ/</span></strong> giữa hai nguyên âm: water, get up, at a. <strong>Chặn họng <span class="nb">/ʔ/</span></strong> trước <span class="nb">/n/</span>: button, eaten, mountain. <strong>Mất hẳn</strong> sau <span class="nb">/n/</span> không nhấn (internet → ˈɪnərnet, twenty) hoặc giữa hai phụ âm (past six → pæs-sɪks, next time → neks-taɪm). <strong>Đổi âm:</strong> t + y → <span class="nb">/tʃ/</span> (don’t you → ˈdoʊntʃə), tr nghe như “chr” (tree).</td>
+</tr>
+<tr>
+<td data-l="Âm"><strong>24. <span class="nb">/d/</span></strong> day, hard, did (rung)</td>
+<td data-l="Miệng và lưỡi">Đầu lưỡi áp gờ nướu trên như <span class="nb">/t/</span>, rung họng rồi hạ lưỡi nhẹ, không bật gió.</td>
+<td data-l="Khi nói nhanh"><strong>Vỗ lưỡi <span class="nb">/ɾ/</span></strong> giữa hai nguyên âm: needed it, good idea. <strong>Thường mất</strong> giữa hai phụ âm: old man → oʊl-mæn, friend’s house, and then → ən-ðen. <strong>Đổi âm:</strong> d + y → <span class="nb">/dʒ/</span> (did you → ˈdɪdʒə, would you → ˈwʊdʒə), dr nghe như “jr” (drive).</td>
+</tr>
+<tr>
+<td data-l="Âm"><strong>25. <span class="nb">/k/</span></strong> cat, six, back (không rung)</td>
+<td data-l="Miệng và lưỡi">Gốc lưỡi áp chặt vòm mềm phía sau chặn hơi, rồi hạ xuống bật gió.</td>
+<td data-l="Khi nói nhanh">Sau <span class="nb">/s/</span> (sky, school) không bật gió mạnh. Trong six, box: chạm gốc lưỡi rất gọn rồi đưa đầu lưỡi ra xì <span class="nb">/s/</span>. Trước phụ âm (ask me): chặn, không bật hơi.</td>
+</tr>
+<tr>
+<td data-l="Âm"><strong>26. <span class="nb">/g/</span></strong> go, big, dog (rung)</td>
+<td data-l="Miệng và lưỡi">Gốc lưỡi áp vòm mềm như <span class="nb">/k/</span>, rung họng rồi thả nhẹ, không thổi gió mạnh.</td>
+<td data-l="Khi nói nhanh">Cuối từ (big, dog): kéo dài nguyên âm trước, rung ngắn ở gốc lưỡi rồi thả êm, không thêm “gờ”.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Âm xát</strong> (hơi đi qua khe hẹp)</p>
+<table class="stack">
+<thead>
+<tr>
+<th>Âm</th>
+<th>Miệng và lưỡi</th>
+<th>Khi nói nhanh</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-l="Âm"><strong>27. <span class="nb">/f/</span></strong> half, off, feel (không rung)</td>
+<td data-l="Miệng và lưỡi">Răng cửa trên chạm nhẹ mép trong môi dưới, đẩy gió mảnh qua khe răng và môi.</td>
+<td data-l="Khi nói nhanh">Ít biến âm, nối thẳng sang nguyên âm sau: half an hour → hæ-fə-naʊər. Lưỡi thả lỏng vì không tham gia âm này.</td>
+</tr>
+<tr>
+<td data-l="Âm"><strong>28. <span class="nb">/v/</span></strong> very, have, of (rung)</td>
+<td data-l="Miệng và lưỡi">Khẩu hình như <span class="nb">/f/</span> nhưng rung họng đều, có ma sát ở môi dưới.</td>
+<td data-l="Khi nói nhanh">of trước phụ âm thường mất <span class="nb">/v/</span>: a cup of tea → ə-kʌp-ə-tiː, kind of → ˈkaɪnə. have to → ˈhæftə. ‘ve trước nguyên âm nối rõ <span class="nb">/v/</span>: I’ve eaten → aɪ-viːʔn̩.</td>
+</tr>
+<tr>
+<td data-l="Âm"><strong>29. <span class="nb">/θ/</span></strong> think, thought, bath (không rung)</td>
+<td data-l="Miệng và lưỡi">Đầu lưỡi đặt nhẹ ở rìa dưới răng cửa trên, ló 1–2 mm, không cắn. Đẩy gió êm qua khe răng.</td>
+<td data-l="Khi nói nhanh">Trước <span class="nb">/s/</span> (months, sixth) lưỡi rụt nhanh về gờ nướu, <span class="nb">/θ/</span> rất nhẹ hoặc mất: months → mʌns.</td>
+</tr>
+<tr>
+<td data-l="Âm"><strong>30. <span class="nb">/ð/</span></strong> the, this, they (rung)</td>
+<td data-l="Miệng và lưỡi">Khẩu hình như <span class="nb">/θ/</span> nhưng rung họng. Âm êm và đục, không rè như <span class="nb">/z/</span>.</td>
+<td data-l="Khi nói nhanh">Giữa câu (in the, to the, at the) không thè lưỡi, chỉ chạm mặt sau răng cửa trên trong tích tắc. Sau /n, l/ có thể hòa vào âm trước: in the → ɪn-nə. them → əm: give them → ˈɡɪvəm. clothes thường đọc như close: kloʊz.</td>
+</tr>
+<tr>
+<td data-l="Âm"><strong>31. <span class="nb">/s/</span></strong> six, see, cats (không rung)</td>
+<td data-l="Miệng và lưỡi">Đầu lưỡi sát gờ nướu trên, chừa rãnh hẹp ở giữa. Hai hàm răng khép gần, thổi gió sắc.</td>
+<td data-l="Khi nói nhanh">Trước <span class="nb">/j/</span> lưỡi lùi vào thành <span class="nb">/ʃ/</span>: miss you → ˈmɪʃuː, this year → ðɪʃɪr.</td>
+</tr>
+<tr>
+<td data-l="Âm"><strong>32. <span class="nb">/z/</span></strong> zoo, is, dogs (rung)</td>
+<td data-l="Miệng và lưỡi">Khẩu hình như <span class="nb">/s/</span> nhưng rung họng, tiếng rè như ong bay.</td>
+<td data-l="Khi nói nhanh">Trước <span class="nb">/j/</span> → <span class="nb">/ʒ/</span>: as you know → æʒə-noʊ, does your. Cuối câu (dogs, goes) độ rung nhỏ dần, gần như <span class="nb">/s/</span>, nhưng nguyên âm trước vẫn dài.</td>
+</tr>
+<tr>
+<td data-l="Âm"><strong>33. <span class="nb">/ʃ/</span></strong> she, wash, nation (không rung)</td>
+<td data-l="Miệng và lưỡi">Môi chu ra trước, thân lưỡi nâng rộng và lùi sau vị trí <span class="nb">/s/</span>. Gió rộng, dày, êm.</td>
+<td data-l="Khi nói nhanh">Gặp <span class="nb">/s/</span> (wash some): giữ hơi liền, chuyển từ môi chu sang môi hơi cười, không ngắt.</td>
+</tr>
+<tr>
+<td data-l="Âm"><strong>34. <span class="nb">/ʒ/</span></strong> vision, usually, measure (rung)</td>
+<td data-l="Miệng và lưỡi">Khẩu hình như <span class="nb">/ʃ/</span> nhưng rung họng, tiếng rè trầm và dày.</td>
+<td data-l="Khi nói nhanh">Ít khi đứng đầu từ. Hay sinh ra khi <span class="nb">/z/</span> gặp <span class="nb">/j/</span>: use your → juːʒər, close your → kloʊʒər.</td>
+</tr>
+<tr>
+<td data-l="Âm"><strong>35. <span class="nb">/h/</span></strong> hat, hard, who (không rung)</td>
+<td data-l="Miệng và lưỡi">Họng mở thoáng, lưỡi đặt sẵn ở vị trí nguyên âm sau, đẩy một hơi nhẹ.</td>
+<td data-l="Khi nói nhanh">him, her, his, he, have không nhấn ở giữa câu thường mất <span class="nb">/h/</span>: tell him → ˈtelɪm, ask her → ˈæskər, would have → ˈwʊɾəv. Câm trong hour, honest.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Âm tắc xát</strong> (chặn kín rồi thả thành tiếng xát)</p>
+<table class="stack">
+<thead>
+<tr>
+<th>Âm</th>
+<th>Miệng và lưỡi</th>
+<th>Khi nói nhanh</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-l="Âm"><strong>36. <span class="nb">/tʃ/</span></strong> chair, watch, much (không rung)</td>
+<td data-l="Miệng và lưỡi">Môi chu ra trước, lưỡi áp ngay sau gờ nướu chặn hơi như <span class="nb">/t/</span>, rồi bật ngay sang <span class="nb">/ʃ/</span>.</td>
+<td data-l="Khi nói nhanh">Sinh ra khi t + y: what you → ˈwʌtʃə, meet you → ˈmiːtʃə, got you → ˈɡɑːtʃə.</td>
+</tr>
+<tr>
+<td data-l="Âm"><strong>37. <span class="nb">/dʒ/</span></strong> job, age, bridge (rung)</td>
+<td data-l="Miệng và lưỡi">Khẩu hình như <span class="nb">/tʃ/</span> nhưng rung họng suốt lúc bật âm.</td>
+<td data-l="Khi nói nhanh">Sinh ra khi d + y: did you → ˈdɪdʒə, could you → ˈkʊdʒə, told you → ˈtoʊldʒə.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Âm mũi</strong> (hơi thoát qua mũi)</p>
+<table class="stack">
+<thead>
+<tr>
+<th>Âm</th>
+<th>Miệng và lưỡi</th>
+<th>Khi nói nhanh</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-l="Âm"><strong>38. <span class="nb">/m/</span></strong> man, time, some (rung)</td>
+<td data-l="Miệng và lưỡi">Mím kín hai môi, lưỡi thả lỏng, rung họng, toàn bộ hơi qua mũi.</td>
+<td data-l="Khi nói nhanh">Nối thẳng sang nguyên âm sau: come in → kʌ-mɪn.</td>
+</tr>
+<tr>
+<td data-l="Âm"><strong>39. <span class="nb">/n/</span></strong> no, ten, in (rung)</td>
+<td data-l="Miệng và lưỡi">Đầu lưỡi và hai mép lưỡi áp chặt gờ nướu trên, rung họng, hơi qua mũi.</td>
+<td data-l="Khi nói nhanh">Trước p, b, m → <span class="nb">/m/</span>: in Paris → ɪm-ˈpærɪs, ten minutes → tem-ˈmɪnɪts. Trước k, g → <span class="nb">/ŋ/</span>: in case → ɪŋ-keɪs, ten girls → teŋ-ɡɜːrlz. Sau <span class="nb">/ʔ/</span> (eaten, button): giữ lưỡi trên nướu, chỉ nhả hơi qua mũi.</td>
+</tr>
+<tr>
+<td data-l="Âm"><strong>40. <span class="nb">/ŋ/</span></strong> sing, doing, think (rung)</td>
+<td data-l="Miệng và lưỡi">Gốc lưỡi chạm chặt vòm mềm như <span class="nb">/g/</span>, đầu lưỡi hạ thấp, hơi qua mũi. Không thêm <span class="nb">/g/</span> ở cuối doing, going.</td>
+<td data-l="Khi nói nhanh">Nói thân mật, đuôi <span class="nb">-ing</span> hay thành <span class="nb">/ɪn/</span>, đầu lưỡi đưa lên gờ nướu: going → ˈɡoʊɪn, working → ˈwɜːrkɪn.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Âm lỏng và âm lướt</strong></p>
+<table class="stack">
+<thead>
+<tr>
+<th>Âm</th>
+<th>Miệng và lưỡi</th>
+<th>Khi nói nhanh</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-l="Âm"><strong>41. <span class="nb">/l/</span></strong> light, all, we’ll (rung)</td>
+<td data-l="Miệng và lưỡi"><strong>L sáng</strong> ở đầu âm tiết (light, like): đầu lưỡi chạm gọn gờ nướu trên, hơi thoát hai bên lưỡi. <strong>L trầm</strong> ở cuối hoặc trước phụ âm (all, help, we’ll): chạm gờ nướu và kéo gốc lưỡi lùi sâu về vòm mềm.</td>
+<td data-l="Khi nói nhanh">L trầm (will, call, milk): nhiều người Mỹ không chạm đầu lưỡi, nghe gần “ồ/u”. Trước nguyên âm lại thành L sáng: we’ll eat → we-LEET, call us → kɔː-lʌs. Câm trong talk, half, could.</td>
+</tr>
+<tr>
+<td data-l="Âm"><strong>42. <span class="nb">/r/</span></strong> red, car, very (rung)</td>
+<td data-l="Miệng và lưỡi">Môi chu nhẹ, thân lưỡi gù cao, hai rìa áp nhẹ răng hàm trên. Đầu lưỡi lơ lửng, không chạm đâu.</td>
+<td data-l="Khi nói nhanh">R cuối từ luôn đọc rõ và nối sang nguyên âm sau: for a → fə-rə, more and more → mɔː-rən-mɔːr. probably nói nhanh → ˈprɑːbli.</td>
+</tr>
+<tr>
+<td data-l="Âm"><strong>43. <span class="nb">/w/</span></strong> we, work, one (rung)</td>
+<td data-l="Miệng và lưỡi">Môi chu tròn chặt như huýt sáo, gốc lưỡi nâng cao như <span class="nb">/uː/</span>, rồi mở nhanh sang nguyên âm.</td>
+<td data-l="Khi nói nhanh">Tự chen vào sau /uː, oʊ, aʊ/: go out → ɡoʊ-waʊt, do it → duː-wɪt. Câm trong write và who.</td>
+</tr>
+<tr>
+<td data-l="Âm"><strong>44. <span class="nb">/j/</span></strong> you, yes, year (rung)</td>
+<td data-l="Miệng và lưỡi">Khóe miệng kéo nhẹ, thân lưỡi nâng sát vòm cứng nhưng không chạm. Đầu lưỡi không đẩy ra răng, nếu không sẽ rè thành <span class="nb">/z/</span>.</td>
+<td data-l="Khi nói nhanh">Tự chen vào sau /iː, eɪ, aɪ, ɔɪ/: the office → ði-ˈjɔːfɪs, we eat → wiː-jiːt. Sau t, d, s, z hòa thành /tʃ, dʒ, ʃ, ʒ/: did you, miss you.</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="noi">
+<h2>Nối âm và rút gọn</h2>
+<p>Bốn cơ chế dưới đây giải thích gần hết hiện tượng biến âm trong giọng Mỹ:</p>
+<ol>
+<li><strong>Nguyên âm yếu về <span class="nb">/ə/</span>.</strong> Với <em>to, at, for, can</em> trong câu nhanh, thả lỏng miệng và hạ giọng, đừng cố đọc đủ khẩu hình gốc.</li>
+<li><strong>Độ dài nguyên âm báo hiệu âm cuối.</strong> <em>hard</em> dài hơn <em>heart</em>, <em>eyes</em> dài hơn <em>ice</em>. Kéo dài đúng chỗ quan trọng ngang với đọc đúng âm cuối.</li>
+<li><strong>Gờ nướu trên là nơi bận nhất.</strong> Các âm t, d, n, l, s, z đều đặt lưỡi ở đây, nên phần lớn nối âm và nuốt âm xảy ra quanh chúng.</li>
+<li><strong>Âm rung và không rung đi theo cặp.</strong> Khẩu hình giống nhau, chỉ khác độ rung ở cổ họng.</li>
+</ol>
+<h3>8 nhóm nối âm cần luyện</h3>
+<p>Tổng cộng khoảng 185 cụm. Mỗi ngày luyện một nhóm, 15–20 cụm, đọc to 10–15 phút.</p>
+<table class="stack">
+<thead>
+<tr>
+<th>Nhóm</th>
+<th>Cách làm</th>
+<th>Ví dụ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-l="Nhóm"><strong>1. Đại từ rút gọn + nguyên âm</strong> (\~20 cụm)</td>
+<td data-l="Cách làm">Đẩy L, V, D, Z dính sang từ sau</td>
+<td data-l="Ví dụ">I’ll ask (I-LÆSK), we’ve eaten (we-VEE-ʔn̩), he’s in (he-ZIN), I’d always (I-DAWL-wayz)</td>
+</tr>
+<tr>
+<td data-l="Nhóm"><strong>2. Phụ âm cuối + nguyên âm</strong> (\~30 cụm)</td>
+<td data-l="Cách làm">t, d giữa hai nguyên âm thành vỗ lưỡi <span class="nb">/ɾ/</span></td>
+<td data-l="Ví dụ">get it (ge-ɾɪt), put it on (pu-ɾɪ-DAWN), check it out (che-kɪ-DOWT), not at all (nɑ-ɾə-DAWL), a lot of (ə-LA-ɾəv)</td>
+</tr>
+<tr>
+<td data-l="Nhóm"><strong>3. Giới từ và từ yếu</strong> (\~30 cụm)</td>
+<td data-l="Cách làm">Nén về <span class="nb">/ə/</span>, hạ thấp giọng</td>
+<td data-l="Ví dụ">in the (ɪn-ðə), to the (tə-ðə), for a (fə-rə), at a (ə-ɾə), out of (aʊ-ɾə), and a (ə-nə)</td>
+</tr>
+<tr>
+<td data-l="Nhóm"><strong>4. Cụm động từ quen miệng</strong> (\~25 cụm)</td>
+<td data-l="Cách làm">Cả cụm còn 2 âm tiết</td>
+<td data-l="Ví dụ">going to (gə-nə), want to (wa-nə), have to (HÆF-tə), used to (YOO-stə), kind of (KAI-nə), sort of (SOR-ɾə)</td>
+</tr>
+<tr>
+<td data-l="Nhóm"><strong>5. Mất âm đầu của đại từ</strong> (\~20 cụm)</td>
+<td data-l="Cách làm">him, her, his, have mất <span class="nb">/h/</span>; them mất <span class="nb">/ð/</span></td>
+<td data-l="Ví dụ">tell him (TE-lɪm), ask her (ÆS-kər), see his (SEE-ɪz), let him (LE-ɾɪm), give them (GI-vəm)</td>
+</tr>
+<tr>
+<td data-l="Nhóm"><strong>6. Gặp you</strong> (\~20 cụm)</td>
+<td data-l="Cách làm">t + y → <span class="nb">/tʃ/</span>, d + y → <span class="nb">/dʒ/</span></td>
+<td data-l="Ví dụ">did you (DI-dʒə), would you (WU-dʒə), don’t you (DON-tʃə), meet you (MEE-tʃə), what are you (WƏ-ɾə-yə)</td>
+</tr>
+<tr>
+<td data-l="Nhóm"><strong>7. t, d giữa hai phụ âm</strong> (\~25 cụm)</td>
+<td data-l="Cách làm">Bỏ hẳn t, d để hơi chạy liền</td>
+<td data-l="Ví dụ">half past six (HÆF pæs-SIKS), next time (NEKS-taim), last week (LÆS-week), just do it (jəs-DOO-wɪt)</td>
+</tr>
+<tr>
+<td data-l="Nhóm"><strong>8. should have, could have...</strong> (\~15 cụm)</td>
+<td data-l="Cách làm">have thành -əv hoặc -ə</td>
+<td data-l="Ví dụ">should’ve (SHU-ɾəv), could’ve (KU-ɾəv), would’ve (WU-ɾəv), must’ve (MƏS-təv) + been / gone / eaten</td>
+</tr>
+</tbody>
+</table>
+<h3>‘ll, ‘ve, ‘d, ‘s</h3>
+<p>Trước nguyên âm, các dạng này nối hẳn sang từ sau nên dễ nghe. Trước phụ âm chỉ còn một dấu hiệu nhỏ.</p>
+<table class="stack">
+<thead>
+<tr>
+<th>Dạng</th>
+<th>Khẩu hình</th>
+<th>Trước nguyên âm</th>
+<th>Trước phụ âm</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-l="Dạng"><strong>‘ll</strong> (will)</td>
+<td data-l="Khẩu hình">Đầu lưỡi chạm nhẹ gờ nướu trên, gốc lưỡi lùi về họng</td>
+<td data-l="Trước nguyên âm">I’ll ask → I-LÆSK; we’ll eat → we-LEET</td>
+<td data-l="Trước phụ âm">Nguyên âm tối và trầm lại: I’ll go → ɑːɫ GO, khác I go → aɪ GO</td>
+</tr>
+<tr>
+<td data-l="Dạng"><strong>‘ve</strong> (have)</td>
+<td data-l="Khẩu hình">Răng cửa trên chạm khẽ mép trong môi dưới, rung họng</td>
+<td data-l="Trước nguyên âm">I’ve eaten → I-VEE-ʔn̩; we’ve always → we-VAWL-wayz</td>
+<td data-l="Trước phụ âm">Rung nhẹ ở môi dưới: I’ve been → aɪv-bɪn</td>
+</tr>
+<tr>
+<td data-l="Dạng"><strong>‘d</strong> (would, had)</td>
+<td data-l="Khẩu hình">Đầu lưỡi chạm gờ nướu trên chặn hơi, không bật “đờ”</td>
+<td data-l="Trước nguyên âm">I’d always → I-DAWL-wayz</td>
+<td data-l="Trước phụ âm">Nguyên âm bị ngắt đột ngột: I’d like → aɪd̚ LIKE</td>
+</tr>
+<tr>
+<td data-l="Dạng"><strong>‘s</strong> (is, has)</td>
+<td data-l="Khẩu hình">Đẩy gió qua kẽ răng. Không rung sau it, that; rung sau he, she, there</td>
+<td data-l="Trước nguyên âm">he’s in → he-ZIN; it’s on → it-SAWN</td>
+<td data-l="Trước phụ âm">Tiếng s/z vẫn vang rõ: she’s working → sheez-WER-kɪŋ</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="ed-s">
+<h2>Đuôi <span class="nb">-ed</span> và <span class="nb">-s</span>/<span class="nb">-es</span></h2>
+<p>Chỉ cần nhớ một nguyên lý: âm gốc rung thì đuôi rung, âm gốc không rung thì đuôi không rung. Nếu âm gốc trùng nhóm với đuôi thì chèn thêm một âm tiết. Đặt tay lên cổ họng để kiểm tra âm cuối của từ gốc.</p>
+<table class="stack">
+<thead>
+<tr>
+<th>Trường hợp</th>
+<th>Đuôi <span class="nb">-ed</span></th>
+<th>Đuôi <span class="nb">-s</span>/<span class="nb">-es</span></th>
+<th>Ví dụ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-l="Trường hợp"><strong>Thêm 1 âm tiết</strong> (âm gốc trùng nhóm với đuôi)</td>
+<td data-l="Đuôi -ed"><span class="nb">/ɪd/</span> sau t, d</td>
+<td data-l="Đuôi -s/-es"><span class="nb">/ɪz/</span> sau s, z, ʃ, ʒ, tʃ, dʒ</td>
+<td data-l="Ví dụ">started, needed; watches, boxes, changes</td>
+</tr>
+<tr>
+<td data-l="Trường hợp"><strong>Không rung</strong></td>
+<td data-l="Đuôi -ed"><span class="nb">/t/</span> sau p, k, f, s, ʃ, tʃ, θ</td>
+<td data-l="Đuôi -s/-es"><span class="nb">/s/</span> sau p, t, k, f, θ</td>
+<td data-l="Ví dụ">stopped, worked, watched; cats, books, cups</td>
+</tr>
+<tr>
+<td data-l="Trường hợp"><strong>Rung</strong> (phụ âm rung và mọi nguyên âm)</td>
+<td data-l="Đuôi -ed"><span class="nb">/d/</span> sau các âm còn lại</td>
+<td data-l="Đuôi -s/-es"><span class="nb">/z/</span> sau các âm còn lại</td>
+<td data-l="Ví dụ">played, lived, called; dogs, plays, goes</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="nham">
+<h2>Các âm dễ nhầm</h2>
+<h3><span class="nb">/j/</span> với <span class="nb">/z/</span>, <span class="nb">/dʒ/</span>, <span class="nb">/ʒ/</span> và <span class="nb">/iː/</span></h3>
+<p><span class="nb">/j/</span> là âm duy nhất trong nhóm này không có tiếng rè hay tiếng bật, vì lưỡi không chạm vào đâu. Ký hiệu <span class="nb">/j/</span> là chữ Y trong <em>yes</em>, không phải chữ J trong <em>job</em>.</p>
+<table class="stack">
+<thead>
+<tr>
+<th>Âm</th>
+<th>Lưỡi và hơi</th>
+<th>Môi</th>
+<th>Dấu hiệu khi nghe</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-l="Âm"><strong><span class="nb">/j/</span></strong> yes, you, year</td>
+<td data-l="Lưỡi và hơi">Đầu lưỡi nằm thấp sau răng cửa dưới. Thân lưỡi nâng cao nhưng không chạm</td>
+<td data-l="Môi">Kéo ngang lúc đầu, rồi theo nguyên âm sau</td>
+<td data-l="Dấu hiệu khi nghe">Êm, trơn như “i” lướt qua</td>
+</tr>
+<tr>
+<td data-l="Âm"><strong><span class="nb">/z/</span></strong> zoo, zip</td>
+<td data-l="Lưỡi và hơi">Đầu lưỡi sát gờ nướu trên, khe rất hẹp, hơi cọ mạnh</td>
+<td data-l="Môi">Hai hàm răng khép gần, môi hơi bè</td>
+<td data-l="Dấu hiệu khi nghe">Rè sắc và mảnh như ong, tê ở đầu lưỡi</td>
+</tr>
+<tr>
+<td data-l="Âm"><strong><span class="nb">/dʒ/</span></strong> job, juice, Jess</td>
+<td data-l="Lưỡi và hơi">Lưỡi áp chặt sau gờ nướu trên, chặn kín hơi rồi bật</td>
+<td data-l="Môi">Chu tròn</td>
+<td data-l="Dấu hiệu khi nghe">Có cú khựng và bật ở đầu âm</td>
+</tr>
+<tr>
+<td data-l="Âm"><strong><span class="nb">/ʒ/</span></strong> vision, usually</td>
+<td data-l="Lưỡi và hơi">Lưỡi lùi sau gờ nướu trên, khe hẹp, không chặn kín</td>
+<td data-l="Môi">Chu tròn</td>
+<td data-l="Dấu hiệu khi nghe">Rè trầm kéo dài, không có cú bật</td>
+</tr>
+<tr>
+<td data-l="Âm"><strong><span class="nb">/iː/</span></strong> eat, east</td>
+<td data-l="Lưỡi và hơi">Giống <span class="nb">/j/</span> nhưng giữ yên, thành một âm tiết riêng</td>
+<td data-l="Môi">Kéo căng sang ngang</td>
+<td data-l="Dấu hiệu khi nghe">Kéo dài, đứng yên</td>
+</tr>
+</tbody>
+</table>
+<p>Cặp tự kiểm tra: <em>yes – Jess</em>, <em>you – Jew – zoo</em>, <em>year – jeer</em>, <em>east – yeast</em>.</p>
+<h3>a, the, you khi đọc nhanh</h3>
+<p>Ba từ này có phần đuôi <span class="nb">/ə/</span> giống nhau. Khác biệt nằm ở đầu lưỡi lúc bắt đầu.</p>
+<table class="stack">
+<thead>
+<tr>
+<th>Từ</th>
+<th>Đầu lưỡi</th>
+<th>Cảm giác</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-l="Từ"><strong>a</strong> <span class="nb">/ə/</span></td>
+<td data-l="Đầu lưỡi">Thả lỏng giữa miệng, không chạm đâu</td>
+<td data-l="Cảm giác">Không có phụ âm đầu, dính vào âm cuối của từ trước</td>
+</tr>
+<tr>
+<td data-l="Từ"><strong>the</strong> <span class="nb">/ðə/</span></td>
+<td data-l="Đầu lưỡi">Chạm rất nhẹ mép hoặc mặt sau răng cửa trên</td>
+<td data-l="Cảm giác">Một nhịp chạm ngắn và đục, như “đ” rất mềm</td>
+</tr>
+<tr>
+<td data-l="Từ"><strong>you</strong> <span class="nb">/jə/</span></td>
+<td data-l="Đầu lưỡi">Nằm yên sau răng cửa dưới</td>
+<td data-l="Cảm giác">Trơn, không có tiếng chạm răng, không rè</td>
+</tr>
+</tbody>
+</table>
+<p>Trước nguyên âm, <em>the</em> đọc là <span class="nb">/ði/</span>: <em>the end</em>, <em>the apple</em>. Sau t và d, <em>you</em> đổi thành <span class="nb">/tʃə/</span> và <span class="nb">/dʒə/</span>.</p>
+<h3>Tiếng “dơ” và “đơ” trong câu nhanh</h3>
+<table class="stack">
+<thead>
+<tr>
+<th>Nghe giống</th>
+<th>Thực ra là</th>
+<th>Ví dụ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-l="Nghe giống">“đơ” đục, rất ngắn, lưỡi quẹt nhẹ răng trên</td>
+<td data-l="Thực ra là"><strong>the</strong> <span class="nb">/ðə/</span></td>
+<td data-l="Ví dụ">in the room, at the door</td>
+</tr>
+<tr>
+<td data-l="Nghe giống">“dơ” giọng Nam, êm, không rè</td>
+<td data-l="Thực ra là"><strong>you, your</strong> <span class="nb">/jə/</span>, <span class="nb">/jər/</span></td>
+<td data-l="Ví dụ">see you later, take your time</td>
+</tr>
+<tr>
+<td data-l="Nghe giống">“giơ” dày, có cú bật, môi hơi chu</td>
+<td data-l="Thực ra là"><strong>d + you</strong> <span class="nb">/dʒə/</span></td>
+<td data-l="Ví dụ">did you, would you, could you</td>
+</tr>
+<tr>
+<td data-l="Nghe giống">Như <em>the</em> nhưng cuối âm cuộn lưỡi</td>
+<td data-l="Thực ra là"><strong>there, their</strong> <span class="nb">/ðər/</span></td>
+<td data-l="Ví dụ">is there a..., in their house</td>
+</tr>
+<tr>
+<td data-l="Nghe giống">“đơ” rất nhẹ, lưỡi chạm gờ nướu trên</td>
+<td data-l="Thực ra là"><strong>do</strong> <span class="nb">/də/</span></td>
+<td data-l="Ví dụ">what do we, how do they</td>
+</tr>
+</tbody>
+</table>
+<p>Đừng đọc <em>you</em> thành “dơ” kiểu giọng Bắc, vì âm đó là <span class="nb">/z/</span> và máy sẽ nghe ra <em>z</em>.</p>
+</section>
+<section id="trong-am">
+<h2>Trọng âm</h2>
+<p>Năm dòng dưới đây đủ để đoán trọng âm của phần lớn từ. Khi lọc thẻ, hãy đoán trước rồi mới lật, và chỉ giữ lại từ nào đoán sai.</p>
+<ol>
+<li><strong>Từ 2 âm tiết:</strong> danh từ và tính từ nhấn âm 1, động từ nhấn âm 2.</li>
+<li><strong>Đuôi không đổi trọng âm:</strong> <span class="nb">-ly</span>, <span class="nb">-ful</span>, <span class="nb">-ment</span>, <span class="nb">-ness</span>, <span class="nb">-able</span> và các tiền tố un-, dis-, re-.</li>
+<li><strong>Đuôi bắt đầu bằng <span class="nb">-i</span>-</strong> (<span class="nb">-ic</span>, <span class="nb">-ion</span>, <span class="nb">-ial</span>, <span class="nb">-ian</span>, <span class="nb">-ious</span>): nhấn ngay âm trước đuôi.</li>
+<li><strong>Đuôi <span class="nb">-ity</span>, <span class="nb">-cy</span>, <span class="nb">-graphy</span>, <span class="nb">-logy</span> và động từ <span class="nb">-ate</span>, <span class="nb">-ize</span>, <span class="nb">-fy</span>:</strong> đếm ngược từ cuối, nhấn âm thứ 3.</li>
+<li><strong>Đuôi gốc Pháp</strong> (<span class="nb">-ee</span>, <span class="nb">-eer</span>, <span class="nb">-ese</span>, <span class="nb">-ette</span>, <span class="nb">-ique</span>, <span class="nb">-oon</span>, <span class="nb">-aire</span>): nhấn chính đuôi đó.</li>
+</ol>
+<p>Âm được nhấn đọc dài hơn, cao hơn và rõ nguyên âm. Âm không nhấn rất ngắn, thường về <span class="nb">/ə/</span> hoặc <span class="nb">/ɪ/</span>. Vì vậy nhấn sai chỗ làm sai cả nguyên âm: danh từ REcord <span class="nb">/ˈrekərd/</span>, động từ reCORD <span class="nb">/rɪˈkɔːrd/</span>.</p>
+<h3>Từ 2 âm tiết</h3>
+<ul>
+<li><strong>Động từ có tiền tố</strong> (be-, de-, ex-, pre-, re-...) nhấn phần gốc: beGIN, deCIDE, exPLAIN, rePORT, preVENT.</li>
+<li><strong>Động từ có âm 2 quá yếu</strong> (<span class="nb">-er</span>, <span class="nb">-en</span>, <span class="nb">-el</span>, <span class="nb">-ow</span>, <span class="nb">-ish</span>) lùi về âm 1: ENter, OPen, TRAvel, FOLlow, FInish.</li>
+<li><strong>Danh từ, tính từ có âm 2 dài và rõ</strong> có thể nhấn âm 2: poLICE, maCHINE, hoTEL, caREER, comPLETE, deSIGN.</li>
+</ul>
+<h3>Hậu tố</h3>
+<table class="stack">
+<thead>
+<tr>
+<th>Nhóm</th>
+<th>Các đuôi</th>
+<th>Cách nhớ</th>
+<th>Ví dụ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-l="Nhóm"><strong>A. Không đổi trọng âm</strong></td>
+<td data-l="Các đuôi"><span class="nb">-er</span>/<span class="nb">-or</span>, <span class="nb">-ing</span>, <span class="nb">-ed</span>, <span class="nb">-ly</span>, <span class="nb">-ful</span>, <span class="nb">-less</span>, <span class="nb">-ness</span>, <span class="nb">-ment</span>, <span class="nb">-able</span>/<span class="nb">-ible</span>, <span class="nb">-ship</span>, <span class="nb">-hood</span>, <span class="nb">-ist</span>, <span class="nb">-ism</span>, <span class="nb">-age</span>, <span class="nb">-en</span> và hầu hết tiền tố</td>
+<td data-l="Cách nhớ">Chỉ đổi từ loại hoặc phủ định, không đụng vào từ gốc</td>
+<td data-l="Ví dụ">COMfort → unCOMfortable; deVELop → deVELopment; REAson → REAsonable</td>
+</tr>
+<tr>
+<td data-l="Nhóm"><strong>B1. Nhấn ngay trước đuôi</strong></td>
+<td data-l="Các đuôi"><span class="nb">-ic</span>, <span class="nb">-ics</span>, <span class="nb">-ion</span>, <span class="nb">-ian</span>, <span class="nb">-ial</span>, <span class="nb">-ious</span>, <span class="nb">-eous</span>, <span class="nb">-iar</span>, <span class="nb">-ient</span></td>
+<td data-l="Cách nhớ">Đuôi học thuật bắt đầu bằng i, hoặc có i/e trước nguyên âm</td>
+<td data-l="Ví dụ">ecoNOmic, staTIStics, inforMAtion, fiNANcial, inDUStrial, amBItious, faMIliar</td>
+</tr>
+<tr>
+<td data-l="Nhóm"><strong>B2. Đếm lùi 3</strong></td>
+<td data-l="Các đuôi"><span class="nb">-ity</span>, <span class="nb">-cy</span>, <span class="nb">-graphy</span>, <span class="nb">-logy</span>, <span class="nb">-my</span>, <span class="nb">-try</span>, <span class="nb">-ical</span>, <span class="nb">-al</span>; động từ 3 âm tiết trở lên có <span class="nb">-ate</span>, <span class="nb">-ize</span>, <span class="nb">-fy</span></td>
+<td data-l="Cách nhớ">Đếm từ cuối lên: 1, 2, 3</td>
+<td data-l="Ví dụ">uniVERsity, deMOcracy, phoTOgraphy, techNOlogy, comMUnicate, ORganize, CLArify, CRItical</td>
+</tr>
+<tr>
+<td data-l="Nhóm"><strong>C. Nhấn chính đuôi</strong></td>
+<td data-l="Các đuôi"><span class="nb">-ee</span>, <span class="nb">-eer</span>, <span class="nb">-ese</span>, <span class="nb">-ette</span>, <span class="nb">-esque</span>, <span class="nb">-ique</span>, <span class="nb">-oon</span>, <span class="nb">-aire</span>; động từ <span class="nb">-ain</span></td>
+<td data-l="Cách nhớ">Từ vay mượn tiếng Pháp</td>
+<td data-l="Ví dụ">employEE, engiNEER, VietnamESE, cigaRETTE, uNIQUE, balLOON, millioNAIRE, mainTAIN</td>
+</tr>
+</tbody>
+</table>
+<p>Nhóm B2 có ba ngoại lệ hay gặp trong IELTS:</p>
+<ul>
+<li><strong><span class="nb">-mental</span></strong> nhấn ngay <em>men</em>: environMENtal, fundaMENtal, experiMENtal.</li>
+<li><strong><span class="nb">-acy</span> từ tính từ <span class="nb">-ate</span></strong> giữ trọng âm gốc: ACcurate → ACcuracy, LIterate → LIteracy.</li>
+<li><strong><span class="nb">-ize</span> gắn vào từ dài</strong> giữ trọng âm gốc: inDUStrial → inDUStrialize, CHAracter → CHAracterize.</li>
+</ul>
+<h3>Từ ghép và số đếm</h3>
+<ul>
+<li><strong>Danh từ ghép</strong> nhấn phần 1: AIRport, BUS stop, SOFTware, CREDit card. GREENhouse là nhà kính, còn green HOUSE là ngôi nhà màu xanh.</li>
+<li><strong>Tính từ ghép và cụm động từ</strong> thường nhấn phần 2: well-KNOWN, old-FAshioned, long-TERM, underSTAND, wake UP, work OUT.</li>
+<li><strong><span class="nb">-ty</span></strong> luôn nhấn âm 1: THIRty, FIFty. <strong><span class="nb">-teen</span></strong> nhấn đuôi khi đứng một mình: thirTEEN, fifTEEN. Trước danh từ, <span class="nb">-teen</span> có thể lùi về âm 1: FIFteen DOLlars.</li>
+</ul>
+<h3>Trọng âm nhảy trong cùng họ từ</h3>
+<ul>
+<li>PHOtograph → phoTOgraphy → photoGRAphic</li>
+<li>INdustry → inDUStrial → inDUStrialize</li>
+<li>eCOnomy → ecoNOmic → ecoNOmical</li>
+</ul>
+<h3>Ngoại lệ và từ hay nhấn sai</h3>
+<ul>
+<li><strong>Không theo luật đuôi:</strong> POlitics (nhưng poLItical đúng luật), ARabic, CAtholic, COFfee, comMITtee, TElevision.</li>
+<li><strong>Danh từ nhấn 1, động từ nhấn 2:</strong> progress, increase, decrease, import, export, project, object, conflict, permit, protest.</li>
+<li><strong>Nhấn âm 1:</strong> COMment, COLleague, INdustry, INterest, PURpose, PURchase, MAINtenance, CAlendar, REStaurant, GOvernment, MEAsurement.</li>
+<li><strong>Nhấn âm 2:</strong> deVELop, deTERmine, enVIronment, hoTEL, poLICE, caREER, exPENsive, eVENT, reSULT, adVICE, sucCESS.</li>
+<li><strong>Ba từ dễ lẫn:</strong> DEsert (sa mạc), deSERT (bỏ rơi), desSERT (món tráng miệng).</li>
+</ul>
+<h3>Đếm âm tiết</h3>
+<p>Đếm số nguyên âm <strong>nghe được</strong>, không đếm chữ cái. <em>make</em> có 1 âm tiết, <em>beautiful</em> có 3, <em>chocolate</em> thường còn 2, <em>comfortable</em> thường còn 3. Đuôi <span class="nb">-le</span> trong <em>table</em>, <em>people</em> tính là một âm tiết.</p>
+<p>Mẹo: đặt mu bàn tay dưới cằm rồi đọc to. Cằm chạm tay bao nhiêu lần thì từ đó có khoảng bấy nhiêu âm tiết.</p>
+</section>
+<section id="loai-tu">
+<h2>Loại từ, hậu tố và tiền tố</h2>
+<p>Hậu tố cho biết <strong>loại từ</strong>, tiền tố thay đổi <strong>nghĩa</strong>. Ngoại lệ đáng nhớ là en-/em-, biến từ thành động từ: <em>able → enable</em>, <em>rich → enrich</em>.</p>
+<h3>Hậu tố</h3>
+<table class="stack">
+<thead>
+<tr>
+<th>Loại từ</th>
+<th>Đuôi phổ biến</th>
+<th>Cách nhớ</th>
+<th>Ví dụ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-l="Loại từ"><strong>Danh từ</strong> (sự vật, khái niệm)</td>
+<td data-l="Đuôi phổ biến"><span class="nb">-tion</span>/<span class="nb">-sion</span>, <span class="nb">-ment</span>, <span class="nb">-ness</span>, <span class="nb">-ity</span>/<span class="nb">-ty</span>, <span class="nb">-ance</span>/<span class="nb">-ence</span>, <span class="nb">-ship</span>, <span class="nb">-hood</span>, <span class="nb">-ism</span>, <span class="nb">-dom</span>, <span class="nb">-cy</span>, <span class="nb">-th</span>, <span class="nb">-ure</span>, <span class="nb">-age</span></td>
+<td data-l="Cách nhớ">Biến hành động hoặc tính chất thành khái niệm</td>
+<td data-l="Ví dụ">solution, government, awareness, sustainability, importance, leadership, accuracy, growth, shortage</td>
+</tr>
+<tr>
+<td data-l="Loại từ"><strong>Danh từ</strong> (người)</td>
+<td data-l="Đuôi phổ biến"><span class="nb">-er</span>/<span class="nb">-or</span>, <span class="nb">-ist</span>, <span class="nb">-ian</span>, <span class="nb">-ant</span>/<span class="nb">-ent</span>, <span class="nb">-ee</span></td>
+<td data-l="Cách nhớ"><span class="nb">-er</span> là người làm, <span class="nb">-ee</span> là người chịu tác động: employer, employee</td>
+<td data-l="Ví dụ">researcher, investor, economist, politician, applicant, trainee</td>
+</tr>
+<tr>
+<td data-l="Loại từ"><strong>Động từ</strong></td>
+<td data-l="Đuôi phổ biến"><span class="nb">-ize</span>/<span class="nb">-ise</span>, <span class="nb">-ate</span>, <span class="nb">-ify</span>, <span class="nb">-en</span></td>
+<td data-l="Cách nhớ">Nghĩa chung là “làm cho trở nên”</td>
+<td data-l="Ví dụ">urbanize, prioritize, motivate, simplify, strengthen, broaden</td>
+</tr>
+<tr>
+<td data-l="Loại từ"><strong>Tính từ</strong></td>
+<td data-l="Đuôi phổ biến"><span class="nb">-al</span>, <span class="nb">-ic</span>/<span class="nb">-ical</span>, <span class="nb">-ive</span>, <span class="nb">-ous</span>, <span class="nb">-ful</span>, <span class="nb">-less</span>, <span class="nb">-able</span>/<span class="nb">-ible</span>, <span class="nb">-ant</span>/<span class="nb">-ent</span>, <span class="nb">-ary</span>/<span class="nb">-ory</span>, <span class="nb">-ish</span>, <span class="nb">-ed</span>/<span class="nb">-ing</span></td>
+<td data-l="Cách nhớ"><span class="nb">-ful</span> là có, <span class="nb">-less</span> là không có; <span class="nb">-ed</span> là cảm thấy, <span class="nb">-ing</span> là gây ra</td>
+<td data-l="Ví dụ">global, economic, effective, hazardous, harmful, harmless, affordable, mandatory, bored, boring</td>
+</tr>
+<tr>
+<td data-l="Loại từ"><strong>Trạng từ</strong></td>
+<td data-l="Đuôi phổ biến"><span class="nb">-ly</span>, <span class="nb">-ward</span>(s), <span class="nb">-wise</span></td>
+<td data-l="Cách nhớ">Phần lớn là tính từ + <span class="nb">-ly</span></td>
+<td data-l="Ví dụ">dramatically, significantly, gradually, upwards, clockwise</td>
+</tr>
+</tbody>
+</table>
+<p>Ba đuôi dễ nhầm:</p>
+<ul>
+<li><strong><span class="nb">-al</span></strong> sau danh từ là tính từ (<em>national</em>, <em>cultural</em>), sau động từ lại là danh từ (<em>arrival</em>, <em>proposal</em>, <em>approval</em>).</li>
+<li><strong><span class="nb">-ly</span></strong> sau tính từ là trạng từ (<em>quickly</em>), sau danh từ lại là tính từ (<em>friendly</em>, <em>costly</em>, <em>weekly</em>).</li>
+<li><strong>Không có đuôi nhận biết:</strong> <em>impact, increase, access, benefit, change</em> vừa là danh từ vừa là động từ. Phải nhìn vị trí trong câu.</li>
+</ul>
+<h3>Nhận biết qua vị trí trong câu</h3>
+<ul>
+<li><strong>Danh từ</strong> đứng sau a, the, my, some hoặc sau giới từ: <em>the impact of</em>.</li>
+<li><strong>Động từ</strong> đứng sau chủ ngữ, sau to, hoặc sau can, will, should: <em>need to address</em>.</li>
+<li><strong>Tính từ</strong> đứng trước danh từ, hoặc sau be, become, seem, feel: <em>a significant rise</em>.</li>
+<li><strong>Trạng từ</strong> bổ nghĩa cho động từ hoặc tính từ: <em>rise significantly</em>, <em>extremely high</em>.</li>
+</ul>
+<h3>Tiền tố</h3>
+<table class="stack">
+<thead>
+<tr>
+<th>Nghĩa</th>
+<th>Tiền tố</th>
+<th>Ví dụ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-l="Nghĩa">Không, ngược lại</td>
+<td data-l="Tiền tố">un-, in-<span class="nb">/im-/</span>il-/ir-, dis-, non-</td>
+<td data-l="Ví dụ">unfair, inefficient, impossible, illegal, irresponsible, non-renewable</td>
+</tr>
+<tr>
+<td data-l="Nghĩa">Chống lại</td>
+<td data-l="Tiền tố">anti-, counter-</td>
+<td data-l="Ví dụ">antibiotic, antisocial, counterproductive</td>
+</tr>
+<tr>
+<td data-l="Nghĩa">Sai, quá, thiếu, vượt</td>
+<td data-l="Tiền tố">mis-, mal-, over-, under-, out-</td>
+<td data-l="Ví dụ">misunderstand, malnutrition, overpopulation, underestimate, outperform</td>
+</tr>
+<tr>
+<td data-l="Nghĩa">Trước, sau, lại</td>
+<td data-l="Tiền tố">pre-, fore-, post-, re-</td>
+<td data-l="Ví dụ">prevent, forecast, postgraduate, rebuild, recycle</td>
+</tr>
+<tr>
+<td data-l="Nghĩa">Giữa, xuyên qua, dưới, cùng nhau</td>
+<td data-l="Tiền tố">inter-, trans-, sub-, co-</td>
+<td data-l="Ví dụ">international, transform, subconscious, cooperate</td>
+</tr>
+<tr>
+<td data-l="Nghĩa">Số lượng, kích thước</td>
+<td data-l="Tiền tố">uni-/mono-, bi-, tri-, multi-, semi-, micro-/macro-</td>
+<td data-l="Ví dụ">uniform, bilingual, multicultural, microclimate, macroeconomics</td>
+</tr>
+</tbody>
+</table>
+<h3>Họ từ</h3>
+<p>Khi đọc và nghe, bạn có thể đoán nghĩa từ gốc và đuôi: <em>un + predict + able + ity</em>. Khi viết và nói thì phải tra từ điển, vì nhiều từ đổi dạng bất quy tắc:</p>
+<ul>
+<li>decide → decision, explain → explanation, pronounce → pronunciation</li>
+<li>long → length, wide → width, strong → strength, high → height, deep → depth</li>
+<li>analyze → analysis, consume → consumption, succeed → success</li>
+</ul>
+<p>Khi lưu từ để nói và viết, lưu cả cụm ngắn như <em>a significant rise in</em>. Cụm này cho biết luôn loại từ, giới từ và từ đi kèm.</p>
+</section>
+<section id="anh-my">
+<h2>Giọng Anh, Úc và giọng Mỹ</h2>
+<p>IELTS Listening có nhiều giọng khác nhau, nên bạn cần nhận ra giọng Anh và Úc dù đang luyện nói giọng Mỹ. Bốn khác biệt dưới đây gặp nhiều nhất.</p>
+<table class="stack">
+<thead>
+<tr>
+<th>Khác biệt</th>
+<th>Giọng Mỹ</th>
+<th>Giọng Anh, Úc</th>
+<th>Từ hay gặp</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-l="Khác biệt"><strong>Âm <span class="nb">/r/</span> cuối và trước phụ âm</strong></td>
+<td data-l="Giọng Mỹ">Đọc rõ <span class="nb">/r/</span></td>
+<td data-l="Giọng Anh, Úc">Bỏ <span class="nb">/r/</span>, kéo dài nguyên âm</td>
+<td data-l="Từ hay gặp">car, park, north, quarter, course, first, door</td>
+</tr>
+<tr>
+<td data-l="Khác biệt"><strong>Âm <span class="nb">/t/</span> giữa nguyên âm</strong></td>
+<td data-l="Giọng Mỹ">Vỗ lưỡi <span class="nb">/ɾ/</span>, nghe như “đ”</td>
+<td data-l="Giọng Anh, Úc">Giọng Anh thường bật rõ <span class="nb">/t/</span>; giọng Úc có khi vỗ lưỡi như giọng Mỹ</td>
+<td data-l="Từ hay gặp">water, better, city, university, letter</td>
+</tr>
+<tr>
+<td data-l="Khác biệt"><strong><span class="nb">/æ/</span> và <span class="nb">/ɑː/</span></strong></td>
+<td data-l="Giọng Mỹ">Mở dẹt <span class="nb">/æ/</span></td>
+<td data-l="Giọng Anh, Úc">Mở sâu và dài <span class="nb">/ɑː/</span></td>
+<td data-l="Từ hay gặp">can’t, last, fast, class, ask, path, half, bath</td>
+</tr>
+<tr>
+<td data-l="Khác biệt"><strong><span class="nb">/ɑː/</span> và <span class="nb">/ɒ/</span></strong></td>
+<td data-l="Giọng Mỹ">Mở rộng hàm <span class="nb">/ɑː/</span></td>
+<td data-l="Giọng Anh, Úc">Tròn môi, gọn hơn <span class="nb">/ɒ/</span></td>
+<td data-l="Từ hay gặp">hot, holiday, stop, box, clock, doctor</td>
+</tr>
+</tbody>
+</table>
+<p>Với giọng Úc, <span class="nb">/eɪ/</span> nghe gần <span class="nb">/aɪ/</span>: <em>today</em> gần như <em>to-die</em>, <em>mate</em> gần như <em>might</em>. Về âm <span class="nb">/t/</span> của giọng Úc, xem <a rel="noopener" target="_blank" href="https://resolve.cambridge.org/core/product/8B2DA5419C7F52650AD8107DEC3E47FD/core-reader">bài mô tả của Đại học Macquarie</a>.</p>
+<h3>Từ đọc khác hẳn nhau</h3>
+<table class="stack">
+<thead>
+<tr>
+<th>Từ</th>
+<th>Giọng Anh</th>
+<th>Giọng Mỹ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-l="Từ">schedule</td>
+<td data-l="Giọng Anh">ˈʃedjuːl</td>
+<td data-l="Giọng Mỹ">ˈskedʒuːl</td>
+</tr>
+<tr>
+<td data-l="Từ">vitamin</td>
+<td data-l="Giọng Anh">ˈvɪtəmɪn</td>
+<td data-l="Giọng Mỹ">ˈvaɪtəmɪn</td>
+</tr>
+<tr>
+<td data-l="Từ">advertisement</td>
+<td data-l="Giọng Anh">ədˈvɜːtɪsmənt</td>
+<td data-l="Giọng Mỹ">ˌædvərˈtaɪzmənt</td>
+</tr>
+<tr>
+<td data-l="Từ">laboratory</td>
+<td data-l="Giọng Anh">ləˈbɒrətri</td>
+<td data-l="Giọng Mỹ">ˈlæbrətɔːri</td>
+</tr>
+<tr>
+<td data-l="Từ">leisure</td>
+<td data-l="Giọng Anh">ˈleʒə</td>
+<td data-l="Giọng Mỹ">ˈliːʒər</td>
+</tr>
+<tr>
+<td data-l="Từ">privacy</td>
+<td data-l="Giọng Anh">ˈprɪvəsi</td>
+<td data-l="Giọng Mỹ">ˈpraɪvəsi</td>
+</tr>
+<tr>
+<td data-l="Từ">mobile</td>
+<td data-l="Giọng Anh">ˈməʊbaɪl</td>
+<td data-l="Giọng Mỹ">ˈmoʊbəl</td>
+</tr>
+<tr>
+<td data-l="Từ">route</td>
+<td data-l="Giọng Anh">ruːt</td>
+<td data-l="Giọng Mỹ">ruːt hoặc raʊt</td>
+</tr>
+<tr>
+<td data-l="Từ">tomato</td>
+<td data-l="Giọng Anh">təˈmɑːtəʊ</td>
+<td data-l="Giọng Mỹ">təˈmeɪtoʊ</td>
+</tr>
+</tbody>
+</table>
+<h3>Từ vựng kiểu Anh</h3>
+<table class="two">
+<thead>
+<tr>
+<th>Từ</th>
+<th>Nghĩa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-l="Từ">flat</td>
+<td data-l="Nghĩa">căn hộ</td>
+</tr>
+<tr>
+<td data-l="Từ">lift</td>
+<td data-l="Nghĩa">thang máy</td>
+</tr>
+<tr>
+<td data-l="Từ">queue</td>
+<td data-l="Nghĩa">hàng chờ, xếp hàng</td>
+</tr>
+<tr>
+<td data-l="Từ">fortnight</td>
+<td data-l="Nghĩa">hai tuần</td>
+</tr>
+<tr>
+<td data-l="Từ">autumn</td>
+<td data-l="Nghĩa">mùa thu</td>
+</tr>
+<tr>
+<td data-l="Từ">lorry</td>
+<td data-l="Nghĩa">xe tải</td>
+</tr>
+<tr>
+<td data-l="Từ">car park</td>
+<td data-l="Nghĩa">bãi đỗ xe</td>
+</tr>
+<tr>
+<td data-l="Từ">chemist</td>
+<td data-l="Nghĩa">hiệu thuốc</td>
+</tr>
+<tr>
+<td data-l="Từ">rubbish</td>
+<td data-l="Nghĩa">rác</td>
+</tr>
+<tr>
+<td data-l="Từ">timetable</td>
+<td data-l="Nghĩa">lịch trình, thời khóa biểu</td>
+</tr>
+<tr>
+<td data-l="Từ">pavement</td>
+<td data-l="Nghĩa">vỉa hè</td>
+</tr>
+<tr>
+<td data-l="Từ">ground floor</td>
+<td data-l="Nghĩa">tầng trệt, người Mỹ gọi là first floor</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="sua">
+<h2>Những chỗ khác với bản gốc của Gemini</h2>
+<p>Tám chỗ dưới đây đã được sửa hoặc bổ sung. Phần còn lại giữ nội dung của Gemini, có rút gọn câu chữ và chỉnh vài cách ghi âm cho thống nhất.</p>
+<table class="stack">
+<thead>
+<tr>
+<th>Chỗ sửa</th>
+<th>Bản gốc</th>
+<th>Trong tài liệu này</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-l="Chỗ sửa"><strong>the trước nguyên âm</strong></td>
+<td data-l="Bản gốc"><em>at the end</em> nằm trong nhóm đọc <span class="nb">/ðə/</span></td>
+<td data-l="Trong tài liệu này"><em>the end</em> đọc là /ði ˈend/; ví dụ đổi thành <em>at the door</em></td>
+</tr>
+<tr>
+<td data-l="Chỗ sửa"><strong>give them → GI-vəm</strong></td>
+<td data-l="Bản gốc">Xếp vào nhóm nuốt <span class="nb">/h/</span></td>
+<td data-l="Trong tài liệu này"><em>them</em> mất âm <span class="nb">/ð/</span>, không phải <span class="nb">/h/</span></td>
+</tr>
+<tr>
+<td data-l="Chỗ sửa"><strong>cup of tea</strong></td>
+<td data-l="Bản gốc">Làm ví dụ cho <span class="nb">/p/</span> đứng trước phụ âm</td>
+<td data-l="Trong tài liệu này"><em>of</em> bắt đầu bằng nguyên âm, nên <span class="nb">/p/</span> nối sang: kʌ-pə-tiː. Ví dụ đổi thành <em>stop talking</em></td>
+</tr>
+<tr>
+<td data-l="Chỗ sửa"><strong>clothes</strong></td>
+<td data-l="Bản gốc">Xếp vào nhóm có <span class="nb">/θ/</span></td>
+<td data-l="Trong tài liệu này">Từ này có <span class="nb">/ð/</span>: kloʊðz, nói nhanh là kloʊz</td>
+</tr>
+<tr>
+<td data-l="Chỗ sửa"><strong>Từ ear</strong></td>
+<td data-l="Bản gốc">Làm ví dụ cho <span class="nb">/iː/</span></td>
+<td data-l="Trong tài liệu này">Giọng Mỹ đọc <span class="nb">/ɪr/</span>, nên đổi sang cặp <em>east – yeast</em></td>
+</tr>
+<tr>
+<td data-l="Chỗ sửa"><strong>economy</strong></td>
+<td data-l="Bản gốc">Viết hoa thành EConomy</td>
+<td data-l="Trong tài liệu này">Trọng âm ở âm 2: eCOnomy</td>
+</tr>
+<tr>
+<td data-l="Chỗ sửa"><strong>Luật đếm lùi 3</strong></td>
+<td data-l="Bản gốc">Không nêu ngoại lệ của <span class="nb">-al</span>, <span class="nb">-cy</span>, <span class="nb">-ize</span></td>
+<td data-l="Trong tài liệu này">Thêm environMENtal, ACcuracy, inDUStrialize</td>
+</tr>
+<tr>
+<td data-l="Chỗ sửa"><strong>Âm <span class="nb">/t/</span> giọng Úc</strong></td>
+<td data-l="Bản gốc">Ghi là luôn bật rõ như giọng Anh</td>
+<td data-l="Trong tài liệu này">Giọng Úc có khi vỗ lưỡi như giọng Mỹ</td>
+</tr>
+</tbody>
+</table>
+</section>
+<p id="none" hidden>Không tìm thấy. Thử gõ ngắn hơn, ví dụ “water” hoặc “-ed”.</p>
+</main>
+<script>
+{
+const $=(s,r=document)=>[...r.querySelectorAll(s)];
+const norm=s=>s.toLowerCase().replace(/[’‘]/g,"'").replace(/đ/g,'d').normalize('NFD').replace(/[\u0300\u0301\u0302\u0303\u0306\u0309\u031b\u0323]/g,'');
+const secs=$('section'), items=$('tbody tr, section li, section>p');
+const keys=items.map(e=>norm(e.textContent));
+// gõ trúng tên phần thì hiện cả phần đó
+const heads=items.map(e=>{const s=e.closest('section');let b=e;while(b.parentNode!==s)b=b.parentNode;while(b&&b.tagName!=='H3')b=b.previousElementSibling;return norm(s.querySelector('h2').textContent+' | '+(b?b.textContent:''))});
+const q=document.getElementById('q'), none=document.getElementById('none'), h1=document.querySelector('h1');
+const search=()=>{
+  const t=norm(q.value.trim());
+  items.forEach((e,i)=>e.hidden=!!t&&!keys[i].includes(t)&&!(t.length>1&&heads[i].includes(t)));
+  h1.hidden=!!t; let any=false;
+  for(const s of secs){
+    for(const x of $('table,ul,ol',s)) x.hidden=!!t&&!x.querySelector('tbody tr:not([hidden]),li:not([hidden])');
+    // tiêu đề nhỏ chỉ hiện khi bên dưới còn nội dung
+    let h=null,live=false; const close=()=>{if(h)h.hidden=!!t&&!live};
+    for(const e of s.children){ if(e.tagName==='H3'){close();h=e;live=false}else if(e.tagName!=='H2'&&!e.hidden)live=true }
+    close();
+    s.hidden=!!t&&![...s.children].some(e=>e.tagName!=='H2'&&!e.hidden); any=any||!s.hidden;
+  }
+  none.hidden=any; if(t)scrollTo(0,0);
+};
+q.addEventListener('input',search);
+const links=$('nav a'), nav=document.querySelector('nav'), head=document.querySelector('header');
+links.forEach(a=>a.addEventListener('click',()=>{if(q.value){q.value='';search()}}));
+let cur='';
+const spy=()=>{
+  const y=head.offsetHeight+24; let id=secs[0].id;
+  for(const s of secs) if(!s.hidden&&s.getBoundingClientRect().top<=y) id=s.id;
+  if(innerHeight+scrollY>=document.documentElement.scrollHeight-4&&!q.value) id=secs[secs.length-1].id;
+  if(id===cur) return; cur=id;
+  for(const a of links){ const on=a.hash==='#'+id; if(on){a.setAttribute('aria-current','true');nav.scrollTo({left:a.offsetLeft-nav.clientWidth/2+a.offsetWidth/2})}else a.removeAttribute('aria-current') }
+};
+const size=()=>{document.documentElement.style.setProperty('--top',head.offsetHeight+10+'px');spy()};
+addEventListener('scroll',spy,{passive:true}); addEventListener('resize',size); size();
+if('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(()=>{});
+}
+</script>
+</body>
+</html>

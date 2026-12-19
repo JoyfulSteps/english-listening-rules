@@ -1,0 +1,26 @@
+{
+  "name": "Ôn phát âm và trọng âm",
+  "short_name": "Phát âm",
+  "lang": "vi",
+  "description": "44 âm, nối âm, đuôi -ed/-s và trọng âm tiếng Anh Mỹ.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
